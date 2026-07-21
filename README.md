@@ -72,8 +72,8 @@ pip install -r requirements.txt
 
 You need three files :
 
-1. **`bare_graph.json`** - KG structure (9 node types, 10 edge types)
-2. **`node_attributes.parquet`** - Bilingual text content
+1. **`bare_graph_complete.json`** - KG structure (9 node types, 10 edge types)
+2. **`node_attributes_complete.parquet`** - Bilingual text content
 3. **Evaluation CSVs** - Test queries with expert-annotated ground truth:
    - Format: `question,expected` where `expected` is a list like `['Part_II_Art_2_Para_1']`
    - English test set: 40 queries
@@ -139,7 +139,7 @@ python flat.py --parquet node_attributes.parquet --host 127.0.0.1 --port 7861
 **Purpose:** Generate answers using topology-aware retrieval
 
 ```shell script
-python app_v2_rerank.py --graph bare_graph.json --parquet node_attributes.parquet --host 127.0.0.1 --port 7860
+python app_v2_rerank.py --graph bare_graph_complete.json --parquet node_attributes_complete.parquet --host 127.0.0.1 --port 7860
 ```
 
 

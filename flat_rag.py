@@ -673,7 +673,7 @@ Use this as "Run 2" in your ablation study to isolate the impact of Graph topolo
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--parquet", type=str, default="node_attributes.parquet")
+    ap.add_argument("--parquet", type=str, default="node_attributes_complete.parquet")
     ap.add_argument("--host", type=str, default="127.0.0.1")
     ap.add_argument("--port", type=int, default=7861)
     args = ap.parse_args()

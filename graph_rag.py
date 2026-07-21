@@ -1512,8 +1512,8 @@ def main() -> None:
     ap = argparse.ArgumentParser(
         description="ESC GraphRAG Demo — Gradio UI with Ollama and graph visualisation"
     )
-    ap.add_argument("--graph", type=str, default="bare_graph.json")
-    ap.add_argument("--parquet", type=str, default="node_attributes.parquet")
+    ap.add_argument("--graph", type=str, default="bare_graph_complete.json")
+    ap.add_argument("--parquet", type=str, default="node_attributes_complete.parquet")
     ap.add_argument("--host", type=str, default="127.0.0.1")
     ap.add_argument("--port", type=int, default=7860)
     args = ap.parse_args()
