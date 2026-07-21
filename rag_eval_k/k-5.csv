@@ -1,0 +1,501 @@
+row_id,question,expected,recall@5,MRR@5,recall_relaxed@5,MRR_relaxed@5,context_nodes_included,prompt_file_reference,time_taken
+1,"I am a 40-year-old mechanical engineer in Ankara, Turkey. After I attended a trade union information meeting in 2019, I was dismissed from a state-owned enterprise and since then every private company I apply to tells me informally that they have received a 'blacklist notice' from a government agency. I cannot find work in my field. Does the European Social Charter say anything about a worker's right to earn a living freely and to be protected against interference by the state or third parties in their access to employment?","['Part_II_Art_1_Para_1', 'Part_II_Art_1_Para_2', 'Part_II_Art_5']",0.0,0.0,0.0,0.0,"2006_Ob_1-2/Ob
+XVIII-1_035_02/Ob
+I_Ob_-1/Ob
+cc-199-2021-dmerits
+cc-241-2024-dadmissandimmed",prompt_flat_001.txt,0.16019272804260254
+2,"As a mechanical engineer based in Ankara, I lost my job at a state enterprise following my participation in a union meeting in 2019. Private employers are now rejecting my applications due to an alleged government 'blacklist'. Under the European Social Charter, what protections exist regarding my right to freely pursue employment without state or third-party interference?","['Part_II_Art_1_Para_1', 'Part_II_Art_1_Para_2', 'Part_II_Art_5']",0.0,0.0,0.0,0.0,"2006_Ob_1-2/Ob
+XVIII-1_035_02/Ob
+Part_II_Art_20_Para_a
+XX-1_035_03/Ob
+2012_163_03/Ob",prompt_flat_002.txt,0.25327348709106445
+3,"I'm a 40-year-old engineer in Turkey who was fired from a public sector job after attending a union event. Now, an informal government blacklist is preventing me from securing private sector work. How does the European Social Charter address the right to earn a living and protection against such employment blacklisting and interference?","['Part_II_Art_1_Para_1', 'Part_II_Art_1_Para_2', 'Part_II_Art_5']",0.0,0.0,0.0,0.0,"Part_II_Art_20_Para_a
+2006_Ob_1-2/Ob
+XVIII-1_035_02/Ob
+2002_163_03/Ob
+XVI-1_035_02/Ob",prompt_flat_003.txt,0.2858316898345947
+4,"Following my attendance at a trade union meeting, I was dismissed from my state-owned engineering job in Ankara and have since been unofficially blacklisted by the government, barring me from private employment. Does the European Social Charter guarantee the right to freely earn a living and safeguard against interference in employment access?","['Part_II_Art_1_Para_1', 'Part_II_Art_1_Para_2', 'Part_II_Art_5']",0.0,0.0,0.0,0.0,"XVIII-1_035_02/Ob
+2006_Ob_1-2/Ob
+Part_II_Art_20_Para_a
+cc-207-2022-dmerits
+2002_163_03/Ob",prompt_flat_004.txt,0.26534223556518555
+5,"I am unable to find employment in my field in Turkey after being fired from a state enterprise for union activities in 2019, and I am reportedly on a government blacklist shared with private companies. What provisions in the European Social Charter protect a worker's free access to employment and prohibit state or third-party interference?","['Part_II_Art_1_Para_1', 'Part_II_Art_1_Para_2', 'Part_II_Art_5']",0.0,0.0,0.0,0.0,"Part_II_Art_20_Para_a
+2006_Ob_1-2/Ob
+cc-107-2014-dadmissandmerits
+I_Ob_-1/Ob
+XVIII-1_035_02/Ob",prompt_flat_005.txt,0.2556154727935791
+6,"I am an intensive care nurse at a hospital in Hamburg, Germany. During the COVID-19 pandemic in 2020 and 2021, I was regularly scheduled for over 60 hours a week, sometimes reaching 70 hours during peak weeks, with no overtime supplement. Management cited the 'health emergency' as justification. Does the European Social Charter set a maximum on weekly working hours and do public health emergencies give employers or states the right to suspend those limits indefinitely?","['Part_II_Art_2_Para_1', 'Part_II_Art_2_Para_5', 'Part_II_Art_4']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-1/Ob
+XIV-2_Ob_V1-3/Ob
+XIII-1_Ob_-4/Ob
+I_Ob_-7/Ob
+cc-226-2023-dmerits",prompt_flat_006.txt,0.26257896423339844
+7,"Working as an ICU nurse in Hamburg, I was forced to work 60 to 70-hour weeks without overtime pay during the 2020-2021 pandemic, which management justified as a health emergency. Under the European Social Charter, is there a strict limit on weekly working hours, and can states or employers indefinitely override these limits during public health crises?","['Part_II_Art_2_Para_1', 'Part_II_Art_2_Para_5', 'Part_II_Art_4']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-1/Ob
+I_Ob_-7/Ob
+XIII-1_Ob_-4/Ob
+XIV-2_Ob_V1-3/Ob
+cc-56-2009-dmerits",prompt_flat_007.txt,0.25056958198547363
+8,"During the COVID-19 crisis, my hospital in Germany required me, an intensive care nurse, to work up to 70 hours per week with no additional overtime compensation, citing emergency conditions. Does the European Social Charter establish maximum weekly work hours, and does a pandemic allow for the permanent suspension of these worker protections?","['Part_II_Art_2_Para_1', 'Part_II_Art_2_Para_5', 'Part_II_Art_4']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-1/Ob
+XIII-1_Ob_-4/Ob
+XIV-2_Ob_V1-3/Ob
+I_Ob_-7/Ob
+cc-56-2009-dmerits",prompt_flat_008.txt,0.2756340503692627
+9,"I am a German ICU nurse who was scheduled for 60-70 hour work weeks without overtime during the pandemic, supposedly justified by the health emergency. According to the European Social Charter, what are the maximum allowable weekly working hours, and is it lawful to suspend these limits indefinitely due to a public health emergency?","['Part_II_Art_2_Para_1', 'Part_II_Art_2_Para_5', 'Part_II_Art_4']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-1/Ob
+I_Ob_-7/Ob
+XIII-1_Ob_-4/Ob
+XIV-2_Ob_V1-3/Ob
+cc-56-2009-dmerits",prompt_flat_009.txt,0.2843618392944336
+10,"My employer in Hamburg used the pandemic to justify scheduling me for up to 70 hours a week without overtime pay in 2020 and 2021. Does the European Social Charter define a maximum number of weekly working hours, and are employers permitted to indefinitely waive these limits during health emergencies?","['Part_II_Art_2_Para_1', 'Part_II_Art_2_Para_5', 'Part_II_Art_4']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-1/Ob
+cc-56-2009-dmerits
+I_Ob_-7/Ob
+XIV-2_Ob_V1-3/Ob
+XIII-1_Ob_-4/Ob",prompt_flat_010.txt,0.22562289237976074
+11,"""I am a 28-year-old nurse in Prague, Czech Republic. In 2022, I asked my hospital employer for a period of paid leave to complete a nationally recognised specialist certification in emergency care. My employer refused, saying there was no legal obligation to grant paid training leave. Does the European Social Charter give employees the right to take time off work — with their pay maintained — in order to pursue vocational or educational qualifications?""","['Part_II_Art_10_Para_5', 'Part_II_Art_9']",0.0,0.0,0.0,0.0,"V_Ob_-12/Ob
+cc-211-2022-dmerits
+cc-66-2011-dmerits
+cc-128-2016-dmerits
+cc-193-2020-dadmissandimmed",prompt_flat_011.txt,0.25356245040893555
+12,"As a nurse in Prague, my request for paid leave to obtain a specialist certification in emergency care was denied by my hospital, which claimed no legal obligation to provide it. Under the European Social Charter, do workers have a guaranteed right to paid educational leave for the purpose of vocational training?","['Part_II_Art_10_Para_5', 'Part_II_Art_9']",0.0,0.0,0.0,0.0,"cc-211-2022-dmerits
+cc-66-2011-dmerits
+cc-56-2009-dmerits
+Part_I_Point_8
+cc-169-2018-dmerits",prompt_flat_012.txt,0.27272629737854004
+13,"My employer in the Czech Republic refused to grant me paid time off to complete a nationally recognized emergency care certification, stating it wasn't legally required. Does the European Social Charter mandate that employers provide employees with paid training leave for professional development?","['Part_II_Art_10_Para_5', 'Part_II_Art_9']",0.0,0.0,0.0,0.0,"cc-128-2016-dmerits
+cc-190-2020-dmerits
+cc-66-2011-dmerits
+cc-56-2009-dmerits
+IV_Ob_-8/Ob",prompt_flat_013.txt,0.23920202255249023
+14,"I am a 28-year-old nurse whose hospital denied paid leave for a specialist certification course in 2022, citing a lack of legal obligation. What does the European Social Charter state regarding an employee's entitlement to paid educational leave for vocational purposes?","['Part_II_Art_10_Para_5', 'Part_II_Art_9']",0.0,0.0,0.0,0.0,"cc-211-2022-dmerits
+cc-56-2009-dmerits
+cc-114-2015-dmerits
+cc-169-2018-dmerits
+cc-146-2017-dmerits",prompt_flat_014.txt,0.2528958320617676
+15,"After requesting paid leave to pursue an emergency care certification, my Prague-based employer rejected it due to no legal requirement. Does the European Social Charter protect an employee's right to receive paid leave for vocational and specialist training?","['Part_II_Art_10_Para_5', 'Part_II_Art_9']",0.0,0.0,0.0,0.0,"Part_I_Point_8
+Part_I_Point_24
+cc-66-2011-dmerits
+XII-2_Ob_-2/Ob
+Part_II_Art_24_Para_a",prompt_flat_015.txt,0.25812554359436035
+16,"I work as a cleaner for a private contractor at a shopping centre in Bucharest, Romania. Since January 2022, my employer has been deducting the cost of my uniform, protective gloves and transport to the site directly from my monthly pay slip, leaving me with a net amount below the national legal minimum wage. I signed a contract that included a clause authorising these deductions. Does the European Social Charter set limits on wage deductions, and can a worker contractually waive those limits?""","['Part_II_Art_4_Para_5', 'Part_II_Art_4_Para_1']",0.5,1.0,1.0,1.0,"Part_II_Art_4_Para_5
+I_Ob_-20/Ob
+V_Ob_-7/Ob
+2022_163_02
+cc-66-2011-dmerits",prompt_flat_016.txt,0.28526902198791504
+17,"From a legal standpoint: I work as a cleaner for a private contractor at a shopping centre in Bucharest, Romania. Since January 2022, my employer has been deducting the cost of my uniform, protective gloves and transport to the site directly from my monthly pay slip, leaving me with a net amount below the national legal minimum wage. I signed a contract that included a clause authorising these deductions. Does the European Social Charter set limits on wage deductions, and can a worker contractually waive those limits?""","['Part_II_Art_4_Para_5', 'Part_II_Art_4_Para_1']",0.5,1.0,1.0,1.0,"Part_II_Art_4_Para_5
+V_Ob_-7/Ob
+I_Ob_-20/Ob
+2022_163_02
+cc-66-2011-dmerits",prompt_flat_017.txt,0.24862885475158691
+18,"Could you clarify the following: I work as a cleaner for a private contractor at a shopping centre in Bucharest, Romania. Since January 2022, my employer has been deducting the cost of my uniform, protective gloves and transport to the site directly from my monthly pay slip, leaving me with a net amount below the national legal minimum wage. I signed a contract that included a clause authorising these deductions. Does the European Social Charter set limits on wage deductions, and can a worker contractually waive those limits?""","['Part_II_Art_4_Para_5', 'Part_II_Art_4_Para_1']",0.5,0.5,1.0,0.5,"I_Ob_-20/Ob
+Part_II_Art_4_Para_5
+V_Ob_-7/Ob
+2022_163_02
+cc-56-2009-dmerits",prompt_flat_018.txt,0.3146333694458008
+19,"Regarding employment law: I work as a cleaner for a private contractor at a shopping centre in Bucharest, Romania. Since January 2022, my employer has been deducting the cost of my uniform, protective gloves and transport to the site directly from my monthly pay slip, leaving me with a net amount below the national legal minimum wage. I signed a contract that included a clause authorising these deductions. Does the European Social Charter set limits on wage deductions, and can a worker contractually waive those limits?""","['Part_II_Art_4_Para_5', 'Part_II_Art_4_Para_1']",0.5,1.0,1.0,1.0,"Part_II_Art_4_Para_5
+V_Ob_-7/Ob
+I_Ob_-20/Ob
+Part_II_Art_19_Para_4_a
+cc-66-2011-dmerits",prompt_flat_019.txt,0.25055408477783203
+20,"In the context of the European Social Charter: I work as a cleaner for a private contractor at a shopping centre in Bucharest, Romania. Since January 2022, my employer has been deducting the cost of my uniform, protective gloves and transport to the site directly from my monthly pay slip, leaving me with a net amount below the national legal minimum wage. I signed a contract that included a clause authorising these deductions. Does the European Social Charter set limits on wage deductions, and can a worker contractually waive those limits?""","['Part_II_Art_4_Para_5', 'Part_II_Art_4_Para_1']",0.5,0.3333333333333333,1.0,0.3333333333333333,"I_Ob_-20/Ob
+V_Ob_-7/Ob
+Part_II_Art_4_Para_5
+cc-56-2009-dmerits
+2022_163_02",prompt_flat_020.txt,0.33667516708374023
+21,"I am a female senior engineer in Copenhagen, Denmark. In early 2023, a salary audit revealed that my male colleagues performing the same role with equivalent qualifications and seniority earn on average 22% more than me. My manager explained this as the result of 'individual performance-based negotiations over many years'. I believe this is a rationalisation for structural sex-based pay discrimination. What does the European Social Charter say about the right of women and men to equal pay for work of equal value, and does it permit entrenched pay gaps to persist under the cover of individual negotiation?","['Part_II_Art_4_Para_3', 'Part_II_Art_20']",0.0,0.0,0.0,0.0,"2012_163_09/Ob
+cc-138-2016-dmerits
+VIII_Ob_-1/Ob
+cc-135-2016-dmerits
+cc-136-2016-dmerits",prompt_flat_021.txt,0.3095083236694336
+22,"From a legal standpoint: I am a female senior engineer in Copenhagen, Denmark. In early 2023, a salary audit revealed that my male colleagues performing the same role with equivalent qualifications and seniority earn on average 22% more than me. My manager explained this as the result of 'individual performance-based negotiations over many years'. I believe this is a rationalisation for structural sex-based pay discrimination. What does the European Social Charter say about the right of women and men to equal pay for work of equal value, and does it permit entrenched pay gaps to persist under the cover of individual negotiation?","['Part_II_Art_4_Para_3', 'Part_II_Art_20']",0.0,0.0,0.0,0.0,"VIII_Ob_-1/Ob
+2012_163_09/Ob
+cc-138-2016-dmerits
+I_Ob_-18/Ob
+cc-134-2016-dmerits",prompt_flat_022.txt,0.35742902755737305
+23,"Could you clarify the following: I am a female senior engineer in Copenhagen, Denmark. In early 2023, a salary audit revealed that my male colleagues performing the same role with equivalent qualifications and seniority earn on average 22% more than me. My manager explained this as the result of 'individual performance-based negotiations over many years'. I believe this is a rationalisation for structural sex-based pay discrimination. What does the European Social Charter say about the right of women and men to equal pay for work of equal value, and does it permit entrenched pay gaps to persist under the cover of individual negotiation?","['Part_II_Art_4_Para_3', 'Part_II_Art_20']",0.0,0.0,0.0,0.0,"VIII_Ob_-1/Ob
+2012_163_09/Ob
+cc-138-2016-dmerits
+cc-136-2016-dmerits
+cc-135-2016-dmerits",prompt_flat_023.txt,0.3070094585418701
+24,"Regarding employment law: I am a female senior engineer in Copenhagen, Denmark. In early 2023, a salary audit revealed that my male colleagues performing the same role with equivalent qualifications and seniority earn on average 22% more than me. My manager explained this as the result of 'individual performance-based negotiations over many years'. I believe this is a rationalisation for structural sex-based pay discrimination. What does the European Social Charter say about the right of women and men to equal pay for work of equal value, and does it permit entrenched pay gaps to persist under the cover of individual negotiation?","['Part_II_Art_4_Para_3', 'Part_II_Art_20']",0.0,0.0,0.0,0.0,"VIII_Ob_-1/Ob
+2012_163_09/Ob
+cc-138-2016-dmerits
+XX-1_035_09/Ob
+cc-134-2016-dmerits",prompt_flat_024.txt,0.3025236129760742
+25,"In the context of the European Social Charter: I am a female senior engineer in Copenhagen, Denmark. In early 2023, a salary audit revealed that my male colleagues performing the same role with equivalent qualifications and seniority earn on average 22% more than me. My manager explained this as the result of 'individual performance-based negotiations over many years'. I believe this is a rationalisation for structural sex-based pay discrimination. What does the European Social Charter say about the right of women and men to equal pay for work of equal value, and does it permit entrenched pay gaps to persist under the cover of individual negotiation?","['Part_II_Art_4_Para_3', 'Part_II_Art_20']",0.0,0.0,0.0,0.0,"VIII_Ob_-1/Ob
+2012_163_09/Ob
+I_Ob_-18/Ob
+cc-138-2016-dmerits
+cc-129-2016-dmerits",prompt_flat_025.txt,0.2706153392791748
+26,"I have been working as a kitchen porter for a restaurant chain in The Hague, Netherlands, for six years on a zero-hours contract. In July 2023, my manager called me on a Monday morning and told me not to come in any more — termination effective immediately, no notice period, no written reason and no prior disciplinary procedure. I never received a written employment contract. Does the European Social Charter say anything about the minimum notice to which a long-serving worker is entitled before their employment is terminated?","['Part_II_Art_4_Para_4', 'Part_II_Art_24']",0.0,0.0,0.5,0.3333333333333333,"2022_163_01
+2018_163_01
+Part_II_Art_24_Para_a
+2012_163_10/Ob
+Part_I_Point_24",prompt_flat_026.txt,0.29994678497314453
+27,"From a legal standpoint: I have been working as a kitchen porter for a restaurant chain in The Hague, Netherlands, for six years on a zero-hours contract. In July 2023, my manager called me on a Monday morning and told me not to come in any more — termination effective immediately, no notice period, no written reason and no prior disciplinary procedure. I never received a written employment contract. Does the European Social Charter say anything about the minimum notice to which a long-serving worker is entitled before their employment is terminated?","['Part_II_Art_4_Para_4', 'Part_II_Art_24']",0.0,0.0,0.5,0.3333333333333333,"2018_163_01
+2022_163_01
+Part_II_Art_24_Para_a
+Part_I_Point_24
+2012_163_10/Ob",prompt_flat_027.txt,0.2762598991394043
+28,"Could you clarify the following: I have been working as a kitchen porter for a restaurant chain in The Hague, Netherlands, for six years on a zero-hours contract. In July 2023, my manager called me on a Monday morning and told me not to come in any more — termination effective immediately, no notice period, no written reason and no prior disciplinary procedure. I never received a written employment contract. Does the European Social Charter say anything about the minimum notice to which a long-serving worker is entitled before their employment is terminated?","['Part_II_Art_4_Para_4', 'Part_II_Art_24']",0.0,0.0,0.5,0.3333333333333333,"2018_163_01
+2022_163_01
+Part_II_Art_24_Para_a
+2012_163_10/Ob
+IV_Ob_-4/Ob",prompt_flat_028.txt,0.2714967727661133
+29,"Regarding employment law: I have been working as a kitchen porter for a restaurant chain in The Hague, Netherlands, for six years on a zero-hours contract. In July 2023, my manager called me on a Monday morning and told me not to come in any more — termination effective immediately, no notice period, no written reason and no prior disciplinary procedure. I never received a written employment contract. Does the European Social Charter say anything about the minimum notice to which a long-serving worker is entitled before their employment is terminated?","['Part_II_Art_4_Para_4', 'Part_II_Art_24']",0.0,0.0,0.5,0.3333333333333333,"2022_163_01
+2018_163_01
+Part_II_Art_24_Para_a
+2012_163_10/Ob
+IV_Ob_-4/Ob",prompt_flat_029.txt,0.28926920890808105
+30,"In the context of the European Social Charter: I have been working as a kitchen porter for a restaurant chain in The Hague, Netherlands, for six years on a zero-hours contract. In July 2023, my manager called me on a Monday morning and told me not to come in any more — termination effective immediately, no notice period, no written reason and no prior disciplinary procedure. I never received a written employment contract. Does the European Social Charter say anything about the minimum notice to which a long-serving worker is entitled before their employment is terminated?","['Part_II_Art_4_Para_4', 'Part_II_Art_24']",0.0,0.0,0.5,0.2,"2018_163_01
+2022_163_01
+2012_163_10/Ob
+IV_Ob_-4/Ob
+Part_II_Art_24_Para_a",prompt_flat_030.txt,0.29591941833496094
+31,"""I work in a large automotive components factory near Budapest, Hungary. In 2021, I and about 50 colleagues attempted to register an independent trade union. Within two weeks, the three main organisers had been transferred to night shifts, and the rest of us received letters warning that our fixed-term contracts would not be renewed. Management said it had a legal right to organise work as it saw fit. Does the European Social Charter protect workers' freedom to form and join a union, and what obligations does it place on states to prevent employer retaliation?""","['Part_II_Art_5', 'Part_II_Art_6_Para_2']",0.0,0.0,0.0,0.0,"cc-35-2006-dmerits
+cc-189-2020-dmerits
+cc-199-2021-dmerits
+cc-11-2001-dmerits
+cc-182-2019-dmerits",prompt_flat_031.txt,0.26509642601013184
+32,"From a legal standpoint: ""I work in a large automotive components factory near Budapest, Hungary. In 2021, I and about 50 colleagues attempted to register an independent trade union. Within two weeks, the three main organisers had been transferred to night shifts, and the rest of us received letters warning that our fixed-term contracts would not be renewed. Management said it had a legal right to organise work as it saw fit. Does the European Social Charter protect workers' freedom to form and join a union, and what obligations does it place on states to prevent employer retaliation?""","['Part_II_Art_5', 'Part_II_Art_6_Para_2']",0.0,0.0,0.0,0.0,"cc-35-2006-dmerits
+cc-189-2020-dmerits
+cc-199-2021-dmerits
+cc-11-2001-dmerits
+cc-182-2019-dmerits",prompt_flat_032.txt,0.23017573356628418
+33,"Could you clarify the following: ""I work in a large automotive components factory near Budapest, Hungary. In 2021, I and about 50 colleagues attempted to register an independent trade union. Within two weeks, the three main organisers had been transferred to night shifts, and the rest of us received letters warning that our fixed-term contracts would not be renewed. Management said it had a legal right to organise work as it saw fit. Does the European Social Charter protect workers' freedom to form and join a union, and what obligations does it place on states to prevent employer retaliation?""","['Part_II_Art_5', 'Part_II_Art_6_Para_2']",0.0,0.0,0.0,0.0,"cc-35-2006-dmerits
+cc-189-2020-dmerits
+cc-199-2021-dmerits
+cc-182-2019-dmerits
+cc-11-2001-dmerits",prompt_flat_033.txt,0.2575645446777344
+34,"Regarding employment law: ""I work in a large automotive components factory near Budapest, Hungary. In 2021, I and about 50 colleagues attempted to register an independent trade union. Within two weeks, the three main organisers had been transferred to night shifts, and the rest of us received letters warning that our fixed-term contracts would not be renewed. Management said it had a legal right to organise work as it saw fit. Does the European Social Charter protect workers' freedom to form and join a union, and what obligations does it place on states to prevent employer retaliation?""","['Part_II_Art_5', 'Part_II_Art_6_Para_2']",0.0,0.0,0.0,0.0,"cc-35-2006-dmerits
+cc-189-2020-dmerits
+cc-182-2019-dmerits
+cc-199-2021-dmerits
+cc-11-2001-dmerits",prompt_flat_034.txt,0.3365812301635742
+35,"In the context of the European Social Charter: ""I work in a large automotive components factory near Budapest, Hungary. In 2021, I and about 50 colleagues attempted to register an independent trade union. Within two weeks, the three main organisers had been transferred to night shifts, and the rest of us received letters warning that our fixed-term contracts would not be renewed. Management said it had a legal right to organise work as it saw fit. Does the European Social Charter protect workers' freedom to form and join a union, and what obligations does it place on states to prevent employer retaliation?""","['Part_II_Art_5', 'Part_II_Art_6_Para_2']",0.0,0.0,0.0,0.0,"cc-35-2006-dmerits
+cc-189-2020-dmerits
+cc-182-2019-dmerits
+cc-11-2001-dmerits
+VIII_Ob_-2/Ob",prompt_flat_035.txt,0.2835683822631836
+36,"""I work in a textile factory in Istanbul, Turkey. In 2020, our trade union was refused access to collective bargaining by management, who argued that because Turkish labour law requires a union to represent at least 40% of all workers across the entire textile sector before being entitled to bargain, and our union had not reached that threshold, they had no obligation to negotiate with us at all. Does the European Social Charter set any standards on the right to collective bargaining that might be in tension with such high numerical thresholds in national law?""","['Part_II_Art_5', 'Part_II_Art_6_Para_2']",0.0,0.0,0.0,0.0,"cc-189-2020-dmerits
+cc-35-2006-dmerits
+VIII_Ob_-3/Ob
+cc-182-2019-dmerits
+XIX-4_035_05/Ob",prompt_flat_036.txt,0.2885761260986328
+37,"From a legal standpoint: ""I work in a textile factory in Istanbul, Turkey. In 2020, our trade union was refused access to collective bargaining by management, who argued that because Turkish labour law requires a union to represent at least 40% of all workers across the entire textile sector before being entitled to bargain, and our union had not reached that threshold, they had no obligation to negotiate with us at all. Does the European Social Charter set any standards on the right to collective bargaining that might be in tension with such high numerical thresholds in national law?""","['Part_II_Art_5', 'Part_II_Art_6_Para_2']",0.0,0.0,0.0,0.0,"cc-189-2020-dmerits
+cc-35-2006-dmerits
+VIII_Ob_-3/Ob
+XIX-4_035_05/Ob
+2011_163_05/Ob",prompt_flat_037.txt,0.29456114768981934
+38,"Could you clarify the following: ""I work in a textile factory in Istanbul, Turkey. In 2020, our trade union was refused access to collective bargaining by management, who argued that because Turkish labour law requires a union to represent at least 40% of all workers across the entire textile sector before being entitled to bargain, and our union had not reached that threshold, they had no obligation to negotiate with us at all. Does the European Social Charter set any standards on the right to collective bargaining that might be in tension with such high numerical thresholds in national law?""","['Part_II_Art_5', 'Part_II_Art_6_Para_2']",0.0,0.0,0.0,0.0,"cc-189-2020-dmerits
+cc-35-2006-dmerits
+2011_163_05/Ob
+XIX-4_035_05/Ob
+VIII_Ob_-3/Ob",prompt_flat_038.txt,0.27677226066589355
+39,"Regarding employment law: ""I work in a textile factory in Istanbul, Turkey. In 2020, our trade union was refused access to collective bargaining by management, who argued that because Turkish labour law requires a union to represent at least 40% of all workers across the entire textile sector before being entitled to bargain, and our union had not reached that threshold, they had no obligation to negotiate with us at all. Does the European Social Charter set any standards on the right to collective bargaining that might be in tension with such high numerical thresholds in national law?""","['Part_II_Art_5', 'Part_II_Art_6_Para_2']",0.0,0.0,0.0,0.0,"cc-189-2020-dmerits
+cc-35-2006-dmerits
+VIII_Ob_-3/Ob
+cc-182-2019-dmerits
+XIX-4_035_05/Ob",prompt_flat_039.txt,0.30321168899536133
+40,"In the context of the European Social Charter: ""I work in a textile factory in Istanbul, Turkey. In 2020, our trade union was refused access to collective bargaining by management, who argued that because Turkish labour law requires a union to represent at least 40% of all workers across the entire textile sector before being entitled to bargain, and our union had not reached that threshold, they had no obligation to negotiate with us at all. Does the European Social Charter set any standards on the right to collective bargaining that might be in tension with such high numerical thresholds in national law?""","['Part_II_Art_5', 'Part_II_Art_6_Para_2']",0.0,0.0,0.0,0.0,"cc-189-2020-dmerits
+cc-35-2006-dmerits
+VIII_Ob_-3/Ob
+cc-182-2019-dmerits
+XIX-4_035_05/Ob",prompt_flat_040.txt,0.2885451316833496
+41,"""I am a railway worker in Lyon, France. In October 2022, our union called a strike over safety-related staffing levels. The management immediately requisitioned over half of our striking colleagues under an 'essential services' order, effectively nullifying the strike. We were not warned in advance that this might happen, and no alternative dispute resolution mechanism was offered. Does the European Social Charter recognise a right to strike, and does it say anything about the conditions under which states may restrict that right in essential service sectors?""","['Part_II_Art_5', 'Part_II_Art_6_Para_4']",0.0,0.0,0.0,0.0,"VIII_Ob_-3/Ob
+I_Ob_-71/Ob
+cc-189-2020-dmerits
+cc-155-2017-dmerits
+cc-201-2021-dmerits",prompt_flat_041.txt,0.25962138175964355
+42,"From a legal standpoint: ""I am a railway worker in Lyon, France. In October 2022, our union called a strike over safety-related staffing levels. The management immediately requisitioned over half of our striking colleagues under an 'essential services' order, effectively nullifying the strike. We were not warned in advance that this might happen, and no alternative dispute resolution mechanism was offered. Does the European Social Charter recognise a right to strike, and does it say anything about the conditions under which states may restrict that right in essential service sectors?""","['Part_II_Art_5', 'Part_II_Art_6_Para_4']",0.0,0.0,0.0,0.0,"VIII_Ob_-3/Ob
+cc-189-2020-dmerits
+I_Ob_-71/Ob
+cc-155-2017-dmerits
+cc-201-2021-dmerits",prompt_flat_042.txt,0.2935791015625
+43,"Could you clarify the following: ""I am a railway worker in Lyon, France. In October 2022, our union called a strike over safety-related staffing levels. The management immediately requisitioned over half of our striking colleagues under an 'essential services' order, effectively nullifying the strike. We were not warned in advance that this might happen, and no alternative dispute resolution mechanism was offered. Does the European Social Charter recognise a right to strike, and does it say anything about the conditions under which states may restrict that right in essential service sectors?""","['Part_II_Art_5', 'Part_II_Art_6_Para_4']",0.0,0.0,0.0,0.0,"VIII_Ob_-3/Ob
+I_Ob_-71/Ob
+cc-201-2021-dmerits
+cc-189-2020-dmerits
+cc-155-2017-dmerits",prompt_flat_043.txt,0.2565445899963379
+44,"Regarding employment law: ""I am a railway worker in Lyon, France. In October 2022, our union called a strike over safety-related staffing levels. The management immediately requisitioned over half of our striking colleagues under an 'essential services' order, effectively nullifying the strike. We were not warned in advance that this might happen, and no alternative dispute resolution mechanism was offered. Does the European Social Charter recognise a right to strike, and does it say anything about the conditions under which states may restrict that right in essential service sectors?""","['Part_II_Art_5', 'Part_II_Art_6_Para_4']",0.0,0.0,0.0,0.0,"VIII_Ob_-3/Ob
+cc-189-2020-dmerits
+I_Ob_-71/Ob
+cc-155-2017-dmerits
+cc-201-2021-dmerits",prompt_flat_044.txt,0.2705857753753662
+45,"In the context of the European Social Charter: ""I am a railway worker in Lyon, France. In October 2022, our union called a strike over safety-related staffing levels. The management immediately requisitioned over half of our striking colleagues under an 'essential services' order, effectively nullifying the strike. We were not warned in advance that this might happen, and no alternative dispute resolution mechanism was offered. Does the European Social Charter recognise a right to strike, and does it say anything about the conditions under which states may restrict that right in essential service sectors?""","['Part_II_Art_5', 'Part_II_Art_6_Para_4']",0.0,0.0,0.0,0.0,"VIII_Ob_-3/Ob
+I_Ob_-71/Ob
+cc-201-2021-dmerits
+cc-189-2020-dmerits
+I_Ob_-26/Ob",prompt_flat_045.txt,0.330535888671875
+46,"""I am a social worker in Catalonia, Spain. During the summer of 2022, I encountered a 13-year-old boy working full-time on a family-owned farm during harvest weeks that coincided with school term time. The family argued that because it is a family business, normal child labour rules do not apply and that working on a family farm is educational. What does the European Social Charter say about the minimum age at which children may work and whether family enterprise exemptions are compatible with it?""","['Part_II_Art_7_Para_1', 'Part_II_Art_7_Para_2', 'Part_II_Art_7_Para_3']",0.0,0.0,0.0,0.0,"V_Ob_-10/Ob
+cc-114-2015-dmerits
+cc-193-2020-dadmissandimmed
+XX-4_035_01
+2015_163_01",prompt_flat_046.txt,0.2563002109527588
+47,"From a legal standpoint: ""I am a social worker in Catalonia, Spain. During the summer of 2022, I encountered a 13-year-old boy working full-time on a family-owned farm during harvest weeks that coincided with school term time. The family argued that because it is a family business, normal child labour rules do not apply and that working on a family farm is educational. What does the European Social Charter say about the minimum age at which children may work and whether family enterprise exemptions are compatible with it?""","['Part_II_Art_7_Para_1', 'Part_II_Art_7_Para_2', 'Part_II_Art_7_Para_3']",0.0,0.0,0.0,0.0,"cc-114-2015-dmerits
+V_Ob_-10/Ob
+XX-4_035_01
+2015_163_01
+cc-193-2020-dadmissandimmed",prompt_flat_047.txt,0.34104466438293457
+48,"Could you clarify the following: ""I am a social worker in Catalonia, Spain. During the summer of 2022, I encountered a 13-year-old boy working full-time on a family-owned farm during harvest weeks that coincided with school term time. The family argued that because it is a family business, normal child labour rules do not apply and that working on a family farm is educational. What does the European Social Charter say about the minimum age at which children may work and whether family enterprise exemptions are compatible with it?""","['Part_II_Art_7_Para_1', 'Part_II_Art_7_Para_2', 'Part_II_Art_7_Para_3']",0.0,0.0,0.0,0.0,"cc-114-2015-dmerits
+cc-241-2024-dadmissandimmed
+V_Ob_-10/Ob
+cc-193-2020-dadmissandimmed
+A_96_8",prompt_flat_048.txt,0.2966740131378174
+49,"Regarding employment law: ""I am a social worker in Catalonia, Spain. During the summer of 2022, I encountered a 13-year-old boy working full-time on a family-owned farm during harvest weeks that coincided with school term time. The family argued that because it is a family business, normal child labour rules do not apply and that working on a family farm is educational. What does the European Social Charter say about the minimum age at which children may work and whether family enterprise exemptions are compatible with it?""","['Part_II_Art_7_Para_1', 'Part_II_Art_7_Para_2', 'Part_II_Art_7_Para_3']",0.0,0.0,0.0,0.0,"V_Ob_-10/Ob
+cc-193-2020-dadmissandimmed
+cc-114-2015-dmerits
+XX-4_035_01
+2015_163_01",prompt_flat_049.txt,0.3446662425994873
+50,"In the context of the European Social Charter: ""I am a social worker in Catalonia, Spain. During the summer of 2022, I encountered a 13-year-old boy working full-time on a family-owned farm during harvest weeks that coincided with school term time. The family argued that because it is a family business, normal child labour rules do not apply and that working on a family farm is educational. What does the European Social Charter say about the minimum age at which children may work and whether family enterprise exemptions are compatible with it?""","['Part_II_Art_7_Para_1', 'Part_II_Art_7_Para_2', 'Part_II_Art_7_Para_3']",0.0,0.0,0.0,0.0,"cc-114-2015-dmerits
+cc-193-2020-dadmissandimmed
+V_Ob_-10/Ob
+cc-241-2024-dadmissandimmed
+2015_163_01",prompt_flat_050.txt,0.274425745010376
+51,"""I am 17 years old and I work in a bakery in Ghent, Belgium. My employer regularly schedules me for night shifts starting at midnight and ending at 6 am, up to three nights a week, including during the school term. I am exhausted and my grades are suffering. I read online that Article 7 of the European Social Charter protects young workers from night work. Can you explain exactly what Article 7 says about this and whether my employer is in breach of it?""","['Part_II_Art_7_Para_4', 'Part_II_Art_7_Para_8', 'Part_II_Art_7_Para_3']",0.0,0.0,0.0,0.0,"I_Ob_-31/Ob
+cc-193-2020-dadmissandimmed
+cc-150-2017-dmerits
+V_Ob_-12/Ob
+cc-66-2011-dmerits",prompt_flat_051.txt,0.2985541820526123
+52,"From a legal standpoint: ""I am 17 years old and I work in a bakery in Ghent, Belgium. My employer regularly schedules me for night shifts starting at midnight and ending at 6 am, up to three nights a week, including during the school term. I am exhausted and my grades are suffering. I read online that Article 7 of the European Social Charter protects young workers from night work. Can you explain exactly what Article 7 says about this and whether my employer is in breach of it?""","['Part_II_Art_7_Para_4', 'Part_II_Art_7_Para_8', 'Part_II_Art_7_Para_3']",0.3333333333333333,0.2,1.0,0.2,"I_Ob_-31/Ob
+cc-193-2020-dadmissandimmed
+V_Ob_-12/Ob
+cc-150-2017-dmerits
+Part_II_Art_7_Para_8",prompt_flat_052.txt,0.33859705924987793
+53,"Could you clarify the following: ""I am 17 years old and I work in a bakery in Ghent, Belgium. My employer regularly schedules me for night shifts starting at midnight and ending at 6 am, up to three nights a week, including during the school term. I am exhausted and my grades are suffering. I read online that Article 7 of the European Social Charter protects young workers from night work. Can you explain exactly what Article 7 says about this and whether my employer is in breach of it?""","['Part_II_Art_7_Para_4', 'Part_II_Art_7_Para_8', 'Part_II_Art_7_Para_3']",0.0,0.0,0.0,0.0,"I_Ob_-31/Ob
+cc-193-2020-dadmissandimmed
+V_Ob_-12/Ob
+cc-150-2017-dmerits
+I_Ob_-27/Ob",prompt_flat_053.txt,0.2626059055328369
+54,"Regarding employment law: ""I am 17 years old and I work in a bakery in Ghent, Belgium. My employer regularly schedules me for night shifts starting at midnight and ending at 6 am, up to three nights a week, including during the school term. I am exhausted and my grades are suffering. I read online that Article 7 of the European Social Charter protects young workers from night work. Can you explain exactly what Article 7 says about this and whether my employer is in breach of it?""","['Part_II_Art_7_Para_4', 'Part_II_Art_7_Para_8', 'Part_II_Art_7_Para_3']",0.0,0.0,0.0,0.0,"I_Ob_-31/Ob
+V_Ob_-12/Ob
+cc-193-2020-dadmissandimmed
+cc-150-2017-dmerits
+cc-66-2011-dmerits",prompt_flat_054.txt,0.27483272552490234
+55,"In the context of the European Social Charter: ""I am 17 years old and I work in a bakery in Ghent, Belgium. My employer regularly schedules me for night shifts starting at midnight and ending at 6 am, up to three nights a week, including during the school term. I am exhausted and my grades are suffering. I read online that Article 7 of the European Social Charter protects young workers from night work. Can you explain exactly what Article 7 says about this and whether my employer is in breach of it?""","['Part_II_Art_7_Para_4', 'Part_II_Art_7_Para_8', 'Part_II_Art_7_Para_3']",0.0,0.0,0.0,0.0,"I_Ob_-31/Ob
+cc-193-2020-dadmissandimmed
+cc-66-2011-dmerits
+V_Ob_-12/Ob
+cc-150-2017-dmerits",prompt_flat_055.txt,0.33597898483276367
+56,"""I work for a child protection NGO in Bucharest, Romania. Between 2019 and 2020, we documented dozens of children aged between 8 and 12 working in illegal informal recycling operations on the outskirts of the city, handling hazardous materials and missing school systematically. Local authorities were reluctant to intervene, citing jurisdictional and resource constraints. Does the European Social Charter impose positive obligations on states to actively investigate and eradicate child labour in the informal sector, not only in formal employment?""","['Part_II_Art_7_Para_1', 'Part_II_Art_7_Para_2', 'Part_II_Art_7_Para_10', 'Part_II_Art_17']",0.0,0.0,0.0,0.0,"cc-114-2015-dmerits
+cc-193-2020-dadmissandimmed
+cc-89-2013-dmerits
+cc-190-2020-dmerits
+cc-20-2003-dmerits",prompt_flat_056.txt,0.3178567886352539
+57,"From a legal standpoint: ""I work for a child protection NGO in Bucharest, Romania. Between 2019 and 2020, we documented dozens of children aged between 8 and 12 working in illegal informal recycling operations on the outskirts of the city, handling hazardous materials and missing school systematically. Local authorities were reluctant to intervene, citing jurisdictional and resource constraints. Does the European Social Charter impose positive obligations on states to actively investigate and eradicate child labour in the informal sector, not only in formal employment?""","['Part_II_Art_7_Para_1', 'Part_II_Art_7_Para_2', 'Part_II_Art_7_Para_10', 'Part_II_Art_17']",0.0,0.0,0.0,0.0,"cc-114-2015-dmerits
+cc-193-2020-dadmissandimmed
+cc-89-2013-dmerits
+cc-190-2020-dmerits
+cc-17-2003-dmerits",prompt_flat_057.txt,0.2856597900390625
+58,"Could you clarify the following: ""I work for a child protection NGO in Bucharest, Romania. Between 2019 and 2020, we documented dozens of children aged between 8 and 12 working in illegal informal recycling operations on the outskirts of the city, handling hazardous materials and missing school systematically. Local authorities were reluctant to intervene, citing jurisdictional and resource constraints. Does the European Social Charter impose positive obligations on states to actively investigate and eradicate child labour in the informal sector, not only in formal employment?""","['Part_II_Art_7_Para_1', 'Part_II_Art_7_Para_2', 'Part_II_Art_7_Para_10', 'Part_II_Art_17']",0.0,0.0,0.0,0.0,"cc-114-2015-dmerits
+cc-193-2020-dadmissandimmed
+cc-89-2013-dmerits
+cc-173-2018-dadmissandimmed
+cc-241-2024-dadmissandimmed",prompt_flat_058.txt,0.3095548152923584
+59,"Regarding employment law: ""I work for a child protection NGO in Bucharest, Romania. Between 2019 and 2020, we documented dozens of children aged between 8 and 12 working in illegal informal recycling operations on the outskirts of the city, handling hazardous materials and missing school systematically. Local authorities were reluctant to intervene, citing jurisdictional and resource constraints. Does the European Social Charter impose positive obligations on states to actively investigate and eradicate child labour in the informal sector, not only in formal employment?""","['Part_II_Art_7_Para_1', 'Part_II_Art_7_Para_2', 'Part_II_Art_7_Para_10', 'Part_II_Art_17']",0.0,0.0,0.0,0.0,"cc-193-2020-dadmissandimmed
+cc-114-2015-dmerits
+cc-66-2011-dmerits
+cc-89-2013-dmerits
+I_Ob_-31/Ob",prompt_flat_059.txt,0.3465714454650879
+60,"In the context of the European Social Charter: ""I work for a child protection NGO in Bucharest, Romania. Between 2019 and 2020, we documented dozens of children aged between 8 and 12 working in illegal informal recycling operations on the outskirts of the city, handling hazardous materials and missing school systematically. Local authorities were reluctant to intervene, citing jurisdictional and resource constraints. Does the European Social Charter impose positive obligations on states to actively investigate and eradicate child labour in the informal sector, not only in formal employment?""","['Part_II_Art_7_Para_1', 'Part_II_Art_7_Para_2', 'Part_II_Art_7_Para_10', 'Part_II_Art_17']",0.0,0.0,0.0,0.0,"cc-114-2015-dmerits
+cc-193-2020-dadmissandimmed
+cc-190-2020-dmerits
+cc-89-2013-dmerits
+cc-241-2024-dadmissandimmed",prompt_flat_060.txt,0.36658453941345215
+61,"""I am a 32-year-old administrative assistant in Warsaw, Poland. In March 2023, I told my employer I was 10 weeks pregnant. Fourteen days later I received a formal termination letter citing 'organisational restructuring'. No other position in my department was eliminated, and a male colleague on the same contract was retained. I strongly believe the dismissal is connected to my pregnancy. Does the European Social Charter prohibit the dismissal of pregnant workers and, if so, does it require the employer to justify the dismissal?""","['Part_II_Art_8_Para_2', 'Part_II_Art_20', 'Part_II_Art_27_Para_3']",0.3333333333333333,1.0,0.3333333333333333,1.0,"Part_II_Art_8_Para_2
+XIII-4_Ob_-1/Ob
+A_96_20_3
+2011_163_11/Ob
+Part_II_Art_24_Para_a",prompt_flat_061.txt,0.36101436614990234
+62,"From a legal standpoint: ""I am a 32-year-old administrative assistant in Warsaw, Poland. In March 2023, I told my employer I was 10 weeks pregnant. Fourteen days later I received a formal termination letter citing 'organisational restructuring'. No other position in my department was eliminated, and a male colleague on the same contract was retained. I strongly believe the dismissal is connected to my pregnancy. Does the European Social Charter prohibit the dismissal of pregnant workers and, if so, does it require the employer to justify the dismissal?""","['Part_II_Art_8_Para_2', 'Part_II_Art_20', 'Part_II_Art_27_Para_3']",0.3333333333333333,1.0,0.3333333333333333,1.0,"Part_II_Art_8_Para_2
+XIII-4_Ob_-1/Ob
+A_96_20_3
+2011_163_11/Ob
+XIX-4_035_03/Ob",prompt_flat_062.txt,0.3235495090484619
+63,"Could you clarify the following: ""I am a 32-year-old administrative assistant in Warsaw, Poland. In March 2023, I told my employer I was 10 weeks pregnant. Fourteen days later I received a formal termination letter citing 'organisational restructuring'. No other position in my department was eliminated, and a male colleague on the same contract was retained. I strongly believe the dismissal is connected to my pregnancy. Does the European Social Charter prohibit the dismissal of pregnant workers and, if so, does it require the employer to justify the dismissal?""","['Part_II_Art_8_Para_2', 'Part_II_Art_20', 'Part_II_Art_27_Para_3']",0.3333333333333333,0.5,0.3333333333333333,0.5,"XIII-4_Ob_-1/Ob
+Part_II_Art_8_Para_2
+A_96_20_3
+2011_163_11/Ob
+A_96_16_2",prompt_flat_063.txt,0.30356383323669434
+64,"Regarding employment law: ""I am a 32-year-old administrative assistant in Warsaw, Poland. In March 2023, I told my employer I was 10 weeks pregnant. Fourteen days later I received a formal termination letter citing 'organisational restructuring'. No other position in my department was eliminated, and a male colleague on the same contract was retained. I strongly believe the dismissal is connected to my pregnancy. Does the European Social Charter prohibit the dismissal of pregnant workers and, if so, does it require the employer to justify the dismissal?""","['Part_II_Art_8_Para_2', 'Part_II_Art_20', 'Part_II_Art_27_Para_3']",0.3333333333333333,1.0,0.3333333333333333,1.0,"Part_II_Art_8_Para_2
+XIII-4_Ob_-1/Ob
+A_96_20_3
+XV-2_Ob_A1-5/Ob
+2011_163_11/Ob",prompt_flat_064.txt,0.3256409168243408
+65,"In the context of the European Social Charter: ""I am a 32-year-old administrative assistant in Warsaw, Poland. In March 2023, I told my employer I was 10 weeks pregnant. Fourteen days later I received a formal termination letter citing 'organisational restructuring'. No other position in my department was eliminated, and a male colleague on the same contract was retained. I strongly believe the dismissal is connected to my pregnancy. Does the European Social Charter prohibit the dismissal of pregnant workers and, if so, does it require the employer to justify the dismissal?""","['Part_II_Art_8_Para_2', 'Part_II_Art_20', 'Part_II_Art_27_Para_3']",0.3333333333333333,0.5,0.3333333333333333,0.5,"XIII-4_Ob_-1/Ob
+Part_II_Art_8_Para_2
+A_96_20_3
+cc-218-2022-dmerits
+XX-4_035_02",prompt_flat_065.txt,0.30260658264160156
+66,"""I returned to work as a bank teller in Rome, Italy in September 2022, after my statutory maternity leave. I am still breastfeeding my five-month-old baby, and my GP recommended two nursing breaks of 30 minutes each during the working day. My branch manager refused, saying that the operational requirements of the teller desk made breaks during customer-facing hours impractical. Does the European Social Charter say anything about nursing breaks after return from maternity leave, and can operational necessity override them?""",['Part_II_Art_8_Para_3'],0.0,0.0,0.0,0.0,"VIII_Ob_-5/Ob
+2011_163_02/Ob
+XIII-4_Ob_-1/Ob
+XIX-4_035_02/Ob
+I_Ob_-34/Ob",prompt_flat_066.txt,0.3555593490600586
+67,"From a legal standpoint: ""I returned to work as a bank teller in Rome, Italy in September 2022, after my statutory maternity leave. I am still breastfeeding my five-month-old baby, and my GP recommended two nursing breaks of 30 minutes each during the working day. My branch manager refused, saying that the operational requirements of the teller desk made breaks during customer-facing hours impractical. Does the European Social Charter say anything about nursing breaks after return from maternity leave, and can operational necessity override them?""",['Part_II_Art_8_Para_3'],0.0,0.0,0.0,0.0,"VIII_Ob_-5/Ob
+2011_163_02/Ob
+XIX-4_035_02/Ob
+XIII-4_Ob_-1/Ob
+III_Ob_-10/Ob",prompt_flat_067.txt,0.3026137351989746
+68,"Could you clarify the following: ""I returned to work as a bank teller in Rome, Italy in September 2022, after my statutory maternity leave. I am still breastfeeding my five-month-old baby, and my GP recommended two nursing breaks of 30 minutes each during the working day. My branch manager refused, saying that the operational requirements of the teller desk made breaks during customer-facing hours impractical. Does the European Social Charter say anything about nursing breaks after return from maternity leave, and can operational necessity override them?""",['Part_II_Art_8_Para_3'],0.0,0.0,0.0,0.0,"VIII_Ob_-5/Ob
+XIII-4_Ob_-1/Ob
+2011_163_02/Ob
+XIX-4_035_02/Ob
+III_Ob_-10/Ob",prompt_flat_068.txt,0.34671807289123535
+69,"Regarding employment law: ""I returned to work as a bank teller in Rome, Italy in September 2022, after my statutory maternity leave. I am still breastfeeding my five-month-old baby, and my GP recommended two nursing breaks of 30 minutes each during the working day. My branch manager refused, saying that the operational requirements of the teller desk made breaks during customer-facing hours impractical. Does the European Social Charter say anything about nursing breaks after return from maternity leave, and can operational necessity override them?""",['Part_II_Art_8_Para_3'],0.0,0.0,0.0,0.0,"XIII-4_Ob_-1/Ob
+VIII_Ob_-5/Ob
+2011_163_02/Ob
+XIX-4_035_02/Ob
+I_Ob_-34/Ob",prompt_flat_069.txt,0.2983062267303467
+70,"In the context of the European Social Charter: ""I returned to work as a bank teller in Rome, Italy in September 2022, after my statutory maternity leave. I am still breastfeeding my five-month-old baby, and my GP recommended two nursing breaks of 30 minutes each during the working day. My branch manager refused, saying that the operational requirements of the teller desk made breaks during customer-facing hours impractical. Does the European Social Charter say anything about nursing breaks after return from maternity leave, and can operational necessity override them?""",['Part_II_Art_8_Para_3'],0.0,0.0,0.0,0.0,"VIII_Ob_-5/Ob
+XIII-4_Ob_-1/Ob
+2011_163_02/Ob
+XIX-4_035_02/Ob
+XX-4_035_02",prompt_flat_070.txt,0.7279126644134521
+71,"""I am a 32-year-old working mother in Barcelona, Spain. When I returned from my 16-week maternity leave in late 2022, I found that my employer had changed my contract hours to a schedule that was entirely incompatible with the opening hours of the nursery where my child was enrolled. When I formally requested an adjusted timetable to reconcile my work and care responsibilities, I was told the company had no legal or Charter-based obligation to accommodate individual family needs. What does the European Social Charter say about the right of workers who are also parents to reconcile their professional and family obligations?""","['Part_II_Art_27','Part_II_Art_8']",0.0,0.0,0.0,0.0,"VIII_Ob_-5/Ob
+2011_163_02/Ob
+XIX-4_035_02/Ob
+cc-218-2022-dmerits
+XIII-4_Ob_-1/Ob",prompt_flat_071.txt,0.43242716789245605
+72,"From a legal standpoint: ""I am a 32-year-old working mother in Barcelona, Spain. When I returned from my 16-week maternity leave in late 2022, I found that my employer had changed my contract hours to a schedule that was entirely incompatible with the opening hours of the nursery where my child was enrolled. When I formally requested an adjusted timetable to reconcile my work and care responsibilities, I was told the company had no legal or Charter-based obligation to accommodate individual family needs. What does the European Social Charter say about the right of workers who are also parents to reconcile their professional and family obligations?""","['Part_II_Art_27','Part_II_Art_8']",0.0,0.0,0.0,0.0,"VIII_Ob_-5/Ob
+2011_163_02/Ob
+XIX-4_035_02/Ob
+XIII-4_Ob_-1/Ob
+cc-218-2022-dmerits",prompt_flat_072.txt,0.8306734561920166
+73,"Could you clarify the following: ""I am a 32-year-old working mother in Barcelona, Spain. When I returned from my 16-week maternity leave in late 2022, I found that my employer had changed my contract hours to a schedule that was entirely incompatible with the opening hours of the nursery where my child was enrolled. When I formally requested an adjusted timetable to reconcile my work and care responsibilities, I was told the company had no legal or Charter-based obligation to accommodate individual family needs. What does the European Social Charter say about the right of workers who are also parents to reconcile their professional and family obligations?""","['Part_II_Art_27','Part_II_Art_8']",0.0,0.0,0.0,0.0,"VIII_Ob_-5/Ob
+2011_163_02/Ob
+cc-241-2024-dadmissandimmed
+XIX-4_035_02/Ob
+cc-56-2009-dmerits",prompt_flat_073.txt,0.8303017616271973
+74,"Regarding employment law: ""I am a 32-year-old working mother in Barcelona, Spain. When I returned from my 16-week maternity leave in late 2022, I found that my employer had changed my contract hours to a schedule that was entirely incompatible with the opening hours of the nursery where my child was enrolled. When I formally requested an adjusted timetable to reconcile my work and care responsibilities, I was told the company had no legal or Charter-based obligation to accommodate individual family needs. What does the European Social Charter say about the right of workers who are also parents to reconcile their professional and family obligations?""","['Part_II_Art_27','Part_II_Art_8']",0.0,0.0,0.0,0.0,"VIII_Ob_-5/Ob
+XIII-4_Ob_-1/Ob
+2011_163_02/Ob
+XIX-4_035_02/Ob
+cc-218-2022-dmerits",prompt_flat_074.txt,0.7796897888183594
+75,"In the context of the European Social Charter: ""I am a 32-year-old working mother in Barcelona, Spain. When I returned from my 16-week maternity leave in late 2022, I found that my employer had changed my contract hours to a schedule that was entirely incompatible with the opening hours of the nursery where my child was enrolled. When I formally requested an adjusted timetable to reconcile my work and care responsibilities, I was told the company had no legal or Charter-based obligation to accommodate individual family needs. What does the European Social Charter say about the right of workers who are also parents to reconcile their professional and family obligations?""","['Part_II_Art_27','Part_II_Art_8']",0.0,0.0,0.0,0.0,"VIII_Ob_-5/Ob
+2011_163_02/Ob
+XIX-4_035_02/Ob
+XIII-4_Ob_-1/Ob
+cc-56-2009-dmerits",prompt_flat_075.txt,0.7251133918762207
+76,"""I am a bricklayer working on a large residential construction site on the outskirts of Sofia, Bulgaria, in 2023. We have no helmets, no safety harnesses, scaffolding is improvised from unsecured planks, and there is no first-aid provision on site. A colleague suffered a fractured spine after a fall last month. The site manager told us labour inspections 'rarely happen' in this part of the city. What obligations does the European Social Charter impose on states to establish and effectively enforce occupational safety and health rules, particularly in sectors like construction?""","['Part_II_Art_3_Para_1','Part_II_Art_3_Para_2', 'Part_II_Art_3_Para_3']",0.0,0.0,0.0,0.0,"IV_Ob_-3/Ob
+cc-204-2022-dadmissandimmed
+XIV-2_Ob_V1-5/Ob
+XIV-2_Ob_V1-4/Ob
+XIII-1_Ob_-2/Ob",prompt_flat_076.txt,0.3754873275756836
+77,"From a legal standpoint: ""I am a bricklayer working on a large residential construction site on the outskirts of Sofia, Bulgaria, in 2023. We have no helmets, no safety harnesses, scaffolding is improvised from unsecured planks, and there is no first-aid provision on site. A colleague suffered a fractured spine after a fall last month. The site manager told us labour inspections 'rarely happen' in this part of the city. What obligations does the European Social Charter impose on states to establish and effectively enforce occupational safety and health rules, particularly in sectors like construction?""","['Part_II_Art_3_Para_1','Part_II_Art_3_Para_2', 'Part_II_Art_3_Para_3']",0.0,0.0,0.0,0.0,"cc-204-2022-dadmissandimmed
+IV_Ob_-3/Ob
+XIV-2_Ob_V1-5/Ob
+cc-32-2005-dmerits
+cc-204-2022-dmerits",prompt_flat_077.txt,0.35940098762512207
+78,"Could you clarify the following: ""I am a bricklayer working on a large residential construction site on the outskirts of Sofia, Bulgaria, in 2023. We have no helmets, no safety harnesses, scaffolding is improvised from unsecured planks, and there is no first-aid provision on site. A colleague suffered a fractured spine after a fall last month. The site manager told us labour inspections 'rarely happen' in this part of the city. What obligations does the European Social Charter impose on states to establish and effectively enforce occupational safety and health rules, particularly in sectors like construction?""","['Part_II_Art_3_Para_1','Part_II_Art_3_Para_2', 'Part_II_Art_3_Para_3']",0.0,0.0,0.0,0.0,"IV_Ob_-3/Ob
+cc-204-2022-dadmissandimmed
+XIV-2_Ob_V1-5/Ob
+XIII-1_Ob_-2/Ob
+XIII-1_Ob_-1/Ob",prompt_flat_078.txt,0.36211347579956055
+79,"Regarding employment law: ""I am a bricklayer working on a large residential construction site on the outskirts of Sofia, Bulgaria, in 2023. We have no helmets, no safety harnesses, scaffolding is improvised from unsecured planks, and there is no first-aid provision on site. A colleague suffered a fractured spine after a fall last month. The site manager told us labour inspections 'rarely happen' in this part of the city. What obligations does the European Social Charter impose on states to establish and effectively enforce occupational safety and health rules, particularly in sectors like construction?""","['Part_II_Art_3_Para_1','Part_II_Art_3_Para_2', 'Part_II_Art_3_Para_3']",0.0,0.0,0.0,0.0,"IV_Ob_-3/Ob
+cc-204-2022-dadmissandimmed
+XIV-2_Ob_V1-5/Ob
+XVIII-2_035_02/Ob
+XIV-2_Ob_V1-4/Ob",prompt_flat_079.txt,0.3415491580963135
+80,"In the context of the European Social Charter: ""I am a bricklayer working on a large residential construction site on the outskirts of Sofia, Bulgaria, in 2023. We have no helmets, no safety harnesses, scaffolding is improvised from unsecured planks, and there is no first-aid provision on site. A colleague suffered a fractured spine after a fall last month. The site manager told us labour inspections 'rarely happen' in this part of the city. What obligations does the European Social Charter impose on states to establish and effectively enforce occupational safety and health rules, particularly in sectors like construction?""","['Part_II_Art_3_Para_1','Part_II_Art_3_Para_2', 'Part_II_Art_3_Para_3']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-5/Ob
+cc-204-2022-dadmissandimmed
+IV_Ob_-3/Ob
+XIV-2_Ob_V1-4/Ob
+XIII-1_Ob_-2/Ob",prompt_flat_080.txt,0.33561158180236816
+81,"""I am a social worker in Brno, Czech Republic. In 2021, my team of twelve was regularly assigned to severely traumatised families with no clinical supervision, no psychological debriefing and a caseload three times the nationally recommended maximum. Two colleagues were hospitalised with severe burnout and one was diagnosed with PTSD. Management dismissed our formal complaints as 'professional sensitivity issues'. Does the European Social Charter cover risks to psychological and mental health in the workplace, not only physical hazards?""","['Part_II_Art_3','Part_II_Art_2_Para_1', 'Part_II_Art_26_Para_2']",0.0,0.0,0.0,0.0,"XX-2_035_01/Ob
+cc-190-2020-dmerits
+2013_163_01/Ob
+cc-157-2017-dmerits
+cc-193-2020-dadmissandimmed",prompt_flat_081.txt,0.2710092067718506
+82,"From a legal standpoint: ""I am a social worker in Brno, Czech Republic. In 2021, my team of twelve was regularly assigned to severely traumatised families with no clinical supervision, no psychological debriefing and a caseload three times the nationally recommended maximum. Two colleagues were hospitalised with severe burnout and one was diagnosed with PTSD. Management dismissed our formal complaints as 'professional sensitivity issues'. Does the European Social Charter cover risks to psychological and mental health in the workplace, not only physical hazards?""","['Part_II_Art_3','Part_II_Art_2_Para_1', 'Part_II_Art_26_Para_2']",0.0,0.0,0.0,0.0,"cc-190-2020-dmerits
+XX-2_035_01/Ob
+2013_163_01/Ob
+cc-226-2023-dmerits
+cc-193-2020-dadmissandimmed",prompt_flat_082.txt,0.324643611907959
+83,"Could you clarify the following: ""I am a social worker in Brno, Czech Republic. In 2021, my team of twelve was regularly assigned to severely traumatised families with no clinical supervision, no psychological debriefing and a caseload three times the nationally recommended maximum. Two colleagues were hospitalised with severe burnout and one was diagnosed with PTSD. Management dismissed our formal complaints as 'professional sensitivity issues'. Does the European Social Charter cover risks to psychological and mental health in the workplace, not only physical hazards?""","['Part_II_Art_3','Part_II_Art_2_Para_1', 'Part_II_Art_26_Para_2']",0.0,0.0,0.0,0.0,"XX-2_035_01/Ob
+2013_163_01/Ob
+XIV-2_Ob_V1-5/Ob
+cc-190-2020-dmerits
+cc-241-2024-dadmissandimmed",prompt_flat_083.txt,0.25148630142211914
+84,"Regarding employment law: ""I am a social worker in Brno, Czech Republic. In 2021, my team of twelve was regularly assigned to severely traumatised families with no clinical supervision, no psychological debriefing and a caseload three times the nationally recommended maximum. Two colleagues were hospitalised with severe burnout and one was diagnosed with PTSD. Management dismissed our formal complaints as 'professional sensitivity issues'. Does the European Social Charter cover risks to psychological and mental health in the workplace, not only physical hazards?""","['Part_II_Art_3','Part_II_Art_2_Para_1', 'Part_II_Art_26_Para_2']",0.0,0.0,0.0,0.0,"XX-2_035_01/Ob
+2013_163_01/Ob
+cc-193-2020-dadmissandimmed
+XIV-2_Ob_V1-5/Ob
+2007_Ob_5/Ob",prompt_flat_084.txt,0.29647231101989746
+85,"In the context of the European Social Charter: ""I am a social worker in Brno, Czech Republic. In 2021, my team of twelve was regularly assigned to severely traumatised families with no clinical supervision, no psychological debriefing and a caseload three times the nationally recommended maximum. Two colleagues were hospitalised with severe burnout and one was diagnosed with PTSD. Management dismissed our formal complaints as 'professional sensitivity issues'. Does the European Social Charter cover risks to psychological and mental health in the workplace, not only physical hazards?""","['Part_II_Art_3','Part_II_Art_2_Para_1', 'Part_II_Art_26_Para_2']",0.0,0.0,0.0,0.0,"XX-2_035_01/Ob
+2013_163_01/Ob
+XIV-2_Ob_V1-5/Ob
+cc-241-2024-dadmissandimmed
+XIV-2_Ob_V1-4/Ob",prompt_flat_085.txt,0.3386378288269043
+86,"""I worked in an asbestos-cement manufacturing plant near Naples, Italy for twenty years, until the factory closed in 1995. In 2019, I was diagnosed with mesothelioma. The national workers' compensation body has been disputing whether my illness is work-related and has denied my claim for four years, citing gaps in my employment records. What obligations does the European Social Charter place on states to ensure that occupational diseases — including those with long latency periods — are formally recognised, recorded and compensated?""","['Part_II_Art_3_Para_3','Part_II_Art_12']",0.0,0.0,0.0,0.0,"cc-170-2018-dmerits
+cc-113-2014-dadmissandimmed
+cc-04-1999-dmerits
+cc-175-2019-dmerits
+cc-207-2022-dmerits",prompt_flat_086.txt,0.2786414623260498
+87,"My claim for an occupational disease has been repeatedly denied over the past four years due to alleged gaps in my employment history. Under the European Social Charter, what duties do states have to formally recognize, record, and provide compensation for occupational diseases, especially those with long latency periods?","['Part_II_Art_3_Para_3','Part_II_Art_12']",0.0,0.0,0.0,0.0,"cc-207-2022-dmerits
+cc-56-2009-dmerits
+Part_II_Art_20_Para_a
+cc-88-2012-dmerits
+cc-108-2014-dadmissandmerits",prompt_flat_087.txt,0.2793722152709961
+88,"For four years, my compensation claim has been rejected based on employment record gaps. How does the European Social Charter require states to handle the formal recognition, recording, and compensation of occupational illnesses, particularly those that take years to manifest?","['Part_II_Art_3_Para_3','Part_II_Art_12']",0.0,0.0,0.0,0.0,"cc-207-2022-dmerits
+cc-160-2018-dmerits
+cc-171-2018-dmerits
+cc-56-2009-dmerits
+cc-218-2022-dmerits",prompt_flat_088.txt,0.2435908317565918
+89,I have faced a four-year denial of my occupational disease claim because of missing employment records. What are the state's obligations under the European Social Charter to ensure workers are compensated and that occupational diseases—even those with delayed onset—are properly documented and recognized?,"['Part_II_Art_3_Para_3','Part_II_Art_12']",0.0,0.0,0.0,0.0,"cc-207-2022-dmerits
+cc-56-2009-dmerits
+Part_II_Art_20_Para_a
+cc-218-2022-dmerits
+cc-171-2018-dmerits",prompt_flat_089.txt,0.24857425689697266
+90,"Despite long latency periods associated with my condition, my claim has been denied for four years citing employment history gaps. Does the European Social Charter mandate specific state obligations for the recording, recognition, and financial compensation of occupational diseases?","['Part_II_Art_3_Para_3','Part_II_Art_12']",0.0,0.0,0.0,0.0,"cc-207-2022-dmerits
+2012_163_03/Ob
+cc-108-2014-dadmissandmerits
+Part_II_Art_20_Para_a
+XX-1_035_03/Ob",prompt_flat_090.txt,0.3086228370666504
+91,"""I am a 16-year-old in Bratislava, Slovakia who left school early in 2021 without qualifications. I have no clear idea of what career to pursue, I come from a low-income family that cannot afford private career counselling, and the school I attended had no dedicated guidance counsellor. I heard that states are supposed to provide free career guidance. Does the European Social Charter say anything about the right to vocational guidance, and does it cover young people who have already left the educational system?""",['Part_II_Art_9'],1.0,0.5,1.0,0.5,"Part_I_Point_9
+Part_II_Art_9
+cc-114-2015-dmerits
+Part_II_Art_15_Para_1
+I_Ob_-38/Ob",prompt_flat_091.txt,0.3294341564178467
+92,"As an unqualified 16-year-old school leaver in Slovakia from a low-income background, I cannot afford private career advice and had no school counselor. Under the European Social Charter, is there a right to free vocational guidance, and does this protection extend to youth who are no longer in formal education?",['Part_II_Art_9'],1.0,0.5,1.0,0.5,"Part_I_Point_9
+Part_II_Art_9
+Part_I_Point_17
+cc-114-2015-dmerits
+Part_II_Art_15_Para_1",prompt_flat_092.txt,0.3175315856933594
+93,"I left school in Bratislava in 2021 without qualifications and lack the funds for private career counseling to figure out my future. Does the European Social Charter guarantee access to free career guidance, and are early school leavers explicitly covered by this right?",['Part_II_Art_9'],1.0,0.5,1.0,0.5,"Part_I_Point_9
+Part_II_Art_9
+cc-114-2015-dmerits
+Part_II_Art_15_Para_1
+Part_II_Art_20_Para_a",prompt_flat_093.txt,0.2975292205810547
+94,"Coming from a low-income family in Slovakia, I dropped out of school at 16 without qualifications or access to career guidance. What does the European Social Charter state regarding the provision of free vocational counseling, particularly for young individuals outside the standard education system?",['Part_II_Art_9'],1.0,1.0,1.0,1.0,"Part_II_Art_9
+Part_I_Point_9
+cc-114-2015-dmerits
+Part_II_Art_15_Para_1
+cc-82-2012-dadmissandmerits",prompt_flat_094.txt,0.2524580955505371
+95,"I am a 16-year-old in Bratislava without qualifications, unable to afford private career advice after leaving a school with no counselor. Does the European Social Charter ensure the right to free vocational guidance for young people, even after they have exited the school system?",['Part_II_Art_9'],1.0,0.5,1.0,0.5,"Part_I_Point_9
+Part_II_Art_9
+cc-114-2015-dmerits
+cc-66-2011-dmerits
+Part_I_Point_17",prompt_flat_095.txt,0.2255687713623047
+96,"""I am a nurse on a psychiatric inpatient ward in Kraków, Poland. In 2022, due to a severe staffing shortage, I was rostered for seven consecutive 12-hour night shifts followed by only eight hours off before the next set of shifts began. This pattern continued for months. I believe it is affecting both my own health and the safety of my patients. Does the European Social Charter set minimum standards for rest periods between consecutive shifts and between working weeks, and are there additional protections for workers in health or high-risk settings?""","['Part_II_Art_24_Para_1', 'Part_II_Art_24_Para_4', 'Part_II_Art_3']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-1/Ob
+XIV-2_Ob_V1-2/Ob
+cc-56-2009-dmerits
+cc-149-2017-dmerits
+XIV-2_Ob_V1-3/Ob",prompt_flat_096.txt,0.3021564483642578
+97,"Working as a psychiatric nurse in Poland, severe understaffing led to me working seven 12-hour night shifts in a row with just eight hours of rest in between, jeopardizing health and safety. Under the European Social Charter, are there mandated minimum rest periods between shifts and workweeks, especially for those in high-risk healthcare environments?","['Part_II_Art_24_Para_1', 'Part_II_Art_24_Para_4', 'Part_II_Art_3']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-1/Ob
+XIV-2_Ob_V1-2/Ob
+cc-56-2009-dmerits
+V_Ob_-2/Ob
+I_Ob_-7/Ob",prompt_flat_097.txt,0.2430710792541504
+98,"Due to staff shortages at my hospital in Kraków, I endured months of consecutive 12-hour night shifts with only an eight-hour break. Does the European Social Charter provide minimum standards for rest between shifts and working weeks, and are there extra safeguards for healthcare workers?","['Part_II_Art_24_Para_1', 'Part_II_Art_24_Para_4', 'Part_II_Art_3']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-1/Ob
+XIV-2_Ob_V1-2/Ob
+XIV-2_Ob_V1-3/Ob
+I_Ob_-7/Ob
+cc-56-2009-dmerits",prompt_flat_098.txt,0.29766368865966797
+99,"As a nurse in Poland, I was subjected to grueling schedules of seven consecutive 12-hour night shifts with minimal rest, negatively impacting patient safety and my wellbeing. What minimum rest periods between shifts and weeks does the European Social Charter require, and does it offer specific protections for high-risk health workers?","['Part_II_Art_24_Para_1', 'Part_II_Art_24_Para_4', 'Part_II_Art_3']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-1/Ob
+XIV-2_Ob_V1-2/Ob
+V_Ob_-2/Ob
+cc-56-2009-dmerits
+XIII-1_Ob_-4/Ob",prompt_flat_099.txt,0.27414417266845703
+100,"In 2022, staffing issues in my Kraków psychiatric ward forced me into months of 12-hour night shifts with only eight-hour breaks between them. Does the European Social Charter dictate specific minimum rest intervals between consecutive shifts, and are additional protections guaranteed for healthcare professionals?","['Part_II_Art_24_Para_1', 'Part_II_Art_24_Para_4', 'Part_II_Art_3']",0.0,0.0,0.0,0.0,"XIV-2_Ob_V1-1/Ob
+XIV-2_Ob_V1-2/Ob
+XIV-2_Ob_V1-3/Ob
+I_Ob_-7/Ob
+cc-56-2009-dmerits",prompt_flat_100.txt,0.2715151309967041

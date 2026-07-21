@@ -1,0 +1,1629 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"Negotiations between our union and the factory management have completely broken down over safety conditions. We are planning a strike, but the company says striking is illegal and we will all be sued. Does the Charter recognize our right to strike?"
+
+Context:
+[Observation/Statement] VIII_Ob_-3/Ob — Conclusions VIII - Statement of interpretation - Article 6 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 4
+Observation
+The committee pointed out in the first place that if, by virtue of Article 6, paragraph 4, the 
+Charter recognises the right of workers and employers to collective action where conflicts of 
+interest arise, it does certainly not raise any obstacle to the existence of legislation regulating 
+the exercise of the right to call a lock-out, as well as of the right to strike, provided that neither 
+legislation nor judicial decisions affect the very existence of the right thus recognised.
+However, subject to the aforesaid the Charter does not necessarily imply that legislation and 
+case-law should establish full legal equality between the right to strike – which the Charter 
+indeed mentions explicitly and which is recognised as a fundamental right by the Constitution of 
+several member States – and the right to call a lock-out. Consequently, the committee thought, in 
+the first place, that a State party to the Charter cannot be found at fault for not having passed 
+legislation regulating the exercise of lock-out and, in the second place, that the competent 
+tribunals were entitled to place certain restrictions on the exercise of lock-out in specific cases 
+where it would in particular constitute an abuse of right or where it would be devoid of 
+justification on the ground of"force majeure" or of the disorganisation of the enterprise caused 
+by the workers’ collective action.
+
+---
+
+[doc_section] Part_II_Art_6_Para_4 — Paragraph 4
+the right of workers and employers to collective action in cases of conflicts of interest, including the right to strike, subject to obligations that might arise out of collective agreements previously entered into.
+
+---
+
+[Observation/Statement] II_Ob_-7/Ob — Conclusions II - Statement of interpretation - Article 6 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 4
+Statement of interpretation on Article 6 paragraph 4 
+When examining the second biennial reports, the Committee referred to its previous 
+jurisprudence (Conclusions I (1969), Statement of Interpretation on Article 6 paragraph 4) and made the 
+following points:
+-  Political strikes are not covered by Article 6, which is designed to protect "the right to bargain 
+collectively", such strikes being obviously quite outside the purview of collective bargaining.
+-  Restrictions on the right to strike as, for example, a ban on strikes that are contrary to the 
+public interest or morals are permitted, provided that they are within the terms of Article 31.
+-  On the other hand, provisions are not consonant with the Charter when they are designed to 
+restrict the right to strike solely to strikes to secure the conclusion of collective agreements and 
+to make its exercise dependent on trade union action.
+
+---
+
+[Observation/Statement] I_Ob_-71/Ob — Conclusions I - Statement of interpretation - Article 6 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 4
+Statement of interpretation on Article 6 paragraph 4 
+In addition the Committee took the opportunity to clarify the following points:
+(i)  in the Committee’s opinion a rule of municipal law under which workers only have the right 
+to strike if the union to which they belong has first acquired a "negotiating licence" from the 
+public authorities and the grant of that licence is in the discretion of the authority and not subject 
+to judicial review is incompatible with the provisions of Article 6 (4) of the Charter;
+(ii)  the refusal to recognise the right to strike for paid employees in non-profit-making activities 
+is also, according to the Committee, incompatible with the Charter;
+(iii)  in addition the Committee considered that any limitation of this right; to strike connected 
+with the conclusion of new collective agreements could not be considered compatible with the 
+provisions of the Charter.
+
+---
+
+[Observation/Statement] III_Ob_-8/Ob — Conclusions III - Statement of interpretation - Article 6 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 4
+Statement of Interpretation on Article 6 paragraph 4 
+The examination of the third report of the Federal Republic of Germany gave the Committee the 
+opportunity of re-examining and confirming its previous position on the coverage of the term 
+"worker", which in the sense of the Charter embraces public officials.  Although the provisions 
+of Article 31 of the Charter and of its Appendix make it possible, in the case of public officials:
+a.  to restrict the right to strike or, in some instances, exclude it altogether for certain officials 
+who, if they were to use it, would endanger public order, national security,  public health or 
+morality;
+b.  to lay down legislative rules for the exercise of this right which may differ according to 
+whether public officials or employees in the private sector are concerned,
+the Committee reaffirmed that a global prohibition of the right to strike directed at public 
+officials or at any other category of worker is incompatible with the prescriptions of Article 6, 
+paragraph 4 of the Charter.
+
+---
+
+[doc_section] A_96_7 — Appendix to: Article 6, paragraph 4
+It is understood that each Party may, insofar as it is concerned, regulate the exercise of the right to strike by law, provided that any further restriction that this might place on the right can be justified under the terms of Article G.
+
+---
+
+[doc_section] Part_I_Point_22 — Point 22
+Workers have the right to take part in the determination and improvement of the working conditions and working environment in the undertaking.
+
+---
+
+[Observation/Statement] I_Ob_-26/Ob — Conclusions I - Statement of interpretation - Article 6 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 4
+Statement of interpretation on Article 6 paragraph 4 
+This provision concerns the right of workers and employers to take collective action in cases of 
+conflicts of interest.
+When examining the governmental reports, the Committee adopted the following interpretation 
+of this paragraph:
+(a)  It is clear from the text that this provision relates to both strikes and lock-outs – even though 
+the latter are not explicitly mentioned in the text of Article 6 paragraph 4 of the Charter or in the gloss to 
+this provision in the Appendix.  The Committee came to this conclusion because the lock-out is 
+the principal, if not the only, form of collective action which employers can take in defence of 
+their interests.
+(b)  This provision recognises the right to collective action only in cases of conflicts of interest.  
+It follows that it cannot be invoked in cases of conflicts of right, i.e., in particular, in cases of 
+disputes concerning the existence, validity or interpretation of a collective agreement or its 
+violation, e.g., through action taken during its currency with a view to the revision of its 
+contents.  This interpretation should be adopted even where a collective agreement contains 
+provisions purporting to permit such industrial action.
+(c)  It follows from the wording of the Charter that restrictions on recourse to collective action, 
+even in cases of conflicts of interest, are compatible with the Charter, if they are imposed by a 
+collective agreement.
+(d)  The same applies to a "cooling-off" period prescribed by legislation for periods of 
+negotiation or conciliation or arbitration proceedings between employers and workers; the 
+Committee is of the opinion that such a provision does not impose a real restriction of the right to 
+collective action, since it merely regulates the exercise thereof.
+(e)  Where the limits within which the right to strike may be exercised have been determined in a 
+state, not by legislation but by the courts, it is for the Committee to examine whether the case 
+law thus established is in accordance with the requirements of the Charter.
+(f)  Legislation denying the right to strike to persons employed in essential public services may, 
+by virtue of Article 31, be compatible with the Charter whether such restriction be total or 
+partial.  Whether or not, in a given case, it is so compatible depends on the extent to which the 
+life of the community depends on the services involved.  The same applies to legislation for the 
+compulsory settlement of conflicts of interest which are likely to expose the national economy to 
+serious danger.
+(g)  As regards the right of public servants to strike, the Committee recognises that, by virtue of 
+Article 31, the right to strike of certain categories of public servants may be restricted, including 
+members of the police and armed forces, judges and senior civil servants.  On the other hand, the 
+Committee takes the view that a denial of the right of strike to public servants as a whole cannot 
+be regarded as compatible with the Charter.
+(h)  The Committee is of the opinion that no violation of the Charter is involved in the 
+application of legal provisions or principles making individual members of trade unions or 
+employers’ associations criminally or civilly liable in the event of their organisation resorting to 
+illegal collective action, on the understanding that legislation enacted in this field be in keeping 
+with the Charter.
+(i)  Lastly, the Committee examined the compatibility with the Charter of a rule according to 
+which a strike terminates the contracts of employment.  In principle, the Committee takes the 
+view that this is not compatible with the respect of the right to strike as envisaged by the 
+Charter.  Whether, in a given case, a rule of this kind constitutes a violation of the Charter is, 
+however, a question which should not be answered in the abstract, but in the light of the 
+consequences which the legislation and industrial practice of a given country attaches to the 
+termination and resumption of the employment relationship.  If, in practice, those participating in 
+a strike are, after its termination, fully reinstated and if their previously acquired rights, e.g. as 
+regards pension, holidays and seniority, in general, are not impaired, the formal termination of 
+the contracts of employment by the strike does not, in the opinion of the Committee, constitute a 
+violation of the Charter.
+The Committee is satisfied from an examination of the governmental reports that, in general, the 
+states concerned fulfilled the undertakings deriving from Article 6 paragraph 4 of the Charter.  The 
+information furnished by the Italian Government was, however, insufficient to enable it fully to 
+assess the situation in the state in question regarding this provision of the Charter.  The 
+Committee noted that, under the legislation of Norway, the United Kingdom and Denmark, 
+strikes were regarded as constituting a termination of the contract of employment.  Anxious to 
+ascertain in particular how this works in practice, having regard to the interpretation given above, 
+the Committee expressed the hope that the second series of reports from these three states should 
+provide fuller information on the effective reinstatement of strikers at the end of the strike and on 
+their position as regards periods of notice and severance pay (dealt with in the United Kingdom 
+in the Contracts of Employment Act 1963) and also as regards holiday and pension rights and 
+any other right conferred by seniority.  The Committee considered that, even if the practice in 
+these countries were compatible with the Charter, it would still be desirable that their legislation 
+be amended in order to bring it into conformity with Article 6 paragraph 4 of the Charter.  It has therefore 
+proposed to the Committee of Ministers that a recommendation to this effect be addressed to the 
+governments concerned.
+
+---
+
+[MERITS] cc-155-2017-dmerits — Decision on the merits: Confédération générale du travail (CGT) v. France, Complaint No. 155/2017
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+8. CGT asks the Committee to find that France is in breach of its obligations under
+Article 6§4 of the Charter concerning the right to strike because the “indivisible thirtieth”
+rule is applicable to strikes lasting less than one day in the state civil service and the
+national public services (staff of the state and state bodies of an administrative nature).
+B – The respondent Government
+9. The Government considers that domestic law on the indivisible thirtieth is in
+conformity with Article 6§4 of the Charter. The Government thus asks the Committee
+to declare the complaint unfounded in all respects.
+
+---
+
+[doc_section] Part_II_Art_2 — Article 2
+With a view to ensuring the effective exercise of the right to just conditions of work, the Parties undertake:
+
+---
+
+[doc_section] Part_I_Point_3 — Point 3
+All workers have the right to safe and healthy working conditions.
+
+---
+
+[doc_section] Part_I_Point_24 — Point 24
+All workers have the right to protection in cases of termination of employment.
+
+---
+
+[MERITS] cc-140-2016-dmerits — Decision on the merits : Confederazione Generale Italiana del Lavoro (CGIL) v. Italy, Complaint No. 140/2016
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+12. CGIL invites the Committee to conclude that Italy :
+- violates Article 5 of the Charter because it prohibits the members of the Guardia di
+Finanza from establishing professional trade unions or joining other trade unions;
+- violates Article 6§1 of the Charter because it does not promote joint consultations
+between the members of the Guardia di Finanza and the Ministry of Economy and
+Finances/employer;
+- violates Article 6§2 of the Charter because it does not promote voluntary
+negotiations between the members of the Guardia di Finanza and the Ministry of
+Economy and Finances/employer in order to regulate employment conditions by
+collective agreements;
+- violates Article 6§4 of the Charter because it prohibits members of the Guardia di
+Finanza from exercising the right to strike.
+B – The respondent Government
+13. The Government invites the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[MERITS] cc-59-2009-dmerits — Decision on the merits:  European Trade Union Confederation (ETUC)/Centrale Générale des Syndicats Libéraux de Belgique (CGSLB)/Confédération des Syndicats Chrétiens de Belgique (CSC)/Fédération Générale du Travail de Belgique (FGTB) v. Belgium, Complaint No. 59/2009
+CONCLUSIONS OF THE PARTIES
+A – The complainant organisations
+7. The ETUC, CGSLB, CSC and FGTB maintain that court intervention in collective
+disputes since 1987 under the urgent procedure, particularly in the form of restrictions
+on the activities of strike pickets, is in breach of the right to strike and to collective
+action, and is therefore incompatible with Article 6§4 of the Revised Charter.
+B. – The Government
+8. The Government contends that the allegations made by the complainant
+organisations are unfounded, and asks the Committee to reject the complaint.
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-1/Ob — Conclusions XIV-2 - Statement of interpretation - Article 2 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 1
+Observation
+The Committee recalls that the aim of Article 2 para. 1 is to "protect workers’ health and safety 
+of workers ― hence their lives ― without neglecting more general interests, particularly 
+economic ones" (Third report on certain provisions of the Charter which have not been accepted, 
+p. 11). In order to meet the requirements of Article 2 para. 1, Contracting Parties must set a 
+reasonable length to daily and weekly working time through legislation or regulations, collective 
+agreements or any other obligatory means involving supervision by an appropriate authority. In 
+addition, again in the Third report on certain provisions of the Charter which have not been 
+accepted, the Committee stated that working hours are assessed "by taking into account not only 
+normal working hours but also overtime, which should therefore also be regulated in the sense 
+that it should not be left to the discretion of the employer or the worker; the utilisation and/or the 
+length of overtime should be limited in order to avoid exposing the worker to the risks of 
+accidents at the end of a working day."
+When examining national reports, the Committee cannot give an opinion in the abstract on which 
+daily and weekly working hours are reasonable over a given period in time. It recalls that it has 
+held that what is reasonable under the Charter varied from place to place and from time to time. 
+Moreover, the progressive reduction of working hours depends on "the increase of productivity 
+and other relevant factors". Such other factors are the nature of the work, including the risks to 
+which the workers’ safety and health are exposed. As the Committee has pointed out on many 
+occasions, risks are higher for workers occupied for long hours over a considerable period of 
+time.  (…)
+The Committee considers that the conditions laid down in the relevant legislation are too general 
+and notes that there is no limit as to the sectors in which these measures may be provided. This 
+provision therefore appears to the Committee to be a risk to the health and safety of workers. It 
+also finds that even if a reasonable limit is set to weekly working hours, this cannot compensate 
+the fact that on a given day, hours may be above the authorised maximum.
+In recent years, statutory provisions introducing or authorising the flexibility of working time 
+entailing the averaging of working hours over periods of over a week have been adopted in many 
+Contracting Parties. The Committee considers that these measures are not as such in breach of 
+the Charter.
+Assessment of the conformity of schemes for flexible working hours with Article 2 para. 1 will 
+depend on a series of factors.
+Firstly, the maximum daily and weekly limits referred to above must not be exceeded, in any 
+event.
+Moreover, a legal framework must lay down rules which serve as the basis for flexibility 
+measures. If measures are introduced through collective agreements, the Committee ascertains at 
+what level these agreements have been signed.
+The Committee requires more safeguards if the flexible working hours have been agreed upon in 
+collective agreements reached at the enterprise level.
+It also takes into account the reference periods for the averaging of working hours: periods that 
+do not exceed four to six months are accepted, and periods of up to a maximum of one year may 
+also be acceptable in exceptional circumstances.
+For the purpose of protecting the private and family life of workers, the Committee attaches 
+importance to the fact that they must be clearly and duly informed about any changes to their 
+working hours.
+The Committee examines the situation of workers "on call" or working discontinuous hours 
+under this provision. It also recalls that adequate protection must be afforded to part-time 
+workers.
+The role played by the Labour Inspection in supervising that regulations and agreements on 
+working hours are observed is a factor taken into account by the Committee in its assessment of 
+whether a given country’s system for flexible working hours is acceptable for the purposes of 
+Article 2 para. 1 of the Charter.
+
+---
+
+[doc_section] Part_I_Point_2 — Point 2
+All workers have the right to just conditions of work.
+
+---
+
+[Observation/Statement] XIII-3_Ob_-3/Ob — Conclusions XIII-3 - Statement of interpretation - Article 2 Additional Protocol of the European Social Charter, and Article 3 Additional Protocol of the European Social Charter of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 21, 22
+Observation
+The Committee stressed the novelty, in comparison with the Charter, of Articles 2 and 3 of the 
+Protocol, which confer specific rights within the undertaking on workers themselves: the right to 
+information and consultation and the right to take part in determining working conditions and 
+the working environment.
+These rights must be accompanied by guarantees ensuring their effective exercise, in particular 
+the possibility for workers or their representatives of lodging a complaint where they have been 
+infringed.
+
+---
+
+[doc_section] Part_II_Art_3 — Article 3
+With a view to ensuring the effective exercise of the right to safe and healthy working conditions, the Parties undertake, in consultation with employers' and workers' organisations:
+
+---
+
+[MERITS] cc-32-2005-dmerits — Decision on the merits:  Confederation of Independent Trade Unions in Bulgaria, Confederation of Labour "Podkrepa" and European Trade Union Confederation (ETUC) v. Bulgaria, Collective Complaint No. 32/2005
+SUBMISSIONS OF THE PARTIES
+A – The Complainant Trade Union Organisations
+7. The complainant trade union organisations allege that Bulgarian legislation
+restricts the right to strike to an extent that amounts to a violation of Article 6§4 of the
+Revised Charter. They argue in particular that
+- strikes are unlawful in the health, energy and communications sectors (Section 16
+(4) of the Collective Labour Disputes Settlement Act);
+- railway workers are unjustifiably deprived partly of the right to strike (Section 51 of
+the Railway Transport Act);
+- civil servants have the right to take part only in symbolic strike actions and are
+banned from collectively withdrawing their labour (Section 47 of the Civil Service
+Act).
+B – The Defending State
+8. The Government points out that amendments to the Collective Labour
+Disputes Settlement Act are currently discussed by the Parliament. According to the
+Government, these amendments are supposed to entail the revocation of the
+prohibition of strike in the field of production, distribution and supply of electricity, of
+communications and of healthcare and will introduce instead an obligation for the
+provision of minimum services in the electricity and healthcare sector during strike
+action. The Government considers that the arguments of the complainant trade union
+organisations as expressed in their written submissions on the complaint may be
+taken into account as constructive criticism in the debate on the amendments to the
+Collective Labour Disputes Settlement Act within the scope of the ongoing legislative
+procedure. It invites the Committee not to take a decision on this point before the end
+of the legislation procedure and assures to notify the Committee as soon as possible
+of the adoption of any legislative amendments in this respect.
+9. As regards the alleged restrictions to the right to strike of civil servants and
+railway workers, the Government asks the Committee to dismiss the complaint as
+being unfounded.
+
+---
+
+[doc_section] A_96_2 — Appendix to: Article 1, paragraph 2
+This provision shall not be interpreted as prohibiting or authorising any union security clause or practice.
+
+---
+
+[Observation/Statement] 2014_163_01/Ob — Conclusions 2014 - Statement of interpretation - Article 29 of the European Social Charter
+Références des pays liés : 
+AND, ARM, AUT, AZE, BEL, BIH, BGR, CYP, EST, RUS, FIN, FRA, GEO, HUN, IRL, ITA, 
+LTU, MLT, MDA, MNE, NLD, PRT, SVK, ROU, SRB, SVN, SWE, TUR, UKR, MKD
+Références des articles liés : 29
+  
+“With a view to ensuring the effective exercise of the right of workers to be informed and 
+consulted in situations of collective redundancies, the Parties undertake to ensure that employers 
+shall inform and consult workers’ representatives, in good time prior to such collective 
+redundancies, on ways and means of avoiding collective redundancies or limiting their 
+occurrence and mitigating their consequences, for example accompanying social measures 
+aimed, in particular, at aid for the redeployment or retraining of the workers concerned. 
+Article 29 of the Charter requires that state parties establish an information and consultation 
+procedure which should precede the process of collective redundancies. Its provisions are 
+directed – on the one hand – towards ensuring that workers are made aware of reasons and scale 
+of planned redundancies, and – on the other hand – towards ensuring that the position of workers 
+is taken into account when their employer is planning collective redundancies, in particular as 
+regards the scope, mode and manner of such redundancies and the extent to which their 
+consequences can be avoided, limited and/or mitigated. 
+In order to give effect to the requirements of Article 29, national law must thus provide for the 
+following guarantees. 
+When employers implement information and consultation procedures preceding collective 
+redundancies, employees should be represented by persons acting on behalf of all workers 
+employed in the workplace. Such representatives may be either bodies operating in the 
+employer’s enterprise (for example, trade unions or workers’ councils) or ad hoc representatives 
+appointed to take part in this processes. National law should ensure that employees may appoint 
+representatives even when they are not otherwise represented in the context of a particular 
+workplace by a trade union or other representative body. Such representatives should represent 
+all employees who may be potentially subject to collective redundancies and should not suffer 
+any negative consequences as a consequence of their activities in this regard. 
+Employers should be required to provide employees’ representatives with all the relevant 
+information necessary to ensure the integrity and effectiveness of the information and 
+consultation process. This information should in particular include the reasons for the proposed 
+redundancies, the criteria for determining which employees are to be made redundant, the 
+proposed order and scheduling of such redundancies, the amount of any cash benefits or other 
+forms of compensation and the scope and content of any planned social measures which are 
+designed to mitigate the consequences of this process. 
+In principle, all relevant information should be provided to employees’ representatives prior to 
+the commencement of the consultation process, but national law should also guarantee the right 
+of employees’ representatives to be provided with all relevant information throughout the entire 
+duration of the consultation process. 
+The information and consultation process should be conducted ’in good time prior to collective 
+redundancies’ as required by the text of Article 29. National law should thus ensure that 
+employers are obliged to provide employees with information about planned collective 
+redundancies sufficiently far in advance of the process, so as to enable employees and their 
+representatives to become familiar with the key aspects of the planned redundancies. 
+Consultation should also be conducted within a time period that is sufficient to ensure that 
+employees’ representatives have an opportunity to present suitable proposals with a view to 
+avoiding, limiting or mitigating the effect of the proposed redundancies. 
+The information and consultation process should be directed towards not only the possible 
+avoidance or minimisation of the scope of collective redundancies, but also at mitigating their 
+consequences. It should therefore cover the possibility of undertaking actions aimed at retraining 
+and redeployment of the workers concerned. As part of this process, employers should be 
+required to cooperate with administrative authorities or public agencies which are responsible for 
+the policy counteracting unemployment, by for example notifying them about planned collective 
+redundancies and/or cooperating with them in relation to retraining employees who are made 
+redundant or providing them with other forms of assistance with a view to obtaining a new job.”
+
+---
+
+[Observation/Statement] I_Ob_-22/Ob — Conclusions I - Statement of interpretation - Article 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6
+Statement of interpretation on Article 6 
+This article seeks to ensure that both employers and workers can exercise the right to bargain 
+collectively.  It deals, in four paragraphs, with various aspects of the relations between 
+employers and workers and between their respective organisations and with the means which 
+should be used to develop these relations.
+The first three paragraphs of this article set forth the following methods of collaboration which 
+should be established between employers and workers.
+(a)  consultation on matters of common interest;
+(b)  negotiation with a view to the conclusion of collective agreements;
+(c)  conciliation and voluntary arbitration for the settlement of any labour disputes which may 
+arise.
+In its fourth paragraph, Article 6 deals with the right of employers and workers to take collective 
+action in cases of conflicts of interest, including the right to strike.  The Committee notes that, by 
+this provision, the right to strike is, for the first time, explicitly recognised in an international 
+convention.  Hence, the Committee had to elaborate to a great extent its own principles of 
+interpretation.
+A perusal of the first governmental reports shows that the right of collective bargaining is widely 
+recognised in the states concerned.  This observation must, however, be qualified in the 
+following two respects:
+(1)  In certain cases, the reports submitted do not contain sufficient information to enable the 
+Committee to judge whether or not a Contracting State is fulfilling its obligations under one or 
+other of the four paragraphs of Article 6 in practice;
+(2)  In some countries participation in a strike is, as a matter of law, regarded as a termination of 
+the contract of employment.  Subject to what is said below (see comment (i) to Paragraph 4) this 
+situation cannot, in the Committee’s opinion be considered as entirely compatible with the 
+obligations which this provision of the Charter imposes.
+In spite of these reservations, the Committee is favourably impressed by the situation regarding 
+collective bargaining in the majority of the countries in question.
+The Committee’s comments on the four paragraphs of Article 6 of the Charter are as follows:
+
+---
+
+[doc_section] Part_II_Art_28 — Article 28
+With a view to ensuring the effective exercise of the right of workers' representatives to carry out their functions, the Parties undertake to ensure that in the undertaking:
+
+---
+
+[MERITS] cc-201-2021-dmerits — Decision on the merits: European Trade Union Confederation (ETUC), Netherlands Trade Union Confederation (FNV) and National Federation of Christian Trade Unions (CNV) v. the Netherlands, Complaint No. 201/2021
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+10. The complainant organisations, ETUC, FNV and CNV, allege a violation of
+Article 6§4 of the Charter on two grounds. The first is directed against the interpretation
+given by the Supreme Court to Article 6§4 and Article G in judgments handed down in
+2014-2015, following which it has provided the framework for assessing the scope for
+exercising the right to strike in the Netherlands. The second ground concerns the way
+in which the lower courts have applied the assessment framework, which the
+complainant organisations consider is not stable and foreseeable and thus goes
+beyond what is provided by Article G of the Charter.
+B – The respondent Government
+11. The Government requests the Committee to declare the complaint unfounded.
+It contends that the way in which the right to take collective action is exercised in the
+Netherlands is in conformity with Article 6§4 and Article G of the Charter.
+
+THE LAW
+ALLEGED VIOLATION OF ARTICLE 6§4 OF THE CHARTER
+46. Article 6§4 of the Charter reads as follows:
+Article 6 – The right to bargain collectively
+Part I: “All workers and employers have the right to bargain collectively.”
+Part II: “With a view to ensuring the effective exercise of the right to bargain collectively, the
+Parties undertake:
+[…]
+and recognise:
+4. the right of workers and employers to collective action in cases of conflicts of interest,
+including the right to strike, subject to obligations that might arise out of collective agreements
+previously entered into.”
+Appendix Article 6§4
+“It is understood that each Party may, insofar as it is concerned, regulate the exercise of the
+right to strike by law, provided that any further restriction that this might place on the right can
+be justified under the terms of Article G.”
+47. Article G of the Charter reads as follows:
+Article G – Restrictions
+“1. The rights and principles set forth in Part I when effectively realised, and their effective
+exercise as provided for in Part II, shall not be subject to any restrictions or limitations not
+specified in those parts, except such as are prescribed by law and are necessary in a democratic
+society for the protection of the rights and freedoms of others or for the protection of public
+interest, national security, public health, or morals.
+2. The restrictions permitted under this Charter to the rights and obligations set forth herein shall
+not be applied for any purpose other than that for which they have been prescribed.”
+AS REGARDS THE 2014-2015 SUPREME COURT JUDGMENTS AND THE
+RESULTING ASSESSMENT FRAMEWORK
+A – Arguments of the parties
+1. The complainant organisations
+- 21 -
+48. The complainant organisations maintain that with the Enerco and Amsta
+judgments the Supreme Court modified its assessment of the right to collective action,
+changed its interpretation and application of Article 6§4 and ruled that the assessment
+of whether collective action is lawful should be made with reference to Article G of the
+Charter. This modified approach of the Supreme Court is, in the opinion of the
+complainant organisations, not in conformity with Article 6§4 and Article G of the
+Charter as interpreted by the Committee in its conclusions and decisions in this field.
+49. The complainant organisations state that in the Enerco judgment, the Supreme
+Court confirmed the direct effect of Article 6§4 in the Netherlands and held that concept
+of collective action should not be interpreted too narrowly. Thus, a trade union is, in
+principle, free to choose the means for achieving its objective. Whether collective
+action is protected by Article 6§4 is thus mainly determined by the answer given to the
+question of whether the action can reasonably contribute to the effective exercise of
+the right to collective bargaining. If this question is answered in the affirmative, the
+collective action will fall within the scope of Article 6§4. The exercise of the right to
+collective action can then only be restricted by way of Article G of the Charter.
+50. More particularly, the complainants organisations allege that the case law of the
+Supreme Court violates the right to strike as laid down in Article 6§4 and Article G of
+the Charter on the following grounds:
+- the so-called ‘rules of the game’ (spelregels), which include the establishment
+of whether a strike is premature, whether the parties have exhausted all the
+negotiation possibilities, whether the action really is a last resort (ultimum
+remedium), whether it is necessary in view of the trade unions’ objectives and
+whether it has been properly announced, continue to be relevant as one of the
+elements for answering the question of whether the action should be restricted
+or prohibited on the basis of Article G of the Charter, and they may even be
+decisive in this respect;
+- as a general criterion for assessing conformity with Article G of the Charter, the
+Supreme Court maintained the standard of social urgency for restricting or
+prohibiting the exercise of the right to collective action as laid down in Article
+6:162 of the Dutch Civil Code, which goes beyond the standard that is laid down
+in Article G of the Charter.
+51. As regards the rules of the game, the complainant organisations state that
+whereas these “rules” were previously tested against the direct effect of Article 6§4 in
+the Dutch legal order, they are now tested against Article G of the Charter within the
+context of the unlawful act. This means that the rules of the game have been
+transposed to the assessment under Article G of the Charter and can therefore still
+lead to justifying a prohibition or restriction of collective action, as was previously the
+case but with reference to Article 6§4 itself.
+52. According to the complainant organisations, the Supreme Court accepts the
+rules of the game as criteria on which a restriction can be based. The complainant
+organisations consider that the concept of the rules of the game has not been clearly
+defined. It therefore is an open-ended standard to which judges may give the meaning
+and impact as they see fit. Statutory rules of the game have not been laid down in any
+legislation which trade unions must observe before they can resort to collective action.
+- 22 -
+It is therefore unclear for trade unions, before and even afterwards, whether a strike
+action is permissible. In its judgments (Enerco and Amsta) the Supreme Court,
+emphasising the importance of the rules of the game as part of the assessment of
+conformity to Article G of the Charter, leaves open the scope of the rules of the game.
+In the Amsta judgment it is explicitly pointed out, with reference to the importance of
+the rules of the game, that there are even more rules of the game than those explicitly
+mentioned by the court of appeal in that matter.
+53. The complainant organisations provide examples in support of their argument,
+notably the case of strike actions in mail delivery in the Christmas period, in which the
+Court found that since the collective bargaining between the parties had only started
+and proposals that had been tabled had not yet been sufficiently discussed, it was
+premature to conclude that the collective bargaining could not lead to a favourable
+result for the trade union. Collective action at this point could not be therefore regarded
+as an ultimum remedium. In the Jumbo case, the court found that given the fact that
+the trade union concerned had declined the offer to discuss the modalities of the sale
+or merger before the agreement would be concluded with a prospective buyer, the
+announced action was premature and disproportionate to the objective pursued.
+54. As regards the standard of social urgency, the Supreme Court applied the
+criterion of whether a (possible) restriction on the exercise of the right of collective
+action in a specific case could be deemed to be socially urgent. In making this
+assessment all circumstances must be taken into account. Such circumstances may
+include 1) the nature and duration of the action, 2) the relationship between the action
+and its intended purpose, 3) the damage thereby caused to the interests of the
+employer or third parties, and 4) the nature of such interests and such damage.
+55. The assessment of possible restrictions of actions against the conditions of
+Article G of the Charter is not called into question by the complainants. The
+complainants however refer to the criteria which, in their opinion, are more far-reaching
+than those referred to in Article G of the Charter, and that may be used to prohibit or
+limit the possibilities to strike. The complainants find that the possibility for the courts
+to limit collective action after a judgment based on the balancing of interests - in which
+all the circumstances of the case must be weighed up, as well as the possibly even
+decisive rules of the game - as summed up by the Supreme Court, violates the very
+substance of the right to collective action as regulated in Article 6§4 of the Charter.
+The application of this approach of the Supreme Court in the case law of the lower
+courts shows what consequences this can have in relation to concrete collective
+actions. The complainants believe that the criteria used by the Supreme Court in the
+assessment under Article G of the Charter find no or insufficient justification in the text
+of Article G of the Charter. The Supreme Court has introduced a rule containing
+standards that are not included as such in Article G of the Charter or cannot be inferred
+from it. In doing so the Supreme Court has created a legal framework for prohibiting or
+restricting actions on the basis of numerous circumstances that (may) go far beyond
+the standards laid down in Article G of the Charter.
+- 23 -
+56. The complainant organisations are of the opinion that the assessment
+framework developed by the Supreme Court mandates lower courts to include all the
+circumstances of the case, as embedded in, and shaped by the unlawful act test
+(restrictions are possible when socially urgent), within the framework of the
+assessment in terms of Article G of the Charter. This leaves considerable room for the
+lower courts to test Article G of the Charter in very divergent ways.
+57. Finally, the complainant organisations assert that in the Amsta judgment the
+Supreme Court ruled that the assessment of whether or not to prohibit a strike should
+be based on the criteria of the unlawful act (according to Article 6:162 Dutch Civil
+Code), which means that all the circumstances of the case can and should be taken
+into consideration when imposing restrictions on the basis of social urgency. This
+framework of the unlawful act is in itself, so broad that it gives no possibilities to limit
+its scope by means of an interim question.
+58. The complainant organisations maintain that the assessment framework
+applied by the Supreme Court, i.e. taking account of all the circumstances of the case,
+is so broad so that courts can apply it differently, even in ways that are not in conformity
+with Article G of the Charter.
+59. The complainant organisations further contend that restrictions can be imposed
+in interim relief proceedings on the effective exercise of the right to strike which often
+mean that trade unions are prohibited from taking action for an extended period. This
+severely curtails the effectiveness of the right to collective action. Because of the
+immediate preventive prohibition, the momentum is lost and so, too, is the possibility
+of deploying the means of action in the collective dispute. This conflicts with the
+standard that national regulations may not impede the effectiveness of the right to take
+action by prohibiting collective action, even in sectors where essential services are
+provided.
+60. In this way the interim relief judge thus plays a crucial role in determining the
+scope of the right to strike. Given the speed in which these rulings are given as well as
+the way in which the facts and grounds are assessed and the actual decisiveness of
+the decisions of the court, the complainant organisations find that the possibility for
+trade unions to organise strikes is seriously impeded by these relief proceedings.
+Furthermore, given the intrusion of the rulings on the right to collective action, making
+it possible to impose a lengthy ban on strikes, the complainants find the fundamental
+right to strike to be prejudiced.
+61. The complainant organisations contend that as a result the case law of the
+courts in interim relief proceedings is of essential importance to the right of collective
+action in the Netherlands. Due to the absence of a legal framework of standards and
+the assessment of the lawfulness of actions against a general civil law standard such
+as the unlawful act, outcomes in the lower courts are virtually unpredictable.
+Consequently, there is no stable and foreseeable framework of standards, in that trade
+unions operating with due care are repeatedly confronted with a prohibition or
+restrictions on actions that were completely unforeseeable. This situation seriously
+affects the (effectivity of the) right to collective action by workers, as well as the strength
+of the trade unions.
+- 24 -
+62. While the Netherlands has a system in which the assessment of the right to
+collective action as laid down in the Charter is entrusted to the Supreme Court as the
+highest court, it thus appears that judgments are given by the lower courts which the
+Supreme Court does not (or cannot) test against the Charter, because of the factual
+nature of those judgments. The complainant organisations also find that this feature is
+partly responsible for the fact that the right to strike is not well protected, since the
+possibility to test the judgments of the lower courts against the Charter is limited.
+2. The respondent Government
+63. The Government states that in 2014 and 2015 the Supreme Court produced two
+judgments that changed the framework for assessing the lawfulness of a strike. In its
+judgment in the Enerco case, the Supreme Court ruled that the term ‘collective action’
+should be interpreted broadly. This means that, in principle, it is up to the trade unions
+to decide what form of action they wish to take to achieve their goal. The test for
+determining whether the collective action falls within the scope of Article 6§4 of the
+Charter is whether it can reasonably contribute to the effective exercise of the right to
+collective bargaining.
+64. Subsequently, in its judgment in the Amsta case, the Supreme Court abolished
+the rules of the game test as an independent condition. This means that the courts
+cannot hold that collective action is unlawful solely on the basis that it does not comply
+with the rules of the game. The courts can still treat the last resort principle and the
+requirement of timely notice as relevant factors when assessing whether the action is
+unlawful but only under Article G of the Charter. Other factors that may be considered
+are the nature and duration of the collective action, the relationship between the action
+and its aim, the damage caused by the action to the interests of the employer or third
+parties and the nature of those interests and damage, and the interests of the
+particularly vulnerable, such as young people, the disabled and the elderly.
+65. According to the Government, it is apparent that the right to collective action as
+interpreted by the courts has been broadened by the two Supreme Court judgments of
+2014 and 2015. Not only are the trade unions free, in principle, to choose whatever
+form of strike or other collective action they consider effective in exercising their right
+to collective bargaining, but their failure to comply with the rules of the game no longer
+automatically means that the action is unlawful. The decisions of the Supreme Court
+in the Enerco and Amsta judgments have thus created more scope for the unions to
+take collective action when disputes occur. Nonetheless, the courts can still test
+whether the collective action would lead to disproportionately large (or permanent)
+damage and in such cases can limit the right to collective action if it is urgently
+necessary to do so to protect the rights and freedoms of others.
+66. The Government states that the new assessment framework refines various
+aspects of the old system for assessing whether a strike should be restricted or
+prohibited. The previous procedural rules – the requirement of timely notice of
+collective action and the need to have first exhausted all other possibilities (the last-
+resort principle) – are no longer an independent assessment criterion to be applied
+- 25 -
+prior to the proportionality test, but they can be considered as relevant factors in
+determining whether a restriction is necessary. Moreover, damage is inherent in
+collective actions and an action can be prohibited only if the expected damage is
+disproportionate.
+67. The Government further maintains that as unions no longer need to give notice
+of collective action, they can use the element of surprise. Besides taking surprise
+action, unions can also use collective action as a warning. Action of this kind enables
+the unions to exert pressure in the negotiations, even if talks have not yet reached a
+breaking point. This is because compliance with the last-resort principle is no longer a
+precondition for the legality of a strike.
+68. In its further reply, the Government states that as regards the impact of relief
+proceedings and procedural law on the right to strike, the legal protection in the
+Netherlands regarding the right to strike meets the requirements of Article 6 European
+Convention on Human Rights (‘ECHR’) and that the legal remedies available to the
+trade unions are not purely theoretical in nature but are both practical and effective.
+69. The legal basis which Article G of the Charter requires for restrictions is always
+derived from the general provision on torts – Article 6:162 of the Dutch Civil Code – as
+interpreted in Dutch case law. According to the Government, this provision constitutes
+a sufficient legal basis for the standard of social urgency for restricting or prohibiting
+the exercise of the right to collective action. According to the Government, the legal
+basis thus meets the requirements as set out in the Charter and the ECHR.
+70. The Government also points out that there are several effective legal remedies
+available in the Netherlands regarding the protection of the right to strike. The effective
+legal remedies are the possibility of an interim injunction procedure at a court of first
+instance, and the appeal procedure at the court of appeal. Appeal in cassation against
+the judgment of a court of appeal can then be lodged with the Dutch Supreme Court.
+In addition, throughout the proceedings, the Supreme Court can be requested to give
+an interim ruling on an essential legal issue arising during proceedings on which the
+Supreme Court has not previously ruled and the answer to which has an important
+bearing on a number of similar cases.
+71. The Government states that this set of options for conducting legal proceedings
+is sufficient to adequately guarantee the rights of the trade unions. These legal
+remedies are effective and not purely theoretical.
+72. In its judgment in the Amsta case, the Supreme Court abolished the ‘rules of
+the game test’ as an independent condition when assessing the lawfulness of collective
+actions. This meant that courts cannot hold that collective action is unlawful solely on
+the basis that it does not comply with the rules of the game. As stated above, the
+exercise of the right to collective action can be limited only under Article G of the
+Charter. The courts can still assess the last resort principle (the need to first exhaust
+all other possibilities) and the requirement of timely notice of collective action as
+relevant factors when assessing whether the action is unlawful under Article G of the
+Charter.
+- 26 -
+73. When reviewing whether restrictions to the right to collective action are urgently
+necessary from a societal point of view, the domestic courts must take all
+circumstances into account. According to the Amsta judgment, the following may be
+important in this regard: the nature and duration of the action; the relationship between
+the action and the aim pursued; the damage caused thereby; and by the interests of
+the employer or third parties, and the nature of those interests and the damage.
+74. Under certain circumstances, it can be of significance whether ‘the rules of the
+game’ have been observed. These rules – the requirement of timely notice of collective
+action and the need to have first exhausted all other possibilities (the last-resort
+principle) – are no longer assessed in isolation from the other aspects of the case. It
+can be deduced from the case law of the Supreme Court that when reviewing a
+collective action, the question of whether weighty procedural rules have been observed
+must also be considered. In its assessment, the court will have to consider all the
+circumstances of the case.
+B – Assessment of the Committee
+75. The Committee recalls that under Article 6§4 of the Charter, the States Parties
+recognise the right of workers and employers to collective action in cases of conflicts
+of interest, including the right to strike, subject to obligations that might arise out of
+collective agreements previously entered into. Moreover, Article 6§4 of the Charter
+does not raise any obstacle to the existence of legislation regulating the exercise of
+the right to strike (Conclusions VIII (1984), Statement of Interpretation on Article 6§4).
+76. The right to strike is intrinsically linked to the right to collective bargaining, as it
+represents the most effective means to achieve a favourable result from a bargaining
+process. The abolition of the right to strike affects one of the essential elements of the
+right to collective bargaining, as provided for in Article 6 of the Charter, and without
+which the content of this right becomes void of its very substance and is therefore
+deprived of its effectiveness.
+77. The Committee recalls that the right to strike may be restricted provided that
+any restriction satisfies the conditions laid down in Article G of the Charter which
+provides that restrictions on the rights guaranteed by the Charter must be prescribed
+by law, serve a legitimate purpose and be necessary in a democratic society for the
+protection of the rights and freedoms of others or for the protection of public interest,
+national security, public health or morals (Conclusions 2014, Norway; see also
+Conclusions X-1 (1987), Norway).
+78. In providing that restrictions on the enjoyment of Charter rights must be
+“prescribed by law”, Article G of the Charter does not require that such restrictions must
+necessarily be imposed solely through provisions of statutory law (see, inter alia,
+European Trade Union Confederation (ETUC), Centrale Générale des Syndicats
+Libéraux de Belgique (CGSLB), Confédération des Syndicats Chrétiens de Belgique
+(CSC) and Fédération Générale du Travail de Belgique (FGTB) v. Belgium, Complaint
+No. 59/2009, decision on the merits of 13 September 2011, §43). The case law of
+domestic courts may also comply with this requirement provided that it is sufficiently
+stable and foreseeable to provide sufficient legal certainty for the parties concerned.
+- 27 -
+79. The prohibition of certain types of collective action, or even the introduction of a
+general legislative limitation of the right to collective action in order to prevent initiatives
+aimed at achieving illegitimate or abusive goals (e.g. goals which do not relate to the
+enjoyment of labour rights, or relate to discriminatory objectives) is not necessarily
+contrary to Article 6§4 of the Charter (Swedish Trade Union Confederation (LO) and
+Swedish Confederation of Professional Employees (TCO) v. Sweden, Complaint No.
+85/2012, decision on admissibility and the merits of 3 July 2013, §119). Excessive or
+abusive forms of collective action, such as extended blockades, which would put at
+risk the maintenance of public order or unduly limit the rights and freedoms of others
+(such as the right of other workers to work, or the right of employers to engage in a
+gainful occupation) may be limited or prohibited by law. However, national legislation
+which prevents a priori the exercise of the right to collective action, or permits the
+exercise of this right only in so far as it is necessary to obtain given minimum working
+standards are not in conformity with Article 6§4 of the Charter, as it infringes the
+fundamental right of workers and trade unions to engage in collective action for the
+protection of economic and social interests of the workers ( LO and TCO v. Sweden,
+Complaint No. 85/2012, op. cit., §120).
+80. As regards the instant case, the Committee considers that it is called upon to
+examine whether the assessment framework that the Supreme Court laid out in its
+Enerco and Amsta judgments, and hence forming part of domestic law, respects the
+right to collective action as a fundamental component of collective bargaining. To do
+so, the Committee considers it necessary to firstly refer to its assessments in the
+framework of the reporting procedure of the situation in the Netherlands.
+81. In its Conclusions 2004 and 2006 (Conclusions 2004 and 2006, Article 6§4, the
+Netherlands), the Committee considered that the fact that a Dutch judge may
+determine whether recourse to strikes are “premature” impinges on the very substance
+of the right to strike as this allows the judge to exercise one of the trade unions’ key
+prerogatives, that of deciding whether and when a strike is necessary. The Committee
+concluded that the situation in the Netherlands is not in conformity with Article 6§4 of
+the Charter on the grounds that the fact that Dutch judges may determine whether
+recourse to a strike is premature constitutes an impingement on the very substance of
+the right to strike as this allows the judge to exercise the trade unions’ prerogative of
+deciding whether and when a strike is necessary.
+82. In its Conclusions 2010, the Committee asked the Government provide
+examples of case law demonstrating that the requirements of Article G of the Charter
+are taken into account when the courts are considering whether a strike may be
+premature.
+83. In its Conclusions 2014, the Committee found that in view of the examples
+provided, the Dutch courts do take into account the principles enshrined in Article G of
+the Charter in their decisions. The Committee therefore considered that the situation
+was in conformity with the Charter on this point but requested updated information on
+any new developments and case law of the courts with regard to this situation.
+- 28 -
+84. In its Conclusions 2018, the Committee took note of the Enerco judgment,
+where the Supreme Court interpreted the right to strike in broad terms and held that
+the trade unions are, in principle, free to decide on the nature of collective action,
+provided that the action they take can reasonably be assumed to be useful in furthering
+the exercise of their right to collective bargaining. The Committee also took note of the
+Amsta judgment where the Supreme Court ruled that although criteria such as ‘timely
+notice’ and ‘first having exhausted all other possibilities’ may still be applied, they are
+no longer sufficient in themselves to determine whether collective action is lawful. They
+may therefore be taken into account, but only in the context of a decision on whether
+or not Article G of the Charter is applicable. The Committee concluded in its
+Conclusions 2018 that the situation in the Netherlands following the Supreme Court’s
+new case law (Enerco and Amsta judgments) was in conformity with Article 6§4 of the
+Charter.
+85. In view of the detailed evidence made available to it by the parties to the present
+complaint, the Committee considers it necessary to re-examine its 2018 conclusion on
+the Supreme Court’s assessment framework and assess the situation anew.
+86. Firstly, the Committee recalls that it has always – based on the travaux
+préparatoires and the Appendix – made a distinction between, on the one hand,
+regulation of the right to strike, which may be permissible under Article 6§4 of the
+Charter per se, and, on the other hand, any further restriction which must meet the
+conditions set out in Article G of the Charter.
+87. As far as “regulation” of the right to strike is concerned, the Committee has
+examined measures such as advance notice requirements, cooling-off periods and
+(secret) ballot requirements and has found them to be generally compatible with Article
+6§4 subject to certain limitations (Conclusions XIV-1 (1998), Cyprus). Under
+“restriction”, the Committee has examined a wide range of measures including
+intervention by the authorities to prohibit or circumscribe collective action (Conclusions
+2004, Norway), limitation of strikes in essential services (Conclusions I (1969),
+Statement of Interpretation on Article 6§4), limitation of strikes in certain sectors,
+limitation of strikes in respect of certain categories of workers, etc. These measures or
+situations have been examined on a case-by-case basis. Generally, the Committee
+has allowed only a very narrow scope for restrictions, which must be considered excep-
+tions applicable only under extreme circumstances and adopted only in response to a
+pressing social need. Restrictions have been found to satisfy the conditions of Article
+G of the Charter where national security was affected or where the life and health of
+persons were at stake whereas purely economic considerations or concerns of a
+practical or organisational nature have not been regarded as sufficient justification for
+restrictions on the right to strike.
+88. Secondly, the Committee acknowledges that the Enerco and Amsta judgments
+have changed the situation which had prevailed since the 1986 Netherlands Railways
+judgment, by emphasising that the primary consideration in deciding whether strike
+- 29 -
+action is lawful is whether that action can be deemed to be useful in exercising the
+right to collective bargaining. The Committee understands this to reflect a recognition
+of the intrinsic link between collective bargaining and collective action meaning that
+strike action in conflicts of interest in the context of collective bargaining is, in principle,
+lawful under Dutch law as required by Article 6§4 of the Charter.
+89. Thirdly, the Committee also acknowledges that the ’rules of the game’ to which
+the Supreme Court has regard, have the nature of regulatory measures which may be
+regarded as compatible with Article 6§4 of the Charter without any need to justify such
+measures with reference to Article G of the Charter. However, such rules of the game,
+in addition to being clear, precise and foreseeable, must conform to the principles the
+Committee has laid down in this respect, referring to notice periods and cooling-off
+periods must not be excessively long, prior mediation and conciliation procedures must
+not be too onerous, etc. More particularly with regard to the rule or requirement that
+collective action by trade unions should be taken as a last resort (ultimum remedium
+or ultima ratio), the Committee points out that while in practice collective action is
+usually taken as a last resort by trade unions, in the Committee’s view, to formally
+uphold a generalised and absolute last resort requirement could amount to an
+excessive interference with the freedom of trade unions to deploy the means of
+collective bargaining in the way they deem most suitable to furthering their legitimate
+objectives, notably the objective of obtaining a collective agreement providing for terms
+and conditions of work as favourable as possible.
+90. The Committee notes that the Supreme Court’s holding that the rules of the
+game, and, in particular, the rule that collective action should only be taken as a last
+resort, are no longer to be considered as independent criteria for assessing whether
+collective action is lawful. It also notes that the Supreme Court considers that these
+rules remain important factors in assessing whether collective action may be restricted
+with reference to Article G of the Charter (see §§29-35 above, Amsta judgment). The
+Committee considers that the fact that the Dutch courts have regard to a multitude of
+factors when undertaking an analysis of whether collective action may be restricted
+with reference to Article G of the Charter does not pose a problem from the point of
+view of the Charter. However, the Committee wishes to emphasise that the decisive
+consideration in such an assessment can, in line with Article G of the Charter, only be
+whether the restriction is necessary in a democratic society for the protection of the
+rights and freedoms of others or for the protection of public interest, national security,
+public health, or morals.
+91. The Committee considers that in the majority of the abovementioned cases, the
+lower courts of first instance ruled on a restriction or limitation on the announced strike.
+The Committee observes in this respect that the Supreme Court in the Enerco
+judgment made a reference to the unlawful act standard established by Article 6:162
+of the Civil Code as regards the duty of care that must be observed in society in relation
+to a third party and held that collective action can be restricted on the basis of Article
+G of the Charter where such restriction is urgently necessary in relation to the duty of
+“proper social conduct toward the person and the goods of others”. A priori, the Dutch
+notion of a “duty of care” in this sense may fall within the notion of protection of the
+rights and freedoms of others contained in Article G of the Charter and as such the
+Supreme Court’s reasoning does not per se give rise to a problem of conformity with
+the Charter.
+- 30 -
+92. However, the Committee wishes to emphasise that the duty of care cannot go
+beyond the principles it has laid down with respect to the rights and freedoms of others,
+in particular, that restrictions or prohibitions can only be justified where the strike action
+entails a clear and present threat to life, health and/or liberties of persons.
+93. Having considered all the arguments presented by the parties, the Committee
+maintains its assessment made in Conclusions 2018 (see above) and considers that
+the framework laid down by the Supreme Court through the Enerco and Amsta
+judgments recognises the intrinsic link between collective bargaining and collective
+action, it expressly provides that the scope for collective action should not be
+interpreted narrowly, and it moderates the role that the rules of the game used to play
+in court decisions concerning whether or not to permit collective action. Consequently,
+the Supreme Court’s assessment framework does, as such, not infringe the right of
+workers’ and employers’ organisations to take collective action.
+94. On this basis, the Committee holds that there is no violation of Article 6§4 in this
+respect.
+AS REGARDS THE APPLICATION OF THE SUPREME COURT’S ASSESSMENT
+FRAMEWORK BY THE LOWER COURTS
+A – Arguments of the parties
+1. The complainant organisations
+95. The complainant organisations’ second allegation concerns the way in which
+the lower courts have applied the assessment framework set out by the Supreme Court
+in the Enerco and Amsta judgments since 2014-2015. The complainant organisations
+are of the opinion that the right to take collective action is excessively curtailed by the
+way in which judgments are arrived at in interim relief proceedings before the lower
+courts. The relevant practice of the lower courts in the Netherlands is therefore not
+compatible with the case law of the Committee.
+96. According to the complainant organisations, the change of approach by the
+Supreme Court in the Enerco and Amsta judgments is twofold. Firstly, the Supreme
+Court assesses the legality of collective action with reference to Article 6§4 of the
+Charter as interpreted by the Committee. Secondly, whether a collective action, a
+strike, can be restricted or prohibited is assessed with reference to the conditions set
+out in Article G of the Charter. This change of approach was expected to lead to a
+change of the approach by the lower courts resulting in less restrictions and
+prohibitions being imposed. According to the complainant organisations, the practice
+shows the opposite result.
+97. According to the complainant organisations, since the Enerco and Amsta
+judgments, courts of first instance and appeal, including interim judges, have adopted
+- 31 -
+the framework of the Supreme Court. Consequently, the standard of social urgency as
+well as observance of the rules of the game have been used as assessment criteria
+for restricting or prohibiting the exercise of the right to collective action as laid down in
+Article 6:162 of the Dutch Civil Code. Therefore, the complainant organisations assert
+that the judgments of the Supreme Court have had significant impact on the possibility
+of trade unions to make use of their right to collective action, including strikes.
+Moreover, this situation has led the trade unions to impose far-reaching self-restraint
+in exercising the right to strike because of the fear of being hit by a ban.
+98. The complainant organisations present a quantitative and qualitative analysis of
+the development of the case law of the lower courts following the Amsta and Enerco
+judgments of the Supreme Court. The quantitative analysis contains a comparison of
+the judgments handed down over a five-year period (2015-2019) with the judgments
+that were handed down over the same five-year period prior to 2015.
+99. The complainant organisations state that the number of legal proceedings in
+which actions have been prohibited or substantially restricted, increased both in
+absolute and relative terms. In the five years before the Enerco and Amsta judgments
+were ruled, prohibitions or restrictions were imposed by interim relief judges in 44% of
+cases, compared to 57% after the two judgments. The figures show that there was an
+increase in the number of judgments in which actions were entirely prohibited (39%)
+by the lower courts as well as in the number of judgments in which the court prohibited
+part of the action (18%), with the court expressing a substantive opinion on the duration
+and/or form of the action.
+100. In 19 of the 33 judgments issued by the lower courts since the Enerco and
+Amsta judgments, strike action was prohibited, or major restrictions were imposed on
+the exercise of the right to collective action. The complainant organisations are of the
+opinion that in these court decisions the scope for collective action was restricted in an
+excessive manner, going beyond what is justified in light of the fundamental right of
+workers to collective action as guaranteed by Articles 6§4 and G of the Charter. Within
+the assessment framework set out by the Supreme Court, the courts rely on too many
+factors, including some that are not relevant or appropriate to Article G of the Charter.
+In other words, the balancing of interests is too broadly conceived.
+101. The complainant organisations then provide qualitative analysis of cases from
+the lower courts, which have been classified as relating to: (i) restrictions based on
+public order and safety; (ii) restrictions based on interests of third parties; (iii)
+restrictions based on the interests of the employer.
+(i) Restrictions based on public order and safety
+102. According to the complainant organisations, the reliance on potential threats to
+safety or even public order is often combined with the interests of third parties, usually
+involving users of services such as travellers. In situations where concrete safety risks
+may be present, trade unions will try to reach agreements with employers about safety
+measures. This is usually done beforehand to observe the necessary care and thus
+prevent safety-related problems from arising. The complainant organisations observe
+- 32 -
+that in the majority of cases where safety is discussed, it does not concern ‘national
+security’ but the safety of customers. When testing against the standard of social
+urgency, the bar is not set high enough. Inconvenience and nuisance are often also
+treated as a (potential) safety problem and are therefore, entirely wrongly, considered
+to be matters of social urgency.
+103. The complainant organisations refer in this regard to an action that was entirely
+prohibited was an announced action involving special enforcement officers (BOAs)
+employed by municipalities. The complainant organisations assert that this restriction
+goes much too far in light of the terms of Article G of the Charter restrictions, according
+to which restriction may only be imposed on workers employed in essential public
+services whose duties and positions, given their nature or level of responsibility, are
+directly related to national security and public interest in themselves. In addition, any
+restriction can be justified only if public life depends on such services and to the extent
+that work stoppages could be life-threatening for others as well as for national security
+and public health.
+104. The complainant organisations also refer to a number of cases concerning
+announced strikes at the airports, such as the ground staff working at Schiphol
+announced during the summer holidays, such as the interim relief proceedings
+instituted by KLM. Although these were limited actions, the court ruled that due to the
+major holiday rush it had been sufficiently established that damage would occur
+because passengers and/or baggage could be left stranded at Schiphol.
+105. The complainant organisations claim that this is characteristic of the practice in
+interim relief proceedings involving strikes, where arguments relating to security are
+advanced during the hearing from the side of the employer or third parties such as
+Schiphol Airport which the trade union cannot refute or cast doubt on other than by
+contradicting them. The court often accepts these arguments at face value though it
+may later appear that the merits of these arguments is lacking or cannot be
+substantiated.
+106. The complainant organisations believe that these rulings make it clear that the
+lower courts impose restrictions which fall beyond the scope of Article G of the Charter.
+The courts apply the test whether the actions are ‘socially disruptive’ or whether
+restrictions occasioned by the interests of third parties are ‘socially urgent’, a test which
+is based on the ‘unlawful act’ formula based on Article 6:162 Dutch Civil Code.
+Interpretations are given of the terms ‘public interest and national security’ used in
+Article G of the Charter, without assessing these concepts as such and incorporating
+much more within them than is justified in view of the restrictive nature of Article G of
+the Charter. In so doing, a potential risk to security is sometimes considered sufficient
+in itself to prohibit or severely restrict collective action on the basis of generalities,
+without concrete justification. Reference is made not to the narrower concept of
+‘national security’ in Article G of the Charter, but to a much broader one, namely
+security risks in general.
+(ii) Restrictions based on the interests of third parties
+- 33 -
+107. The complainant organisations refer to judgments in connection with actions at
+the airline Easyjet, in which the court restricted the strikes in view of the damage that
+would be caused to the interests of the employer or third parties.
+108. Furthermore, a strike by drivers was also prohibited by the court of first instance
+at a company engaged in school transport for children who went to school by bus
+because of physical or other disabilities (Actions in school transport). The court was of
+the opinion that it was of social importance that these pupils should actually be able to
+go to school every day. That interest outweighed the interest of the trade union in the
+actions. Restriction was therefore considered urgently needed. On appeal this decision
+was set aside because it was clear that there were alternative means of transport.
+109. According to the complainant organisations, in the case law of the lower courts
+the incidence of loss or (the possibility of) damage to consumers is regarded as a
+legitimate ground for prohibiting or restricting an action in the balancing of interests.
+For example, this was the case at a postal company in the Netherlands responsible for
+sending letters and parcels, including for online stores (actions in mail delivery during
+the Christmas period). The court found that the interests of consumers and online
+stores would be disproportionately affected if greeting cards and gifts were not
+delivered on time during the Christmas period and would therefore not be received on
+time by the consumers.
+110. The complainant organisations contend that these examples show that the
+interests of third parties play an excessive role in court decisions imposing prohibitions
+or restrictions on collective action.
+(iii) Restrictions based on the interests of the employer
+111. The complainant organisations also refer to the case law in which, in their
+opinion, the employer’s own interest, consisting of the limitation or prevention of
+damage, clearly may constitute a ground for prohibiting or restricting actions.
+112. In the case of the supermarket group Jumbo (Actions at Jumbo butchery), the
+court prohibited the announced action in the first place because an all-out strike of one
+day at the butchery of the group would result in damage to the group and franchisees.
+A second reason was the risk of meat spoilage that could be created. In addition, the
+court found the actions premature. The restriction was imposed by the court for an
+extended period, namely until discussions with a potential buyer had become concrete.
+Appeal against this judgment was disallowed because Jumbo had voluntarily offered
+to pay the legal costs of the trade union in both instances and the court therefore ruled
+that the trade union no longer had an interest in the case.
+113. The complainant organisations are of the opinion that the court failed to
+recognise the right to collective action as a fundamental right and deprived it of its
+effectiveness. Only the grounds contained in Article G of the Charter can justify a
+restriction. The risk of damage to the group and franchisees and the risk of meat
+spoilage in any event do not form part of these.
+- 34 -
+114. Another example in which the court placed excessively far-reaching restrictions
+on the right of action involved a collective action at the car manufacturer VDL/Nedcar.
+The action was taken in connection with ongoing negotiations of a collective agreement
+for the metal industry (actions at VDL/Nedcar). The ground put forward was that one
+of the clients of the company, namely BMW, could use the actions as an argument for
+reducing the production volumes of VDL/Nedcar. The court saw in this a concrete and
+real risk that BMW might for that reason decide to cease production after 2022, which
+would threaten the continued existence of the company.
+115. The complainant organisations contend that in view of the broad assessment
+framework based on the unlawful act whereby all the circumstances of the case are
+taken into account, the content and purport of Article G of the Charter are completely
+disregarded. The lower courts lose sight of the fact that the concept “public order” in
+the Charter should be interpreted differently from a general weighing-up of interests,
+as is the case in Dutch case law. It must involve interests of public order or ‘an interest
+of society that is so seriously endangered that it constitutes a threat to that society’.
+The complainant organisations find that the judicial practices inadmissibly restrict the
+right to strike since they go beyond the restrictions admissible under Article G of the
+Charter.
+116. The complainant organisations state that the lower courts apply the assessment
+framework developed by the Supreme Court in the Enerco and Amsta judgments within
+the framework of the test for an unlawful act and based on the interpretation of Article
+G of the Charter. If the restrictions of Article G have not been provided for by legislation,
+as is the case in the Netherlands, it is permissible for the courts to give them substance
+by means of case law. However, according to the complainant organisations, if this is
+so, there must be a stable and foreseeable assessment framework.
+117. In their reply to the Government’s submissions, the complainant organisations
+refer to a comparison of five years of case law, before and after the 2014-2015
+judgments of the Supreme Court, which makes it clear that the extent of legal
+interventions has grown, as an increasing number of court cases result in a restriction
+or prohibition of collective action. The conditions set out by Article G of the Charter are
+not met when any and all circumstances, such as the nature and duration of the action,
+the relationship between the action and the objective pursued by it, the damage caused
+to the interests of the employer or third parties and the nature of the interests and
+damage as well as compliance with the rules of the game, can be taken into account
+may, separately or taken together be decisive for the imposition of a restriction or a
+prohibition of a strike. According to the complainant organisations the plurality of
+factors that a judge may take into consideration in interim relief proceedings go beyond
+the terms of Article G of the Charter and leads to arbitrariness and to a situation where
+there is no stable and foreseeable case law.
+2. The respondent Government
+118. The Government also states in its submissions that the right to strike is
+regulated in the Netherlands not by statute but by case law. Parties can institute interim
+relief proceedings in relation to collective action. Where time is of the essence, such
+proceedings are used to obtain a ruling from the courts in the short or very short term.
+- 35 -
+Both parties can express their views and such proceedings must also be conducted in
+accordance with the general principles of due process. The court must strike a balance
+between, on the one hand, the interests of the claimant in obtaining a decision without
+delay and, on the other, the interests of the defendant in enforcing procedural
+safeguards. Interim relief proceedings in the Netherlands, according to the
+Government, satisfy the requirements of a fair trial within the meaning of Article 6
+ECHR. Appeal from a district court’s judgment lies to the court of appeal. Appeal in
+cassation against the judgment of a court of appeal can then be lodged with the
+Supreme Court.
+119. The Government points out that the right to collective action as interpreted by
+the lower courts has been broadened by the two Supreme Court judgments of 2014
+and 2015. Not only are the trade unions free, in principle, to choose whatever form of
+strike or other collective action they consider effective in exercising their right to
+collective bargaining, but their failure to comply with the rules of the game no longer
+automatically means that the action is unlawful. This framework of the Supreme Court
+which is laid down in the judgments of 2014 and 2015 as set out above is applied by
+the lower courts in strike cases as of 2015. The possibilities for making use of the
+collective action right have therefore been expanded. Lower courts in the Netherlands
+have subsequently reviewed the cases submitted to them within this framework,
+considering the specific circumstances of each case under review. It is up to the
+national courts and not to the Government to weigh interests in every case based on
+the criteria laid down in the Charter. A party that does not agree with a judgment of the
+lower court, has the possibility of lodging an appeal at the appeal court and after that,
+to file an appeal in cassation at the Supreme Court.
+120. According to the Government, it appears from the lower case law that the courts
+do take into account this amended assessment framework in their judgments. The fact
+that the employer may suffer substantial financial loss is unlikely to be considered
+disproportionate in itself, but the existence of safety or public health risks or the
+possibility of serious harm to large numbers of third parties can be reasons to prohibit
+or limit a strike in terms of scope or duration.
+121. The amended assessment framework has led to stricter rules on the obligation
+to make factual submissions on damage and on the burden of proof. As a result,
+anyone alleging that a strike is unlawful, whether it be the employer or a third party,
+must adduce sufficiently concrete evidence of the nature and extent of the damage to
+be expected.
+122. The Government states that, although the lower-case law is of a casuistic
+nature, the judgments of the lower courts are reached for the most part in accordance
+with the assessment criteria adopted by the Supreme Court. The complaint comments
+critically on only a few of the 35 judgments. It follows that there is no dispute that the
+great majority of lower-case law is in accordance with the Charter.
+123. As regards the strike figures submitted by the complainant organisations, the
+Government states that the accuracy of this data is uncertain as it cannot be fully traced
+how the complainants established the figures mentioned. The Government can
+therefore not confirm that the figures mentioned are correct. Furthermore, the
+- 36 -
+Government emphasises that the frequency and duration of strikes depend on a
+number of factors which are not necessarily related to the legal framework.
+124. In any event, the available data clearly shows that the possibility to strike exists
+in the Netherlands and that this option is actually being used. The number of strike
+days, which the complainant organisations consider to be limited, does not in itself
+mean that the Government does not properly guarantee the right to strike as such.
+B – Assessment of the Committee
+125. The Committee refers to its remarks above about the scope and meaning of
+Article 6§4 and Article G of the Charter (§§86-90).
+126. The Committee recalls (Syndicat CFDT de la métallurgie de la Meuse v. France,
+Complaint No. 175/2019, decision on the merits of 5 July 2022, §91) that the Charter
+sets out international law obligations which are legally binding on the States Parties
+and that the Committee as a treaty body is vested with the responsibility of making
+legal assessments of whether the Charter’s provisions have been satisfactorily applied.
+The Committee considers that it is for the national jurisdictions to rule on the issue at
+stake (in casu, collective action) in the light of the principles it has laid down in this
+regard or, as the case may be, it is for the legislator to provide the national jurisdictions
+with the means to draw the appropriate consequences as regards the conformity with
+the Charter of the domestic provisions in question (see mutatis mutandis,
+Confederation of Swedish Enterprise v. Sweden, Complaint No. 12/2002, decision on
+the merits of 22 May 2003, §43).
+127. The Committee wishes to emphasise that it falls to the State Party to make sure
+that domestic courts do not act so as to interfere with the very substance of the right
+to collective action, thus depriving this right of its effectiveness.
+128. The Committee also recalls that “as an exception applicable only under extreme
+circumstances, restrictions under Article G of the Charter must be interpreted
+narrowly”. (Greek General Confederation of Labour (GSEE) v. Greece, Complaint No.
+111/2014, decision on the merits of 23 March 2017, §83) Restrictions must respond to
+a pressing social need and “even under extreme circumstances the restrictive
+measures put in place must be appropriate for reaching the goal pursued, they may
+not go beyond what is necessary to reach such goal” (GSEE v. Greece, Complaint No.
+111/2014, op. cit., §87). The Committee has previously made clear that restrictions
+can satisfy the conditions of Article G of the Charter where they are prescribed by law
+and necessary in a democratic society for the protection of the rights and freedoms of
+others or for the protection of the public interest, national security, public health, or
+morals (Conclusions 2014, Article 6§4, Norway). Purely economic considerations or
+concerns of a practical or organisational nature (such as cancellation of flights and
+trains, temporary shortages of some goods and services, increased waiting times for
+- 37 -
+certain non-vital services, etc.) cannot alone be regarded as sufficient justification for
+restrictions on the right to strike.
+129. The Committee notes that according to the complainant organisations, the
+number of legal proceedings in which strike action have been prohibited or limited,
+increased both in absolute and relative terms since Enerco and Amsta judgments. The
+lower courts have issued 33 decisions on strike action since 2015, of which 19 have
+prohibited strike action or have imposed restrictions on such action (i.e. 57% of cases).
+The Government in turn states that the fact that the complainant organisations only
+comment critically on a limited number of decisions, indicates that the great majority of
+lower courts’ decisions is in accordance with the Charter.
+130. The Committee has reviewed the interim relief proceedings selected, presented,
+and analysed by the parties to the complaint, structured as 1) public order and safety,
+2) interests of third parties and 3) interests of the employer. On the basis of this review,
+the Committee notes that the lower courts do not always apply the Supreme Court
+framework in a uniform and consistent manner leading to sometimes divergent
+assessments of when collective action should be allowed or restricted/prohibited in a
+democratic society, in the light of Article G of the Charter.
+131. The Committee observes, in particular, that the so-called social urgency
+considerations (public safety and security concerns) have had a significant influence
+on the decisions of the lower courts, which have taken into account the potential
+negative consequences of strikes, such as, for example, airports overcrowded with
+stranded passengers. The Committee recognises that, in some cases, the concept of
+social urgency has been given a wide interpretation, beyond the situations envisaged
+by Article G of the Charter and beyond that envisaged by the Supreme Court. This
+situation suggests that there may be a need to further elaborate and specify the
+framework in order to give better guidance to the lower courts.
+132. The Committee also observes, however, that the lower courts have recognised
+that collective action constitutes the continuation of negotiations by other means, and
+that the choice of means of action, its duration and communication lies primarily with
+the conflicting parties. The lower courts have also ruled that the economic damage that
+the employer is likely to suffer as a result of collective action is, as a general rule,
+inherent to a strike and therefore carries no decisive weight in the decision on whether
+to restrict or prohibit such collective action.
+133. The Committee considers that the decisions of the lower courts to restrict or
+prohibit collective action, – some of which have later been overturned by the Court of
+Appeal applying a more appropriate and principled understanding of Article 6§4 and
+Article G of the Charter – do not point to the existence of a systemic problem in this
+area.
+134. Based on the above, the Committee holds that there is no violation of Article
+6§4 of the Charter as regards the lower courts’ application of the Supreme Court
+assessment framework.
+- 38 -
+CONCLUSION
+For these reasons, the Committee concludes:
+- by 14 votes to 1, that there is no violation of Article 6§4 of the Charter as regards
+the assessment framework of the Supreme Court;
+- by 14 votes to 1, that there is no violation of Article 6§4 of the Charter as regards
+the application of the assessment framework of the Supreme Court by the lower
+courts.
+Karin Møhl LARSEN Aoife NOLAN Henrik KRISTENSEN
+Rapporteur President Deputy Executive Secretary
+In accordance with Rule 35§1 of the Rules of the Committee, a separate dissenting
+opinion of Carmen SALCEDO BELTRÁN is appended to this decision.
+- 39 -
+
+---
+
+[doc_section] Part_II_Art_24_Para_a — Paragraph a
+the right of all workers not to have their employment terminated without valid reasons for such termination connected with their capacity or conduct or based on the operational requirements of the undertaking, establishment or service;
+
+---
+
+[doc_section] A_96_20_3 — Appendix to: Article 24
+For the purpose of this article the following, in particular, shall not constitute valid reasons for termination of employment:  a. trade union membership or participation in union activities outside working hours, or, with the consent of the employer, within working hours;  b. seeking office as, acting or having acted in the capacity of a workers' representative;  c. the filing of a complaint or the participation in proceedings against an employer involving alleged violation of laws or regulations or recourse to competent administrative authorities;  d. race, colour, sex, marital status, family responsibilities, pregnancy, religion, political opinion, national extraction or social origin;  e. maternity or parental leave;  f. temporary absence from work due to illness or injury.
+
+---
+
+[Observation/Statement] II_Ob_-6/Ob — Conclusions II - Statement of interpretation - Article 5 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 5
+Observation
+Recalling its interpretation of this provision during the examination of the first biennial reports 
+(see Conclusions I (1969), p. 31), the Committee takes the view that although Article 5 
+authorises, in the case of members of the police force, restrictions on freedom of organisation, 
+the complete suppression of that freedom is not compatible with the article.  The Charter is not 
+satisfied by statutes or regulations under which such personnel are forbidden to form their 
+organisations or to join organisations of their own choosing, but compelled to become members 
+of an organisation established by or under the statute or regulation itself. The Committee also 
+thinks it right to point out that a distinction exists between the right to establish a union and to 
+join it and the right of negotiation and collective action (provided for in Article 6). The one does 
+not imply the other. Hence, Article 5 is not satisfied merely by the fact that a statutory or other 
+compulsory organisation effectively engages in procedures resembling collective bargaining.
+
+---
+
+[doc_section] Part_I_Point_21 — Point 21
+Workers have the right to be informed and to be consulted within the undertaking.
+
+---
+
+[Observation/Statement] VIII_Ob_-1/Ob — Conclusions VIII - Statement of interpretation - Article 4 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 3
+Observation
+In the light of the difficulties noticed in the practical application of the principle enshrined in 
+paragraph 3 of Article 4 of the Charter, the committee agreed to clarify in a more complete 
+manner its scope:
+-  the legislation of a state which has accepted this provision must prescribe that men and women 
+workers must receive equal pay not only for equal work but also for work of equal value;
+-  any clauses of collective agreements or individual contracts which contravene this principle 
+must be declared null and void by law;
+-  the protection of this right must be ensured through adequate remedies;
+-  workers must enjoy effective protection from measures of retaliation arising from their claim 
+for equal pay (notably protection against dismissal).
+
+---
+
+[Observation/Statement] II_Ob_-5/Ob — Conclusions II - Statement of interpretation - Article 4 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 3
+Statement of interpretation on Article 4 paragraph 3 
+The Committee wished to make it clear that if, in a country which has accepted this undertaking, 
+the full exercise of the right to equal remuneration cannot be ensured for all workers simply 
+through the operation of collective agreements, the State is required to intervene by way of 
+statutory wage-fixing machinery or any other appropriate method.  On this point the Committee 
+had already found that the Charter goes further than ILO Convention No. 100, as is evident from 
+a comparison of the two international instruments, since the Charter included an explicit 
+undertaking to recognise this right, whereas under the ILO Convention the States merely 
+undertake to promote the application of the principle of equal pay for work of equal value and to 
+ensure such application insofar as this is consistent with the methods in operation, for 
+determining rates of remuneration. Moreover, the obligation to ensure enjoyment of this right is, 
+in the Charter, absolute.
+However, the Committee recognised that, while it is possible for a State to require by law, in 
+default of collective agreements, compliance with the rule of equal pay for work of equal value 
+involves comparison and assessment of many complicated factors subject to variation in time 
+and space. Accordingly, the undertaking in Article 4, paragraph 3, could be regarded as being 
+met if, on the one hand, the "equal pay for equal work" rule was established de jure and de facto 
+and, on the other hand, the Contracting Party provided evidence that it had taken all steps in its 
+power to achieve equality of remuneration for work of comparable value.
+
+---
+
+[doc_section] Part_I_Point_25 — Point 25
+All workers have the right to protection of their claims in the event of the insolvency of their employer.
+
+---
+
+[doc_section] Part_II_Art_24_Para_b — Paragraph b
+the right of workers whose employment is terminated without a valid reason to adequate compensation or other appropriate relief.
+
+---
+
+[doc_section] Part_I_Point_29 — Point 29
+All workers have the right to be informed and consulted in collective redundancy procedures.
+
+---
+
+[doc_section] Part_II_Art_4_Para_6 — Paragraph 6
+The exercise of these rights shall be achieved by freely concluded collective agreements, by statutory wage-fixing machinery, or by other means appropriate to national conditions.
+
+---
+
+[Observation/Statement] I_Ob_-24/Ob — Conclusions I - Statement of interpretation - Article 6 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 2
+Statement of interpretation on Article 6 paragraph 2 
+According to the Committee’s interpretation, in accepting the terms of this provision, the 
+Contracting Parties undertake not only to recognise, in their legislation, that employers and 
+workers may settle their mutual relations by means of collective agreements, but also actively to 
+promote the conclusion of such agreements if their spontaneous development is not satisfactory 
+and, in particular, to ensure that each side is prepared to bargain collectively with the other.  
+Where adequate machinery for voluntary negotiation is set up spontaneously, however, the 
+government in question is not, in the Committee’s opinion, bound to intervene in the manner 
+prescribed in this paragraph.
+In the same context, the Committee takes the view that in order to enable it to discharge the 
+supervisory duties assigned to it by the Charter, the States must provide it with complete 
+information on existing machinery for voluntary negotiation, including statistics concerning, 
+particularly, the categories of enterprises and workers concerned and the number and categories 
+of organisations on both sides.  The first governmental reports showed that in all the countries 
+considered employers and workers were, in accordance with legislation or industrial practice, at 
+liberty to conclude collective agreements.  Unfortunately, some governments failed to supply the 
+information and, particularly, the statistics required by the Committee in order to assess the 
+quantitative significance of collective agreements or to judge whether the state in question was 
+making a real effort to promote the conclusion of collective agreements in cases where their 
+spontaneous development was not satisfactory.
+
+---
+
+[doc_section] Part_II_Art_4_Para_4 — Paragraph 4
+to recognise the right of all workers to a reasonable period of notice for termination of employment;
+
+---
+
+[Observation/Statement] 2010_163_05/Ob — Conclusions 2010 - Statement of interpretation - Article 2 paragraph 2. of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 28
+Statement of interpretation on Article 28
+The Committee recalls that the rights recognised in the Social Charter must take a practical and 
+effective, rather than purely theoretical form (International Movement ATD Fourth World v. 
+France, Complaint No. 33/2006, decision on the merits of 5 December 2007, §59). To this end, 
+the protection afforded to workers shall be extended for a reasonable period after the effective 
+end of period of their office. 
+The Committee considers that protected workers must be granted the following facilities: paid 
+time off to represent employees, financial contributions to work councils, the use of premises and 
+materials for works councils, as well as other facilities mentioned by the R143 Recommendation 
+concerning protection and facilities to be afforded to workers representatives within the 
+undertaking adopted by the ILO General Conference of 23 June 1971 (support in terms of 
+benefits and other welfare benefits because of the time off to perform their functions, access for 
+workers representatives or other elected representatives to all premises, where necessary, the 
+access without any delay to the undertaking’s management board if necessary, the authorisation 
+to regularly collect subscriptions in the undertaking, the authorization to post bills or notices in 
+one or several places to be determined with the management board, the authorization to 
+distribute information sheets, factsheets and other documents on general trade unions’ 
+activities). The Committee also considers that participation in training courses on economic, 
+social and union issues should not result on a loss of pay. Training costs should not be borne by 
+the workers’ representatives.
+
+---
+
+[Observation/Statement] I_Ob_-16/Ob — Conclusions I - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1 
+As interpreted by the Committee, this provision which obliges Contracting States to take 
+appropriate measures to ensure a decent standard of living for workers and their families, 
+requires those states to make a continuous effort to achieve the objectives set by this provision of 
+the Charter.  This being so, account must be taken of the fact that the socio-economic status of 
+the worker and his family changes and that his basic needs, which at first are centred on the 
+provision of purely material basic necessities such as food and housing, subsequently move 
+towards concerns of a more advanced and complex nature, such as educational facilities and 
+cultural and social benefits.
+One particular point in this first paragraph relates, moreover, to a question of great importance: 
+methods of fixing wages when these are not provided for by collective agreements or legislation.  
+While all workers are free to decide whether or not to join a union, the Committee noted that the 
+first governmental reports quoted high percentages of non-union workers.  For this reason, the 
+Committee wondered whether these workers were not in fact placed at a disadvantage where the 
+fixing of wage rates was concerned.  It took the view, however, that existing wage procedures 
+did have their effect on the determination of wage levels for non-union workers.  The Committee 
+was unable to express a precise opinion on the basis of the reports submitted and hoped that the 
+second two-yearly reports would provide clarification on this point.
+Generally speaking, moreover, in the absence of adequate information, the Committee was 
+unable to judge from the first governmental reports whether or not the Contracting States 
+fulfilled the obligation arising under this paragraph.
+
+---
+
+[Observation/Statement] I_Ob_-25/Ob — Conclusions I - Statement of interpretation - Article 6 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 3
+Statement of interpretation on Article 6 paragraph 3 
+The machinery for the settlement of labour disputes envisaged in this provision may be 
+established by legislation, collective agreements or industrial practice and its object may be the 
+settlement of any kind of labour dispute.
+The Committee takes the view that where conciliation machinery, established, for example, on 
+the basis of collective agreements, is sufficiently efficacious, there is no need for the government 
+concerned to establish arbitration procedures or to promote their use.
+The Committee is satisfied from its examination of the first reports submitted by the Contracting 
+States that the situation in the majority of the countries considered can be regarded as 
+satisfactory in so far as this provision of the Charter is concerned.
+
+---
+
+[doc_section] Part_II_Art_22_Para_a — Paragraph a
+to the determination and the improvement of the working conditions, work organisation and working environment;
+
+---
+
+[doc_section] Part_II_Art_21_Para_b — Paragraph b
+to be consulted in good time on proposed decisions which could substantially affect the interests of workers, particularly on those decisions which could have an important impact on the employment situation in the undertaking.
+
+---
+
+[Observation/Statement] III_Ob_-7/Ob — Conclusions III - Statement of interpretation - Article 5 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 5
+Statement of Interpretation on Article 5 
+Consideration of several of the biennial reports submitted as part of the third cycle of supervision 
+led the Committee to reaffirm its previous views on the question of the right to organise of public 
+officials, members of the police and members of the armed forces.  This view was that Article 5 
+of the Charter is intended to guarantee the full enjoyment of the freedom to organise to, in 
+principle, every category of employers and workers, including public officials.  The terms of 
+Article 5 only permit a few exceptions in the field of its application.  For, although the text of 
+this Article allows the complete suppression of the right of members of the armed forces to 
+organise, comparison of the second and third sentences of Article 5 and the "travaux 
+préparatoires", make it clear that the Contracting Parties may only limit the freedom of the police 
+to organise on condition that its members are not deprived of all the rights guaranteed by this 
+article.  The Committee is also of the opinion that any form of legally compulsory trade 
+unionism must be considered incompatible with the Charter.  The Committee, in addition, 
+confirmed its view that legislation or regulations which:
+i.  forbid policemen to set up their own trade union or to join a trade union of their own choice;
+ii.  oblige policemen to join a trade union imposed by statute,
+are contrary to the Charter because they effectively completely suppress the freedom to organise.
+Finally, the Committee would like to make it clear that national regulations which make 
+authorisation to create a trade union empowered to exercise the right of collective bargaining 
+conditional upon a minimum number of members are not consistent with the principle of the 
+freedom to organise; the same holds if this authorisation depends on the deposit of an 
+excessively large sum of money.
+
+---
+
+[MERITS] cc-150-2017-dmerits — Decision on the merits: European European Youth Forum (YFJ) v. Belgium, Complaint No.150/2017
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+10. YFJ invites the Committee to find a violation of Articles 4§1 (the right of workers
+to a remuneration such as will give them and their families a decent standard of living)
+and 7§5 (the right of young workers and apprentices to a fair wage or other appropriate
+allowances) of the Charter, on the ground that in practice, the Belgian Volunteer Rights
+Act of 3 July 2005 results in widespread use of unpaid internships (outside of
+secondary and post-secondary education). Moreover, it is alleged that a number of
+legislative provisions aiming to curtail such unpaid internships are not duly enforced.
+According to the YFJ, the Labour Inspectorate has proven to be inefficient in detecting
+and preventing abusive replacing of paid jobs with unpaid internships. Under Article E
+of the Charter (non-discrimination) in conjunction with Articles 4§1 and 7§5, the YFJ
+alleges that non-payment of interns results in discrimination against those young
+people who are unable to afford to work for extended periods of time without pay, but
+also against the unpaid interns themselves by denying them the right to fair wages
+while guaranteeing this right to other categories of workers.
+B – The respondent Government
+11. The Government rejects YFJ’s allegations and requests the Committee to find
+that the situation in Belgium is in conformity with Articles 4 and 7 of the Charter and
+that the complaint is therefore unfounded.
+
+---
+
+[MERITS] cc-158-2017-dmerits — Decision on the merits: Confederazione Generale Italiana del Lavoro (CGIL) v. Italy,
+Complaint No.158/2017
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+10. The CGIL asks the Committee to rule that the provisions contained in Articles
+3, 4, 9 and 10 of Legislative Decree No. 23 of 4 March 2015 violate Article 24 (the right
+to protection in cases of termination of employment) of the Charter as, in cases of
+unlawful dismissal in the private sector, they provide for compensation that has a
+ceiling, which precludes any ability of the courts to assess and acknowledge any
+additional losses suffered by the worker as a result of the dismissal.
+B – The respondent government
+11. The Government invites the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[Observation/Statement] XIII-1_Ob_-4/Ob — Conclusions XIII-1 - Statement of interpretation - Request for additional information of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 
+Observation
+The Committee observed that, in several States, measures had been taken or envisaged regarding 
+flexibility of working time. The Committee asked all States bound by this provision of the 
+Charter to indicate whether such measures provided for the establishment of average, minimum 
+and maximum working hours. It also wished to know what consequences resulted from such 
+measures as concerns the remuneration or compensation of overtime (i.e. those hours worked 
+over and above normal legal working hours).
+The Committee particularly wished to know whether such a system had to be implemented by 
+provisions established by law or by collective agreements and in the latter case, at what level 
+these agreements were concluded and whether only representative trade unions were authorised 
+to conduct such negotiations.
+
+---
+
+[Observation/Statement] IV_Ob_-5/Ob — Conclusions IV - Statement of interpretation - Article 5 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 5
+Statement of Interpretation on Article 5 
+During this fourth cycle of supervision, the Committee felt the need to define the scope and 
+significance of Article 5 of the Charter in greater detail. It pointed out that the right to organise, 
+as defined in Article 5, implied that the main object of worker’s and employers’ right to form 
+organisations was to engage in collective bargaining for the defence of their interests, and that in 
+principle, this could not be qualified by any requirement to deposit money in order to obtain a 
+negotiating licence. At most, the Committee might Concede that the Charter has been respected 
+if everyone wishing to organise for purposes that are not prejudicial to "l’ordre public" were 
+automatically entitled to such a license, or if payment demanded covered only minimal 
+administrative costs.
+
+---
+
+[MERITS] cc-171-2018-dmerits — Decision on the merits: Confédération Générale du Travail Force Ouvrière (CGT-FO) v. France, Complaint No. 160/2018 and Confédération générale du travail (CGT) . France, Complaint No. 171/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[MERITS] cc-160-2018-dmerits — Decision on the merits: Confédération Générale du Travail Force Ouvrière (CGT-FO) v. France, Complaint No. 160/2018 and Confédération générale du travail (CGT) v. France, Complaint No. 171/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[Observation/Statement] 2012_163_11/Ob — Conclusions 2012 - Statement of interpretation - Article 25 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 25
+Statement of interpretation on Article 25
+The Committee recalls that, in the event of the insolvency of their employer, workers’ claims 
+must be guaranteed by a guarantee institution or by any other effective form of protection. The 
+appendix to the Charter stipulates, inter alia, the minimum amounts of wages and paid absence 
+that must be covered depending on whether recourse is had to a "privilege system" (three months 
+prior to the insolvency) or a "guarantee system" (eight weeks).
+The Committee has consistently held that the term "insolvency" includes both situations in which 
+formal insolvency proceedings have been opened relating to an employer’s assets with a view to 
+the collective reimbursement of his creditors and situations in which the employer’s assets are 
+insufficient to justify the opening of formal proceedings (see for example Conclusions 2003, p. 
+199).
+In this respect, the Committee wishes to make it clear that a privilege system, on its own, cannot 
+be regarded as an effective form of protection in the meaning of Article 25. While a privilege 
+system may amount to effective protection in cases where formal insolvency proceedings are 
+opened, this is not so in situations where the employer no longer has any assets. It serves no 
+purpose to have a privilege when there are no assets to divide among creditors and consequently 
+States Parties must provide for an alternative mechanism to effectively guarantee workers’ 
+claims in those situations.
+
+---
+
+[doc_section] Part_I_Point_26 — Point 26
+All workers have the right to dignity at work.
+
+Answer:

@@ -1,0 +1,747 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I work in a medium-sized steel production company in the Ruhr region of Germany. In 2021, management announced significant automation of four departments affecting 200 workers, introducing new shift patterns and eliminating several specialist roles. Workers only heard about this through informal conversations; there was no formal advance notification to employee representatives and no consultation process. Does the European Social Charter require employers to inform and genuinely consult employee representatives before implementing major organisational changes?"
+
+Context:
+[doc_section] Part_I_Point_21 — Point 21
+Workers have the right to be informed and to be consulted within the undertaking.
+
+---
+
+[doc_section] Part_II_Art_6_Para_1 — Paragraph 1
+to promote joint consultation between workers and employers;
+
+---
+
+[doc_section] Part_II_Art_21_Para_b — Paragraph b
+to be consulted in good time on proposed decisions which could substantially affect the interests of workers, particularly on those decisions which could have an important impact on the employment situation in the undertaking.
+
+---
+
+[doc_section] Part_II_Art_29 — Article 29
+With a view to ensuring the effective exercise of the right of workers to be informed and consulted in situations of collective redundancies, the Parties undertake to ensure that employers shall inform and consult workers' representatives, in good time prior to such collective redundancies, on ways and means of avoiding collective redundancies or limiting their occurrence and mitigating their consequences, for example by recourse to accompanying social measures aimed, in particular, at aid for the redeployment or retraining of the workers concerned.
+
+---
+
+[doc_section] Part_II_Art_21 — Article 21
+With a view to ensuring the effective exercise of the right of workers to be informed and consulted within the undertaking, the Parties undertake to adopt or encourage measures enabling workers or their representatives, in accordance with national legislation and practice:
+
+---
+
+[doc_section] Part_II_Art_26 — Article 26
+With a view to ensuring the effective exercise of the right of all workers to protection of their dignity at work, the Parties undertake, in consultation with employers' and workers' organisations:
+
+---
+
+[doc_section] Part_II_Art_3 — Article 3
+With a view to ensuring the effective exercise of the right to safe and healthy working conditions, the Parties undertake, in consultation with employers' and workers' organisations:
+
+---
+
+[doc_section] Part_II_Art_28 — Article 28
+With a view to ensuring the effective exercise of the right of workers' representatives to carry out their functions, the Parties undertake to ensure that in the undertaking:
+
+---
+
+[doc_section] Part_II_Art_22 — Article 22
+With a view to ensuring the effective exercise of the right of workers to take part in the determination and improvement of the working conditions and working environment in the undertaking, the Parties undertake to adopt or encourage measures enabling workers or their representatives, in accordance with national legislation and practice, to contribute:
+
+---
+
+[doc_section] Part_V_Art_I_Para_2 — Paragraph 2
+Compliance with the undertakings deriving from the provisions of paragraphs 1, 2, 3, 4, 5 and 7 of Article 2, paragraphs 4, 6 and 7 of Article 7, paragraphs 1, 2, 3 and 5 of Article 10 and Articles 21 and 22 of Part II of this Charter shall be regarded as effective if the provisions are applied, in accordance with paragraph 1 of this article, to the great majority of the workers concerned.
+
+---
+
+[doc_section] Part_I_Point_22 — Point 22
+Workers have the right to take part in the determination and improvement of the working conditions and working environment in the undertaking.
+
+---
+
+[doc_section] Part_IV_Art_C — Article C
+The implementation of the legal obligations contained in this Charter shall be submitted to the same supervision as the European Social Charter.
+
+---
+
+[doc_section] Part_II_Art_26_Para_2 — Paragraph 2
+to promote awareness, information and prevention of recurrent reprehensible or distinctly negative and offensive actions directed against individual workers in the workplace or in relation to work and to take all appropriate measures to protect workers from such conduct.
+
+---
+
+[doc_section] Part_II_Art_2_Para_6 — Paragraph 6
+to ensure that workers are informed in written form, as soon as possible, and in any event not later than two months after the date of commencing their employment, of the essential aspects of the contract or employment relationship;
+
+---
+
+[doc_section] Part_II_Art_22_Para_a — Paragraph a
+to the determination and the improvement of the working conditions, work organisation and working environment;
+
+---
+
+[doc_section] Part_II_Art_27_Para_1_b — Sub-paragraph b
+to take account of their needs in terms of conditions of employment and social security;
+
+---
+
+[doc_section] Part_II_Art_20_Para_c — Paragraph c
+terms of employment and working conditions, including remuneration;
+
+---
+
+[doc_section] Part_IV_Art_D_Para_1 — Paragraph 1
+The provisions of the Additional Protocol to the European Social Charter providing for a system of collective complaints shall apply to the undertakings given in this Charter for the States which have ratified the said Protocol.
+
+---
+
+[doc_section] Part_II_Art_6_Para_2 — Paragraph 2
+to promote, where necessary and appropriate, machinery for voluntary negotiations between employers or employers' organisations and workers' organisations, with a view to the regulation of terms and conditions of employment by means of collective agreements;
+
+---
+
+[doc_section] Part_IV_Art_D_Para_2 — Paragraph 2
+Any State which is not bound by the Additional Protocol to the European Social Charter providing for a system of collective complaints may when depositing its instrument of ratification, acceptance or approval of this Charter or at any time thereafter, declare by notification addressed to the Secretary General of the Council of Europe, that it accepts the supervision of its obligations under this Charter following the procedure provided for in the said Protocol.
+
+---
+
+[doc_section] Part_II_Art_2_Para_1 — Paragraph 1
+to provide for reasonable daily and weekly working hours, the working week to be progressively reduced to the extent that the increase of productivity and other relevant factors permit;
+
+---
+
+[doc_section] Part_II_Art_4_Para_4 — Paragraph 4
+to recognise the right of all workers to a reasonable period of notice for termination of employment;
+
+---
+
+[doc_section] Part_I_Point_29 — Point 29
+All workers have the right to be informed and consulted in collective redundancy procedures.
+
+---
+
+[Observation/Statement] 2014_163_01/Ob — Conclusions 2014 - Statement of interpretation - Article 29 of the European Social Charter
+Références des pays liés : 
+AND, ARM, AUT, AZE, BEL, BIH, BGR, CYP, EST, RUS, FIN, FRA, GEO, HUN, IRL, ITA, 
+LTU, MLT, MDA, MNE, NLD, PRT, SVK, ROU, SRB, SVN, SWE, TUR, UKR, MKD
+Références des articles liés : 29
+  
+“With a view to ensuring the effective exercise of the right of workers to be informed and 
+consulted in situations of collective redundancies, the Parties undertake to ensure that employers 
+shall inform and consult workers’ representatives, in good time prior to such collective 
+redundancies, on ways and means of avoiding collective redundancies or limiting their 
+occurrence and mitigating their consequences, for example accompanying social measures 
+aimed, in particular, at aid for the redeployment or retraining of the workers concerned. 
+Article 29 of the Charter requires that state parties establish an information and consultation 
+procedure which should precede the process of collective redundancies. Its provisions are 
+directed – on the one hand – towards ensuring that workers are made aware of reasons and scale 
+of planned redundancies, and – on the other hand – towards ensuring that the position of workers 
+is taken into account when their employer is planning collective redundancies, in particular as 
+regards the scope, mode and manner of such redundancies and the extent to which their 
+consequences can be avoided, limited and/or mitigated. 
+In order to give effect to the requirements of Article 29, national law must thus provide for the 
+following guarantees. 
+When employers implement information and consultation procedures preceding collective 
+redundancies, employees should be represented by persons acting on behalf of all workers 
+employed in the workplace. Such representatives may be either bodies operating in the 
+employer’s enterprise (for example, trade unions or workers’ councils) or ad hoc representatives 
+appointed to take part in this processes. National law should ensure that employees may appoint 
+representatives even when they are not otherwise represented in the context of a particular 
+workplace by a trade union or other representative body. Such representatives should represent 
+all employees who may be potentially subject to collective redundancies and should not suffer 
+any negative consequences as a consequence of their activities in this regard. 
+Employers should be required to provide employees’ representatives with all the relevant 
+information necessary to ensure the integrity and effectiveness of the information and 
+consultation process. This information should in particular include the reasons for the proposed 
+redundancies, the criteria for determining which employees are to be made redundant, the 
+proposed order and scheduling of such redundancies, the amount of any cash benefits or other 
+forms of compensation and the scope and content of any planned social measures which are 
+designed to mitigate the consequences of this process. 
+In principle, all relevant information should be provided to employees’ representatives prior to 
+the commencement of the consultation process, but national law should also guarantee the right 
+of employees’ representatives to be provided with all relevant information throughout the entire 
+duration of the consultation process. 
+The information and consultation process should be conducted ’in good time prior to collective 
+redundancies’ as required by the text of Article 29. National law should thus ensure that 
+employers are obliged to provide employees with information about planned collective 
+redundancies sufficiently far in advance of the process, so as to enable employees and their 
+representatives to become familiar with the key aspects of the planned redundancies. 
+Consultation should also be conducted within a time period that is sufficient to ensure that 
+employees’ representatives have an opportunity to present suitable proposals with a view to 
+avoiding, limiting or mitigating the effect of the proposed redundancies. 
+The information and consultation process should be directed towards not only the possible 
+avoidance or minimisation of the scope of collective redundancies, but also at mitigating their 
+consequences. It should therefore cover the possibility of undertaking actions aimed at retraining 
+and redeployment of the workers concerned. As part of this process, employers should be 
+required to cooperate with administrative authorities or public agencies which are responsible for 
+the policy counteracting unemployment, by for example notifying them about planned collective 
+redundancies and/or cooperating with them in relation to retraining employees who are made 
+redundant or providing them with other forms of assistance with a view to obtaining a new job.”
+
+---
+
+[doc_section] Part_II_Art_21_Para_a — Paragraph a
+to be informed regularly or at the appropriate time and in a comprehensible way about the economic and financial situation of the undertaking employing them, on the understanding that the disclosure of certain information which could be prejudicial to the undertaking may be refused or subject to confidentiality;
+
+---
+
+[doc_section] Part_IV_Art_B_Para_2 — Paragraph 2
+Acceptance of the obligations of any provision of this Charter shall, from the date of entry into force of those obligations for the Party concerned, result in the corresponding provision of the European Social Charter and, where appropriate, of its Additional Protocol of 1988 ceasing to apply to the Party concerned in the event of that Party being bound by the first of those instruments or by both instruments.
+
+---
+
+[doc_section] Part_III_Art_B_Para_2 — Paragraph 2
+Acceptance of the obligations of any provision of this Charter shall, from the date of entry into force of those obligations for the Party concerned, result in the corresponding provision of the European Social Charter and, where appropriate, of its Additional Protocol of 1988 ceasing to apply to the Party concerned in the event of that Party being bound by the first of those instruments or by both instruments.
+
+---
+
+[doc_section] Part_II_Art_24_Para_a — Paragraph a
+the right of all workers not to have their employment terminated without valid reasons for such termination connected with their capacity or conduct or based on the operational requirements of the undertaking, establishment or service;
+
+---
+
+[doc_section] Part_II_Art_2 — Article 2
+With a view to ensuring the effective exercise of the right to just conditions of work, the Parties undertake:
+
+---
+
+[doc_section] Part_II_Art_19_Para_4_a — Sub-paragraph a
+remuneration and other employment and working conditions;
+
+---
+
+[doc_section] Part_II_Art_6_Para_4 — Paragraph 4
+the right of workers and employers to collective action in cases of conflicts of interest, including the right to strike, subject to obligations that might arise out of collective agreements previously entered into.
+
+---
+
+[MERITS] cc-88-2012-dmerits — Decision on the Merits: Finnish Society of Social Rights v. Finland, Complaint No. 88/2012
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. The Association asks the Committee to find that the minimum level of several
+social security benefits is below the requirements of the European Social Charter and
+that Finland has neither maintained the social security system at a satisfactory level
+nor enhanced the system to a higher level in violation of Article 12§§1 to 3 of the
+Charter.
+B – The respondent Government
+12. The Government rejects the allegations put forward by the Association and
+asks the Committee to find that the situation in Finland is in conformity with Article
+12§§1 to 3 of the Charter.
+
+---
+
+[MERITS] cc-09-2000-dmerits — Decision on the merits:  Confédération Française de l’Encadrement (CGC) v. France, Collective Complaint No. 9/2000
+SUBMISSIONS OF THE PARTICIPANTS IN THE PROCEDURE
+a) The Complainant Organisation
+9. The CFE-CGC asks the Committee:
+– to state that the provisions of the Aubry II Act of 19 January 2000
+infringe the provisions of Articles 2 para. 1, 4 para. 2, 6 para. 4 and Article 27
+of the revised European Social Charter and therefore give rise to a
+discrimination contrary to the revised European Social Charter, to the
+detriment of the entire managerial profession.
+– to order France to pay to the CFE-CGC damages of 78 billion French
+francs for damage suffered by the whole profession.
+b) The French Government
+10. The Government asks the Committee to reject the complaint as
+unfounded in each respect and to reject the claim for damages also, as under
+the Protocol the Committee is not competent to examine such a request, which
+in any event appears to be unfounded.
+c) The European Trade Union Confederation
+11. The ETUC considers that the situation does not infringe any of the
+provisions relied on by the CFE-CGC.
+
+---
+
+[doc_section] Part_II_Art_20_Para_a — Paragraph a
+access to employment, protection against dismissal and occupational reintegration;
+
+---
+
+[ADMISSIBILITY;IMMEDIATE_MEASURE] cc-241-2024-dadmissandimmed — Decision on admissibility and immediate measures: International Movement ATD – Fourth World v. Spain,
+Complaint No. 241/2024
+Having regard to the complaint registered on 4 June 2024 as number 241/2024, lodged  by International Movement ATD – Fourth World (ATD Fourth World) against Spain and  signed by its General Delegate, Bruno Dabout, requesting the Committee to find that  the situation in Spain is not in conformity with Articles 1§2, 7§10, 13§1, 15§3, 16, 17,  19, 20, 23, 27, 30, 31 and E of the Revised European Social Charter (“the Charter”);  Having regard to the documents appended to the complaint; Having regard to the Charter, and in particular to Articles 1§2, 7§10, 13§1, 15§3, 16,  17, 19, 20, 23, 27, 30, 31 and E, which read as follows:  Article 1 – The right to work Part I: “Everyone shall have the opportunity to earn his living in an occupation freely entered  upon.” Part II: “With a view to ensuring the effective exercise of the right to work, the Contracting Parties  undertake: […] 2. to protect effectively the right of the worker to earn his living in an occupation freely entered  upon; […]” Article 7 – The right of children and young persons to protection Part I: “Children and young persons have the right to a special protection against the physical  and moral hazards to which they are exposed.” Part II: “With a view to ensuring the effective exercise of the right of children and young persons  to protection, the Parties undertake: […] 10. to ensure special protection against physical and moral dangers to which children and young  persons are exposed, and particularly against those resulting directly or indirectly from their  work.” Article 13 – The right to social and medical assistance Part I: “Anyone without adequate resources has the right to social and medical assistance.” Part II: “With a view to ensuring the effective exercise of the right to social and medical  assistance, the Parties undertake: 1. to ensure that any person who is without adequate resources and who is unable to secure  such resources either by his own efforts or from other sources, in particular by benefits under a  social security scheme, be granted adequate assistance, and, in case of sickness, the care  necessitated by his condition; […]” Article 15 – The right of persons with disabilities to independence, social integration and  participation in the life of the community - 3 - Part I: “Disabled persons have the right to independence, social integration and participation in  the life of the community.” Part II: “With a view to ensuring to persons with disabilities, irrespective of age and the nature  and origin of their disabilities, the effective exercise of the right to independence, social  integration and participation in the life of the community, the Parties undertake, in particular:  […] 3. to promote their full social integration and participation in the life of the community in particular  through measures, including technical aids, aiming to overcome barriers to communication and  mobility and enabling access to transport, housing, cultural activities and leisure.” Article 16 – The right of the family to social, legal and economic protection Part I: “The family as a fundamental unit of society has the right to appropriate social, legal and  economic protection to ensure its full development.” Part II: “With a view to ensuring the necessary conditions for the full development of the family,  which is a fundamental unit of society, the Parties undertake to promote the economic, legal  and social protection of family life by such means as social and family benefits, fiscal  arrangements, provision of family housing, benefits for the newly married and other appropriate  means.” Article 17 – The right of children and young persons to social, legal and economic  protection Part I: “Children and young persons have the right to appropriate social, legal and economic  protection.” Part II: “With a view to ensuring the effective exercise of the right of children and young persons  to grow up in an environment which encourages the full development of their personality and of  their physical and mental capacities, the Parties undertake, either directly or in co-operation with  public and private organisations, to take all appropriate and necessary measures designed: 1. a) to ensure that children and young persons, taking account of the rights and duties of their parents, have the care, the assistance, the education and the training they need, in particular  by providing for the establishment or maintenance of institutions and services sufficient and  adequate for this purpose; b) to protect children and young persons against negligence, violence or exploitation; c) to provide protection and special aid from the state for children and young persons temporarily  or definitively deprived of their family's support; 2. to provide to children and young persons a free primary and secondary education as well as to encourage regular attendance at schools.” Article 19 – The right of migrant workers and their families to protection and assistance Part I: “Migrant workers who are nationals of a Party and their families have the right to  protection and assistance in the territory of any other Party.” Part II: “With a view to ensuring the effective exercise of the right of migrant workers and their  families to protection and assistance in the territory of any other Party, the Parties undertake: 1. to maintain or to satisfy themselves that there are maintained adequate and free services  to assist such workers, particularly in obtaining accurate information, and to take all appropriate  steps, so far as national laws and regulations permit, against misleading propaganda relating to  emigration and immigration; - 4 - 2. to adopt appropriate measures within their own jurisdiction to facilitate the departure,  journey and reception of such workers and their families, and to provide, within their own  jurisdiction, appropriate services for health, medical attention and good hygienic conditions  during the journey; 3. to promote co-operation, as appropriate, between social services, public and private, in  emigration and immigration countries; 4. to secure for such workers lawfully within their territories, insofar as such matters are  regulated by law or regulations or are subject to the control of administrative authorities,  treatment not less favourable than that of their own nationals in respect of the following matters: a) remuneration and other employment and working conditions; b) membership of trade unions and enjoyment of the benefits of collective bargaining; c) accommodation; 5. to secure for such workers lawfully within their territories treatment not less favourable than  that of their own nationals with regard to employment taxes, dues or contributions payable in  respect of employed persons; 6. to facilitate as far as possible the reunion of the family of a foreign worker permitted to  establish himself in the territory; 7. to secure for such workers lawfully within their territories treatment not less favourable than  that of their own nationals in respect of legal proceedings relating to matters referred to in this  article; 8. to secure that such workers lawfully residing within their territories are not expelled unless  they endanger national security or offend against public interest or morality; 9. to permit, within legal limits, the transfer of such parts of the earnings and savings of such  workers as they may desire; 10. to extend the protection and assistance provided for in this article to self-employed migrants  insofar as such measures apply; 11. to promote and facilitate the teaching of the national language of the receiving state or, if  there are several, one of these languages, to migrant workers and members of their families; to promote and facilitate, as far as practicable, the teaching of the migrant worker's mother  tongue to the children of the migrant worker.” Article 20 – The right to equal opportunities and equal treatment in matters of  employment and occupation without discrimination on the grounds of sex Part I: “All workers have the right to equal opportunities and equal treatment in matters of  employment and occupation without discrimination on the grounds of sex.” Part II: “With a view to ensuring the effective exercise of the right to equal opportunities and  equal treatment in matters of employment and occupation without discrimination on the grounds  of sex, the Parties undertake to recognise that right and to take appropriate measures to ensure  or promote its application in the following fields: a) access to employment, protection against dismissal and occupational reintegration; b) vocational guidance, training, retraining and rehabilitation; c) terms of employment and working conditions, including remuneration; d) career development, including promotion.”  - 5 - Article 23 – The right of elderly persons to social protection Part I: “Every elderly person has the right to social protection.” Part II: “With a view to ensuring the effective exercise of the right of elderly persons to social  protection, the Parties undertake to adopt or encourage, either directly or in co-operation with  public or private organisations, appropriate measures designed in particular: – to enable elderly persons to remain full members of society for as long as possible, by means  of: a) adequate resources enabling them to lead a decent life and play an active part in public,  social and cultural life; b) provision of information about services and facilities available for elderly persons and their  opportunities to make use of them; – to enable elderly persons to choose their life-style freely and to lead independent lives in their  familiar surroundings for as long as they wish and are able, by means of:  a) provision of housing suited to their needs and their state of health or of adequate support for  adapting their housing; b) the health care and the services necessitated by their state; – to guarantee elderly persons living in institutions appropriate support, while respecting their  privacy, and participation in decisions concerning living conditions in the institution.” Article 27 – The right of workers with family responsibilities to equal opportunities and  equal treatment Part I: “All persons with family responsibilities and who are engaged or wish to engage in  employment have a right to do so without being subject to discrimination and as far as possible  without conflict between their employment and family responsibilities.” Part II: “With a view to ensuring the exercise of the right to equality of opportunity and treatment  for men and women workers with family responsibilities and between such workers and other  workers, the Parties undertake: 1. to take appropriate measures: a) to enable workers with family responsibilities to enter and remain in employment, as well as  to reenter employment after an absence due to those responsibilities, including measures in the  field of vocational guidance and training; b) to take account of their needs in terms of conditions of employment and social security; c) to develop or promote services, public or private, in particular child daycare services and  other childcare arrangements; 2. to provide a possibility for either parent to obtain, during a period after maternity leave,  parental leave to take care of a child, the duration and conditions of which should be determined  by national legislation, collective agreements or practice; 3. to ensure that family responsibilities shall not, as such, constitute a valid reason for  termination of employment.” Article 30 – The right to protection against poverty and social exclusion Part I: “Everyone has the right to protection against poverty and social exclusion.” Part II: “With a view to ensuring the effective exercise of the right to protection against poverty  and social exclusion, the Parties undertake: - 6 - a) to take measures within the framework of an overall and co-ordinated approach to promote  the effective access of persons who live or risk living in a situation of social exclusion or poverty,  as well as their families, to, in particular, employment, housing, training, education, culture and  social and medical assistance; b) to review these measures with a view to their adaptation if necessary.” Article 31 – The right to housing Part I: “Everyone has the right to housing.” Part II: “With a view to ensuring the effective exercise of the right to housing, the Parties  undertake to take measures designed: 1. to promote access to housing of an adequate standard; 2. to prevent and reduce homelessness with a view to its gradual elimination; 3. to make the price of housing accessible to those without adequate resources.” Article E – Non-discrimination “The enjoyment of the rights set forth in this Charter shall be secured without discrimination on  any ground such as race, colour, sex, language, religion, political or other opinion, national  extraction or social origin, health, association with a national minority, birth or other status.” Having regard to the Additional Protocol to the European Social Charter providing for  a system of collective complaints (“the Protocol”); Having regard to the Rules of the Committee adopted by the Committee on 29 March  2004 at its 201st session and last revised on 11 September 2024 at its 343rd session  ("the Rules"), and in particular to Rule 36, which reads as follows: Rule 36: Immediate measures “1. At any stage of proceedings, the Committee may, at the request of a party, or on its own  initiative, indicate to the parties any immediate measure, the adoption of which is necessary to  avoid irreparable injury or harm to the persons concerned. 2. In case of a request for immediate measures made by a complainant organisation, the request  shall specify the reasons therefore, the possible consequences if it is not granted, and the  measures requested. A copy of the request shall forthwith be transmitted to the respondent  State. The President shall fix a date for the respondent State to make written submissions on  the request of immediate measures. 3. The Committee’s decision on immediate measures shall be accompanied by reasons and be  signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to the  parties. In the decision, the Committee shall fix a deadline for the respondent State to provide  comprehensive information on the implementation of the immediate measures.” Having deliberated on 15 May 2025; Delivers the following decision, adopted on this date: - 7 - 1. ATD Fourth World alleges that several provisions of the Law No. 19/2021  establishing minimum subsistence income are in violation of the Charter on the  following grounds: -compatibility conditions for accessing both the minimum subsistence income  and income from work or an independent economic activity breach the right of  the worker to earn their living in an occupation freely entered upon, in violation  of Article 1§2 of the Charter; -the national authorities automatically granted the minimum subsistence income  to households previously in receipt of the dependent child allowance under the  transitional regime, on the basis of outdated information, and the benefits  received were withdrawn or modified two years later and the proceedings to  claim undue payments were initiated, leaving minors in a situation of extreme  poverty, in violation of Article 7§10 of the Charter;  -the amount of the minimum subsistence income is inadequate, the conditions  for granting it exclude part of the population in need (residence, age limit  requirements), minimum subsistence income can be suspended or  discontinued, the criteria for access to the minimum subsistence income and  those for other minimum incomes set by the Autonomous Communities are  different, the time limits and the system for recovering undue payments are  inadequate, in violation of Article 13§1 of the Charter; -the refusal to grant, suspension or discontinuation of the minimum subsistence  income and recovery of undue benefits paid particularly affects households with  persons with disabilities, children and adolescents or vulnerable families  (especially single-parent and large families), in violation of Articles 15§3, 16 and  17 of the Charter; -the minimum subsistence income is not compatible with the earned income (i.e.  the compulsory vocational integration scheme encourages the recipients of the  benefit to take the most precarious jobs) and there are no regulations on the  consequences of refusing a job, in violation of Article 20 of the Charter; -the minimum subsistence income can be discontinued on different grounds  under regional and national legislation in terms of benefits for individuals and  families in vulnerable situations, the procedure of granting minimum  subsistence income is lengthy, there is no effective review of whether the  minimum subsistence benefits have been granted correctly and there are  shortcomings in the management of the system, the system for recovering  undue payments is inadequate, in violation of Article 23 of the Charter; -in situations where recipients of the minimum subsistence income and other  members of the household do not satisfy the obligation to participate in  integration programs for benefit recipients, there are no regulations establishing  the consequences of that non-satisfaction and there is no protection against  possible conflicts between participation in inclusion strategies and family  responsibilities, as well as salaried employment, in violation of Article 27 of the  Charter; -there is no coordination between the central Government and the Autonomous  Communities which leads to a reduction in the level of protection of the rights of  minimum subsistence income, and this lack of coordination leads to a reduction  of financial resources as a result of allocating the budget for the fight against  poverty and social exclusion elsewhere, in violation of Article 30 of the Charter; - 8 - -the amount of the minimum subsistence income is not increased to take into  account housing costs, and families that are minimum subsistence income  beneficiaries can be evicted, in violation of Article 31 of the Charter; -the most disadvantaged members of society are discriminated against, in  violation of Article E of the Charter read in conjunction with the Articles 1§2,  7§10, 13§1, 15§3, 16, 17, 19, 23, 27, 30, 31.  2. ATD Fourth World further requests the Committee to indicate immediate  measures to the Government, in accordance with Article 36 of the Rules. The  complainant organisation maintains that, in order to avoid serious and irreparable harm  to the lives of precarious households, the Government should immediately: -suspend any proceedings that have been or may be instituted for the repayment  of amounts unduly received as minimum subsistence income benefits or  supplementary income from the Autonomous Communities in all cases prior to  1 January 2023, until the present complaint is resolved; -suspend the procedures that may be instituted in cases of repayment of  amounts unduly received as minimum subsistence income benefits or  supplementary income from the Autonomous Communities where the persons  concerned are in a situation of poverty and cannot count on any other type of  benefit or income apart from the minimum subsistence income; -suspend the proceedings that may be instituted in cases of repayment of  amounts unduly received as minimum subsistence income benefits or  supplementary income from the Autonomous Communities, where the persons  concerned could find themselves with incomes below the poverty line as a result  of such proceedings. 3. The Government did not submit any observations on the admissibility of the  complaint. THE LAW As to the admissibility conditions set out in the Protocol and the Committee’s Rules 4. The Committee observes that Spain accepted the collective complaints  procedure by a declaration made at the time of ratification of the Revised Charter on  19 May 2021 and that this procedure entered into force in respect of Spain on 1 July  2021. In accordance with Article 4 of the Protocol, the complaint has been submitted  in writing and concerns Articles 1§2, 7§10, 13§1, 15§3, 16, 17, 19, 20, 23, 27, 30, 31  of the Charter, provisions accepted by Spain when it ratified this treaty on 19 May 2021  as well as Article E. Spain has been bound by these provisions since the entry into  force of the treaty in its respect on 1 July 2021.  5. The Committee notes that, in accordance with Articles 1 (b) and 3 of the  Protocol, ATD Fourth World is an international non-governmental organisation holding  participatory status with the Council of Europe. It is included on the list, established by  the Governmental Committee of the European Social Charter and the European Code  of Social Security of international non-governmental organisations entitled to lodge  complaints before the Committee. - 9 - 6. The Committee has already found the particular competence of the complainant  organisation in the context of the collective complaints procedure within the meaning  of Article 3 of the Protocol (see International Movement ATD Fourth World v. France,  Complaint No. 33/2006, decision on admissibility of 12 June 2006, §6; Defence for  Children International (DCI), European Federation of National Organisations working  with the Homeless (FEANTSA), Magistrats Européens pour la Démocratie et les  Libertés (MEDEL), Confederación Sindical de Comisiones Obreras (CCOO) and  International Movement ATD Fourth World v. Spain, Complaint No. 206/2022, decision  on admissibility and on immediate measures of 19 October 2022, §7; International  Federation for Human Rights (FIDH) and International Movement ATD Fourth World  v. Belgium, Complaint No. 233/2023, decision on admissibility of 14 May 2023, §6). In  the present case, the complaint concerns matters of fight against poverty and social  exclusion in which ATD Fourth World has particular competence. 7. The Committee notes that the complaint is signed by Bruno Dabout, General  Delegate of ATD Fourth World, who is entitled to represent the organisation in  accordance with Article 13 of its statutes and Rule 6 (a) of its Rules. The Committee  therefore considers that the complaint complies with Article 23 of its Rules in this  respect. 8. With respect to the grounds of the complaint, as to the alleged violations of  Articles 13§1, 15§3, 16, 17, 30, 31 alone and Article E in conjunction with these  provisions of the Charter, the Committee considers that the matters complained of fall  within the material scope of the Charter provisions invoked and that the complaint  refers with sufficient precision to specific national legal provisions. It therefore  considers that the complaint meets the requirements of Article 4 of the Protocol and is  admissible in this respect.  9. With respect to the alleged violation of Articles 1§2, 7§10, 19, 20, 23, 27 of the  Charter alone and Article E in conjunction with these provisions of the Charter, the  Committee considers that the relationship between the situation complained of and the  material scope of the Charter provisions invoked has not been made sufficiently clear  and therefore has not been substantiated. The Committee considers that it has not  been indicated with sufficient precision in what way Spain has not ensured the  satisfactory application of these provisions, as required by Article 4 of the Protocol. It  therefore considers that the complaint is inadmissible with respect to these provisions. As to the request for immediate measures 10. The Committee underlines the exceptional character of immediate measures.  The adoption of said measures must appear “necessary to avoid irreparable injury or  harm to the persons concerned” (Rule 36§1), insofar as “the aim and purpose of the  Charter, being a human rights protection instrument, is to protect rights not merely  theoretically, but also in fact” (Defence for Children International (DCI) and Others v.  Spain, Complaint No. 206/2022, op. cit., §12).  11. Any request for immediate measures must establish a tangible situation in which  the persons concerned by the complaint find themselves at risk of serious irreparable  injury or harm (Conference of European Churches (CEC) v. the Netherlands,  - 10 - Complaint No. 90/2013, decision on immediate measures of 25 October 2013, §2;  Association for the Protection of all Children (APPROACH) Ltd v. Belgium, Complaint  No. 98/2013, decision on immediate measures of 2 December 2013, §2). 12. The Committee accepts that there might be consequences for beneficiaries of  the minimum subsistence income as a result both of proceedings already initiated and  proceedings that might be initiated in future to recover undue payments.  -With regard to the first requested immediate measure, the Committee notes  that, as of 1 January 2023, Article 19 of the Law No. 19/2021 was amended,  and it was established that in the event of unduly received payments, amounts  not exceeding 65% of the monthly amount of non-contributory pensions shall  not be subject to recovery if the household includes a minor.  -With regard to the proceedings already initiated and potential ones to recover  payments [made prior to 1 January 2023, the Committee notes that no specific  information was provided on the number of existing proceedings that have  resulted in the recovery of undue payments leaving the beneficiaries with only  30% of the benefit amount and no other income.  -Similarly, with regard to the second and third immediate measures requested,  information was not provided on the number of potential proceedings that might  be taken to recover undue payments. The extent of the potential proceedings  to recover unduly received payments is thus not clear.  13. In light of the above, the Committee considers that, as submitted, the request  for immediate measures does not establish a tangible situation in which the persons  concerned by the present complaint face a risk of a serious irreparable injury or harm  as required by the Rule 36§1. 14. The Committee therefore does not indicate any immediate measures to the  Government.    15. For these reasons, the Committee, on the basis of the report presented by Alla  FEDOROVA, and without prejudice to its decision on the merits of the complaint, UNANIMOUSLY DECLARES THE COMPLAINT ADMISSIBLE AS FAR AS IT  CONCERNS ARTICLES 13§1, 15§3, 16, 17, 30 AND 31 READ ALONE AS WELL  AS ARTICLE E READ IN CONJUNCTION WITH THESE PROVISIONS OF THE  CHARTER AND DECLARES THE REMAINDER OF THE COMPLAINT  INADMISSIBLE. Pursuant to Article 7§1 of the Protocol, requests the Executive Secretary to notify the  complainant organisation and the Respondent State of the present decision, to  transmit it to the parties to the Protocol and the States having submitted a declaration  pursuant to Article D§2 of the Charter, and to publish it on the Council of Europe's  Internet site. Invites the Government to make written submissions on the merits of the complaint by  14 August 2025. - 11 - Invites ATD Fourth World to submit a response to the Government's submissions by a  deadline which the Committee shall determine. Invites the Parties to the Protocol and the States having submitted a declaration  pursuant to Article D§2 of the Charter to notify by 14 August 2025 any observations  they may wish to submit.  Pursuant to Article 7§2 of the Protocol, invites the international organisations of  employers or workers mentioned in Article 27§2 of the European Social Charter to  make observations by 14 August 2025. BY 14 VOTES TO 1 DECIDES NOT TO INDICATE ANY IMMEDIATE MEASURES  TO THE GOVERNMENT Alla FEDOROVA  Rapporteur Aoife NOLAN President Henrik KRISTENSEN Executive Secretary In accordance with Rule 30§2 of the Rules of the Committee, a separate dissenting  opinion of Carmen SALCEDO BELTRÁN is appended to this decision.  - 12 - SEPARATE DISSENTING OPINION OF CARMEN SALCEDO BELTRÁN 1. I am unable to agree with the majority decision of the Committee that no immediate  measure shall be indicated to the Government in this case.  2. In support of my dissenting opinion, I will begin by making a crucial point: the  Government has not presented any documents to dispute the complainant  organisation’s requests, whether on the admissibility of the complaint or on the  indication of immediate measures for the preventive suspension of demands for  repayment made or liable to be made. 3. The complainant organisation describes a context which justifies its separate  request for immediate measures. This has never been contested either partly or totally  by the Government. The situation and its circumstances, described in detail on pages  101 to 105 and fleshed out throughout the 110-page long complaint, are supported by  published and available official information and data. They confirm in particular that: a) The persons concerned are the most vulnerable in society. This is confirmed  by the legislation in force, which describes the minimum subsistence income (minimum  living income or IMV) as a non-contributory social security benefit intended to prevent  “poverty and social exclusion for persons in vulnerable situations because they do not  have enough financial resources to meet their basic needs”. b) Thousands of demands for repayment are currently being processed and new  ones are still being issued. c) The amendment made by Royal Decree-Law 20/2022 of 27 December 2022  to Law 19/2021 of 20 December 2021, whereby amounts not exceeding 65% of the  monthly amount of non-contributory benefits shall not be claimable where the  household includes at least one beneficiary who is a minor, only applies from this date,  and has no impact on former claims targeting these groups or on future claims for  persons not meeting these conditions. 4. In this respect, the Committee justifies its decision not to indicate any immediate  measures on the grounds that “there is no specific information on the number of such  proceedings already initiated that have resulted in the recovery of undue payments  leaving the beneficiaries with only 30% of the benefit amount and no other income" or  “there is no information on the number of proceedings which may be initiated for the  recovery of undue payments” (§12). Therefore, the request “does not establish a  tangible situation in which the persons concerned by the present complaint face a risk  of irreparable injury or harm” (§13). 5. On this subject, I would like to point out that it is surprising that the Committee  demands specific information from the complainant organisation, in particular the  number of proceedings already initiated, when it is plainly not in a position to provide  it, especially as this information is still in the sole possession of the Government and it  has not been published. Clearly, it is impossible for International Movement ATD  Fourth World to know exactly how many administrative repayment proceedings have  been initiated automatically by the authorities and hence what serious irreparable injury  - 13 - or harm has been suffered by the persons concerned as – and this is a point worth  repeating – this information is not made public, unlike other data relating to this benefit. 6. It is equally surprising that the ECSR has decided not to lend any credence to the  complainant organisation’s allegation that thousands of cases are being processed, an  allegation which, I would point out once again the Government has not disputed. 7. These two decisions highlight an imbalance between the two parties to the  proceedings, an inequality of arms and a violation of the right to effective procedural  protection, resulting in a situation in which it is impossible for the complainant  organisation to defend itself as it is asked to provide evidence to which it does not have  access, whereas the Government does possess this information. Not only does the  Committee require evidence which it is impossible to produce but it also gives the  benefit of the doubt to the respondent state. In other words, it creates a vicious circle,  in which the NGO, which cannot provide the data required, has this impossibility used  against it to refuse the measure it requests, all of which boils down to conferring an  advantage on the Government for its own inaction (in this connection, it is worth  recalling the legal principle, nemo auditur propriam turpitudinem allegans). 8. The Committee could have found that there was a “risk of irreparable injury or harm  within the meaning of Rule 36§1” and hence dispel any doubt, basing itself objectively  on the first and second instance judgments given in cases involving the beneficiaries  of minimum subsistence income faced with demands for administrative repayment or  review. A large majority of these decisions found in favour of the individuals concerned,  drawing on the case law of the European Court of Human Rights, particularly the  Čakarević v. Croatia judgment (No. 48921/13, 26 April 2018), as an appropriate  reference point in the instant case because of the similarity of the contexts, which I  would like to highlight at this point. It will be recalled that this judgment related to a sum  consumed “for satisfying the applicant’s necessary basic living expenses, that is to say  for her subsistence” (§88). 9. In the decisions of the national courts, it has been repeatedly found that minimum  subsistence income is intended for persons in situations of economic vulnerability, to  meet their essential subsistence needs. There are many of these judgments and they  objectively confirm this fact. 10. It cannot be claimed that the following list is exhaustive, but to show that these are  not isolated cases, I would cite the following judgments, in which it was clear that the  issues to be ruled on related to critical situations: a) High Court of Justice of the Basque Country, judgments of 20 February 2024  (no. 1898/2023) and 17 December 2024 (no. 2489/2024): it was established that the  person concerned was in an “economically vulnerable situation” and that the benefit in  question was one which was intended to “meet basic subsistence needs”. b) High Court of Justice of Madrid, judgments of 2 November 2022 (no.  786/2022), 12 September 2024 (no. 333/2024) and 6 March 2025 (nº 1038/2024):  these judgments talk of the “serious harm” which the repayment demanded would  inflict on the appellant’s “subsistence”, or they state, in a similar vein, that the benefit  is intended to cover “basic survival needs”. - 14 - c) High Court of Justice of La Rioja, judgments of 30 July 2024 (no. 150/2024)  and 17 September 2024 (no. 171/2024): “minimum subsistence income is an  assistance benefit designed to cover situations of economic vulnerability, pursuing the  dual aim of guaranteeing inclusion and avoiding the poverty trap by establishing a  benefit meeting both these needs”; the appellant in this case found herself in such a  situation. d) High Court of Justice of the Canaries, Las Palmas de Gran Canaria, judgment  of 30 January 2025 (no. 1355/2023): the main aim of minimum subsistence income is  to “guarantee, through the satisfaction of minimum material conditions, the full  participation of all citizens in economic and social life, by breaking the link between the  structural absence of resources and poor access to opportunities in the areas of  employment, education or the social sphere”. e) High Court of Justice of the Valencian Community, judgment of 16 July 2024  (no. 3259/2023): “the benefit meets the appellant’s basic subsistence needs”. f) High Court of Justice of Castile y León, Burgos, judgment of 24 July 2023 (no.  281/2023): the appellant is in a situation of “particular economic vulnerability”; “the  authorities’ demand undoubtedly and substantially exacerbated a situation of  economic vulnerability of precisely the sort which the minimum subsistence income is  designed to alleviate”. g) High Court of Justice of Asturias, judgment of 25 February 2025 (no.  2047/2024): “the aim of the non-contributory minimum subsistence income benefit is  to guarantee inclusion and avoid the poverty trap by creating a benefit which covers  these two needs … repayment places an excessive burden on the appellant because  of her economically vulnerable situation”. 11. These decisions show that unless repayment procedures are suspended, the harm  incurred by beneficiaries living in poverty will be irreparable. 12. What all the judgments referred to in this sample have in common is that they  demonstrate objectively that minimum subsistence income meets basic subsistence  needs and that the beneficiaries are persons in economically vulnerable situations. No  great effort of interpretation is needed to understand that if repayment demand  procedures are not suspended, the persons concerned, who live in poverty, will  undergo irreparable harm because they will not be able to cover their essential needs.  The Committee has found that living in a situation of poverty and social exclusion  violates the dignity of human beings (Conclusions 2003, Statement of interpretation on  Article 30, see, for example, Conclusions 2003, France). This is why, bearing in mind  the context of the complaint, immediate measures should have been indicated. This is  a case in which human dignity is at stake. 13. The Committee could also have referred, and hence also have dispelled all doubt  in this respect, to the data published by the Independent Authority for Fiscal  Responsibility (AIReF) in its 2023 and 2024 reports (second and third opinions on  - 15 - minimum subsistence income).1 In these it is found that 83% of beneficiary households  in 2022, and 65% in 2023, were affected by review procedures, which related to an  average amount of €3 000. These figures confirm the complainant organisation’s  allegations that there are thousands of cases. 14. I note moreover that in 2024 the Spanish Ombudsman 2 responded to the large  number of complaints he had received by approaching the Offices of the State  Secretary for Labour and the State Secretary for Social Security and Pensions to obtain  information about matters including the number of repayment procedures initiated, an  assessment of the extent of the periods covered by review or repayment and the  number of days or months concerned, from the identification of the facts giving rise to  the review up to the notification that the administrative procedure had been opened. 15. In his observations on the authorities’ reply, the Ombudsman states that the  authorities “do not even once give the figure for the total number of procedures for  repayment of minimum subsistence income initiated by the National Social Security  Institute”. However, in the light of other information provided, he asserts that “the  number of repayment procedures is not insignificant”. He states that he has been given  the figures for the number of cases relating to final claims established in 2021 and  2022 (37 628) and the number of files relating to the annual review procedure for 2022  and 2023 (204 465). On the basis of these data, when combined with those concerning  direct repayment and compensation procedures, he is able to estimate that “the  number of general or specific repayment procedures, for the years 2022 and 2023  combined, amounts to 92 365”. His findings therefore would seem to bear out the  complainant organisation’s allegations. He concludes that “there is nothing residual  about the repayment mechanism” and that “the current configuration of these  procedures disproportionately harms several vulnerable groups”. This therefore is a  further piece of documentary evidence which should leave the Committee in no doubt. 16. Lastly, the Committee considers that Article 81.1 of Law 20/2022 of 27 December,  on measures to deal with the economic and social consequences of the war in Ukraine  and … other vulnerable situations, adjusted the strength of the former Article 19 of the  Law on minimum subsistence income by introducing an exemption from debt of up to  65% for families with dependent minors in their households. According to the official  data published by the ministry, 182 548 households receive minimum subsistence  income.3 This provision amounts to an acknowledgment on the Government’s part of  the inappropriate nature of repayment claims in this period of crisis, which has been  marked by a significant increase in people’s difficulties in coping with the rising cost of  living as a result of the war in Ukraine and other crises. 17. Yet, this measure does not apply to procedures which have already been initiated.  Nor does it cater for households without children, in other words those made up solely  of adults, which is the case in particular where the beneficiaries are elderly people  1 https://www.airef.es/wp-content/uploads/2023/06/IMV/230615.-Opinio%CC%81n.-Segunda- Opinio%CC%81n-IMV_AIReF.pdf  and https://www.airef.es/wp- content/uploads/2024/07/IMV/20240724_IMV_Opinion3_01Estudio.pdf  2 https://www.defensordelpueblo.es/wp-content/uploads/2025/03/Defensor-del-Pueblo_Informe-anual- 2024.pdf  3 https://www.inclusion.gob.es/w/el-ministerio-de-inclusion-publica-una-nueva-estadistica-del-ingreso- minimo-vital-que-llega-a-cerca-de-1-7-millones-de-personas-en-febrero  - 16 - (10 304 are over 65) and/or have disabilities. This is quite clearly measure which takes  a skewed approach, deeming that only households with children suffer harm because  of repayment demands
+
+---
+
+[Observation/Statement] XIII-3_Ob_-3/Ob — Conclusions XIII-3 - Statement of interpretation - Article 2 Additional Protocol of the European Social Charter, and Article 3 Additional Protocol of the European Social Charter of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 21, 22
+Observation
+The Committee stressed the novelty, in comparison with the Charter, of Articles 2 and 3 of the 
+Protocol, which confer specific rights within the undertaking on workers themselves: the right to 
+information and consultation and the right to take part in determining working conditions and 
+the working environment.
+These rights must be accompanied by guarantees ensuring their effective exercise, in particular 
+the possibility for workers or their representatives of lodging a complaint where they have been 
+infringed.
+
+---
+
+[doc_section] Part_II_Art_26_Para_1 — Paragraph 1
+to promote awareness, information and prevention of sexual harassment in the workplace or in relation to work and to take all appropriate measures to protect workers from such conduct;
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-1/Ob — Conclusions XIV-2 - Statement of interpretation - Article 2 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 1
+Observation
+The Committee recalls that the aim of Article 2 para. 1 is to "protect workers’ health and safety 
+of workers ― hence their lives ― without neglecting more general interests, particularly 
+economic ones" (Third report on certain provisions of the Charter which have not been accepted, 
+p. 11). In order to meet the requirements of Article 2 para. 1, Contracting Parties must set a 
+reasonable length to daily and weekly working time through legislation or regulations, collective 
+agreements or any other obligatory means involving supervision by an appropriate authority. In 
+addition, again in the Third report on certain provisions of the Charter which have not been 
+accepted, the Committee stated that working hours are assessed "by taking into account not only 
+normal working hours but also overtime, which should therefore also be regulated in the sense 
+that it should not be left to the discretion of the employer or the worker; the utilisation and/or the 
+length of overtime should be limited in order to avoid exposing the worker to the risks of 
+accidents at the end of a working day."
+When examining national reports, the Committee cannot give an opinion in the abstract on which 
+daily and weekly working hours are reasonable over a given period in time. It recalls that it has 
+held that what is reasonable under the Charter varied from place to place and from time to time. 
+Moreover, the progressive reduction of working hours depends on "the increase of productivity 
+and other relevant factors". Such other factors are the nature of the work, including the risks to 
+which the workers’ safety and health are exposed. As the Committee has pointed out on many 
+occasions, risks are higher for workers occupied for long hours over a considerable period of 
+time.  (…)
+The Committee considers that the conditions laid down in the relevant legislation are too general 
+and notes that there is no limit as to the sectors in which these measures may be provided. This 
+provision therefore appears to the Committee to be a risk to the health and safety of workers. It 
+also finds that even if a reasonable limit is set to weekly working hours, this cannot compensate 
+the fact that on a given day, hours may be above the authorised maximum.
+In recent years, statutory provisions introducing or authorising the flexibility of working time 
+entailing the averaging of working hours over periods of over a week have been adopted in many 
+Contracting Parties. The Committee considers that these measures are not as such in breach of 
+the Charter.
+Assessment of the conformity of schemes for flexible working hours with Article 2 para. 1 will 
+depend on a series of factors.
+Firstly, the maximum daily and weekly limits referred to above must not be exceeded, in any 
+event.
+Moreover, a legal framework must lay down rules which serve as the basis for flexibility 
+measures. If measures are introduced through collective agreements, the Committee ascertains at 
+what level these agreements have been signed.
+The Committee requires more safeguards if the flexible working hours have been agreed upon in 
+collective agreements reached at the enterprise level.
+It also takes into account the reference periods for the averaging of working hours: periods that 
+do not exceed four to six months are accepted, and periods of up to a maximum of one year may 
+also be acceptable in exceptional circumstances.
+For the purpose of protecting the private and family life of workers, the Committee attaches 
+importance to the fact that they must be clearly and duly informed about any changes to their 
+working hours.
+The Committee examines the situation of workers "on call" or working discontinuous hours 
+under this provision. It also recalls that adequate protection must be afforded to part-time 
+workers.
+The role played by the Labour Inspection in supervising that regulations and agreements on 
+working hours are observed is a factor taken into account by the Committee in its assessment of 
+whether a given country’s system for flexible working hours is acceptable for the purposes of 
+Article 2 para. 1 of the Charter.
+
+---
+
+[Observation/Statement] IV_Ob_-6/Ob — Conclusions IV - Statement of interpretation - Article 6 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 1
+Statement of Interpretation on Article 6 paragraph 1 
+After examining the information relating to this provision in certain biennial reports presented 
+for the fourth cycle of supervision, the Committee came to the conclusion that the scope of this 
+paragraph of the Charter has not always been correctly understood. It therefore felt bound to 
+stress that the text lays down that the Contracting Party "promote joint (French: paritaire) 
+consultation between workers and employers" that is to say that it will assist in bringing together 
+employers and workers or their organisations on terms of equality with a view to consultation on 
+all questions of mutual interest at every level.
+
+---
+
+[Observation/Statement] V_Ob_-4/Ob — Conclusions V - Statement of interpretation - Article 3 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 3 paragraph 3
+Interpretative Statement concerning Article 3 paragraph 3
+In drawing up its conclusions as regards the application of this provision by the states concerned, 
+the committee, having noted that the reports of the great majority of the Contracting Parties 
+confine themselves to confirming that no changes have taken place in the field covered by this 
+paragraph, wished to underline that the rapid development of techniques and its consequences on 
+security requires a constant up-dating of health and safety regulations which cannot be achieved 
+without regular consultations with employers’ and workers’ organisations. The committee 
+therefore wished to be informed, in the future, of the extent and frequency of the consultations 
+which had already taken place with a view to meeting this need.
+
+---
+
+[Observation/Statement] XX-2_035_01/Ob — Conclusions XX-2 - Statement of interpretation - Article 3 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 3
+Statement of interpretation on Article 3
+In relation to the application of the right to safe and healthy working conditions set out in Article 
+3, new trends such as increased competition; free movement of persons; new technology; 
+organisational constraints; self-employment, outsourcing and employment within small and 
+medium-sized enterprises; increased work intensity, produce constant change in the work 
+environment and new forms of employment which generate, increase and shift factors of risk to 
+the workers’ health and safety. In particular, new technology, organisational constraints and 
+psychological demands favour the development of psychosocial factors of risk, leading to work-
+related stress, aggression, violence and harassment. These may in turn cause mental health 
+problems for the persons concerned, with serious consequences on work performance, illness 
+rates, absenteeism, accidents and staff turnover. They have also been identified as some of the 
+most significant factors of disease and disability worldwide, cutting across age, sex and social 
+strata, impacting low-income and high-income countries alike. 
+Recent studies have also established that occupational health and safety policies and 
+psychosocial risk management are more common in larger undertakings, and that in practice, the 
+main drivers for addressing in particular psychosocial risks are compliance with legal obligations 
+and requests by workers. They further show that drivers for, and barriers to, psychosocial risk 
+management are per se multidimensional, insofar as the employers’ willingness to act depends 
+on a variety of factors such as organisational rationality, economic opportunity, or in any event 
+compliance with legal obligations. The Committee recognises that such complex and 
+multidimensional factors place greater demands on the competence, resources and institutional 
+capacity of labour inspection systems, which States Parties should consider when seeking to 
+fulfil their obligations under the Charter. 
+The Committee will take these new trends into account when examining situations under the 
+provisions of Article 3. 
+Under the provisions of Article 3 paragraph 1 of the 1961 Charter, which requires that most of the risks 
+listed in the General Introduction to Conclusions XIV-2 be specifically covered, the Committee 
+will: 
+•include work-related stress, aggression and violence when examining the risks covered 
+by occupational health and safety regulations; 
+•examine measures taken by public authorities to protect workers against work-related 
+stress, aggression and violence specific to work performed under atypical working 
+relationships, in examining the personal scope of occupational health and safety 
+regulations. 
+Under the provisions of Article 3 paragraph 2 of the 1961 Charter, which requires to provide for the 
+enforcement of safety and health regulations by measures of supervision; and in light of Part III 
+Article 20 paragraph 5 of the 1961 Charter, whereby State Parties shall maintain a system of labour 
+inspection appropriate to national conditions, the Committee will: 
+•examine measures taken by public authorities to address increasingly complex and 
+multidimensional demands on the competence, resources and institutional capacity of 
+labour inspection systems; 
+•examine measures taken by public authorities to focus labour inspection on small and 
+medium-sized enterprises (SMEs).
+
+---
+
+[Observation/Statement] 2013_163_01/Ob — Conclusions 2013 - Statement of interpretation - Article 3;; of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 3
+Statement of interpretation on Article 3
+In relation to the application of the right to safe and healthy working conditions set out in Article 
+3, new trends such as increased competition; free movement of persons; new technology; 
+organisational constraints; self-employment, outsourcing and employment within small and 
+medium-sized enterprises; increased work intensity, produce constant change in the work 
+environment and new forms of employment which generate, increase and shift factors of risk to 
+the workers’ health and safety. In particular, new technology, organisational constraints and 
+psychological demands favour the development of psychosocial factors of risk, leading to work-
+related stress, aggression, violence and harassment. These may in turn cause mental health 
+problems for the persons concerned, with serious consequences on work performance, illness 
+rates, absenteeism, accidents and staff turnover. They have also been identified as some of the 
+most significant factors of disease and disability worldwide, cutting across age, sex and social 
+strata, impacting low-income and high-income countries alike. 
+Recent studies have also established that occupational health and safety policies and 
+psychosocial risk management are more common in larger undertakings, and that in practice, the 
+main drivers for addressing in particular psychosocial risks are compliance with legal obligations 
+and requests by workers. They further show that drivers for, and barriers to, psychosocial risk 
+management are per se multidimensional, insofar as the employers’ willingness to act depends 
+on a variety of factors such as organisational rationality, economic opportunity, or in any event 
+compliance with legal obligations. The Committee recognises that such complex and 
+multidimensional factors place greater demands on the competence, resources and institutional 
+capacity of labour inspection systems, which States Parties should consider when seeking to 
+fulfil their obligations under the Charter. 
+The Committee will take these new trends into account when examining situations under the 
+provisions of Article 3. 
+Under the provisions of Article 3 paragraph 1 of the Revised Charter, which requires to formulate, 
+implement and periodically review a coherent national policy on occupational safety, 
+occupational health and the working environment, the Committee will: 
+•include work-related stress, aggression and violence when examining whether policies 
+are regularly assessed or reviewed in the light of emerging risks; 
+•examine research, knowledge and communication activities on psychosocial risks, when 
+examining the involvement of public authorities in the improvement of occupational 
+health and safety. 
+Under the provisions of Article 3 paragraph 2 of the Revised Charter (which relates to Article 3 paragraph 1 under 
+the 1961 Charter), which requires that most of the risks listed in the General Introduction to 
+Conclusions XIV-2 be specifically covered, the Committee will: 
+•include work-related stress, aggression and violence when examining the risks covered 
+by occupational health and safety regulations; 
+•examine measures taken by public authorities to protect workers against work-related 
+stress, aggression and violence specific to work performed under atypical working 
+relationships, in examining the personal scope of occupational health and safety 
+regulations. 
+Under the provisions of Article 3 paragraph 3 of the Revised Charter (which relates to Article 3 paragraph 1 under 
+the 1961 Charter), which requires to provide for the enforcement of safety and health regulations 
+by measures of supervision; and in light of Part III Article A§4 of the Revised Charter, whereby 
+States Parties shall maintain a system of labour inspection appropriate to national conditions, the 
+Committee will: 
+•examine measures taken by public authorities to address increasingly complex and 
+multidimensional demands on the competence, resources and institutional capacity of 
+labour inspection systems; 
+•examine measures taken by public authorities to focus labour inspection on small and 
+medium-sized enterprises (SMEs). 
+Under the provisions of Article 3 paragraph 4 of the Revised Charter, which requires to promote, in 
+consultation with employers’ and workers’ organisations, the progressive development of 
+occupational health services for all workers with essentially preventive and advisory functions, 
+the Committee will: 
+•examine whether occupational health services are trained, endowed and staffed to 
+identify, measure and prevent work-related stress, aggression and violence.
+
+---
+
+[Observation/Statement] III_Ob_-8/Ob — Conclusions III - Statement of interpretation - Article 6 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 4
+Statement of Interpretation on Article 6 paragraph 4 
+The examination of the third report of the Federal Republic of Germany gave the Committee the 
+opportunity of re-examining and confirming its previous position on the coverage of the term 
+"worker", which in the sense of the Charter embraces public officials.  Although the provisions 
+of Article 31 of the Charter and of its Appendix make it possible, in the case of public officials:
+a.  to restrict the right to strike or, in some instances, exclude it altogether for certain officials 
+who, if they were to use it, would endanger public order, national security,  public health or 
+morality;
+b.  to lay down legislative rules for the exercise of this right which may differ according to 
+whether public officials or employees in the private sector are concerned,
+the Committee reaffirmed that a global prohibition of the right to strike directed at public 
+officials or at any other category of worker is incompatible with the prescriptions of Article 6, 
+paragraph 4 of the Charter.
+
+---
+
+[Observation/Statement] I_Ob_-23/Ob — Conclusions I - Statement of interpretation - Article 6 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 1
+Statement of interpretation on Article 6 paragraph 1 
+The Committee interprets this provision as meaning that any Contracting State which has 
+accepted it is bound to take steps to promote joint consultation between workers and employers 
+or their organisations on all matters of mutual interest and on the following questions among 
+others: productivity, efficiency, industrial health, safety and welfare.
+The first governmental reports show that the majority of the states concerned are fulfilling their 
+obligations under this provision.  However, two reports failed to convince the Committee that 
+joint consultation in the Contracting States concerned conformed to the terms of the Charter, 
+satisfactory information having been furnished with regard to a few limited sectors only.
+
+---
+
+[doc_section] Part_II_Art_24 — Article 24
+To this end the Parties undertake to ensure that a worker who considers that his employment has been terminated without a valid reason shall have the right to appeal to an impartial body.
+
+---
+
+[MERITS] cc-25-2004-dmerits — Decision on the merits: Centrale générale des services publics (C.G.S.P.) v. Belgium, Collective Complaint No. 25/2004
+CONCLUSIONS OF THE PARTIES TO THE PROCEEDINGS
+A – The complainant trade union
+8. The CGSP asks the Committee to rule that the legislative drafting
+process fails to meet the requirements of collective bargaining in the public
+sector and as such fails to comply with Articles 6§1 and 6§2 of the European
+Social Charter ("the Charter").
+B – The Defending State
+9. Belgium asks the Committee to dismiss the complaint as unfounded.
+
+---
+
+[Observation/Statement] 2010_163_05/Ob — Conclusions 2010 - Statement of interpretation - Article 2 paragraph 2. of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 28
+Statement of interpretation on Article 28
+The Committee recalls that the rights recognised in the Social Charter must take a practical and 
+effective, rather than purely theoretical form (International Movement ATD Fourth World v. 
+France, Complaint No. 33/2006, decision on the merits of 5 December 2007, §59). To this end, 
+the protection afforded to workers shall be extended for a reasonable period after the effective 
+end of period of their office. 
+The Committee considers that protected workers must be granted the following facilities: paid 
+time off to represent employees, financial contributions to work councils, the use of premises and 
+materials for works councils, as well as other facilities mentioned by the R143 Recommendation 
+concerning protection and facilities to be afforded to workers representatives within the 
+undertaking adopted by the ILO General Conference of 23 June 1971 (support in terms of 
+benefits and other welfare benefits because of the time off to perform their functions, access for 
+workers representatives or other elected representatives to all premises, where necessary, the 
+access without any delay to the undertaking’s management board if necessary, the authorisation 
+to regularly collect subscriptions in the undertaking, the authorization to post bills or notices in 
+one or several places to be determined with the management board, the authorization to 
+distribute information sheets, factsheets and other documents on general trade unions’ 
+activities). The Committee also considers that participation in training courses on economic, 
+social and union issues should not result on a loss of pay. Training costs should not be borne by 
+the workers’ representatives.
+
+---
+
+[Observation/Statement] I_Ob_-22/Ob — Conclusions I - Statement of interpretation - Article 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6
+Statement of interpretation on Article 6 
+This article seeks to ensure that both employers and workers can exercise the right to bargain 
+collectively.  It deals, in four paragraphs, with various aspects of the relations between 
+employers and workers and between their respective organisations and with the means which 
+should be used to develop these relations.
+The first three paragraphs of this article set forth the following methods of collaboration which 
+should be established between employers and workers.
+(a)  consultation on matters of common interest;
+(b)  negotiation with a view to the conclusion of collective agreements;
+(c)  conciliation and voluntary arbitration for the settlement of any labour disputes which may 
+arise.
+In its fourth paragraph, Article 6 deals with the right of employers and workers to take collective 
+action in cases of conflicts of interest, including the right to strike.  The Committee notes that, by 
+this provision, the right to strike is, for the first time, explicitly recognised in an international 
+convention.  Hence, the Committee had to elaborate to a great extent its own principles of 
+interpretation.
+A perusal of the first governmental reports shows that the right of collective bargaining is widely 
+recognised in the states concerned.  This observation must, however, be qualified in the 
+following two respects:
+(1)  In certain cases, the reports submitted do not contain sufficient information to enable the 
+Committee to judge whether or not a Contracting State is fulfilling its obligations under one or 
+other of the four paragraphs of Article 6 in practice;
+(2)  In some countries participation in a strike is, as a matter of law, regarded as a termination of 
+the contract of employment.  Subject to what is said below (see comment (i) to Paragraph 4) this 
+situation cannot, in the Committee’s opinion be considered as entirely compatible with the 
+obligations which this provision of the Charter imposes.
+In spite of these reservations, the Committee is favourably impressed by the situation regarding 
+collective bargaining in the majority of the countries in question.
+The Committee’s comments on the four paragraphs of Article 6 of the Charter are as follows:
+
+---
+
+[Observation/Statement] I_Ob_-69/Ob — Conclusions I - Statement of interpretation - Article 2 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 3
+Statement of interpretation on Article 2 paragraph 3 
+When it examined the first Reports submitted by the Governments of the Federal Republic of 
+Germany and of Ireland, the Committee interpreted the provisions of this paragraph as laying 
+down the principle that workers must not be able to waive their right to annual holidays, even in 
+consideration of an extra payment by the employer. The Committee considered that the need to 
+protect the workers as fully as possible made such a waiver incompatible with the Charter, even 
+with the free consent of the workers concerned. The Committee recognised, however, that this 
+principle does not prevent the payment of a lump sum to an employee at the end of his 
+employment in compensation for the paid holiday to which he was entitled but which he had not 
+taken.
+During its examination of these two Reports the Committee also discussed whether Article 2 (3) 
+requires annual holiday to be taken in one uninterrupted period or allows it to be split up. The 
+French text of this paragraph, which talks of "un congé payé annuel de deux semaines", supports 
+the former interpretation, but the English text, which uses the phrase "two weeks annual holiday" 
+is ambiguous on this point. The Committee took note of the problem but decided not to deal with 
+it at this stage but to reserve judgment until its examination of the second biennial Reports.
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-4/Ob — Conclusions XIV-2 - Statement of interpretation - Article 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 3
+Observation
+Article 3, which requires of the Contracting Parties that they guarantee the right to safe and 
+healthy working conditions, protects individuals’ right to physical and mental integrity at work. 
+Its purpose is related to that of Article 2 of European Convention on Human Rights and 
+Fundamental Freedoms which recognises the right to life. Article 3 provides that this right be 
+ensured by requiring Contracting Parties to agree to three undertakings:
+―  to issue health and safety regulations;
+―  to provide for measures of supervision of the enforcement of these regulations;
+―  to consult employers’ and workers’ organisations on measures to improve industrial safety 
+and health.
+Article 3 para. 1 
+Article 3 para. 1 requires the Contracting Parties to issue regulations on health and safety at 
+work. In order to be in conformity with the Charter, the regulations in force should meet 
+requirements as to their content and personal scope.
+The regulations should provide for preventive and protective measures against most of the risks 
+provided in the international technical reference standards
+The Committee considers that reference to Community law is now necessary in this field, in 
+particular in the light of Directive 89/391/EEC which establishes the framework and principles 
+of the protection of workers’ health and safety and serves as a basis for a large number of more 
+specific directives.
+Consequently, the Committee has at its disposal a very complete set of international technical 
+reference standards which can be of use for defining and listing the main risks and occupations 
+concerning which regulations should provide for protection and prevention measures in order to 
+comply with Article 3 para. 1 of the Charter. Aware of the particularly changing nature in this 
+field with the progress made in technology, ergonomics and medicine, the Committee will 
+explain the new areas to which it will turn its attention each time it examines Article 3.
+Currently, the areas in which supervision is conducted are the following:
+Establishment, alterations and upkeep of workplaces — Work equipment
+―  Workplaces and equipment, in particular the protection of machines, manual handling of 
+loads, work with display screen equipment
+―  Hygiene (Commerce and Offices)
+―  Maximum Weight
+―  Air Pollution, Noise and Vibration
+―  Personal protective equipment
+―  Safety and/or health signs at work.
+Hazardous agents and substances
+―  Chemical, physical and biological agents in particular carcinogens, including: white lead 
+(painting), benzene, asbestos, vinyl chloride monomer, metallic lead and its ionic compounds, 
+ionizing radiation;
+―  Control of major accident hazards involving dangerous substances
+Risks connected with certain sectors or activities
+―  Marking of weight (packages transported by vessels)
+―  Protection of dockers against accidents
+―  Dock Work
+―  Building Safety Provisions, temporary or mobile construction sites
+―  Mines, mineral through drilling and underground mineral extracting industries
+―  Ships and fishing vessels
+―  Prevention of Major Industrial Accidents
+Risks connected with certain vulnerable categories of workers
+The protection of health and safety for certain categories of workers calls for special provisions:
+—   The Committee notes that there have been substantial changes in the characteristics of the 
+active population over the past years, and in particular an increased use of insecure types of 
+employment (temporary and fixed-term employment and self-employment). It observes that 
+these workers are more subject to a combination of risks in terms of health and safety, related 
+both to the nature of the work they are asked to perform (often in the building and industrial 
+sectors) and to their statute.
+This explains why the Committee decided to pay attention to the situation of workers in insecure 
+employment or working under fixed-term contracts.
+Risks connected with the organisation of work.
+These include prescriptions on working hours, weekly rest periods, paid leave, etc, covered as 
+such by Article 2, of which the aim is to protect the health and safety of workers, similarly to 
+Article 3.
+Regulations should provide for preventive and protective measures without any major gap
+Protection against asbestos
+International technical reference standards are ILO Convention No. 162 of 1986 on asbestos 
+(ratified by seven Contracting Parties to the Charter) and Community Directive 83/477 on the 
+protection of workers from the risks related to exposure to asbestos at work, amended by 
+Directive 91/382. The Committee also notes that the Parliamentary Assembly of the Council of 
+Europe adopted a recommendation on the dangers of asbestos for workers and the environment 
+(Recommendation No. 1369 (1998).
+The Committee concentrated its examination on the following measures:
+Threshold levels for exposure. The ILO Convention and the Directive oblige exposure to 
+asbestos to be reduced to the lowest levels and provide for the prescription of limits to exposure. 
+The Directive sets them at 0.6 fibres per cm² for chrysolite (ribbon fibres considered only 
+slightly dangerous) and at 0.3 fibres per cm² for the other types of asbestos. It also notes that the 
+ILO Convention requires limits to be revised and periodically updated to match technological 
+progress and developments in technical and scientific knowledge.
+The Committee considers that in order to comply with Article 3 para. 1, limits to exposure 
+should be at least equal to or lower than the limits set out in the Directive. In this respect it 
+observes that during the reference period, this was in fact the case in all the member states of the 
+European Union except Greece. 
+Measures of prohibition. The ILO Convention and the Directive prohibit asbestos spraying in 
+any form whatsoever. The ILO Convention also requires that where necessary and technically 
+possible, legislation should provide for the replacement by other less toxic materials or the 
+partial prohibition of the use of asbestos. At all events, the use at workplaces of asbestos in one 
+of its most harmful forms (crocidolite) should be prohibited. The Parliamentary Assembly’s 
+Recommendation states that asbestos must be eliminated where technical knowledge allows.
+The Committee holds that the total prohibition of asbestos is a measure which will ensure that 
+the right provided under Article 3 para. 1 of the Charter is more effectively guaranteed. It notes 
+from the information at its disposal that France, the Netherlands, Italy, Denmark, the United 
+Kingdom, Germany, Finland and Sweden have taken measures of general prohibition of 
+asbestos. These measures are very different, varying according to the scope of the ban (use, 
+handling, import, export, sale and manufacture), the exceptions allowed and the type of fibres 
+prohibited.
+In addition, bearing in mind the importance of this issue in the light of the right to health of the 
+population (Article 11 of the Charter), the Committee requests whether measures have been 
+taken to draw up an inventory of all contaminated buildings and materials.
+Protection against ionising radiation
+The Committee considers that effective protection against the risks related to ionising radiation 
+requires that the maximum levels prescribed in 1990 by the International Commission on 
+protection against radiation be respected and invites Parties which are members of the European 
+Union and parties to the Agreement on the European Economic Area that have not yet adjusted 
+their legislation according to these levels to do so in the framework of Directive 96/29/Euratom.
+The Committees points out that Article 3 of the revised Charter contains a requirement of 
+coherent risk prevention policy, such as reducing to the minimum the causes of risks inherent in 
+the working environment and providing for the institution of health services at work for all 
+workers. This will enable the Committee to focus on such prevention factors as the training and 
+informing of workers, the medical supervision of workers and the organisation of that 
+supervision, etc.
+All workers, regardless of their category and the sector of activity in which they are occupied, 
+must be protected
+As Article 33 does not apply, this aspect of Article 3 has always been systematically monitored 
+by the Committee and has led to negative conclusions in certain cases, generally connected with 
+a lack of adequate protection for the self-employed. The Committee recalls that it has recognised 
+that, "given the difference in the conditions in which an employee and a self-employed worker 
+carry out their activities, there may, to a certain extent, have to be different rules for applying 
+safety and health requirements. However, the objective of providing a safe and healthy working 
+environment must be the same for both employed and self-employed workers, and the 
+regulations and their enforcement must be adequate and suitable in view of the work being done" 
+(inter alia, Conclusions XIII-4, p. 342).
+
+Answer:

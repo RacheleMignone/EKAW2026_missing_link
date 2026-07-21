@@ -1,0 +1,1293 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I am a lawfully resident migrant worker in a European country. I have been trying to bring my spouse and dependent minor children to live with me, but the immigration authorities keep putting up bureaucratic hurdles. Does the Charter address family reunion for migrant workers?"
+
+Context:
+[doc_section] A_96_15 — Appendix to: Article 19, paragraph 6
+For the purpose of applying this provision, the term 'family of a foreign worker' is understood to mean at least the worker's spouse and unmarried children, as long as the latter are considered to be minors by the receiving State and are dependent on the migrant worker.
+
+---
+
+[Observation/Statement] VIII_Ob_-6/Ob — Conclusions VIII - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Observation
+When examining the application of paragraph 6 of article 19, the committee was let to state more 
+clearly the content of this provision in the light of the problems which its application seems to 
+raise in certain states.
+The aim of paragraph 6 is to oblige states to create the conditions which make family reunion 
+possible. The extent of the effort of each state is made conditional, by this provision, on the 
+objective possibilities which shape its action in this sense.
+Therefore, as paragraph 6 provides for the obligation to “facilitates as far as possible the 
+reunion…”, it should not be interpreted in the sense that it permits the adoption of restrictions 
+likely to deprive this obligation of its content.
+The Appendix to the Charter completes this rule by defining the terms “family of a foreign 
+worker” as meaning “at least his wife and dependent children under the age of 21 years”. In this 
+respect, the committee underlined that given the very terms of this Appendix, it should by no 
+means be interpreted as permitting the establishment, under the form of a general rule, of an age 
+limit lower than 21 years. But since the persons concerned must also be “independent” on the 
+migrant worker, in accordance with the said Appendix, those fulfilling the age condition could be 
+deprived o the right to family reunion in the case where it is established that they are no longer 
+dependent on the migrant worker.
+The concept of “dependent” persons should be understood, under this provision of the Charter, 
+as being that of persons who depend, for their existence, on their family, in particular because of 
+economic reason or, as the case may be, for such reasons as continuation of education without 
+remuneration or of reasons of health.
+Given the above considerations, the committee moreover thought that the principle of family 
+reunion is but an aspect of the recognition in the Charter (Article 16) of the obligation of states 
+to ensure social, legal and economic protection of the family which is regarded as "the 
+fundamental unit of society". Consequently, the application of Article 19, paragraph 6 should in 
+any case take account of the need to fulfil this obligation.
+
+---
+
+[Observation/Statement] XX-4_035_06 — Conclusions XX-4 - Statement of interpretation - Article 19 paragraph 6, and Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6, 19 paragraph 8
+17. Article 19 paragraph 6 and 19 paragraph 8 – the right of families to remain
+The Committee considers that upon a proper construction of the text of the Charter, the 
+possibility of the expulsion of the family members of a migrant worker is more properly dealt 
+with under Article 19 paragraph 6 on the facilitation of family reunion, rather than under Article 19 paragraph 8 
+which concerns only the expulsion of a migrant worker. It therefore decides henceforth to assess 
+whether the expulsion of family members of a migrant worker is in conformity with the Charter 
+under Article 19 paragraph 6.
+
+---
+
+[Observation/Statement] 2015_163_06 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 6, and Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6, 19 paragraph 8
+17. Article 19 paragraph 6 and 19 paragraph 8 – the right of families to remain 
+The Committee considers that upon a proper construction of the text of the Charter, the 
+possibility of the expulsion of the family members of a migrant worker is more properly dealt 
+with under Article 19 paragraph 6 on the facilitation of family reunion, rather than under Article 19 paragraph 8 
+which concerns only the expulsion of a migrant worker. It therefore decides henceforth to assess 
+whether the expulsion of family members of a migrant worker is in conformity with the Charter 
+under Article 19 paragraph 6.
+
+---
+
+[Observation/Statement] XX-4_035_04 — Conclusions XX-4 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+15. Article 19 paragraph 6 – language and integration tests
+The Committee acknowledges that States may take measures to encourage the integration of 
+migrant workers and their family members. It notes the importance of such measures in 
+promoting economic and social cohesion. However, the Committee considers that requirements 
+that family members pass language and/or integration tests or complete compulsory courses, 
+whether imposed prior to or after entry to the State, may impede rather than facilitate family 
+reunion and therefore are contrary to Article 19 paragraph 6 of the Charter where they:
+a) have the potential effect of denying entry or the right to remain to family members of a 
+migrant worker, or
+b) otherwise deprive the right guaranteed under Article 19 paragraph 6 of its substance, for example by 
+imposing prohibitive fees, or by failing to consider specific individual circumstances such as age, 
+level of education or family or work commitments.
+
+---
+
+[Observation/Statement] 2015_163_04 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+15. Article 19 paragraph 6 – language and integration tests
+The Committee acknowledges that States may take measures to encourage the integration of 
+migrant workers and their family members. It notes the importance of such measures in 
+promoting economic and social cohesion. 
+However, the Committee considers that requirements that family members pass language and/or 
+integration tests or complete compulsory courses, whether imposed prior to or after entry to the 
+State, may impede rather than facilitate family reunion and therefore are contrary to Article 19 paragraph 6 
+of the Charter where they:
+a) have the potential effect of denying entry or the right to remain to family members of a 
+migrant worker, or
+b) otherwise deprive the right guaranteed under Article 19 paragraph 6 of its substance, for example by 
+imposing prohibitive fees, or by failing to consider specific individual circumstances such as age, 
+level of education or family or work commitments.
+
+---
+
+[doc_section] Part_II_Art_19_Para_7 — Paragraph 7
+to secure for such workers lawfully within their territories treatment not less favourable than that of their own nationals in respect of legal proceedings relating to matters referred to in this article;
+
+---
+
+[doc_section] Part_II_Art_19_Para_5 — Paragraph 5
+to secure for such workers lawfully within their territories treatment not less favourable than that of their own nationals with regard to employment taxes, dues or contributions payable in respect of employed persons;
+
+---
+
+[doc_section] Part_V_Art_H — Article H
+The provisions of this Charter shall not prejudice the provisions of domestic law or of any bilateral or multilateral treaties, conventions or agreements which are already in force, or may come into force, under which more favourable treatment would be accorded to the persons protected.
+
+---
+
+[Observation/Statement] IV_Ob_-18/Ob — Conclusions IV - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+The Committee considered that the term "worker" as used in the Charter applied equally to 
+female workers except in cases where the context demands a different interpretation. 
+Consequently the definition of the family of a migrant worker appearing in the Appendix of the 
+Charter includes the children (but not the husband) of a female worker.
+
+---
+
+[doc_section] Part_II_Art_19_Para_8 — Paragraph 8
+to secure that such workers lawfully residing within their territories are not expelled unless they endanger national security or offend against public interest or morality;
+
+---
+
+[doc_section] A_96_23 — Appendix to: Article 27
+It is understood that this article applies to men and women workers with family responsibilities in relation to their dependent children as well as in relation to other members of their immediate family who clearly need their care or support where such responsibilities restrict their possibilities of preparing for, entering, participating in or advancing in economic activity.  The terms 'dependent children' and 'other members of their immediate family who clearly need their care and support' mean persons defined as such by the national legislation of the Party concerned.
+
+---
+
+[doc_section] Part_II_Art_19_Para_6 — Paragraph 6
+to facilitate as far as possible the reunion of the family of a foreign worker permitted to establish himself in the territory;
+
+---
+
+[doc_section] Part_II_Art_19_Para_4 — Paragraph 4
+to secure for such workers lawfully within their territories, insofar as such matters are regulated by law or regulations or are subject to the control of administrative authorities, treatment not less favourable than that of their own nationals in respect of the following matters:
+
+---
+
+[doc_section] Part_V_Art_E — Article E
+The enjoyment of the rights set forth in this Charter shall be secured without discrimination on any ground such as race, colour, sex, language, religion, political or other opinion, national extraction or social origin, health, association with a national minority, birth or other status.
+
+---
+
+[Observation/Statement] 2011_163_06/Ob — Conclusions 2011 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 6
+Statement of interpretation on Article 19 paragraph 6
+The Committee notes that with regard to the implementation of Article 19 paragraph 6, several States have 
+invoked the application of the Directive of the European Union (EU) 2003/86/EC on the right to 
+family reunification. In this regard, the Committee recalls that it rules on the Charter and not on 
+EU law. In any case, it notes that the above directive, expressis verbis, is without prejudice to 
+more favourable provisions of the Charter.
+Referring to its decision of 23 June 2010 on the merits of Complaint No. 55/2009, Confédération 
+générale du Travail (CGT) v. France (§§ 31-42), the Committee concludes that the above-
+mentioned directive contains provisions allowing the member states concerned to adopt and 
+apply rules that infringe Article 19 paragraph 6 of the Charter. 
+These provisions concern in particular:
+a) the length of residence requirement for migrant workers wishing to be joined by members of 
+their family. 
+In this connection, the Committee has always considered (cf. Conclusions I, Germany), taking 
+account of the provisions of the European Convention on the Legal Status of Migrant Workers 
+(ETS No. 93), that a length of more than one year is excessive and, consequently, in breach of 
+the Charter.
+b) the exclusion of social assistance from the calculation of the income of a migrant worker who 
+has applied for family reunion (in connection with the criteria relating to available means). 
+The Committee notes that the Court of Justice of the EU (CJEU) has already limited the 
+possibility provided by the above-mentioned Directive to restrict family reunification on the 
+ground of available income (see CJEU judgment of 4 March 2010, case Chakroun, C-578/ 08, 
+paragraph 48). 
+The Committee recalls in this respect that migrant workers who have sufficient income to 
+provide for the members of their families should not be automatically denied the right to family 
+reunion because of the origin of such income, in so far as they are legally entitled to the benefits 
+they may receive. 
+In view of the above and of the relevant case-law of the European Court of Human Rights 
+(ECtHR) – see judgment of 19 February 1996, Gül v. Switzerland, No. 23218/94 – the 
+Committee considers that the above-mentioned exclusion is such as to prevent family reunion 
+rather than facilitating it. It accordingly constitutes a restriction likely to deprive the obligation 
+laid down in Article 19 paragraph 6 of its substance and is consequently not in conformity with the 
+Charter.
+c) the requirement that members of the migrant worker’s family sit language and/or integration 
+tests to be allowed to enter the country, or pass these tests once they are in the country to be 
+granted leave to remain. 
+In this connection, the Committee considers that, in so far as this requirement, because of its 
+particularly stringent nature, discourages applications for family reunion, it constitutes a 
+condition likely to prevent family reunion rather than facilitating it. It accordingly constitutes a 
+restriction likely to deprive the obligation laid down in Article 19 paragraph 6 of its substance and is 
+consequently not in conformity with the Charter.
+
+---
+
+[Observation/Statement] 2011_163_08/Ob — Conclusions 2011 - Statement of interpretation - Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8
+Article 19 paragraph 8 of the Charter prohibits the expulsion of migrant workers lawfully residing within 
+the territory of a State Party, except where they endanger national security or offend against 
+public interest or morality.
+The legislation of a number of countries has already gone beyond this requirement by providing 
+that neither may expulsion be imposed, even where the right to reside is forfeited especially in 
+connection with circumstances of unemployment, upon migrant workers who have previously 
+resided lawfully in their territory for a certain time and/or entered into marriage there or had 
+offspring.
+Both in these countries and in those whose legislation embodies no provision of this kind, several 
+types of problem are posed by the situation of migrant workers who, being without employment, 
+are ineligible for renewal of their residence permits and thereby at risk of removal from the 
+territory:
+1. Firstly, if they have conferred the right of residence on a spouse and/or children, loss of 
+their own right of residence cannot affect their family members’ independent rights of 
+residence, which may have a longer term of validity than their own, a contagious effect, 
+so the Committee has consistently held.
+2. Secondly, for as long as a migrant workers’ family members hold a right of residence it 
+must not be possible to remove even a foreigner, who has personally lost this right except 
+where they endanger national security or offend against public interest or morality; such 
+is the implication of Article 8 of the European Convention for the Protection of Human 
+Rights as often interpreted by the ECtHR, especially by the decisions in the cases of 
+Berrehab v. Netherlands of 21 June 1988 and Mengesha Kimfe and Agrau v. Switzerland 
+of 2010. The Berrehab decision found that the "economic well-being of the country" was 
+not apt to justify the expulsion or removal of a foreigner whose daughter also resided in 
+the territory of the state wishing to take this measure. The Kimfe and Agrau decisions 
+disallow the same ground with regard to a restricted residence measure in two different 
+cantons imposed on two spouses whose removal does not seem feasible at least for some 
+time.
+3. Thirdly, the impossibility of expelling or removing a migrant worker which follows 
+either from a State Party’s undertakings pursuant to the Charter or from choices specific 
+to that state and enshrined in its legislation, presupposes that the  migrant worker is not 
+placed in a situation of non-law as regards residence, i.e. holds the necessary documents 
+to travel both in the country and beyond its borders and to obtain the social benefits 
+which can be claimed by migrant workers whose situation is in order.
+4. Lastly, national legislation should reflect the legal implications of Article 18 paragraph 1 of the 
+Charter read in conjunction with Article 19 paragraph 8 as informed by the case-law of the ECtHR, 
+in keeping with the developments which, for several decades now, have transformed 
+migratory trends. Foreign nationals who have been resident for a sufficient length of time 
+in a state, either legally or with the tacit acceptance of their illegal status by the 
+authorities in view of the host country’s needs, should be covered by the rules that 
+already protect other foreign nationals from deportation. In order to assess the current 
+practices of States Parties to the Charter, either in accordance with their legislation or in 
+parallel with it, the Committee therefore invites the States to notify it of their usual 
+practices in this respect.”
+
+---
+
+[Observation/Statement] XIX-4_035_08/Ob — Conclusions XIX-4 - Statement of interpretation - Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8
+Article 19 paragraph 8 of the Charter prohibits the expulsion of migrant workers lawfully residing within 
+the territory of a State Party, except where they endanger national security or offend against 
+public interest or morality.
+The legislation of a number of countries has already gone beyond this requirement by providing 
+that neither may expulsion be imposed, even where the right to reside is forfeited especially in 
+connection with circumstances of unemployment, upon migrant workers who have previously 
+resided lawfully in their territory for a certain time and/or entered into marriage there or had 
+offspring.
+Both in these countries and in those whose legislation embodies no provision of this kind, several 
+types of problem are posed by the situation of migrant workers who, being without employment, 
+are ineligible for renewal of their residence permits and thereby at risk of removal from the 
+territory:
+1. Firstly, if they have conferred the right of residence on a spouse and/or children, loss of 
+their own right of residence cannot affect their family members’ independent rights of 
+residence, which may have a longer term of validity than their own, a contagious effect, 
+so the Committee has consistently held.
+2. Secondly, for as long as a migrant workers’ family members hold a right of residence it 
+must not be possible to remove even a foreigner, who has personally lost this right except 
+where they endanger national security or offend against public interest or morality; such 
+is the implication of Article 8 of the European Convention for the Protection of Human 
+Rights as often interpreted by the ECtHR, especially by the decisions in the cases of 
+Berrehab v. Netherlands of 21 June 1988 and Mengesha Kimfe and Agrau v. Switzerland 
+of 2010. The Berrehab decision found that the "economic well-being of the country" was 
+not apt to justify the expulsion or removal of a foreigner whose daughter also resided in 
+the territory of the state wishing to take this measure. The Kimfe and Agrau decisions 
+disallow the same ground with regard to a restricted residence measure in two different 
+cantons imposed on two spouses whose removal does not seem feasible at least for some 
+time.
+3. Thirdly, the impossibility of expelling or removing a migrant worker which follows 
+either from a State Party’s undertakings pursuant to the Charter or from choices specific 
+to that state and enshrined in its legislation, presupposes that the migrant worker is not 
+placed in a situation of non-law as regards residence, i.e. holds the necessary documents 
+to travel both in the country and beyond its borders and to obtain the social benefits 
+which can be claimed by migrant workers whose situation is in order.
+4. Lastly, national legislation should reflect the legal implications of Article 18 paragraph 1 of the 
+Charter read in conjunction with Article 19 paragraph 8 as informed by the case-law of the ECtHR, 
+in keeping with the developments which, for several decades now, have transformed 
+migratory trends. Foreign nationals who have been resident for a sufficient length of time 
+in a state, either legally or with the tacit acceptance of their illegal status by the 
+authorities in view of the host country’s needs, should be covered by the rules that 
+already protect other foreign nationals from deportation. In order to assess the current 
+practices of States Parties to the Charter, either in accordance with their legislation or in 
+parallel with it, the Committee therefore invites the States to notify it of their usual 
+practices in this respect.”
+
+---
+
+[Observation/Statement] I_Ob_-59/Ob — Conclusions I - Statement of interpretation - Article 17 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 17
+Statement of interpretation on Article 17 
+The wording of this article is less precise than that of the principle "Right of mothers and 
+children to social and economic protection".
+In this field, the Charter stipulates only that states shall take all appropriate and necessary 
+measures, including the establishment or maintenance of appropriate institutions or services, 
+which surely goes without saying since it would appear impossible otherwise to ensure the 
+effective exercise of this right.  However, the principle as formulated in Part I of the Charter 
+incorporates an additional concept, for there the right is affirmed "irrespective of marital status 
+and family relations".
+In view of the very general character of Article 17, the Committee wished to make it clear that it 
+expected to find in the government reports adequate information on general arrangements for the 
+social and economic protection of mothers and children, economic assistance available to 
+mothers before and after confinement, procedures for the establishment of paternity or maternity, 
+maintenance arrangements for illegitimate children, guardianship, custody, the legitimation and 
+inheritance rights of illegitimate children, the protection of unmarried mothers, the system of 
+guardianship for orphans, the protection of homeless children, the measures taken in regard to 
+adoption, and the treatment of juvenile delinquents.
+
+---
+
+[doc_section] Part_II_Art_19_Para_10 — Paragraph 10
+to extend the protection and assistance provided for in this article to self-employed migrants insofar as such measures apply;
+
+---
+
+[Observation/Statement] 2011_163_07/Ob — Conclusions 2011 - Statement of interpretation - Article 19 paragraph 7 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7
+The Committee considers that migrant workers residing or working lawfully in the territory of 
+the states parties must benefit from both a treatment not less favourable than that of nationals, 
+and a treatment which takes account of their specific conditions. To this end, the Committee 
+considers that any migrant worker residing or working lawfully within the territory of a state 
+party who is involved in legal or administrative proceedings and does not have counsel of his or 
+her own choosing should be advised that he/she may appoint counsel and, whenever the interests 
+of justice so require, be provided with counsel, free of charge if he or she does not have 
+sufficient means to pay the latter, as is the case for nationals or should be by virtue of the 
+European Social Charter. Under the same conditions (involvement of a migrant worker in legal 
+or administrative proceedings), whenever the interests of justice so require, a migrant worker 
+must have the free assistance of an interpreter if he or she cannot properly understand or speak 
+the national language used in the proceedings and have any necessary documents translated. 
+Such legal assistance should be extended to obligatory pre-trial proceedings.
+
+---
+
+[Observation/Statement] XIX-4_035_07/Ob — Conclusions XIX-4 - Statement of interpretation - Article 19 paragraph 7 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7
+The Committee considers that migrant workers residing or working lawfully in the territory of 
+the states parties must benefit from both a treatment not less favourable than that of nationals, 
+and a treatment which takes account of their specific conditions. To this end, the Committee 
+considers that any migrant worker residing or working lawfully within the territory of a State 
+Party who is involved in legal or administrative proceedings and does not have counsel of his or 
+her own choosing should be advised that he/she may appoint counsel and, whenever the interests 
+of justice so require, be provided with counsel, free of charge if he or she does not have 
+sufficient means to pay the latter, as is the case for nationals or should be by virtue of the 
+European Social Charter. Under the same conditions (involvement of a migrant worker in legal 
+or administrative proceedings), whenever the interests of justice so require, a migrant worker 
+must have the free assistance of an interpreter if he or she cannot properly understand or speak 
+the national language used in the proceedings and have any necessary documents translated. 
+Such legal assistance should be extended to obligatory pre-trial hearings.
+
+---
+
+[Observation/Statement] I_Ob_-61/Ob — Conclusions I - Statement of interpretation - Article 19 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19
+Statement of interpretation on Article 19 
+This article embodies a series of provisions intended to assist and improve the legal, social and 
+material position of migrant workers and their families.
+Its peculiarity consists in its containing certain specific elements which distinguish it from most 
+of the other provisions in Part II of the Charter.  In fact, it goes beyond merely guaranteeing 
+equality of treatment as between foreign and national workers in the sense that, recognising that 
+migrants are, in fact, handicapped, it provides for the institution by the Contracting States of 
+measures which are more favourable and more positive in regard to this category of persons than 
+in regard to the states’ own nationals.
+Such being the case, the Contracting Parties should not limit the fulfilment of their obligations 
+under this article to ensuring non-discrimination between their own nationals and foreigners but 
+should pursue a positive and continuous course of action.  It is in this sense that Paragraph 6 
+stipulates that the Contracting Parties are to "facilitate as far as possible the reunion of the family 
+of a foreign worker ...".
+The application of most of the provisions contained in this article can be extended also to self-
+employed workers (cf. para. 10 of Article 19), which, incidentally, is something new by 
+comparison with earlier international instruments in this field.
+Furthermore, each Contracting Party that has accepted the provisions of Paragraphs 1, 2, 3, 9 and 
+10 of this article stands committed to various obligations, both towards nationals of other 
+Contracting Parties who are within its territories or wish to come there to work or who may wish 
+to be accompanied or joined by members of their families and towards its own nationals wishing 
+to proceed abroad for similar reasons.
+As to the Committee’s interpretation on the field of application ratione personae of this article, 
+reference should be made to the comments on Article 18.
+It should also be noted that Article 19 has not been accepted by Denmark.
+Generally speaking, the Committee found, to its regret, that the attitude adopted by states which 
+have accepted the obligations deriving from this article, as represented in the first of the reports 
+submitted by their governments, remains far from satisfactory as regards the protection and 
+assistance given to migrant workers and their families.  The situation varies, of course, from 
+country to country and varies as regards the way in which the obligations implicit in the several 
+paragraphs of Article 19 are applied, but the overall impression gained from the reports is that 
+the states concerned are not always making a big enough effort on behalf of the migrants and 
+their families.  This applies mainly as follows:
+1.  To the reception of immigrants (Para. 2), regarding which the reports mention almost nothing 
+beyond purely administrative measures and mostly disregard the social and human aspect of the 
+problem.
+2.  To co-operation between the social services of the emigration and the immigration countries 
+(Para. 3), which seems to be totally disregarded.
+3.  To the provision of accommodation (Para. 4c), regarding which it is impossible to feel 
+satisfied by a mere affirmation of legal equality between immigrants and the local nationals 
+when no indication is given of measures taken to ensure that immigrants are not, in fact, at a 
+disadvantage, as is all too apt to happen when low-cost housing is being allocated.  The 
+inadequacy of the solutions to this problem has repercussions on re-uniting the families of 
+migrant workers (Para. 6), which depends not only on administrative and legal measures but also 
+on how easy or how difficult it is to find accommodation for the family.
+
+---
+
+[Observation/Statement] II_Ob_-16/Ob — Conclusions II - Statement of interpretation - Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8 
+The first Cyprus report gave the Committee an opportunity to interpret the terms "workers 
+lawfully residing within their territories" appearing in paragraph 8 of Article 19 of the Charter; 
+the Committee specified in this connection that in order to benefit from the protection here 
+provided for, a migrant worker must be in possession of all papers legally required by the 
+country of residence for regular residence, including if need be, a residence permit and a work 
+permit.
+
+---
+
+[Observation/Statement] XVII-1_035_01/Ob — Conclusions XVII-1 - Statement of interpretation - Personal scope of the Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Personal Scope of the Charter
+The personal scope of the Charter is defined in the Appendix. It covers: 
+i. nationals of other Parties lawfully resident or working regularly within their territory;
+ii. refugees and stateless persons lawfully staying in their territory.
+The Committee recalls that States Parties to the Charter can extend its scope beyond the 
+minimum laid down in the Appendix.
+The Committee notes that the Parties to the Charter (in its 1961 and revised 1996 versions) have 
+guaranteed to foreigners not covered by the Charter rights identical to or inseparable from those 
+of the Charter by ratifying human rights treaties – in particular the European Convention of 
+Human Rights – or by adopting domestic rules whether constitutional, legislative or otherwise 
+without distinguishing between persons referred to explicitly in the Appendix and other non-
+nationals. In so doing, the Parties have undertaken these obligations.
+Whereas these obligations do not in principle fall within the ambit of its supervisory functions, 
+the Committee does not exclude that the implementation of certain provisions of the Charter 
+could in certain specific situations require complete equality of treatment between nationals and 
+foreigners, whether or not they are nationals of member States, Party to the Charter.
+
+---
+
+[Observation/Statement] 2004_163_01/Ob — Conclusions 2004 - Statement of interpretation - Personal Scope of the Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Personal Scope of the Charter
+The personal scope of the Charter is defined in the Appendix. It covers: 
+i. nationals of other Parties lawfully resident or working regularly within their territory;
+ii. refugees and stateless persons lawfully staying in their territory.
+The Committee recalls that States Parties to the Charter can extend its scope beyond the 
+minimum laid down in the Appendix.
+The Committee notes that the Parties to the Charter (in its 1961 and revised 1996 versions) have 
+guaranteed to foreigners not covered by the Charter rights identical to or inseparable from those 
+of the Charter by ratifying human rights treaties – in particular the European Convention of 
+Human Rights – or by adopting domestic rules whether constitutional, legislative or otherwise 
+without distinguishing between persons referred to explicitly in the Appendix and other non-
+nationals. In so doing, the Parties have undertaken these obligations.
+Whereas these obligations do not in principle fall within the ambit of its supervisory functions, 
+the Committee does not exclude that the implementation of certain provisions of the Charter 
+could in certain specific situations require complete equality of treatment between nationals and 
+foreigners, whether or not they are nationals of member States, Party to the Charter.
+
+---
+
+[Observation/Statement] V_Ob_-15/Ob — Conclusions V - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+In drawing up its conclusions as regards the application of this provision by the states concerned, 
+the committee, having noted that, in some European States Parties to the Charter, the age of 
+majority had been lowered to an age below 21, wished to point out that this does not affect the 
+definition of the term "family of a foreign worker" as laid down in the Appendix to Article 19, 
+paragraph 6. Therefore, for the purposes of the application of this provision, whatever the age of 
+majority in the various Contracting States, a dependent child of a foreign worker is considered to 
+be a member of his family if under the age of 21.
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-6/Ob — Conclusions XIV-2 - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 1
+Observation
+As early as in its first conclusions, the Committee observed that this provision "which obliges 
+Contracting States to take appropriate measures to ensure a decent standard of living for workers 
+and their families, requires those states to make a continuous effort to achieve the objectives set 
+by this provision of the Charter. This being so, account must be taken of the fact that the socio-
+economic status of the worker and his family changes and that his basic needs, which at first are 
+centred on the provision of purely material basic necessities such as food and housing, 
+subsequently move towards concerns of a more advanced and complex nature, such as 
+educational facilities and cultural and social benefits." (Conclusions I, p. 26).
+The Committee still proceeds from the fundamental assumption that in order for the situation to 
+be in conformity with the Charter, ie. for a wage to be fair, the lowest wage should not fall too 
+far behind the national average wage in a given country. However, the Committee found it 
+appropriate to fix the percentage threshold (lowest net wage as a percentage of net average 
+wage), below which the lowest wage should not fall, at 60% instead of 68%. It emphasises the 
+following reasons for this adjustment:
+—   the developments in the earnings patterns of families since the 68% threshold was 
+introduced make it untenable to maintain a general requirement that a single wage income must 
+give a decent living standard to a whole family. The notion in the wording of Article 4 para. 1 
+that a single wage earner, implicitly male, alone should provide for the family reflects an 
+outdated conception of family structures which is not, in effect, conducive to promoting equal 
+opportunities of women in the labour market. The Committee has noted with interest that the 
+Community Charter of Fundamental Social Rights of Workers from 1989 also states the 
+principle of fair remuneration, but describes it as "a wage sufficient to enable them (ie. the 
+workers) to have a decent standard of living".
+—  the 68% threshold reflected statistical studies made at an early stage of the supervision of the 
+Charter when there were a limited number of Contracting Parties representing a significant 
+economic homogeneity. At present there are twenty-two Contracting Parties with the number 
+being expected to grow rapidly over the next few years. The new percentage threshold must be 
+able to accommodate a situation with less homogeneity, notably in so far as the new democracies 
+of Central and Eastern Europe are concerned, where the wage structure is different and 
+dispersion greater.
+The Committee proceeds from the expectation that a wage amounting to at least 60% of the 
+average wage (calculated net ― see below) will provide the wage earner concerned ― and not 
+the family ― with a decent living standard. It nevertheless underlines that a wage does not meet 
+the requirements of the Charter, irrespective of the percentage, if it does not ensure a decent 
+living standard in real terms for a worker, ie. it must be clearly above the poverty line for a given 
+country.
+The Committee defines remuneration for the purposes of the assessment under Article 4 para. 1 
+as the net value, ie. after deduction of social security contributions and taxes, of the total wages, 
+in principle both monetary and in kind, paid regularly by an employer to a worker for work 
+carried out. Account shall where applicable be taken of bonuses and gratuities not paid regularly 
+with each pay packet. Social security contributions shall be calculated on the basis of employee 
+contribution rates laid down by law or collective agreement. Taxes are all taxes on earned 
+income. Indirect taxes are thus not taken into account.
+Social transfers or welfare benefits which are not directly linked to the wage will not be taken 
+into consideration as Article 4 para. 1 concerns remuneration for work as such.
+The reference wage considered by the Committee is the national net average wage for a full-time 
+wage earner, if possible calculated across all sectors for the whole economy, but otherwise for a 
+representative sector such as manufacturing industry or for several sectors.1 As the lowest wage 
+the Committee will consider the net statutory minimum wage for those countries where such a 
+wage has been established. For countries with no statutory minimum wage it will consider 
+information on the net value of minima agreed upon in collective agreements and/or actually 
+paid in the labour market. Obviously, the Committee will seek to determine the practical 
+relevance of the minima in terms of the number of workers receiving them.
+________________________
+1The Committee notes that the number of workers in the manufacturing industry is declining in 
+many countries, but it is without comparison in the sector which is best described by existing 
+statistics, both nationally and internationally. In addition, it appears that the wage level of this 
+sector in general is a rather close approximation of the overall average wage for the whole 
+economy, although in many cases slightly lower.
+
+---
+
+[Observation/Statement] I_Ob_-16/Ob — Conclusions I - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1 
+As interpreted by the Committee, this provision which obliges Contracting States to take 
+appropriate measures to ensure a decent standard of living for workers and their families, 
+requires those states to make a continuous effort to achieve the objectives set by this provision of 
+the Charter.  This being so, account must be taken of the fact that the socio-economic status of 
+the worker and his family changes and that his basic needs, which at first are centred on the 
+provision of purely material basic necessities such as food and housing, subsequently move 
+towards concerns of a more advanced and complex nature, such as educational facilities and 
+cultural and social benefits.
+One particular point in this first paragraph relates, moreover, to a question of great importance: 
+methods of fixing wages when these are not provided for by collective agreements or legislation.  
+While all workers are free to decide whether or not to join a union, the Committee noted that the 
+first governmental reports quoted high percentages of non-union workers.  For this reason, the 
+Committee wondered whether these workers were not in fact placed at a disadvantage where the 
+fixing of wage rates was concerned.  It took the view, however, that existing wage procedures 
+did have their effect on the determination of wage levels for non-union workers.  The Committee 
+was unable to express a precise opinion on the basis of the reports submitted and hoped that the 
+second two-yearly reports would provide clarification on this point.
+Generally speaking, moreover, in the absence of adequate information, the Committee was 
+unable to judge from the first governmental reports whether or not the Contracting States 
+fulfilled the obligation arising under this paragraph.
+
+---
+
+[Observation/Statement] XX-2_035_03/Ob — Conclusions XX-2 - Statement of interpretation - Article 13 paragraph 1, and Article 13 paragraph 4 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 13 paragraph 1, 13 paragraph 4
+Statement of interpretation on Article 13 paragraph 1 and 13 paragraph 4
+In view of clarifying the specific scope of Article 13 paragraph 4 in terms of persons protected, the 
+Committee recalls that the general rule concerning the personal scope of the Charter – according 
+to which persons covered by the provisions of the Charter “include foreigners only in so far as 
+they are nationals of other Parties lawfully resident or working regularly within the territory of 
+the Party concerned” – has to be interpreted and applied, according to paragraph 1 of the 
+Appendix to the Charter, “without prejudice to Art. 13, paragraph 4”. Under this paragraph of 
+Article 13, States Parties undertake to apply the provisions referred to in paragraphs 1, 2 and 3 of 
+Article 13 “on an equal footing with their nationals to nationals of other Parties lawfully within 
+their territories, in accordance with their obligations under the European Convention on Social 
+and Medical Assistance, signed at Paris on 11 December 1953”. The Committee recalls that, 
+according to Article 1 of the 1953 European Convention, each of the Contracting Parties 
+undertakes “to ensure that nationals of the other Contracting Parties who are lawfully present in 
+any part of its territory to which this Convention applies, and who are without sufficient 
+resources, shall be entitled equally with its own nationals and on the same conditions to social 
+and medical assistance […] provided by the legislation in force from time to time in that part of 
+its territory”.
+In the Committee’s view, the wording of Article 13 paragraph 4, in combination with the “without 
+prejudice clause” provided for by paragraph 1 of the Appendix to the Charter, means that under 
+Article 13 paragraph 4 there is an obligation on States to extend the application of paragraphs 1 to 3 of 
+Article 13 (which already apply, by virtue of the Appendix, both to nationals of the territorial 
+State and to the nationals of other Parties “lawfully resident or working regularly within the 
+territory of the Party concerned”) to the nationals of other Parties who are “lawfully within their 
+territories”. 
+Therefore, the Committee considers that States having accepted not only Article 13 paragraph 1 but also 
+Article 13 paragraph 4 are under an obligation to provide adequate medical and social assistance to persons 
+in need (as provided for by the provisions of paragraphs 1 to 3 of Article 13) on an equal footing 
+with their own nationals to nationals of other Parties who lawfully resident or working regularly 
+within their territory, or otherwise lawfully present within their territories. With respect to the 
+latter category of persons, i.e. nationals of other States Parties not lawfully resident nor working 
+regularly but otherwise lawfully present within the territory of the State, any restrictions or 
+limitations that States may impose on the enjoyment of this right should accord with the 
+requirements of the European Convention on Social and Medical Assistance and the provisions 
+of Article 31 (original Charter)/ Article G (revised Charter). 
+The Committee further takes the view that the scope of Article 13 paragraph 4 in terms of persons 
+protected includes only nationals of other Parties who are legally within the territory of the Party 
+concerned. Therefore, foreigners who cannot be considered as being lawfully within the territory 
+of the State (i.e. migrants who are in an irregular situation of stay) will not in general be covered 
+by the provisions of Article 13 paragraph 4. Migrants who are in an irregular situation of stay instead come 
+within the scope of Article 13 paragraph 1, in a limited and exceptional way. In this respect, the Committee 
+recalls that “legislation or practice which denies entitlement to medical assistance to foreign 
+nationals, within the territory of a State Party, even if they are there illegally, is contrary to the 
+Charter” (International Federation of Human Rights Leagues v. France, Complaint No. 14/2003, 
+decision on the merits of 8 September 2004, § 32), and that any restrictions of the personal scope 
+of the provisions of the Charter should not be read in such a way as to deprive foreigners coming 
+within the category of unlawfully present migrants of the protection of the most basic rights 
+enshrined in the Charter, or to impair their fundamental rights such as the right to life or to 
+physical integrity or the right to human dignity (Defence for Children International v. Belgium, 
+Complaint No. 69/2011, decision on the merits of 23 October 2012, § 28; Defence for Children 
+International v. the Netherlands, Complaint No. 47/2008, decision on the merits of 20 October 
+2009, § 19; International Federation of Human Rights Leagues v. France, Complaint No. 
+14/2003, decision on the merits of 8 September 2004, §§ 30 and 31).
+For this reason, the Committee considers that by virtue of the provisions of Article 13 paragraph 1 of the 
+Charter, which state that any person who is without adequate resources be granted adequate 
+assistance and, in case of sickness, the care necessitated by his condition, States Parties are under 
+an obligation to provide foreign migrants who are in an irregular situation of stay in the territory 
+of the State with urgent medical assistance and such basic social assistance as is necessary to 
+cope with an immediate state of need (accommodation, food, emergency care and clothing). As a 
+result, it will consider issues in respect of this obligation within the framework of Article 13 paragraph 1 of 
+the Charter, rather than under Article 13 paragraph 4 as was previously its practice.
+This statement of interpretation will be applied when examining the next reports on Article 13 in 
+2017.
+
+---
+
+[Observation/Statement] 2013_163_03/Ob — Conclusions 2013 - Statement of interpretation - Article 13 paragraph 1 and Article 13 paragraph 4 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 13 paragraph 1, 13 paragraph 4
+Statement of interpretation on Article 13 paragraph 1 and 13 paragraph 4
+In view of clarifying the specific scope of Article 13 paragraph 4 in terms of persons protected, the 
+Committee recalls that the general rule concerning the personal scope of the Charter – according 
+to which persons covered by the provisions of the Charter “include foreigners only in so far as 
+they are nationals of other Parties lawfully resident or working regularly within the territory of 
+the Party concerned” – has to be interpreted and applied, according to paragraph 1 of the 
+Appendix to the Charter, “without prejudice to Art. 13, paragraph 4”. Under this paragraph of 
+Article 13, States Parties undertake to apply the provisions referred to in paragraphs 1, 2 and 3 of 
+Article 13 “on an equal footing with their nationals to nationals of other Parties lawfully within 
+their territories, in accordance with their obligations under the European Convention on Social 
+and Medical Assistance, signed at Paris on 11 December 1953”. The Committee recalls that, 
+according to Article 1 of the 1953 European Convention, each of the Contracting Parties 
+undertakes “to ensure that nationals of the other Contracting Parties who are lawfully present in 
+any part of its territory to which this Convention applies, and who are without sufficient 
+resources, shall be entitled equally with its own nationals and on the same conditions to social 
+and medical assistance […] provided by the legislation in force from time to time in that part of 
+its territory”.
+In the Committee’s view, the wording of Article 13 paragraph 4, in combination with the “without 
+prejudice clause” provided for by paragraph 1 of the Appendix to the Charter, means that under 
+Article 13 paragraph 4 there is an obligation on States to extend the application of paragraphs 1 to 3 of 
+Article 13 (which already apply, by virtue of the Appendix, both to nationals of the territorial 
+State and to the nationals of other Parties “lawfully resident or working regularly within the 
+territory of the Party concerned”) to the nationals of other Parties who are “lawfully within their 
+territories”. 
+Therefore, the Committee considers that States having accepted not only Article 13 paragraph 1 but also 
+Article 13 paragraph 4 are under an obligation to provide adequate medical and social assistance to persons 
+in need (as provided for by the provisions of paragraphs 1 to 3 of Article 13) on an equal footing 
+with their own nationals to nationals of other Parties who lawfully resident or working regularly 
+within their territory, or otherwise lawfully present within their territories. With respect to the 
+latter category of persons, i.e. nationals of other States Parties not lawfully resident nor working 
+regularly but otherwise lawfully present within the territory of the State, any restrictions or 
+limitations that States may impose on the enjoyment of this right should accord with the 
+requirements of the European Convention on Social and Medical Assistance and the provisions 
+of Article 31 (original Charter)/ Article G (revised Charter). 
+The Committee further takes the view that the scope of Article 13 paragraph 4 in terms of persons 
+protected includes only nationals of other Parties who are legally within the territory of the Party 
+concerned. Therefore, foreigners who cannot be considered as being lawfully within the territory 
+of the State (i.e. migrants who are in an irregular situation of stay) will not in general be covered 
+by the provisions of Article 13 paragraph 4. Migrants who are in an irregular situation of stay instead come 
+within the scope of Article 13 paragraph 1, in a limited and exceptional way. In this respect, the Committee 
+recalls that “legislation or practice which denies entitlement to medical assistance to foreign 
+nationals, within the territory of a State Party, even if they are there illegally, is contrary to the 
+Charter” (International Federation of Human Rights Leagues v. France, Complaint No. 14/2003, 
+decision on the merits of 8 September 2004, § 32), and that any restrictions of the personal scope 
+of the provisions of the Charter should not be read in such a way as to deprive foreigners coming 
+within the category of unlawfully present migrants of the protection of the most basic rights 
+enshrined in the Charter, or to impair their fundamental rights such as the right to life or to 
+physical integrity or the right to human dignity (Defence for Children International v. Belgium, 
+Complaint No. 69/2011, decision on the merits of 23 October 2012, § 28; Defence for Children 
+International v. the Netherlands, Complaint No. 47/2008, decision on the merits of 20 October 
+2009, § 19; International Federation of Human Rights Leagues v. France, Complaint No. 
+14/2003, decision on the merits of 8 September 2004, §§ 30 and 31).
+For this reason, the Committee considers that by virtue of the provisions of Article 13 paragraph 1 of the 
+Charter, which state that any person who is without adequate resources be granted adequate 
+assistance and, in case of sickness, the care necessitated by his condition, States Parties are under 
+an obligation to provide foreign migrants who are in an irregular situation of stay in the territory 
+of the State with urgent medical assistance and such basic social assistance as is necessary to 
+cope with an immediate state of need (accommodation, food, emergency care and clothing). As a 
+result, it will consider issues in respect of this obligation within the framework of Article 13 paragraph 1 of 
+the Charter, rather than under Article 13 paragraph 4 as was previously its practice.
+This statement of interpretation will be applied when examining the next reports on Article 13 in 
+2017.
+
+---
+
+[doc_section] Part_II_Art_19_Para_2 — Paragraph 2
+to adopt appropriate measures within their own jurisdiction to facilitate the departure, journey and reception of such workers and their families, and to provide, within their own jurisdiction, appropriate services for health, medical attention and good hygienic conditions during the journey;
+
+---
+
+[doc_section] Part_II_Art_19_Para_1 — Paragraph 1
+to maintain or to satisfy themselves that there are maintained adequate and free services to assist such workers, particularly in obtaining accurate information, and to take all appropriate steps, so far as national laws and regulations permit, against misleading propaganda relating to emigration and immigration;
+
+---
+
+[doc_section] Part_II_Art_19_Para_12 — Paragraph 12
+to promote and facilitate, as far as practicable, the teaching of the migrant worker's mother tongue to the children of the migrant worker.
+
+---
+
+[Observation/Statement] III_Ob_-19/Ob — Conclusions III - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+In response to a request made by the government of one of the Contracting Parties in the course 
+of the third cycle of supervision, the Committee confirmed its previous ruling that the wording of 
+paragraph 6 of Article 19 ("to facilitate ... the reunion of the family of a foreign worker") indeed 
+appears to oblige a State which accepts it to take special steps to aid foreign workers to find 
+accommodation, unless conditions on the housing market are such that no steps are necessary.
+
+---
+
+[Observation/Statement] XX-4_035_05 — Conclusions XX-4 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+16. Article 19 paragraph 6 – housing requirements 
+The Committee recalls that restrictions on family reunion which take the form of requirements 
+for sufficient or suitable accommodation to house family members should not be so restrictive as 
+to prevent any family reunion (Conclusions IV (1975), Norway). The Committee considers that 
+states are entitled to impose such accommodation requirements in a proportionate manner so as 
+to protect the interests of the family. Nevertheless, taking into account the obligation to facilitate 
+family reunion as far as possible under Article 19 paragraph 6, States Parties should not apply such 
+requirements in a blanket manner which precludes the possibility for exemptions to be made in 
+respect of particular categories of cases, or for consideration of individual circumstances. 
+The Committee considers that restrictions on the exercise of the right to family reunion should be 
+subject to an effective mechanism of appeal or review, which provides an opportunity for 
+consideration of the individual merits of the case consistent with the principles of proportionality 
+and reasonableness.
+
+---
+
+[Observation/Statement] 2015_163_05 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+16. Article 19 paragraph 6 – housing requirements 
+The Committee recalls that restrictions on family reunion which take the form of requirements 
+for sufficient or suitable accommodation to house family members should not be so restrictive as 
+to prevent any family reunion (Conclusions IV (1975), Norway). The Committee considers that 
+states are entitled to impose such accommodation requirements in a proportionate manner so as 
+to protect the interests of the family. Nevertheless, taking into account the obligation to facilitate 
+family reunion as far as possible under Article 19 paragraph 6, States Parties should not apply such 
+requirements in a blanket manner which precludes the possibility for exemptions to be made in 
+respect of particular categories of cases, or for consideration of individual circumstances. 
+The Committee considers that restrictions on the exercise of the right to family reunion should be 
+subject to an effective mechanism of appeal or review, which provides an opportunity for 
+consideration of the individual merits of the case consistent with the principles of proportionality 
+and reasonableness.
+
+---
+
+[doc_section] A_96_12 — Appendix to: Article 13, paragraph 4
+Governments not Parties to the European Convention on Social and Medical Assistance may ratify the Charter in respect of this paragraph provided that they grant to nationals of other Parties a treatment which is in conformity with the provisions of the said convention.
+
+---
+
+[Observation/Statement] XX-4_035_07 — Conclusions XX-4 - Statement of interpretation - Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+18. Article 19 paragraph 8 – expulsions in case of threat to national security, or offence against public interest or morality
+The Committee has previously interpreted Article 19 paragraph 8 as obliging ‘States to prohibit by law the 
+expulsion of migrants lawfully residing in their territory, except where they are a threat to 
+national security, or offend against public interest or morality’ (Conclusions VI, Cyprus, p. 126.)
+Such expulsions can only be in conformity with the Charter if they are ordered by a court or a 
+judicial authority, or an administrative body whose decisions are subject to judicial review. Any 
+such expulsion should only be ordered in situations where the individual concerned has been 
+convicted of a serious criminal offence, or has been involved in activities which constitute a 
+substantive threat to national security, the public interest or public morality. Expulsion orders 
+must be proportionate, taking into account all aspects of the non-nationals’ behaviour as well as 
+the circumstances and the length of time of his/her presence in the territory of the State. The 
+individual’s connection or ties with both the host state and the state of origin, as well as the 
+strength of any family relationships that he/she may have formed during this period, must also be 
+considered to determine whether expulsion is proportionate.
+All foreign migrants served with expulsion orders must have also a right of appeal to a court or 
+other independent body.
+
+---
+
+[Observation/Statement] 2015_163_07 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+18. Article 19 paragraph 8 – expulsions in case of threat to national security, or offence against public interest or morality
+The Committee has previously interpreted Article 19 paragraph 8 as obliging ‘States to prohibit by law the 
+expulsion of migrants lawfully residing in their territory, except where they are a threat to 
+national security, or offend against public interest or morality’ (Conclusions VI, Cyprus, p. 126.)
+Such expulsions can only be in conformity with the Charter if they are ordered by a court or a 
+judicial authority, or an administrative body whose decisions are subject to judicial review. Any 
+such expulsion should only be ordered in situations where the individual concerned has been 
+convicted of a serious criminal offence, or has been involved in activities which constitute a 
+substantive threat to national security, the public interest or public morality. Expulsion orders 
+must be proportionate, taking into account all aspects of the non-nationals’ behaviour as well as 
+the circumstances and the length of time of his/her presence in the territory of the State. The 
+individual’s connection or ties with both the host state and the state of origin, as well as the 
+strength of any family relationships that he/she may have formed during this period, must also be 
+considered to determine whether expulsion is proportionate.
+All foreign migrants served with expulsion orders must have also a right of appeal to a court or 
+other independent body.
+
+---
+
+[Observation/Statement] XIX-4_035_06/Ob — Conclusions XIX-4 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 6
+Statement of interpretation on Article 19 paragraph 6
+The Committee notes that with regard to the implementation of Article 19 paragraph 6, several States have 
+invoked the application of the Directive of the European Union (EU) 2003/86/EC on the right to 
+family reunification. In this regard, the Committee recalls that it rules on the Charter and not on 
+EU law. In any case, it notes that the above directive, expressis verbis, is without prejudice to 
+more favourable provisions of the 1961 Charter.
+Referring to its decision of 23 June 2010 on the merits of Collective Complaint No. 55 
+Confédération générale du Travail (CGT) v. France (§§ 31-42), the Committee concludes that 
+the above-mentioned directive contains provisions allowing the member states concerned to 
+adopt and apply rules that infringe Article 19 paragraph 6 of the 1961 Charter. 
+These provisions concern in particular:
+a) the length of residence requirement for migrant workers wishing to be joined by members of 
+their family. 
+In this connection, the Committee has always considered (cf. Conclusions I, Germany), taking 
+account of the provisions of the European Convention on the Legal Status of Migrant Workers 
+(ETS No. 93), that a length of more than one year is excessive and, consequently, in breach of 
+the 1961 Charter.
+b) the exclusion of social assistance from the calculation of the income of a migrant worker who 
+has applied for family reunion (in connection with the criteria relating to available means). 
+The Committee notes that the Court of Justice of the EU (CJEU) has already limited the 
+possibility provided by the above-mentioned Directive to restrict family reunification on the 
+ground of available income (see CJEU judgment of 4 March 2010, case Chakroun, C-578/ 08, 
+paragraph 48). 
+The Committee recalls in this respect that migrant workers who have sufficient income to 
+provide for the members of their families should not be automatically denied the right to family 
+reunion because of the origin of such income, in so far as they are legally entitled to the benefits 
+they may receive. 
+In view of the above and of the relevant case-law of the European Court of Human Rights 
+(ECtHR) – see judgment of 19 February 1996, Gül v. Switzerland, No. 23218/94 – the 
+Committee considers that the above-mentioned exclusion is such as to prevent family reunion 
+rather than facilitating it. It accordingly constitutes a restriction likely to deprive the obligation 
+laid down in Article 19 paragraph 6 of its substance and is consequently not in conformity with the 1961 
+Charter.
+c) the requirement that members of the migrant worker’s family sit language and/or integration 
+tests to be allowed to enter the country, or pass these tests once they are in the country to be 
+granted leave to remain. 
+In this connection, the Committee considers that, in so far as this requirement, because of its 
+particularly stringent nature, discourages applications for family reunion, it constitutes a 
+condition likely to prevent family reunion rather than facilitating it. It accordingly constitutes a 
+restriction likely to deprive the obligation laid down in Article 19 paragraph 6 of its substance and is 
+consequently not in conformity with the 1961 Charter.
+d) the fact that family reunion is ruled out for children between the ages of 18 and 21 in member 
+states of the European Union where the statutory age of majority is eighteen. 
+In this connection, in view of the appendix to the 1961 Charter on its scope as regards protected 
+persons and the statements of interpretation previously issued on the subject (cf. Conclusions V, 
+1977 and Conclusions VII, 1984), the Committee recalls that the rejection of applications for 
+family reunion in respect of children between the ages of 18 and 21 – for economic or for health 
+reasons – is not compatible with the 1961 Charter.
+
+---
+
+[Observation/Statement] I_Ob_-58/Ob — Conclusions I - Statement of interpretation - Article 16 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 16
+Statement of interpretation on Article 16 
+This article, which states the family’s right to economic, legal and social protection, must be seen 
+in conjunction with a number of other provisions in the Charter, such as Articles 14 and 17, that 
+aim rather to give scope to the individual in our highly developed society, than to remedy a need, 
+as Article 13 does.  All these provisions are clearly founded on the idea that, since the industrial 
+revolution and the social upheavals it produced, the modern state has had to take on certain new 
+tasks and, in particular, as provided in Article 16, to create the living conditions necessary to 
+give the family its full scope. The traditional affirmation of the family as the fundamental unit of 
+society is maintained in Article 16, which, however, adds the idea that family welfare cannot 
+henceforth be left to individual effort, as in the liberal epoch.  Acceptance of these principles led 
+the authors of Article 16 to lay down in it an obligation to implement a true family policy which 
+was intended to operate in those fields where the needs of families become particularly pressing 
+because of the restricted means they have available to meet them.
+In the Committee’s opinion, a family policy of this sort must take the form of diversified action 
+planned in harmony with and as a supplement to existing arrangements for assistance and social 
+security.
+Article 16 of the Charter was accepted by all the Contracting States whose two-yearly reports the 
+Committee was required to examine.
+The Committee observed, in examining the reports, that, in view of the vast field covered by 
+Article 16, as indicated above, it would not be able to judge whether or not a Contracting State 
+that had accepted the article complied with its undertakings unless that state provided in its 
+report sufficient information on the various sectors concerned, in particular on the national 
+system of family benefits, alleviation of certain expenses in favour of families, social and 
+cultural amenities available to them, arrangements for their participation in the safeguarding of 
+their interests, legal protection for the family, particularly in cases of marital disputes, provision 
+of family housing and the economic situation of families in national terms.
+Having examined the first governmental reports submitted to it, the Committee was pleased to 
+observe that, except in the case of one government which had given insufficient information in 
+its report, all the states had, in general, fulfilled their undertakings under Article 16.  True, there 
+were still certain gaps.  In the case, more particularly, of adaptation of housing to meet family 
+needs, such apparent omissions might be put down to insufficient information; other 
+shortcomings lay in an insufficiency of facilities for looking after children under school-age 
+during the day.  But in no case were the gaps observed such as to alter the general judgment 
+given above.
+
+---
+
+[ADMISSIBILITY;MERITS] cc-82-2012-dadmissandmerits — Decision on admissibility and the merits: European Committee for Home-Based Priority Action for the Child and the Family (EUROCEF) v. France, Complaint No. 82/2012
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+8. EUROCEF asks the Committee to find:
+- a violation of Article 16 of the Charter because the right to family allowances
+should not be part of a conditional arrangement;
+- a violation of Article E read in conjunction with Article 16 because, firstly, only
+families receiving family allowances are affected and, secondly, when the
+measure is applied, all the siblings in the family are penalised;
+- a violation of Article 30 because families suffering or at risk of suffering poverty
+are affected;
+- a violation of Article E read in conjunction with Article 30 because families are
+treated unequally according to their stock of intellectual knowledge and their
+interpersonal skills. Some families without difficulties will be entirely capable of
+finding and giving legitimate reasons or valid excuses for the absence of their
+child whereas others, encountering language or literacy problems or failing to
+master the means of contacting the school, will be incapable of doing so,
+making them much more prone to economic sanctions.
+B – The respondent Government
+9. The Government asks the Committee to find that there was no violation of
+Articles 16 and 30, alone or read in conjunction with Article E of the Charter, on the
+ground that the purpose of re-establishing the system for the suspension of family
+allowances is to make use of every possible means of addressing truancy and
+enable appropriate measures to be taken in cases where the child’s absence reflects
+the abdication of parental responsibility. For this purpose, Act No. 2010-1127
+establishes a range of graduated responses and provides for the suspension of
+allowances only as a last resort, at the end of a process which enables every family
+to make comments and account for its difficulties and be offered parental support
+measures.
+- 4 -
+
+---
+
+[Observation/Statement] 2002_163_05/Ob — Conclusions 2002 - Statement of interpretation - Article 12 paragraph 4, and Article 16 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 12 paragraph 4, 16
+Interpretative Statement on the link between Articles 12 paragraph 4 and 16
+With respect to Article 12 paragraph 4 and Article 16 the Committee took note of the detailed arguments 
+provided by certain governments in reply to the question asked in the general introduction to 
+Conclusions XV-1 (p. 26) on the non-payment of family benefit for children who do not reside in 
+the country which pays the benefit.
+In the light of the arguments presented, the Committee has decided no longer to address this 
+issue in its conclusions relating to Article 16. It emphasises that family members who are in the 
+territory of a Contracting Party in accordance with the right to family reunion guaranteed by 
+Article 19 paragraph 6 must be afforded equal treatment with nationals in all aspects related to the 
+protection of the family.
+At the same time, however, the Committee has decided to maintain its interpretation of 
+Article 12 paragraph 4 in respect of the non-payment of family benefit for children who do not reside in 
+the country which pays the benefit.
+
+---
+
+[Observation/Statement] I_Ob_-1/Ob — Conclusions I - Statement of interpretation - Article 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1
+Statement of interpretation on Article 1 
+This Article aims to ensure the effective exercise of the right to work; its four paragraphs deal 
+with various aspects of employment policy.  (In the Committees’s opinion, it is of fundamental 
+importance, in the general context of the Charter, for the effective exercise of several essential 
+rights set forth in the Charter is inconceivable unless the right to work is guaranteed first.)  
+Moreover, Article 1 of the Charter does not merely state a principle; it also specifies the means 
+whereby the Contracting States must apply it:
+-  full employment;
+-  free choice of occupation;
+-  free employment services;
+-  vocational guidance, training and rehabilitation.
+Furthermore, the scope of certain of its provisions is very wide, since they contain dynamic 
+elements implying continuous action on the part of the States which have accepted them.
+From a study of the first governmental reports submitted in accordance with Article 21 of the 
+Charter, the Committee noted that the right to work is very widely recognised in the countries 
+concerned.  This conclusion needs qualifying in respect of two points only:
+The first point relates to the attainment of full employment.  The Committee observed that in two 
+of the countries whose first biennial reports were considered a certain degree of regional 
+imbalance appeared to persist and that, in one of the two, unemployment had even risen rather 
+considerably.
+The second point concerns one of the fundamental aspects of the free choice of occupation – the 
+prohibition of all forms of discrimination in the matter of employment.  The Committee found 
+that at least one country had still some way to go in eradicating discrimination against women.
+
+---
+
+[Observation/Statement] XII-2_Ob_-1/Ob — Conclusions XII-2 - Statement of interpretation - Article 1 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 4
+Observation
+The Committee recalled its observation of a general character set out in Conclusions XII-1, 
+which stated that "the purpose of Article 1 of the Charter being to ensure the effective exercise of 
+the right to work, the Committee specified that in order to satisfy the requirements of Article 1 
+para. 4, a State must not only have institutions providing vocational guidance, training and 
+rehabilitation, but must also ensure access to the institutions for all those interested, including 
+foreigners, nationals of the States parties to the Charter, and the disabled."
+
+---
+
+[Observation/Statement] XII-1_Ob_-1/Ob — Conclusions XII-1 - Statement of interpretation - Article 1 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 4
+Observation
+The purpose of Article 1 of the Charter being to ensure the effective exercise of the right to 
+work, the Committee specified that in order to satisfy the requirements of Article 1 para. 4, a 
+State must not only have institutions providing vocational guidance, training and rehabilitation, 
+but must also ensure access to the institutions for all those interested, including foreigners, 
+nationals of the States parties to the Charter, and the disabled.
+
+---
+
+[Observation/Statement] 2015_163_10 — Conclusions 2015 - Statement of interpretation - The rights of refugees under the Charter
+Références des pays liés : 
+Références des articles liés : 
+21. The rights of refugees under the Charter 
+The Committee emphasises the urgent and unconditional need to treat with solidarity and dignity 
+the men, women and children who arrive on European territory, and who have a right under 
+international law and the relevant national and European laws to the protection of European 
+States as refugees, as described by the 1951 Convention on the Status of Refugees. It is even 
+more important in light of the current humanitarian crisis resulting from the exodus of such 
+people from their homes. Those people are driven by circumstances which prevail in their 
+homelands to seek refuge from war, terror, torture or persecution, and to build a safer and better 
+life for themselves outside the borders of their country of origin. Their proper integration into the 
+European societies which welcome them is the best way to ensure their safety and well-being.
+The Committee considers that the obligations undertaken by the States Parties by virtue of the 
+European Social Charter are appropriate to promote and to firmly establish the prompt social 
+integration of refugees in the host societies. It recalls that these obligations require a response to 
+the specific needs of refugees and asylum seekers, such as courses for learning the language of 
+the host state; the recognition of their qualifications; the liberal administration of the right to 
+family reunion; and the right to undertake gainful employment and thus contribute to the 
+economy. 
+The Committee underlines that States Parties must ensure that everyone within their territory is 
+treated with dignity and without discrimination. This means not only to ensure respect for their 
+civil rights, but also to support their physical and mental integrity, and to recognise their 
+fundamental human needs of community and belonging. The fundamental rights of every human 
+being which bind the international community are universal, indivisible and interdependent. The 
+social and economic integration of every individual is an essential part of their right to lead a 
+dignified life.
+In recognition of this, the Committee reiterates that the rights guaranteed by the Charter are to be 
+enjoyed to the fullest extent possible by refugees (cf. Conclusions XVII-1 (2004), Statement of 
+Interpretation on the personal scope of the Charter). It recalls that it has held that certain rights 
+afforded by the Charter apply to refugees and other vulnerable groups, for example Article 17 
+(Conclusions 2003, Bulgaria), Article 13 (Conclusions 2013, Bosnia and Herzegovina) and 
+Article 31 (FEANTSA v. the Netherlands, Complaint No. 86/2012, Decision on the Merits of 2 
+July 2014). It recalls that it has previously outlined the protection of stateless persons under the 
+Charter (Conclusions 2013, Statement of Interpretation on the rights of stateless persons). The 
+Committee adds to that reasoning the following observations. 
+The Appendix forms an integral part of the Charter, and the interpretation thereof, in the light of 
+its object and purpose, is thus entrusted to the European Committee of Social Rights. The 
+Appendix to the Charter reads:
+Article 1A of the 1951 Convention relating to the Status of Refugees (CSR), read in conjunction 
+with Article 1 paragraph 2 of the 19671 Protocol, defines a refugee as follows:
+“For the purposes of the present Convention, the term “refugee” shall apply to any person who: 
+(2) owing to well-founded fear of being persecuted for reasons of race, religion, nationality, 
+membership of a particular social group or political opinion, is outside the country of his 
+nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of 
+that country; or who, not having a nationality and being outside the country of his former 
+habitual residence, is unable or, owing to such fear, is unwilling to return to it.” 
+A refugee as contemplated by the CSR and its 1967 Protocol is thus anyone who has fled the 
+country of his nationality or habitual residence, and is unwilling, through well-founded fear of 
+being persecuted, to return to it. Having regard to the above definition, the Committee underlines 
+that the protection of a refugee under the CSR, and his or her resultant protection under the 
+Charter, does not depend on the administrative recognition of refugee status by a State, which is 
+done by the granting of asylum.
+The Committee recalls that the Charter is a living instrument dedicated to the values which 
+inspired it, namely dignity, autonomy, equality and solidarity. It must be interpreted so as to give 
+life and meaning to fundamental social rights (FIDH v. France, Complaint No. 14/2003, 
+Decision on the Merits of 8 September 2004, §29). The Charter should also so far as possible be 
+interpreted in harmony with other rules of international law (Defence for Children International 
+(DCI) v. the Netherlands, Complaint No. 47/2008, Decision on the Merits of 20 October 2009, 
+§35).
+In this respect, the Committee points out that Article 25 paragraph 1 of the United Nations 
+Universal Declaration of Human Rights sets out the following with regard to the universal right 
+to an adequate standard of living: 
+“Everyone has the right to a standard of living adequate for the health and well-being of himself 
+and of his family, including food, clothing, housing and medical care and necessary social 
+services, and the right to security in the event of unemployment, sickness, disability, widowhood, 
+old age or other lack of livelihood in circumstances beyond his control.” 
+The Committee further notes that the Committee of Ministers of the Council of Europe in its 
+Recommendation No. R(2000)3 (Adopted on 19 January 2000 at the 694th meeting of the 
+Ministers’ Deputies), has recommended that Member States: 
+"[…] recognise, at national level, an individual universal and enforceable right to the 
+satisfaction of basic material needs (as a minimum: food, clothing, shelter and basic medical 
+care) for persons in situations of extreme hardship." 
+"The exercise of this right should be open to all citizens and foreigners, whatever the latters’ 
+position under national rules on the status of foreigners, and in the manner determined by 
+national authorities." 
+Having in mind the same concerns, the Committee recalls that in European Federation of 
+National Organisations working with the Homeless (FEANTSA) v. the Netherlands, Complaint 
+No. 86/2012, Decision on the Merits of 2 July 2014, it held that the right to emergency shelter 
+and to other emergency social assistance is not limited to those belonging to certain vulnerable 
+groups, but extends to all individuals in a precarious situation, pursuant to the principle of 
+upholding their human dignity and the protection of their fundamental rights. 
+The Committee considers that certain social rights directly related to the right to life and human 
+dignity are part of a “non-derogable core” of rights which protect the dignity of all people. Those 
+rights therefore must be guaranteed to refugees, and should be assured for all displaced persons.
+The wording of the Appendix to the Charter demonstrates the express undertaking to provide 
+“treatment as favourable as possible” to the persons it covers. The Committee thus considers that 
+the rights contained in the Charter should as far as possible be guaranteed to refugees on an equal 
+footing with other persons subject to the jurisdiction of the host State. It is therefore incumbent 
+upon them to take meaningful steps towards the achievement of equality for refugees under each 
+article of the Charter by which they are bound. In any case, as is expressly stated in the Appendix 
+to the Charter, the treatment of refugees must not be less favourable than that guaranteed by the 
+CSR. When the achievement of a right in question is exceptionally complex and particularly 
+expensive to resolve, States Parties must attempt to achieve the objectives of the Charter within a 
+reasonable time, with measurable progress and making maximum use of available resources (cf. 
+Autism-Europe v. France, Complaint No. 13/2002, Decision on the Merits of 4 November 2003, 
+§53).
+The CSR grants social and economic rights to refugees with reference to three levels of 
+protection. Article 7 paragraph 1 CSR provides that “[e]xcept where this Convention contains 
+more favourable provisions, a Contracting State shall accord to refugees the same treatment as is 
+accorded to aliens generally”. Other provisions of the Convention guarantee that States Parties 
+afford refugees treatment equal to that of nationals, while some provide for “the most favourable 
+treatment accorded to nationals of a foreign country”, and others “treatment as favourable as 
+possible, and in any event, not less favourable than that accorded to aliens generally in the same 
+circumstances”.
+The CSR coincides with the Charter in guaranteeing many social and economic rights to 
+refugees.
+Refugees must be accorded treatment equal to nationals in respect of elementary education 
+(Article 22 CSR), which is guaranteed by Article 17 paragraph 1 of the Charter; and public relief and 
+assistance (Article 23 CSR), which is accorded under Article 13 of the Charter (social and 
+medical assistance) and implied by Article 30 of the Charter (the right to protection against 
+poverty and social exclusion).
+Labour legislation and social security (Article 24 CSR) are the areas of greatest correspondence 
+between the two instruments. The following Articles of the Charter all cover rights for which the 
+CSR guarantees the same treatment as nationals: Article 2 (working hours, holidays with pay, 
+overtime arrangements); Article 4 (remuneration); Article 6 (the enjoyment of the benefits of 
+collective bargaining); Article 7 (a minimum age of employment, young persons’ employment 
+rights and apprenticeships); Article 8 (rights of women in the workplace); Article 10 (training 
+opportunities); Article 11 (healthcare); Article 12§§1, 2, 3 (the right to social security covering 
+healthcare, sickness, unemployment, old age, employment injury or disease, family benefits and 
+maternity benefits); Article 16 (family benefits); 19 paragraph 7 (access to courts); and Article 23 (rights of 
+the elderly). 
+The CSR guarantees the right to the most favourable treatment accorded to nationals of a foreign 
+country in respect of the right to belong to trade unions (Article 15 CSR), which is guaranteed by 
+Articles 5 and 19 paragraph 4 of the Charter; and the right to engage in wage-earning employment (Article 
+17 CSR), which is guaranteed by Articles 1 and 18 of the Charter.
+Finally, the CSR guarantees treatment as favourable as possible and, in any event, not less 
+favourable than that accorded to aliens generally in the same circumstances, in relation to the 
+right to self-employment (Article 18 CSR), which is covered in Article 1 and 18 of the Charter; 
+the right to access to housing (Article 21 CSR), which is dealt with under Articles 16 and 31 of 
+the Charter; and the right to further education (Article 22 CSR), which is guaranteed by Article 
+10 (vocational education) and Article 17 (secondary education) of the Charter. 
+The rights contained within the CSR are to be guaranteed without discrimination (Article 3 
+CSR). Certain articles of the Charter explicitly prohibit discrimination in a number of 
+circumstances (e.g. Article 1 paragraph 2 (discrimination in employment); Article 15 (discrimination on 
+the grounds of disability); Article 20 (discrimination on grounds of sex)). The application of the 
+rights guaranteed by the Charter must also be secured without discrimination, pursuant to Article 
+E of the Revised Charter, or must take account of the preamble of the 1961 Charter.
+The CSR guarantees the right to free access to the courts of law, with refugees enjoying the same 
+treatment as nationals in respect of legal assistance or court fees. Many of the Charter provisions 
+require effective mechanisms for their exercise, including the right to appeal against decisions of 
+the relevant authorities. The Committee considers that refugees must enjoy the same treatment in 
+respect of juridical procedures involving their rights under the Charter.
+Finally, Article 32 of the CSR stipulates that the Contracting States shall not expel a refugee 
+lawfully on their territory save on grounds of national security or public order, in which case 
+expulsion shall take place only in pursuance of a decision reached in accordance with due 
+process of law. The Committee thus considers that refugees must be guaranteed the protection of 
+the Charter in respect of expulsion (cf. Article 19 paragraph 8) on an equal footing with nationals of other 
+States Parties to the Charter. 
+The Committee therefore requests that all States Parties provide up-to-date and complete 
+information relevant to the situation of refugees and displaced persons on their territory, in their 
+reports concerning the rights identified in this Statement of Interpretation. Where specific 
+measures apply to such persons these should be clearly described, and any difference of 
+treatment in relation to the treatment of other persons subject to their jurisdiction should be 
+justified with reference to the principles of Article 31 of the 1961 Charter and Article G of the 
+Revised Charter.
+________________________
+1In respect of Turkey, the instrument of accession stipulates that "the Government of Turkey 
+maintains the provisions of the declaration made under section B of article 1 of the Convention 
+relating to the Status of Refugees, done at Geneva on 28 July 1951, according to which it applies 
+the Convention only to persons who have become refugees as a result of events occurring in 
+Europe, and also the reservation clause made upon ratification of the Convention to the effect 
+that no provision of this Convention may be interpreted as granting to refugees greater rights 
+than those accorded to Turkish citizens in Turkey".
+
+---
+
+[Observation/Statement] XVI-1_035_03/Ob — Conclusions XVI-1 - Statement of interpretation - Article 12 paragraph 4, and Article 16 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 12 paragraph 4, 16
+Interpretative Statement on Articles 12 paragraph 4 and 16
+With respect to Article 12 paragraph 4 and Article 16 the Committee took note of the detailed arguments 
+provided by certain governments in reply to the question asked in the general introduction to 
+Conclusions XV-1 (p. 26) on the non-payment of family benefit for children who do not reside in 
+the country which pays the benefit. 
+In the light of the arguments presented, the Committee has decided no longer to address this 
+issue in its conclusions relating to Article 16. It emphasises that family members who are in the 
+territory of a Contracting Party in accordance with the right to family reunion guaranteed by 
+Article 19 paragraph 6 must be afforded equal treatment with nationals in all aspects related to the 
+protection of the family.
+At the same time, however, the Committee has decided to maintain its interpretation of Article 
+12 paragraph 4 in respect of the non-payment of family benefit for children who do not reside in the 
+country which pays the benefit.
+
+---
+
+[Observation/Statement] II_Ob_-11/Ob — Conclusions II - Statement of interpretation - Article 18 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 18
+Statement of interpretation on Article 18 
+Paragraphs 1, 2 and 3 of Article 18 mean that every State which has accepted the obligations 
+contained in those paragraphs in respect of the nationals of other States bound by the Charter 
+undertakes:
+1.  to apply existing regulations on the right to engage in a gainful occupation in its territory in a 
+spirit of liberality;
+2.  to simplify existing formalities and reduce or abolish chancery dues and other charges 
+payable by foreign workers or their employers;
+3.  to liberalise, individually or collectively, regulations governing the employment of foreign 
+workers.
+The very wording of these provisions gives them, as was stressed (see Conclusions I (1969), 
+General Introduction, para. 13), a dynamic character, implying an evolution of the provisions and 
+of their application, which should be shown in every biennial report.
+However, since there seem to have been certain misunderstanding it must be pointed out that:
+1.  the undertakings entered into by virtue of these paragraphs are not concerned with entry into 
+the territories of Contracting Parties, but only with the pursuit of a gainful occupation in those 
+territories (see Appendix to the Charter).
+2.  a Contracting State cannot be required to report further progress in every biennial report, if 
+the liberal spirit in which the existing rules are applied, the simplicity of formalities and the 
+liberal nature of the regulations are already such that the State in question can be regarded as 
+completely satisfying the undertakings entered into. For instance, as already recognise in the 
+Committee’s Conclusions I (United Kingdom, Article 18), where no specific regulation exists, 
+there can obviously be no question of liberalising its application. It is for the States concerned to 
+furnish any useful information on the matter in their biennial reports.
+3.  The Committee also pointed out that under paragraph 18 of Part I of the Charter "the nationals 
+of any one of the Contracting Parties have the right to engage in any gainful occupation in the 
+territory of any one of the others on a footing of equality with nationals of the latter, subject to 
+restrictions based on cogent economic or social reasons". Article 18, paragraphs 1 to 3, must be 
+interpreted in the light of that definition of principle, and it is for the Contracting States to 
+provide evidence, in their biennial reports, of any "cogent economic or social reasons" to account 
+for the wider or narrower scope of their efforts to meet the commitments contained in Article 18.
+With these considerations in mind, the Committee defined the interpretation of the relevant 
+paragraphs in Article 18 as follows:
+1.  Any regulation which de jure or de facto restricts an authorisation to engage in a gainful 
+occupation to s specific post for a specific employer cannot be regarded as satisfactory. To tie an 
+employed person to an enterprise by the threat of being obliged to leave the host country if he 
+loses that job, in fact constitutes an infringement of t he freedom of the individual such that it 
+cannot be regarded as evidence of "a spirit of liberality" or of liberal regulations. Moreover, 
+economic or social reasons might justify restricting the employment of aliens to specific types of 
+jobs in certain occupational and geographical sectors, but not the obligation to remain in the 
+employment of a specific enterprise.
+2.  "Liberal" regulations should normally make it possible for the foreign worker gradually to 
+have access to activities other than those he was authorised to engage in when entering the host 
+country, and to be perfectly free to do so after a certain period of residence or of activity in his 
+occupation. In the Committee’s view, this interpretation of the provisions of Article 18 could not, 
+in any way, be regarded as prejudicing the provisions of the European Convention on 
+Establishment, as laid down in the Appendix to the Charter.
+3.  The letter and spirit of Article 18 mean that the situation of national of States bound by the 
+Charter should gradually become as far as possible like that of nationals.
+The above interpretations lead to the following conclusions:
+To satisfy the obligations arising from paragraphs 1, 2 and 3 of Article 18, the government of a 
+Contracting Party must establish:
+-  either that, during the period covered by the report, the application of the legislation in force 
+has been liberal and that progress has been made in the direction of simplification and increased 
+liberality with respect to the nationals of other Contracting Parties;
+-  or else, that the previous situation was already such that no new progress was necessary for the 
+obligations concerned to be regarded as fulfilled.
+
+Answer:

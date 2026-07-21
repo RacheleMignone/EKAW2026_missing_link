@@ -1,0 +1,1618 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I was granted asylum in Bergen, Norway in 2016. I immediately began the process of family reunification for my wife and two children, who were in Jordan. The Norwegian immigration authorities requested multiple rounds of additional documentation, scheduled and then cancelled three interviews, and did not reach a decision for over three years. Does the European Social Charter say anything about the right of migrant workers and refugees to be reunited with their families in the host country, and about the timeliness of such procedures?"
+
+Context:
+[doc_section] A_96_15 — Appendix to: Article 19, paragraph 6
+For the purpose of applying this provision, the term 'family of a foreign worker' is understood to mean at least the worker's spouse and unmarried children, as long as the latter are considered to be minors by the receiving State and are dependent on the migrant worker.
+
+---
+
+[doc_section] Part_II_Art_19_Para_6 — Paragraph 6
+to facilitate as far as possible the reunion of the family of a foreign worker permitted to establish himself in the territory;
+
+---
+
+[doc_section] Part_II_Art_19_Para_10 — Paragraph 10
+to extend the protection and assistance provided for in this article to self-employed migrants insofar as such measures apply;
+
+---
+
+[Observation/Statement] 2015_163_06 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 6, and Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6, 19 paragraph 8
+17. Article 19 paragraph 6 and 19 paragraph 8 – the right of families to remain 
+The Committee considers that upon a proper construction of the text of the Charter, the 
+possibility of the expulsion of the family members of a migrant worker is more properly dealt 
+with under Article 19 paragraph 6 on the facilitation of family reunion, rather than under Article 19 paragraph 8 
+which concerns only the expulsion of a migrant worker. It therefore decides henceforth to assess 
+whether the expulsion of family members of a migrant worker is in conformity with the Charter 
+under Article 19 paragraph 6.
+
+---
+
+[Observation/Statement] XX-4_035_06 — Conclusions XX-4 - Statement of interpretation - Article 19 paragraph 6, and Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6, 19 paragraph 8
+17. Article 19 paragraph 6 and 19 paragraph 8 – the right of families to remain
+The Committee considers that upon a proper construction of the text of the Charter, the 
+possibility of the expulsion of the family members of a migrant worker is more properly dealt 
+with under Article 19 paragraph 6 on the facilitation of family reunion, rather than under Article 19 paragraph 8 
+which concerns only the expulsion of a migrant worker. It therefore decides henceforth to assess 
+whether the expulsion of family members of a migrant worker is in conformity with the Charter 
+under Article 19 paragraph 6.
+
+---
+
+[doc_section] Part_I_Point_19 — Point 19
+Migrant workers who are nationals of a Party and their families have the right to protection and assistance in the territory of any other Party.
+
+---
+
+[doc_section] A_96_12 — Appendix to: Article 13, paragraph 4
+Governments not Parties to the European Convention on Social and Medical Assistance may ratify the Charter in respect of this paragraph provided that they grant to nationals of other Parties a treatment which is in conformity with the provisions of the said convention.
+
+---
+
+[doc_section] Part_I_Point_27 — Point 27
+All persons with family responsibilities and who are engaged or wish to engage in employment have a right to do so without being subject to discrimination and as far as possible without conflict between their employment and family responsibilities.
+
+---
+
+[Observation/Statement] 2015_163_04 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+15. Article 19 paragraph 6 – language and integration tests
+The Committee acknowledges that States may take measures to encourage the integration of 
+migrant workers and their family members. It notes the importance of such measures in 
+promoting economic and social cohesion. 
+However, the Committee considers that requirements that family members pass language and/or 
+integration tests or complete compulsory courses, whether imposed prior to or after entry to the 
+State, may impede rather than facilitate family reunion and therefore are contrary to Article 19 paragraph 6 
+of the Charter where they:
+a) have the potential effect of denying entry or the right to remain to family members of a 
+migrant worker, or
+b) otherwise deprive the right guaranteed under Article 19 paragraph 6 of its substance, for example by 
+imposing prohibitive fees, or by failing to consider specific individual circumstances such as age, 
+level of education or family or work commitments.
+
+---
+
+[Observation/Statement] XX-4_035_04 — Conclusions XX-4 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+15. Article 19 paragraph 6 – language and integration tests
+The Committee acknowledges that States may take measures to encourage the integration of 
+migrant workers and their family members. It notes the importance of such measures in 
+promoting economic and social cohesion. However, the Committee considers that requirements 
+that family members pass language and/or integration tests or complete compulsory courses, 
+whether imposed prior to or after entry to the State, may impede rather than facilitate family 
+reunion and therefore are contrary to Article 19 paragraph 6 of the Charter where they:
+a) have the potential effect of denying entry or the right to remain to family members of a 
+migrant worker, or
+b) otherwise deprive the right guaranteed under Article 19 paragraph 6 of its substance, for example by 
+imposing prohibitive fees, or by failing to consider specific individual circumstances such as age, 
+level of education or family or work commitments.
+
+---
+
+[doc_section] A_96_0_2 — Appendix to: Scope of the Revised European Social Charter in terms of persons protected
+Each Party will grant to refugees as defined in the Convention relating to the Status of Refugees, signed in Geneva on 28 July 1951 and in the Protocol of 31 January 1967, and lawfully staying in its territory, treatment as favourable as possible, and in any case not less favourable than under the obligations accepted by the Party under the said convention and under any other existing international instruments applicable to those refugees.
+
+---
+
+[Observation/Statement] XX-4_035_08 — Conclusions XX-4 - Statement of interpretation - The rights of refugees under the Charter
+Références des pays liés : 
+Références des articles liés : 
+19. The rights of refugees under the Charter 
+The Committee emphasises the urgent and unconditional need to treat with solidarity and dignity 
+the men, women and children who arrive on European territory, and who have a right under 
+international law and the relevant national and European laws to the protection of European 
+States as refugees, as described by the 1951 Convention on the Status of Refugees. It is even 
+more important in light of the current humanitarian crisis resulting from the exodus of such 
+people from their homes. Those people are driven by circumstances which prevail in their 
+homelands to seek refuge from war, terror, torture or persecution, and to build a safer and better 
+life for themselves outside the borders of their country of origin. Their proper integration into the 
+European societies which welcome them is the best way to ensure their safety and well-being.
+The Committee considers that the obligations undertaken by the States Parties by virtue of the 
+European Social Charter are appropriate to promote and to firmly establish the prompt social 
+integration of refugees in the host societies. It recalls that these obligations require a response to 
+the specific needs of refugees and asylum seekers, such as courses for learning the language of 
+the host state; the recognition of their qualifications; the liberal administration of the right to 
+family reunion; and the right to undertake gainful employment and thus contribute to the 
+economy. 
+The Committee underlines that States Parties must ensure that everyone within their territory is 
+treated with dignity and without discrimination. This means not only to ensure respect for their 
+civil rights, but also to support their physical and mental integrity, and to recognise their 
+fundamental human needs of community and belonging. The fundamental rights of every human 
+being which bind the international community are universal, indivisible and interdependent. The 
+social and economic integration of every individual is an essential part of their right to lead a 
+dignified life.
+In recognition of this, the Committee reiterates that the rights guaranteed by the Charter are to be 
+enjoyed to the fullest extent possible by refugees (cf. Conclusions XVII-1 (2004), Statement of 
+Interpretation on the personal scope of the Charter). It recalls that it has held that certain rights 
+afforded by the Charter apply to refugees and other vulnerable groups, for example Article 17 
+(Conclusions 2003, Bulgaria), Article 13 (Conclusions 2013, Bosnia and Herzegovina) and 
+Article 31 (FEANTSA v. the Netherlands, Complaint No. 86/2012, Decision on the Merits of 2 
+July 2014). It recalls that it has previously outlined the protection of stateless persons under the 
+Charter (Conclusions 2013, Statement of Interpretation on the rights of stateless persons). The 
+Committee adds to that reasoning the following observations. 
+The Appendix forms an integral part of the Charter, and the interpretation thereof, in the light of 
+its object and purpose, is thus entrusted to the European Committee of Social Rights. The 
+Appendix to the Charter reads:
+Article 1A of the 1951 Convention relating to the Status of Refugees (CSR), read in conjunction 
+with Article 1 paragraph 2 of the 1967 Protocol1, defines a refugee as follows:
+“For the purposes of the present Convention, the term “refugee” shall apply to any person who: 
+(2) owing to well-founded fear of being persecuted for reasons of race, religion, nationality, 
+membership of a particular social group or political opinion, is outside the country of his 
+nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of 
+that country; or who, not having a nationality and being outside the country of his former 
+habitual residence, is unable or, owing to such fear, is unwilling to return to it.” 
+A refugee as contemplated by the CSR and its 1967 Protocol is thus anyone who has fled the 
+country of his nationality or habitual residence, and is unwilling, through well-founded fear of 
+being persecuted, to return to it. Having regard to the above definition, the Committee underlines 
+that the protection of a refugee under the CSR, and his or her resultant protection under the 
+Charter, does not depend on the administrative recognition of refugee status by a State, which is 
+done by the granting of asylum.
+The Committee recalls that the Charter is a living instrument dedicated to the values which 
+inspired it, namely dignity, autonomy, equality and solidarity. It must be interpreted so as to give 
+life and meaning to fundamental social rights (FIDH v. France, Complaint No. 14/2003, 
+Decision on the Merits of 8 September 2004, §29). The Charter should also so far as possible be 
+interpreted in harmony with other rules of international law (Defence for Children International 
+(DCI) v. the Netherlands, Complaint No. 47/2008, Decision on the Merits of 20 October 2009, 
+§35).
+In this respect, the Committee points out that Article 25 paragraph 1 of the United Nations 
+Universal Declaration of Human Rights sets out the following with regard to the universal right 
+to an adequate standard of living: 
+ “Everyone has the right to a standard of living adequate for the health and well-being of himself 
+and of his family, including food, clothing, housing and medical care and necessary social 
+services, and the right to security in the event of unemployment, sickness, disability, widowhood, 
+old age or other lack of livelihood in circumstances beyond his control.” 
+The Committee further notes that the Committee of Ministers of the Council of Europe in its 
+Recommendation No. R(2000)3 (Adopted on 19 January 2000 at the 694th meeting of the 
+Ministers’ Deputies), has recommended that Member States: 
+"[…] recognise, at national level, an individual universal and enforceable right to the 
+satisfaction of basic material needs (as a minimum: food, clothing, shelter and basic medical 
+care) for persons in situations of extreme hardship." 
+"The exercise of this right should be open to all citizens and foreigners, whatever the latters’ 
+position under national rules on the status of foreigners, and in the manner determined by 
+national authorities." 
+Having in mind the same concerns, the Committee recalls that in European Federation of 
+National Organisations working with the Homeless (FEANTSA) v. the Netherlands, Complaint 
+No. 86/2012, Decision on the Merits of 2 July 2014, it held that the right to emergency shelter 
+and to other emergency social assistance is not limited to those belonging to certain vulnerable 
+groups, but extends to all individuals in a precarious situation, pursuant to the principle of 
+upholding their human dignity and the protection of their fundamental rights. The Committee 
+considers that certain social rights directly related to the right to life and human dignity are part 
+of a “non-derogable core” of rights which protect the dignity of all people. Those rights therefore 
+must be guaranteed to refugees, and should be assured for all displaced persons.
+The wording of the Appendix to the Charter demonstrates the express undertaking to provide 
+“treatment as favourable as possible” to the persons it covers. The Committee thus considers that 
+the rights contained in the Charter should as far as possible be guaranteed to refugees on an equal 
+footing with other persons subject to the jurisdiction of the host State. It is therefore incumbent 
+upon them to take meaningful steps towards the achievement of equality for refugees under each 
+article of the Charter by which they are bound. In any case, as is expressly stated in the Appendix 
+to the Charter, the treatment of refugees must not be less favourable than that guaranteed by the 
+CSR. When the achievement of a right in question is exceptionally complex and particularly 
+expensive to resolve, States Parties must attempt to achieve the objectives of the Charter within a 
+reasonable time, with measurable progress and making maximum use of available resources (cf. 
+Autism-Europe v. France, Complaint No. 13/2002, Decision on the Merits of 4 November 2003, 
+§53).
+The CSR grants social and economic rights to refugees with reference to three levels of 
+protection. Article 7 paragraph 1 CSR provides that “[e]xcept where this Convention contains 
+more favourable provisions, a Contracting State shall accord to refugees the same treatment as is 
+accorded to aliens generally”. Other provisions of the Convention guarantee that States Parties 
+afford refugees treatment equal to that of nationals, while some provide for “the most favourable 
+treatment accorded to nationals of a foreign country”, and others “treatment as favourable as 
+possible, and in any event, not less favourable than that accorded to aliens generally in the same 
+circumstances”.
+The CSR coincides with the Charter in guaranteeing many social and economic rights to 
+refugees.
+Refugees must be accorded treatment equal to nationals in respect of elementary education 
+(Article 22 CSR), which is guaranteed by Article 17 paragraph 1 of the Charter; and public relief and 
+assistance (Article 23 CSR), which is accorded under Article 13 of the Charter (social and 
+medical assistance) and implied by Article 30 of the Charter (the right to protection against 
+poverty and social exclusion).
+Labour legislation and social security (Article 24 CSR) are the areas of greatest correspondence 
+between the two instruments. The following Articles of the Charter all cover rights for which the 
+CSR guarantees the same treatment as nationals: Article 2 (working hours, holidays with pay, 
+overtime arrangements); Article 4 (remuneration); Article 6 (the enjoyment of the benefits of 
+collective bargaining); Article 7 (a minimum age of employment, young persons’ employment 
+rights and apprenticeships); Article 8 (rights of women in the workplace); Article 10 (training 
+opportunities); Article 11 (healthcare); Article 12§§1, 2, 3 (the right to social security covering 
+healthcare, sickness, unemployment, old age, employment injury or disease, family benefits and 
+maternity benefits); Article 16 (family benefits); 19 paragraph 7 (access to courts); and Article 23 (rights of 
+the elderly). 
+The CSR guarantees the right to the most favourable treatment accorded to nationals of a foreign 
+country in respect of the right to belong to trade unions (Article 15 CSR), which is guaranteed by 
+Articles 5 and 19 paragraph 4 of the Charter; and the right to engage in wage-earning employment (Article 
+17 CSR), which is guaranteed by Articles 1 and 18 of the Charter.
+Finally, the CSR guarantees treatment as favourable as possible and, in any event, not less 
+favourable than that accorded to aliens generally in the same circumstances, in relation to the 
+right to self-employment (Article 18 CSR), which is covered in Article 1 and 18 of the Charter; 
+the right to access to housing (Article 21 CSR), which is dealt with under Articles 16 and 31 of 
+the Charter; and the right to further education (Article 22 CSR), which is guaranteed by Article 
+10 (vocational education) and Article 17 (secondary education) of the Charter. 
+The rights contained within the CSR are to be guaranteed without discrimination (Article 3 
+CSR). Certain articles of the Charter explicitly prohibit discrimination in a number of 
+circumstances (e.g. Article 1 paragraph 2 (discrimination in employment); Article 15 (discrimination on 
+the grounds of disability); Article 20 (discrimination on grounds of sex)). The application of the 
+rights guaranteed by the Charter must also be secured without discrimination, pursuant to Article 
+E of the Revised Charter, or must take account of the preamble of the 1961 Charter.
+The CSR guarantees the right to free access to the courts of law, with refugees enjoying the same 
+treatment as nationals in respect of legal assistance or court fees. Many of the Charter provisions 
+require effective mechanisms for their exercise, including the right to appeal against decisions of 
+the relevant authorities. The Committee considers that refugees must enjoy the same treatment in 
+respect of juridical procedures involving their rights under the Charter.
+Finally, Article 32 of the CSR stipulates that the Contracting States shall not expel a refugee 
+lawfully on their territory save on grounds of national security or public order, in which case 
+expulsion shall take place only in pursuance of a decision reached in accordance with due 
+process of law. The Committee thus considers that refugees must be guaranteed the protection of 
+the Charter in respect of expulsion (cf. Article 19 paragraph 8) on an equal footing with nationals of other 
+States Parties to the Charter. 
+The Committee therefore requests that all States Parties provide up-to-date and complete 
+information relevant to the situation of refugees and displaced persons on their territory, in their 
+reports concerning the rights identified in this Statement of Interpretation. Where specific 
+measures apply to such persons these should be clearly described, and any difference of 
+treatment in relation to the treatment of other persons subject to their jurisdiction should be 
+justified with reference to the principles of Article 31 of the 1961 Charter and Article G of the 
+Revised Charter.
+________________________
+1In respect of Turkey, the instrument of accession stipulates that "the Government of Turkey 
+maintains the provisions of the declaration made under section B of article 1 of the Convention 
+relating to the Status of Refugees, done at Geneva on 28 July 1951, according to which it applies 
+the Convention only to persons who have become refugees as a result of events occurring in 
+Europe, and also the reservation clause made upon ratification of the Convention to the effect 
+that no provision of this Convention may be interpreted as granting to refugees greater rights 
+than those accorded to Turkish citizens in Turkey".
+
+---
+
+[Observation/Statement] 2015_163_10 — Conclusions 2015 - Statement of interpretation - The rights of refugees under the Charter
+Références des pays liés : 
+Références des articles liés : 
+21. The rights of refugees under the Charter 
+The Committee emphasises the urgent and unconditional need to treat with solidarity and dignity 
+the men, women and children who arrive on European territory, and who have a right under 
+international law and the relevant national and European laws to the protection of European 
+States as refugees, as described by the 1951 Convention on the Status of Refugees. It is even 
+more important in light of the current humanitarian crisis resulting from the exodus of such 
+people from their homes. Those people are driven by circumstances which prevail in their 
+homelands to seek refuge from war, terror, torture or persecution, and to build a safer and better 
+life for themselves outside the borders of their country of origin. Their proper integration into the 
+European societies which welcome them is the best way to ensure their safety and well-being.
+The Committee considers that the obligations undertaken by the States Parties by virtue of the 
+European Social Charter are appropriate to promote and to firmly establish the prompt social 
+integration of refugees in the host societies. It recalls that these obligations require a response to 
+the specific needs of refugees and asylum seekers, such as courses for learning the language of 
+the host state; the recognition of their qualifications; the liberal administration of the right to 
+family reunion; and the right to undertake gainful employment and thus contribute to the 
+economy. 
+The Committee underlines that States Parties must ensure that everyone within their territory is 
+treated with dignity and without discrimination. This means not only to ensure respect for their 
+civil rights, but also to support their physical and mental integrity, and to recognise their 
+fundamental human needs of community and belonging. The fundamental rights of every human 
+being which bind the international community are universal, indivisible and interdependent. The 
+social and economic integration of every individual is an essential part of their right to lead a 
+dignified life.
+In recognition of this, the Committee reiterates that the rights guaranteed by the Charter are to be 
+enjoyed to the fullest extent possible by refugees (cf. Conclusions XVII-1 (2004), Statement of 
+Interpretation on the personal scope of the Charter). It recalls that it has held that certain rights 
+afforded by the Charter apply to refugees and other vulnerable groups, for example Article 17 
+(Conclusions 2003, Bulgaria), Article 13 (Conclusions 2013, Bosnia and Herzegovina) and 
+Article 31 (FEANTSA v. the Netherlands, Complaint No. 86/2012, Decision on the Merits of 2 
+July 2014). It recalls that it has previously outlined the protection of stateless persons under the 
+Charter (Conclusions 2013, Statement of Interpretation on the rights of stateless persons). The 
+Committee adds to that reasoning the following observations. 
+The Appendix forms an integral part of the Charter, and the interpretation thereof, in the light of 
+its object and purpose, is thus entrusted to the European Committee of Social Rights. The 
+Appendix to the Charter reads:
+Article 1A of the 1951 Convention relating to the Status of Refugees (CSR), read in conjunction 
+with Article 1 paragraph 2 of the 19671 Protocol, defines a refugee as follows:
+“For the purposes of the present Convention, the term “refugee” shall apply to any person who: 
+(2) owing to well-founded fear of being persecuted for reasons of race, religion, nationality, 
+membership of a particular social group or political opinion, is outside the country of his 
+nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of 
+that country; or who, not having a nationality and being outside the country of his former 
+habitual residence, is unable or, owing to such fear, is unwilling to return to it.” 
+A refugee as contemplated by the CSR and its 1967 Protocol is thus anyone who has fled the 
+country of his nationality or habitual residence, and is unwilling, through well-founded fear of 
+being persecuted, to return to it. Having regard to the above definition, the Committee underlines 
+that the protection of a refugee under the CSR, and his or her resultant protection under the 
+Charter, does not depend on the administrative recognition of refugee status by a State, which is 
+done by the granting of asylum.
+The Committee recalls that the Charter is a living instrument dedicated to the values which 
+inspired it, namely dignity, autonomy, equality and solidarity. It must be interpreted so as to give 
+life and meaning to fundamental social rights (FIDH v. France, Complaint No. 14/2003, 
+Decision on the Merits of 8 September 2004, §29). The Charter should also so far as possible be 
+interpreted in harmony with other rules of international law (Defence for Children International 
+(DCI) v. the Netherlands, Complaint No. 47/2008, Decision on the Merits of 20 October 2009, 
+§35).
+In this respect, the Committee points out that Article 25 paragraph 1 of the United Nations 
+Universal Declaration of Human Rights sets out the following with regard to the universal right 
+to an adequate standard of living: 
+“Everyone has the right to a standard of living adequate for the health and well-being of himself 
+and of his family, including food, clothing, housing and medical care and necessary social 
+services, and the right to security in the event of unemployment, sickness, disability, widowhood, 
+old age or other lack of livelihood in circumstances beyond his control.” 
+The Committee further notes that the Committee of Ministers of the Council of Europe in its 
+Recommendation No. R(2000)3 (Adopted on 19 January 2000 at the 694th meeting of the 
+Ministers’ Deputies), has recommended that Member States: 
+"[…] recognise, at national level, an individual universal and enforceable right to the 
+satisfaction of basic material needs (as a minimum: food, clothing, shelter and basic medical 
+care) for persons in situations of extreme hardship." 
+"The exercise of this right should be open to all citizens and foreigners, whatever the latters’ 
+position under national rules on the status of foreigners, and in the manner determined by 
+national authorities." 
+Having in mind the same concerns, the Committee recalls that in European Federation of 
+National Organisations working with the Homeless (FEANTSA) v. the Netherlands, Complaint 
+No. 86/2012, Decision on the Merits of 2 July 2014, it held that the right to emergency shelter 
+and to other emergency social assistance is not limited to those belonging to certain vulnerable 
+groups, but extends to all individuals in a precarious situation, pursuant to the principle of 
+upholding their human dignity and the protection of their fundamental rights. 
+The Committee considers that certain social rights directly related to the right to life and human 
+dignity are part of a “non-derogable core” of rights which protect the dignity of all people. Those 
+rights therefore must be guaranteed to refugees, and should be assured for all displaced persons.
+The wording of the Appendix to the Charter demonstrates the express undertaking to provide 
+“treatment as favourable as possible” to the persons it covers. The Committee thus considers that 
+the rights contained in the Charter should as far as possible be guaranteed to refugees on an equal 
+footing with other persons subject to the jurisdiction of the host State. It is therefore incumbent 
+upon them to take meaningful steps towards the achievement of equality for refugees under each 
+article of the Charter by which they are bound. In any case, as is expressly stated in the Appendix 
+to the Charter, the treatment of refugees must not be less favourable than that guaranteed by the 
+CSR. When the achievement of a right in question is exceptionally complex and particularly 
+expensive to resolve, States Parties must attempt to achieve the objectives of the Charter within a 
+reasonable time, with measurable progress and making maximum use of available resources (cf. 
+Autism-Europe v. France, Complaint No. 13/2002, Decision on the Merits of 4 November 2003, 
+§53).
+The CSR grants social and economic rights to refugees with reference to three levels of 
+protection. Article 7 paragraph 1 CSR provides that “[e]xcept where this Convention contains 
+more favourable provisions, a Contracting State shall accord to refugees the same treatment as is 
+accorded to aliens generally”. Other provisions of the Convention guarantee that States Parties 
+afford refugees treatment equal to that of nationals, while some provide for “the most favourable 
+treatment accorded to nationals of a foreign country”, and others “treatment as favourable as 
+possible, and in any event, not less favourable than that accorded to aliens generally in the same 
+circumstances”.
+The CSR coincides with the Charter in guaranteeing many social and economic rights to 
+refugees.
+Refugees must be accorded treatment equal to nationals in respect of elementary education 
+(Article 22 CSR), which is guaranteed by Article 17 paragraph 1 of the Charter; and public relief and 
+assistance (Article 23 CSR), which is accorded under Article 13 of the Charter (social and 
+medical assistance) and implied by Article 30 of the Charter (the right to protection against 
+poverty and social exclusion).
+Labour legislation and social security (Article 24 CSR) are the areas of greatest correspondence 
+between the two instruments. The following Articles of the Charter all cover rights for which the 
+CSR guarantees the same treatment as nationals: Article 2 (working hours, holidays with pay, 
+overtime arrangements); Article 4 (remuneration); Article 6 (the enjoyment of the benefits of 
+collective bargaining); Article 7 (a minimum age of employment, young persons’ employment 
+rights and apprenticeships); Article 8 (rights of women in the workplace); Article 10 (training 
+opportunities); Article 11 (healthcare); Article 12§§1, 2, 3 (the right to social security covering 
+healthcare, sickness, unemployment, old age, employment injury or disease, family benefits and 
+maternity benefits); Article 16 (family benefits); 19 paragraph 7 (access to courts); and Article 23 (rights of 
+the elderly). 
+The CSR guarantees the right to the most favourable treatment accorded to nationals of a foreign 
+country in respect of the right to belong to trade unions (Article 15 CSR), which is guaranteed by 
+Articles 5 and 19 paragraph 4 of the Charter; and the right to engage in wage-earning employment (Article 
+17 CSR), which is guaranteed by Articles 1 and 18 of the Charter.
+Finally, the CSR guarantees treatment as favourable as possible and, in any event, not less 
+favourable than that accorded to aliens generally in the same circumstances, in relation to the 
+right to self-employment (Article 18 CSR), which is covered in Article 1 and 18 of the Charter; 
+the right to access to housing (Article 21 CSR), which is dealt with under Articles 16 and 31 of 
+the Charter; and the right to further education (Article 22 CSR), which is guaranteed by Article 
+10 (vocational education) and Article 17 (secondary education) of the Charter. 
+The rights contained within the CSR are to be guaranteed without discrimination (Article 3 
+CSR). Certain articles of the Charter explicitly prohibit discrimination in a number of 
+circumstances (e.g. Article 1 paragraph 2 (discrimination in employment); Article 15 (discrimination on 
+the grounds of disability); Article 20 (discrimination on grounds of sex)). The application of the 
+rights guaranteed by the Charter must also be secured without discrimination, pursuant to Article 
+E of the Revised Charter, or must take account of the preamble of the 1961 Charter.
+The CSR guarantees the right to free access to the courts of law, with refugees enjoying the same 
+treatment as nationals in respect of legal assistance or court fees. Many of the Charter provisions 
+require effective mechanisms for their exercise, including the right to appeal against decisions of 
+the relevant authorities. The Committee considers that refugees must enjoy the same treatment in 
+respect of juridical procedures involving their rights under the Charter.
+Finally, Article 32 of the CSR stipulates that the Contracting States shall not expel a refugee 
+lawfully on their territory save on grounds of national security or public order, in which case 
+expulsion shall take place only in pursuance of a decision reached in accordance with due 
+process of law. The Committee thus considers that refugees must be guaranteed the protection of 
+the Charter in respect of expulsion (cf. Article 19 paragraph 8) on an equal footing with nationals of other 
+States Parties to the Charter. 
+The Committee therefore requests that all States Parties provide up-to-date and complete 
+information relevant to the situation of refugees and displaced persons on their territory, in their 
+reports concerning the rights identified in this Statement of Interpretation. Where specific 
+measures apply to such persons these should be clearly described, and any difference of 
+treatment in relation to the treatment of other persons subject to their jurisdiction should be 
+justified with reference to the principles of Article 31 of the 1961 Charter and Article G of the 
+Revised Charter.
+________________________
+1In respect of Turkey, the instrument of accession stipulates that "the Government of Turkey 
+maintains the provisions of the declaration made under section B of article 1 of the Convention 
+relating to the Status of Refugees, done at Geneva on 28 July 1951, according to which it applies 
+the Convention only to persons who have become refugees as a result of events occurring in 
+Europe, and also the reservation clause made upon ratification of the Convention to the effect 
+that no provision of this Convention may be interpreted as granting to refugees greater rights 
+than those accorded to Turkish citizens in Turkey".
+
+---
+
+[Observation/Statement] 2011_163_06/Ob — Conclusions 2011 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 6
+Statement of interpretation on Article 19 paragraph 6
+The Committee notes that with regard to the implementation of Article 19 paragraph 6, several States have 
+invoked the application of the Directive of the European Union (EU) 2003/86/EC on the right to 
+family reunification. In this regard, the Committee recalls that it rules on the Charter and not on 
+EU law. In any case, it notes that the above directive, expressis verbis, is without prejudice to 
+more favourable provisions of the Charter.
+Referring to its decision of 23 June 2010 on the merits of Complaint No. 55/2009, Confédération 
+générale du Travail (CGT) v. France (§§ 31-42), the Committee concludes that the above-
+mentioned directive contains provisions allowing the member states concerned to adopt and 
+apply rules that infringe Article 19 paragraph 6 of the Charter. 
+These provisions concern in particular:
+a) the length of residence requirement for migrant workers wishing to be joined by members of 
+their family. 
+In this connection, the Committee has always considered (cf. Conclusions I, Germany), taking 
+account of the provisions of the European Convention on the Legal Status of Migrant Workers 
+(ETS No. 93), that a length of more than one year is excessive and, consequently, in breach of 
+the Charter.
+b) the exclusion of social assistance from the calculation of the income of a migrant worker who 
+has applied for family reunion (in connection with the criteria relating to available means). 
+The Committee notes that the Court of Justice of the EU (CJEU) has already limited the 
+possibility provided by the above-mentioned Directive to restrict family reunification on the 
+ground of available income (see CJEU judgment of 4 March 2010, case Chakroun, C-578/ 08, 
+paragraph 48). 
+The Committee recalls in this respect that migrant workers who have sufficient income to 
+provide for the members of their families should not be automatically denied the right to family 
+reunion because of the origin of such income, in so far as they are legally entitled to the benefits 
+they may receive. 
+In view of the above and of the relevant case-law of the European Court of Human Rights 
+(ECtHR) – see judgment of 19 February 1996, Gül v. Switzerland, No. 23218/94 – the 
+Committee considers that the above-mentioned exclusion is such as to prevent family reunion 
+rather than facilitating it. It accordingly constitutes a restriction likely to deprive the obligation 
+laid down in Article 19 paragraph 6 of its substance and is consequently not in conformity with the 
+Charter.
+c) the requirement that members of the migrant worker’s family sit language and/or integration 
+tests to be allowed to enter the country, or pass these tests once they are in the country to be 
+granted leave to remain. 
+In this connection, the Committee considers that, in so far as this requirement, because of its 
+particularly stringent nature, discourages applications for family reunion, it constitutes a 
+condition likely to prevent family reunion rather than facilitating it. It accordingly constitutes a 
+restriction likely to deprive the obligation laid down in Article 19 paragraph 6 of its substance and is 
+consequently not in conformity with the Charter.
+
+---
+
+[doc_section] Part_II_Art_12_Para_4_b — Sub-paragraph b
+the granting, maintenance and resumption of social security rights by such means as the accumulation of insurance or employment periods completed under the legislation of each of the Parties.
+
+---
+
+[doc_section] Part_II_Art_12_Para_4_a — Sub-paragraph a
+equal treatment with their own nationals of the nationals of other Parties in respect of social security rights, including the retention of benefits arising out of social security legislation, whatever movements the persons protected may undertake between the territories of the Parties;
+
+---
+
+[doc_section] Part_II_Art_19 — Article 19
+With a view to ensuring the effective exercise of the right of migrant workers and their families to protection and assistance in the territory of any other Party, the Parties undertake:
+
+---
+
+[Observation/Statement] XIX-4_035_06/Ob — Conclusions XIX-4 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 6
+Statement of interpretation on Article 19 paragraph 6
+The Committee notes that with regard to the implementation of Article 19 paragraph 6, several States have 
+invoked the application of the Directive of the European Union (EU) 2003/86/EC on the right to 
+family reunification. In this regard, the Committee recalls that it rules on the Charter and not on 
+EU law. In any case, it notes that the above directive, expressis verbis, is without prejudice to 
+more favourable provisions of the 1961 Charter.
+Referring to its decision of 23 June 2010 on the merits of Collective Complaint No. 55 
+Confédération générale du Travail (CGT) v. France (§§ 31-42), the Committee concludes that 
+the above-mentioned directive contains provisions allowing the member states concerned to 
+adopt and apply rules that infringe Article 19 paragraph 6 of the 1961 Charter. 
+These provisions concern in particular:
+a) the length of residence requirement for migrant workers wishing to be joined by members of 
+their family. 
+In this connection, the Committee has always considered (cf. Conclusions I, Germany), taking 
+account of the provisions of the European Convention on the Legal Status of Migrant Workers 
+(ETS No. 93), that a length of more than one year is excessive and, consequently, in breach of 
+the 1961 Charter.
+b) the exclusion of social assistance from the calculation of the income of a migrant worker who 
+has applied for family reunion (in connection with the criteria relating to available means). 
+The Committee notes that the Court of Justice of the EU (CJEU) has already limited the 
+possibility provided by the above-mentioned Directive to restrict family reunification on the 
+ground of available income (see CJEU judgment of 4 March 2010, case Chakroun, C-578/ 08, 
+paragraph 48). 
+The Committee recalls in this respect that migrant workers who have sufficient income to 
+provide for the members of their families should not be automatically denied the right to family 
+reunion because of the origin of such income, in so far as they are legally entitled to the benefits 
+they may receive. 
+In view of the above and of the relevant case-law of the European Court of Human Rights 
+(ECtHR) – see judgment of 19 February 1996, Gül v. Switzerland, No. 23218/94 – the 
+Committee considers that the above-mentioned exclusion is such as to prevent family reunion 
+rather than facilitating it. It accordingly constitutes a restriction likely to deprive the obligation 
+laid down in Article 19 paragraph 6 of its substance and is consequently not in conformity with the 1961 
+Charter.
+c) the requirement that members of the migrant worker’s family sit language and/or integration 
+tests to be allowed to enter the country, or pass these tests once they are in the country to be 
+granted leave to remain. 
+In this connection, the Committee considers that, in so far as this requirement, because of its 
+particularly stringent nature, discourages applications for family reunion, it constitutes a 
+condition likely to prevent family reunion rather than facilitating it. It accordingly constitutes a 
+restriction likely to deprive the obligation laid down in Article 19 paragraph 6 of its substance and is 
+consequently not in conformity with the 1961 Charter.
+d) the fact that family reunion is ruled out for children between the ages of 18 and 21 in member 
+states of the European Union where the statutory age of majority is eighteen. 
+In this connection, in view of the appendix to the 1961 Charter on its scope as regards protected 
+persons and the statements of interpretation previously issued on the subject (cf. Conclusions V, 
+1977 and Conclusions VII, 1984), the Committee recalls that the rejection of applications for 
+family reunion in respect of children between the ages of 18 and 21 – for economic or for health 
+reasons – is not compatible with the 1961 Charter.
+
+---
+
+[ADMISSIBILITY;IMMEDIATE_MEASURE] cc-173-2018-dadmissandimmed — Decision on admissibility and on immediate measures: International Commission of Jurists (ICJ) and European Council for Refugees and Exiles (ECRE) v. Greece, Complaint No.173/2018
+Having regard to the complaint dated 23 November 2018, registered on 30  November 2018 as No. 173/2018, lodged by the International Commission of Jurists  (ICJ) and European Council for Refugees and Exiles (ECRE) against Greece and  signed by Catherine Woollard, Secretary General of ECRE, Rosin Pillay, Europe and  Central Asia Programme Director of ICJ, requesting the Committee to find that  Greece has failed to fulfil its obligations under the European Social Charter with  regard to the rights of migrant minors to appropriate protection in breach of Articles  7§10, 11 §§ 1 and 3, 13, 16, 17 and 31 §§1 and 2 of the Revised European Social  Charter (“the Charter”);  Having regard to the observations of the Government of Greece ("the Government")  on the admissibility of the complaint, registered on 31 January 2019;  Having regard to the Response from the International Commission of Jurists  (hereinafter ICJ) and European Council for Refugees and Exiles (hereinafter ECRE)  to the Government’s observations, registered on 28 February 2019; Having regard to the Charter and, in particular to Articles 7§10, 11 §§ 1 and 3, 13,  16, 17 and 31 §§1 and 2, which read as follows:  Article 7 – The right of children and young persons to protection Part I: “Children and young persons have the right to a special protection against the physical  and moral hazards to which they are exposed.” Part II: “With a view to ensuring the effective exercise of the right of children and young  persons to protection, the Parties undertake: … 10. to ensure special protection against physical and moral dangers to which children and  young persons are exposed, and particularly against those resulting directly or indirectly from  their work. “ Article 11 – The right to protection of health   Part I: “Everyone has the right to benefit from any measures enabling him to enjoy the highest  possible standard of health attainable.” Part II: “With a view to ensuring the effective exercise of the right to protection of health, the  Parties undertake, either directly or in cooperation with public or private organisations, to take  appropriate measures designed inter alia: 1. to remove as far as possible the causes of ill-health; … 3. to prevent as far as possible epidemic, endemic and other diseases, as well as accidents.” (…)  Article 13– The right to social and medical assistance Part I: “Anyone without adequate resources has the right to social and medical assistance.” Part II: “With a view to ensuring the effective exercise of the right to social and medical  assistance, the Parties undertake: - 3 - 1. to ensure that any person who is without adequate resources and who is unable to secure  such resources either by his own efforts or from other sources, in particular by benefits under  a social security scheme, be granted adequate assistance, and, in case of sickness, the care  necessitated by his condition; 2. to ensure that persons receiving such assistance shall not, for that reason, suffer from a  diminution of their political or social rights; 3. to provide that everyone may receive by appropriate public or private services such advice  and personal help as may be required to prevent, to remove, or to alleviate personal or family  want; 4. to apply the provisions referred to in paragraphs 1, 2 and 3 of this article on an equal footing  with their nationals to nationals of other Parties lawfully within their territories, in accordance  with their obligations under the European Convention on Social and Medical Assistance,  signed at Paris on 11 December 1953.”   Article 16 – The right of the family to social, legal and economic protection   Part I: “The family as a fundamental unit of society has the right to appropriate social, legal  and economic protection to ensure its full development.” Part II: “With a view to ensuring the necessary conditions for the full development of the family,  which is a fundamental unit of society, the Parties undertake to promote the economic, legal  and social protection of family life by such means as social and family benefits, fiscal  arrangements, provision of family housing, benefits for the newly married and other  appropriate means.” Article 17 – The right of children and young persons to social, legal and economic  protection   Part I: “Children and young persons have the right to appropriate social, legal and economic  protection.” Part II: “With a view to ensuring the effective exercise of the right of children and young  persons to grow up in an environment which encourages the full development of their  personality and of their physical and mental capacities, the Parties undertake, either directly or  in co-operation with public and private organisations, to take all appropriate and necessary  measures designed: 1. a. to ensure that children and young persons, taking account of the rights and duties of their  parents, have the care, the assistance, the education and the training they need, in particular  by providing for the establishment or maintenance of institutions and services sufficient and  adequate for this purpose; b. to protect children and young persons against negligence, violence or exploitation; c. to provide protection and special aid from the state for children and young persons  temporarily or definitively deprived of their family’s support; 2. to provide to children and young persons a free primary and secondary education as well as  to encourage regular attendance at schools.” Article 31 – The right to housing Part I: “Everyone has the right to housing.” - 4 - Part II: “With a view to ensuring the effective exercise of the right to housing, the Parties  undertake to take measures designed: 1. to promote access to housing of an adequate standard; 2. to prevent and reduce homelessness with a view to its gradual elimination;” Having regard to the Charter and to the Rules of the Committee (“the Rules”), in  particular to Rule 36, which reads as follows:   Rule 36 – Immediate measures   1. Since the adoption of the decision on the admissibility of a collective complaint or at any  subsequent time during the proceedings before or after the adoption of the decision on the  merits the Committee may, at the request of a party, or on its own initiative, indicate to the  parties any immediate measure the adoption of which seems necessary with a view to  avoiding the risk of a serious irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter.   2. In case of a request of immediate measures made by a complainant organisation, the  request shall specify the reasons therefore, the possible consequences if it is not granted, and  the measures requested. A copy of the request shall forthwith be transmitted to the  respondent State. The President shall fix a date for the respondent State to make written  submissions on the request of immediate measures.   3. The Committee’s decision on immediate measures shall be accompanied by reasons and  be signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to  the parties. The Committee may request information from the respondent State on the  implementation of the indicated measures.” Having regard to the 1995 Additional Protocol to the European Social Charter  providing for a system of collective complaints (“the Protocol”); Having regard to the Rules adopted by the Committee on 29 March 2004 at its 201st  session and last revised on 26 January 2018 at its 297th session (“the Rules”); Having deliberated on 23 May 2019; Delivers the following decision, adopted on the above-mentioned date: 1. The International Commission of Jurists (ICJ) and the European Council for  Refugees and Exiles (ECRE) allege that serious systemic flaws in Greek law, policy  and practice, which deprive unaccompanied children in Greece (both on the  mainland and islands) and accompanied migrant children on the Greek islands of  rights to housing, health, social and medical assistance, education, and social, legal  and economic protection, are contrary to the obligations of Greece under the  European Social Charter. Specifically, the complainant organisations allege that said  flaws result in a violation of Articles 7§10 (right of children and young persons to  protection), 11§§1 and 3 (right to protection of health), 13 (right to social and medical  assistance), 16 (right to appropriate social, legal and economic protection for the  family), 17 (right of children and young persons to appropriate social, legal and  economic protection) and 31§§1 and 2 (right to housing) of the European Social  Charter. - 5 - 2. The complainant organisations further submit that, pending the resolution of  this complaint, Greece should take urgent measures in accordance with Rule 36 on  “Immediate measures” of the Rules of the European Committee of Social Rights. The  ICJ and ECRE submit that it is necessary to adopt said immediate measures in order  to avoid the risk of serious irreparable injury and to ensure effective respect for the  rights recognised by the European Social Charter. They assert that for migrant  children – who are in a particularly vulnerable situation – to remain in the conditions  described in this complaint for even a short period of time would result in irreparable  harm and injury, and would have a detrimental and non-reversible impact on their  development.  3. According to the ICJ and ECRE, the migrant children whose rights are the  subject of this complaint should immediately be: - removed from overcrowded Reception and Identification Centres (RIC) on the  Greek Islands and have access to appropriate accommodation facilities and  care; - provided with adequate housing of sufficient quality (that is secure, not  overcrowded, with sufficient sanitation); - provided with sufficient food and water; - provided with adequate medical assistance, including mental  health/psychological care and a healthy living environment; - provided with access to free primary and secondary education; Unaccompanied children should be: - provided with a guardian who effectively protects their interests; - provided with an assessment of the child’s best interests and their vulnerability before any decision or measure is taken concerning them; - removed from detention in police stations, pre-removal centres and RICs  where they are detained for the purposes of their “protective custody” and  ensure their immediate access to age-appropriate shelters; 4. The Greek Government deems the applicant organisations’ request for the  adoption of immediate measures unfounded. The Government considers that, in fact,  steps have been immediately taken and efforts are continuously being made, in  cooperation with all relevant actors at the international, EU, bilateral and national  levels, to tackle the challenges presented by the unprecedented refugee crisis of  recent years. The Government asserts that legislative and policy measures required  for the protection of migrant children’s rights are in place, emphasising in particular  the recent legislation concerning the guardianship of unaccompanied and separated  children. It states however that this is an ongoing process of implementation which  has not yet been finalised. THE LAW - 6 - As to the admissibility of the complaint 5. The Committee observes that, in accordance with Article 4 of the Protocol,  which was ratified by Greece on 18 June 1998 and entered into force for this State  on 18 August 1998, the complaint has been submitted in writing and concerns  Articles 7§10, 11 §§ 1 and 3, 13, 16, 17 and 31 §§1 and 2 of the Charter, provisions  accepted by Greece when it ratified the Charter on 18 March 2016. Greece is bound  by these provisions since the entry into force of the treaty in its respect on 1 May  2016. 6. Moreover, the grounds for the complaint are stated. 7. The Committee notes that, in accordance with Articles 1 b) and 3 of the  Protocol, the International Commission of Jurists (ICJ) and European Council for  Refugees and Exiles (ECRE) are international non-governmental organisations with  participative status with the Council of Europe. They are included on the list,  established by the Governmental Committee, of international non-governmental  organisations that are entitled to lodge complaints before the Committee. 8. The Committee has already considered that the ICJ has particular competence  for the purposes of the collective complaints procedure within the meaning of Article  3 of the Protocol (ICJ v. Portugal, Complaint No. 1/1998, decision on admissibility of  10 March 1999, ICJ v. the Czech Republic, Complaint No. 148/2017, decision on  admissibility of 13 September 2017). The Committee reconfirms this finding since no  change has taken place in terms of the ICJ’s competence since that earlier decision. 9. The Committee also notes that ECRE’s mission is to promote the  establishment of fair and humane European asylum policies and practices in  accordance with international human rights law. ECRE engages in legal research  and training on the application and interpretation of EU asylum law, the EU Charter of  Fundamental Rights (“CFR”) and relevant international human rights instruments,  including the 1951 Refugee Convention and the European Convention on Human  Rights. On this basis, the Committee considers that ECRE has particular  competence for the purposes of the collective complaints procedure within the  meaning of Article 3 of the Protocol. 10. The complaint lodged on behalf of the ICJ and ECRE is signed respectively by  Roisin Pillay, the ICJ’s European Director of Programmes, and Catherine Woollard,  ECRE’s Secretary General, authorised to sign documents on those entities’ behalf  and specifically to sign complaints to international human rights mechanisms. 11. The Committee considers therefore that the complaint complies with Rule 23 of  its Rules. As to the request for immediate measures - 7 - 12. The Committee underlines the exceptional character of immediate measures.  The adoption of said measures must appear “necessary with a view to avoiding the  risk of a serious and irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter” (Rule 36§1), insofar as “the aim  and purpose of the Charter, being a human rights protection instrument, is to protect  rights not merely theoretically, but also in fact” (International Commission of Jurists v.  Portugal, Complaint No. 1/1999, decision on the merits of 9 September 1999, § 32). 13. Any request for immediate measures must establish a tangible situation in  which the persons concerned by the complaint find themselves at risk of serious  irreparable injury or harm (Conference of European Churches (CEC) v. the  Netherlands, Complaint No. 90/2013, decision on immediate measures of 25 October  2013 § 2; Association for the Protection of all Children (APPROACH) Ltd v. Belgium,  Complaint No. 98/2013, decision on immediate measures of 2 December 2013, § 2).  14. The Committee notes that, according to the complainant organisations, due to  lack of accommodation coupled with placement in overcrowded facilities and/or in  detention, migrant children are deprived of a protective framework in Greece and, as  a result, are subject to conditions which are substandard and harmful. Basic care  provision, namely shelter, food, water, electricity, heating and health-care are all  reported by international and national human rights bodies and civil society  organisations to be insufficient. The absence of such facilities has a serious knock-on  effect on hygiene, sanitation and substantive physical and mental health care and  treatment, including clinical or preventative care. Instances of children suffering from  repeated bouts of the same medical or mental health problem demonstrates that  living conditions are a clear aggravator and, most likely, the root cause of the  particular illness. The inadequacy of services is compounded by a reduction in the  numbers of medical professionals working with migrant children meaning that  children are having to wait for lengthy periods of time or, worse, are simply not  getting medical treatment for their symptoms. The reported consequences have been  children self-harming and even attempting suicide. Furthermore, urgent child  protection concerns arise in such unsuitable and overpopulated living arrangements  where mixed sex and unrelated adults are also residing. Reports of sexual abuse,  violent assaults, harassment and humiliation in camps on the Greek islands  demonstrate the impact of living conditions on children’s security and safety.  15. The Government deems the organisations’ request for the adoption of  immediate measures unfounded but fails to dispel the serious concerns about the  gravity and urgency of the situation that arises from the complaint. - 8 - 16. In light of Rule 36, the Committee considers that the migrant minors whose  rights are the subject of the complaint, evidently are at risk of serious irreparable  harm to their lives. 17. Under these conditions, the Committee considers it necessary to indicate  immediate measures. 18. For these reasons, the Committee, on the basis of the report presented by  Aoife NOLAN, and without prejudice to its decision on the merits of the complaint, DECLARES, UNANIMOUSLY, THE COMPLAINT ADMISSIBLE.  Pursuant to Article 7§1 of the Protocol, requests the Executive Secretary to notify the  complainant organisation and the Respondent State of the present decision, to  transmit it to the parties to the Protocol and the States having submitted a declaration  pursuant to Article D paragraph 2 of the Charter, and to publish it on the Council of  Europe's Internet site.   Invites the Government to make written submissions on the merits of the complaint  by 31 July 2019.   Invites the ICJ and ECRE to submit a response to the Government's submissions by  a deadline which it shall determine.   Invites the Parties to the Protocol and the States having submitted a declaration  pursuant to Article D paragraph 2 of the Charter to notify by 31 July 2019 any  observations they may wish to submit.    DECIDES BY 13 VOTES AGAINST 1, THAT IT IS NECESSARY TO INDICATE TO  THE GOVERNMENT IMMEDIATE MEASURES WHICH SHOULD BE ADOPTED  AS FOLLOWS: - Adopt all possible measures with a view to avoiding serious, irreparable injury to the  integrity of migrant minors at immediate risk of life, physical and moral integrity, in  particular: - to ensure the appointment of a guardian at the time that a separated or  unaccompanied child in need of international protection is identified as well as  the effective functioning of the guardianship system; - to ensure the use of alternatives to detention of migrant children, and to  ensure in particular that unaccompanied children in police stations, pre- removal centres and Reception and Identification Centres are provided with  immediate access to age-appropriate shelters; - to ensure access to food, water, education, and appropriate shelter; - 9 - - to ensure access to health care and medical assistance, in particular by  ensuring the presence of an adequate number of medical professionals to  meet the needs of the children whose rights are the subject of this complaint; and - Ensure that all the relevant public authorities are made aware of this decision
+
+---
+
+[Observation/Statement] XX-4_035_05 — Conclusions XX-4 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+16. Article 19 paragraph 6 – housing requirements 
+The Committee recalls that restrictions on family reunion which take the form of requirements 
+for sufficient or suitable accommodation to house family members should not be so restrictive as 
+to prevent any family reunion (Conclusions IV (1975), Norway). The Committee considers that 
+states are entitled to impose such accommodation requirements in a proportionate manner so as 
+to protect the interests of the family. Nevertheless, taking into account the obligation to facilitate 
+family reunion as far as possible under Article 19 paragraph 6, States Parties should not apply such 
+requirements in a blanket manner which precludes the possibility for exemptions to be made in 
+respect of particular categories of cases, or for consideration of individual circumstances. 
+The Committee considers that restrictions on the exercise of the right to family reunion should be 
+subject to an effective mechanism of appeal or review, which provides an opportunity for 
+consideration of the individual merits of the case consistent with the principles of proportionality 
+and reasonableness.
+
+---
+
+[Observation/Statement] 2015_163_05 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+16. Article 19 paragraph 6 – housing requirements 
+The Committee recalls that restrictions on family reunion which take the form of requirements 
+for sufficient or suitable accommodation to house family members should not be so restrictive as 
+to prevent any family reunion (Conclusions IV (1975), Norway). The Committee considers that 
+states are entitled to impose such accommodation requirements in a proportionate manner so as 
+to protect the interests of the family. Nevertheless, taking into account the obligation to facilitate 
+family reunion as far as possible under Article 19 paragraph 6, States Parties should not apply such 
+requirements in a blanket manner which precludes the possibility for exemptions to be made in 
+respect of particular categories of cases, or for consideration of individual circumstances. 
+The Committee considers that restrictions on the exercise of the right to family reunion should be 
+subject to an effective mechanism of appeal or review, which provides an opportunity for 
+consideration of the individual merits of the case consistent with the principles of proportionality 
+and reasonableness.
+
+---
+
+[IMMEDIATE_MEASURE] cc-86-2012-dimmed — Decision on immediate measures: European Federation of National Organisations working with the Homeless (FEANTSA) v. the Netherlands, Complaint No. 86/2012
+Having regard to the request for immediate measures registered on 1 July 2013 and  submitted by the European Federation of National Organisations working with the  Homeless (“FEANTSA”) “to invite the Netherlands authorities to suspend the  operation of provisions in law and policy, such as residency, local connection and  other criteria, that render the housing first principle ineffective”, in particular, since  according to the complainant organisation, “there is a discrepancy between policy  and practice, that limits access to shelter to those in need”, and since in the opinion  of FEANTSA, “given the often local nature of the policies concerned, and the  divergence between them, this invitation should be extended to all relevant  authorities, including the municipalities responsible and their mandate holders”; Having regard to the response of the Government of the Netherlands (“the  Government”) registered on 9 September 2013, in which the Government argues  that, in acknowledging that the situation addressed by the complaint is not  satisfactory, it is taking measures to improve the situation and, in light of these  developments, “invites the Committee to strike the complaint off the list of pending  complaints, as provided for in Rule 39 of the Committee’s Rules” since  “the  conditions for upholding the complaint are no longer met”, and alternatively, “ invites  the Committee to postpone its consideration of the merits of the complaint at least  until after a follow-up review has been carried out”;   - 2 - Having regard to the decision on admissibility of the complaint adopted by the  Committee on 1 July 2013;  Having regard to the Charter and to the Rules of the Committee (“the Rules”), in  particular to Rule 36, which reads as follows: Rule 36 – Immediate measures 1. Since the adoption of the decision on the admissibility of a collective complaint or at any  subsequent time during the proceedings before or after the adoption of the decision on the  merits the Committee may, at the request of a party, or on its own initiative, indicate to the  parties any immediate measure the adoption of which seems necessary with a view to  avoiding the risk of a serious irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter. 2. In case of a request of immediate measures made by a complainant organisation, the  request shall specify the reasons therefore, the possible consequences if it is not granted, and  the measures requested. A copy of the request shall forthwith be transmitted to the  respondent State. The President shall fix a date for the respondent State to make written  submissions on the request of immediate measures. 3. The Committee’s decision on immediate measures shall be accompanied by reasons and  be signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to  the parties. The Committee may request information from the respondent State on the  implementation of the indicated measures.” Having deliberated on 22, 24 and 25 October 2013; Delivers the following decision, adopted on the latter date: 1. The Committee underlines the exceptional character of immediate  measures, the adoption of which must appear “necessary with a view to avoiding the  risk of a serious and irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter” (Rule 36§1), insofar as “the aim  and purpose of the Charter, being a human rights protection instrument, is to protect  rights not merely theoretically, but also in fact” (International Commission of Jurists v.  Portugal, complaint No. 1/1999, decision on the merits of 9 September 1999, § 32). 2. In light of Rule 36, it considers that the persons concerned by the  complaint evidently find themselves at risk of serious irreparable harm to their lives  and their integrity when excluded from the access to shelter. The Government  acknowledges this risk by referring to a report by the Trimbos Institute (The  Netherlands Institute of Mental Health and Addiction) under the title “Is shelter  accessible nationwide? Study of the local connection and nationwide access to  community shelter services” (report carried out at the request of the State Secretary  for Health, Welfare and Sport). It acknowledges that this report shows “that under the  current system, nationwide accessibility of shelter cannot be adequately guaranteed”. 3. Assessing the information at its disposal, the Committee considers that  the requested measure of suspension of the operation of provision in law and policy  must be rejected. Nevertheless, in the Committee’s view, the Government is also  aware of the problematic situation at stake, as illustrated by different parts of its  submissions made in response to the request for immediate measures, in which it  - 3 - states: “there is room for improvement at various levels, (…) making explicit  agreements between municipalities and institutions providing shelter, and providing  better instructions for staff”; “According to the State Secretary, municipalities are  apparently failing in practice to fulfill their statutory obligation to make community  shelter accessible nationwide to anyone who needs it. […M]unicipalities should be  ensuring that those entitled to shelter have access to it, even if they have no ties to a  given region”; “if necessary, the State Secretary will also facilitate guidelines for  institutions that provide shelters, and he will encourage these institutions and  municipalities to clarify the agreements in place with regard to the local connection”;  “in the present case, the Government acknowledges that the situation addressed by  the complaint is less than satisfactory and, in addition, is taking measures to improve  the situation”. The Committee notes this to mean that, under the margin of  appreciation concerning immigration policy, as well as under the domestic legal  standards, it is possible to find solutions in order to ensure access to shelter. 4. Under these conditions, even when taking into account the  developments highlighted by the Government, the Committee cannot accept the  invitation to strike the complaint off the list of pending complaints (Rule 39 of the  Committee’s Rules) nor “to postpone its consideration of the merits of the complaint  at least until after a follow-up review has been carried out”. In this context, the  Committee considers necessary to indicate immediate measures. 5. For these reasons, the Committee,  INVITES THE RESPONDENT GOVERNMENT TO TAKE THE IMMEDIATE  MEASURES INDICATED BELOW: - Adopt all possible measures with a view to avoiding serious, irreparable injury to  the integrity of persons at immediate risk of destitution, through the  implementation of a co-ordinated approach at national and municipal levels with a  view to ensuring that their basic needs (shelter) are met; and - Ensure that all the relevant public authorities are made aware of this decision. Requests the Executive Secretary to notify the complainant organisation and the  Respondent State of the present decision, and to publish the decision on the Internet  site of the Council of Europe
+
+---
+
+[ADMISSIBILITY;IMMEDIATE_MEASURE] cc-178-2019-dadmissandimmed — Decision on admissibility and on immediate measures: Amnesty International v. Italy, Complaint No.178/2019
+Having regard to the complaint dated and registered on 18 March 2019 as  No. 178/2019, lodged by Amnesty International against Italy and signed by Lucy  Claridge, Director Strategic Litigation of Amnesty International, requesting the  Committee to find that Italy has failed to fulfil its obligations under the European  Social Charter with regard to the right to housing for Roma people living in Italy in  breach of Article 31 read alone and Article E taken in conjunction with this provision  of the Revised European Social Charter (“the Charter”);  Having regard to the Charter and, in particular to Articles 31 and E, which read as  follows:  Article 31 – The right to housing  Part I: “Everyone has the right to housing.” Part II: “With a view to ensuring the effective exercise of the right to housing, the Parties  undertake to take measures designed:  1. to promote access to housing of an adequate standard; 2. to prevent and reduce homelessness with a view to its gradual elimination; 3. to make the price of housing accessible to those without adequate resources.”  Article E – Non-discrimination “The enjoyment of the rights set forth in this Charter shall be secured without discrimination on  any ground such as race, colour, sex, language, religion, political or other opinion, national  extraction or social origin, health, association with a national minority, birth or other status.” Having regard to the Rules adopted by the Committee on 29 March 2004 at its 201st  session and last revised on 26 January 2018 at its 297 th session (“the Rules”), in  particular to Rule 36, which reads as follows:   Rule 36 – Immediate measures   1. Since the adoption of the decision on the admissibility of a collective complaint or at any  subsequent time during the proceedings before or after the adoption of the decision on the merits the  Committee may, at the request of a party, or on its own initiative, indicate to the parties any  immediate measure the adoption of which seems necessary with a view to avoiding the risk of a  serious irreparable injury and to ensuring the effective respect for the rights recognised in the  European Social Charter.   2. In case of a request of immediate measures made by a complainant organisation, the request shall  specify the reasons therefore, the possible consequences if it is not granted, and the measures  requested. A copy of the request shall forthwith be transmitted to the respondent State. The President  shall fix a date for the respondent State to make written submissions on the request of immediate  measures.   3. The Committee’s decision on immediate measures shall be accompanied by reasons and be signed  by the President, the Rapporteur and the Executive Secretary. It shall be notified to the parties. The  Committee may request information from the respondent State on the implementation of the  indicated measures.” - 3 - Having regard to the 1995 Additional Protocol to the European Social Charter  providing for a system of collective complaints (“the Protocol”); Having deliberated on 3 and 4 July 2019; Delivers the following decision, adopted on the latter date: 1. Amnesty International alleges that Roma people in Italy continue to be victims  of widespread and systematic violations of their right to housing particularly with  respect to forced evictions, segregated and sub-standard housing and lack of access  to social housing  2. Specifically, the complainant organisation alleges that : - the continuation of forced evictions particularly affecting the Roma community  amounts to a violation of Article E in conjunction with Article 31§§1 and 2 of the  Charter; - the continued use of segregated and sub-standard housing for Roma amounts to a  violation of Article E in conjunction with Article 31§1 of the Charter;  - the failure to ensure equal access to social housing for Roma, including through the  application of discriminatory criteria for the allocation of social housing amounts to a  violation of Article E in conjunction with Article 31§3 of the Charter.  3. The Italian Government (“the Government”) has not submitted any  observations on the admissibility of the complaint. THE LAW As to the admissibility of the complaint 4. The Committee observes that, in accordance with Article 4 of the Protocol,  which was ratified by Italy on 3 November 1997 and entered into force for this State  on 1 July 1998, the complaint has been submitted in writing and concerns Article 31  of the Charter, provision accepted by Italy when it ratified the Charter on 5 July 1999,  as well as Article E. Italy is bound by these provisions since the entry into force of  this treaty in its respect on 1 September 1999. 5. Moreover, the grounds for the complaint are stated. 6. The Committee notes that, in accordance with Articles 1 (b) and 3 of the  Protocol, Amnesty International is an international non-governmental organisation  with participative status with the Council of Europe. It is included on the list,  established by the Governmental Committee, of international non-governmental  organisations that are entitled to lodge complaints before the Committee. - 4 - 7. The Committee also notes that Amnesty International’s mission is to conduct  research and activities to advance human rights at the international, regional and  national levels. The organisation has more than 7 million members and supporters  worldwide, including over 117,000 activists in Italy. The organisation is recognized as a  reliable source of research and analysis of human rights conditions around the world.  With specific regard to Roma, Amnesty International has conducted several research  missions documenting the situation of Roma with respect to the right to housing in a  number of different areas in Italy as well as in other European countries, including  France, Romania, Bulgaria and Serbia. On this basis, the Committee considers that  Amnesty International has particular competence for the purposes of the collective  complaints procedure within the meaning of Article 3 of the Protocol. 8. The complaint lodged on behalf of Amnesty International is signed by Lucy  Claridge, Director Strategic Litigation of Amnesty International, who is mandated to  sign in accordance with the organisation’s rules. 9. The Committee considers therefore that the complaint complies with Rule 23 of  its Rules. As to the adoption of immediate measures 10. While noting that the complainant organisation has not made a request for  immediate measures, the Committee recalls that it may “on its own initiative, indicate  to the parties any immediate measure the adoption of which seems necessary with a  view to avoiding the risk of a serious irreparable injury and to ensuring the effective  respect for the rights recognised in the European Social Charter” (Rule 36§1), insofar  as “the aim and purpose of the Charter, being a human rights protection instrument,  is to protect rights not merely theoretically, but also in fact” (International Commission  of Jurists v. Portugal, Complaint No. 1/1999, decision on the merits of 9 September  1999, § 32). The Committee underlines the exceptional character of immediate  measures, which are indicated only on the basis of elements establishing a tangible  situation in which the persons concerned by the complaint find themselves at risk of  serious and irreparable harm (see Conference of European Churches (CEC) v. the  Netherlands, Complaint No. 90/2013, decision on immediate measures of 25 October  2013 § 2; Association for the Protection of All Children (APPROACH) Ltd v. Belgium,  Complaint No. 98/2013, decision on immediate measures of 2 December 2013, § 2). 11. On the basis of information provided by Amnesty International, the Committee  notes that evictions carried out leave the Roma persons concerned exposed to  homelessness or to living in unacceptable living conditions. This situation gives rise  to a risk of serious and irreparable harm to the persons concerned. 12. In this context, the Committee also takes into account the decision of 17 May  2019 of the European Court of Human Rights in the case P.H. and others v. Italy,  application No. 25838/19 to apply an interim measure indicating to the Italian  Government that it should provide temporary accommodation to certain families who  were evicted from a settlement in the area of Giugliano near Naples, which is one of  the areas referred to by Amnesty International in its complaint. - 5 - 13. In light of Rule 36, the Committee considers that the Roma persons whose  rights are the subject of the complaint, find themselves at risk of serious and  irreparable harm. Under these circumstances, the Committee considers it necessary  to indicate immediate measures. 14. For these reasons, the Committee, on the basis of the report presented by  Eliane CHEMLA, and without prejudice to its decision on the merits of the complaint, UNANIMOUSLY DECLARES THE COMPLAINT ADMISSIBLE.  Pursuant to Article 7§1 of the Protocol, requests the Executive Secretary to notify the  complainant organisation and the Respondent State of the present decision, to  transmit it to the parties to the Protocol and the States having submitted a declaration  pursuant to Article D paragraph 2 of the Charter, and to publish it on the Council of  Europe's Internet site.   Invites the Government to make written submissions on the merits of the complaint  by 6 September 2019.   Invites Amnesty International to submit a response to the Government's submissions  by a deadline which it shall determine.   Invites the Parties to the Protocol and the States having submitted a declaration  pursuant to Article D paragraph 2 of the Charter to notify by 6 September 2019 any  observations they may wish to submit.  Pursuant to Article 7§2 of the Protocol, invites the international organisations of  employers or workers mentioned in Article 27§2 of the European Social Charter to  make observations by 6 September 2019. BY 13 VOTES AGAINST 1 DECIDES THAT IT IS NECESSARY TO INDICATE TO  THE GOVERNMENT IMMEDIATE MEASURES WHICH SHOULD BE ADOPTED  AS FOLLOWS: Adopt all possible measures to eliminate the risk of serious and irreparable harm to  which the persons evicted and concerned by the present complaint are exposed, in  particular: - 6 - - to ensure that persons evicted are not rendered homeless; - to ensure that evictions do not result in the persons concerned experiencing  unacceptable living conditions;  Ensure that all the relevant public authorities are made aware of this decision and  inform the Committee without delay of the measures taken to implement it
+
+---
+
+[IMMEDIATE_MEASURE] cc-90-2013-dimmed — Decision on immediate measures:  Conference of European Churches (CEC) v. the Netherlands, Complaint No. 90/2013
+Having regard to the request for immediate measures registered on 20 June 2013  and submitted by the Conference of European Churches (“the CEC”), asking the  Committee, primarily “to invite the Dutch authorities to suspend the operation of the  Linkage Act with regard to shelter, food and clothing for all persons currently  excluded through the Linkage Act, so as to prevent further harm and safeguard  health and life”, and alternatively to suspend the operation of several provisions of  domestic law (in particular, Article 16.2 of the Employment and Social Assistance Act  as well as Article 8.1 of the Social Support Act) “to such an extent that  undocumented migrants have access to shelter, food and clothing in order to  safeguard their human dignity and prevent further harm”; Having regard to the response of the Government of the Netherlands (“the  Government”), dated 2 September 2013, where the Government objects to this  request, firstly, on grounds of the “potentially far-reaching consequences” of adopting  general measures connected with the “nature of the collective right of complaint”;  secondly, the constitutional impact deriving from a suspension of an Act of  Parliament; thirdly, the fact that the existence of a possible irreparable harm is what  the parties disagree on and, therefore, immediate measures could not be adopted  before considering the merits of the complaint; as well as, finally, since the request  goes beyond the boundaries of the Charter, as it seeks a measure on behalf of  persons not covered by the provisions of the Charter;  - 2 - Having regard to the decision on the admissibility of the complaint adopted by the  Committee on 1 July 2013;  Having regard to the Charter and to the Rules of the Committee (“the Rules”), in  particular to Rule 36, which reads as follows: Rule 36 – Immediate measures 1. Since the adoption of the decision on the admissibility of a collective complaint or at any  subsequent time during the proceedings before or after the adoption of the decision on the  merits the Committee may, at the request of a party, or on its own initiative, indicate to the  parties any immediate measure the adoption of which seems necessary with a view to  avoiding the risk of a serious irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter. 2. In case of a request of immediate measures made by a complainant organisation, the  request shall specify the reasons therefore, the possible consequences if it is not granted, and  the measures requested. A copy of the request shall forthwith be transmitted to the  respondent State. The President shall fix a date for the respondent State to make written  submissions on the request of immediate measures. 3. The Committee’s decision on immediate measures shall be accompanied by reasons and  be signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to  the parties. The Committee may request information from the respondent State on the  implementation of the indicated measures.” Having deliberated on 22, 24 and 25 October 2013; Delivers the following decision, adopted on the latter date: 1. The Committee underlines the exceptional character of immediate  measures, the adoption of which must appear “necessary with a view to avoiding the  risk of a serious and irreparable injury and to ensuring the effective respect for the  rights recognized in the European Social Charter” (Rule 36§1), insofar as “the aim  and purpose of the Charter, being a human rights protection instrument, is to protect  rights not merely theoretically, but also in fact” (International Commission of Jurists v.  Portugal, Complaint No. 1/1999, decision on the merits of 9 September 1999, § 32). 2. In light of Rule 36, it considers that the persons concerned by the  complaint evidently find themselves at risk of serious irreparable harm to their lives  and their integrity when being excluded from access to shelter, food and clothing. 3. Assessing the information at its disposal, the Committee considers that  the requested measure on the suspension of the Linkage Act in toto or of two specific  provisions (of the Employment and Social Assistance Act and the Social Support Act)  must be rejected. It notes that in light of the information provided on the Dutch  situation in connection to the Complaint No. 86/2012, it is possible to find solutions in  order to not exclude irregular migrants from access to facilities relevant to the  fulfillment of their basic needs (shelter, clothing and food). 4. In this context, the Committee considers it necessary to indicate  immediate measures. - 3 - 5. For these reasons, the Committee,  INVITES THE RESPONDENT GOVERNMENT TO TAKE THE IMMEDIATE  MEASURES INDICATED BELOW: - Adopt all possible measures with a view to avoiding serious, irreparable injury to  the integrity of persons at immediate risk of destitution, through the  implementation of a co-ordinated approach at national and municipal levels with a  view to ensuring that their basic needs (shelter, clothes and food) are met; and - Ensure that all the relevant public authorities are made aware of this decision. Requests the Executive Secretary to notify the complainant organisation and the  Respondent State of the present decision and to publish the decision on the Internet  site of the Council of Europe
+
+---
+
+[Observation/Statement] IV_Ob_-18/Ob — Conclusions IV - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+The Committee considered that the term "worker" as used in the Charter applied equally to 
+female workers except in cases where the context demands a different interpretation. 
+Consequently the definition of the family of a migrant worker appearing in the Appendix of the 
+Charter includes the children (but not the husband) of a female worker.
+
+---
+
+[MERITS] cc-88-2012-dmerits — Decision on the Merits: Finnish Society of Social Rights v. Finland, Complaint No. 88/2012
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. The Association asks the Committee to find that the minimum level of several
+social security benefits is below the requirements of the European Social Charter and
+that Finland has neither maintained the social security system at a satisfactory level
+nor enhanced the system to a higher level in violation of Article 12§§1 to 3 of the
+Charter.
+B – The respondent Government
+12. The Government rejects the allegations put forward by the Association and
+asks the Committee to find that the situation in Finland is in conformity with Article
+12§§1 to 3 of the Charter.
+
+---
+
+[Observation/Statement] 2011_163_09/Ob — Conclusions 2011 - Statement of interpretation - Article 19 paragraph 9 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 9
+Statement of interpretation on Article 19 paragraph 9
+The right of migrant workers to transfer their earnings and savings includes the right to transfer 
+movable property in their possession.
+
+---
+
+[Observation/Statement] XIX-4_035_09/Ob — Conclusions XIX-4 - Statement of interpretation - Article 19 paragraph 9 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 9
+Statement of interpretation on Article 19 paragraph 9
+The right of migrant workers to transfer their earnings and savings includes the right to transfer 
+movable property in their possession.
+
+---
+
+[Observation/Statement] III_Ob_-19/Ob — Conclusions III - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+In response to a request made by the government of one of the Contracting Parties in the course 
+of the third cycle of supervision, the Committee confirmed its previous ruling that the wording of 
+paragraph 6 of Article 19 ("to facilitate ... the reunion of the family of a foreign worker") indeed 
+appears to oblige a State which accepts it to take special steps to aid foreign workers to find 
+accommodation, unless conditions on the housing market are such that no steps are necessary.
+
+---
+
+[Observation/Statement] VIII_Ob_-6/Ob — Conclusions VIII - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Observation
+When examining the application of paragraph 6 of article 19, the committee was let to state more 
+clearly the content of this provision in the light of the problems which its application seems to 
+raise in certain states.
+The aim of paragraph 6 is to oblige states to create the conditions which make family reunion 
+possible. The extent of the effort of each state is made conditional, by this provision, on the 
+objective possibilities which shape its action in this sense.
+Therefore, as paragraph 6 provides for the obligation to “facilitates as far as possible the 
+reunion…”, it should not be interpreted in the sense that it permits the adoption of restrictions 
+likely to deprive this obligation of its content.
+The Appendix to the Charter completes this rule by defining the terms “family of a foreign 
+worker” as meaning “at least his wife and dependent children under the age of 21 years”. In this 
+respect, the committee underlined that given the very terms of this Appendix, it should by no 
+means be interpreted as permitting the establishment, under the form of a general rule, of an age 
+limit lower than 21 years. But since the persons concerned must also be “independent” on the 
+migrant worker, in accordance with the said Appendix, those fulfilling the age condition could be 
+deprived o the right to family reunion in the case where it is established that they are no longer 
+dependent on the migrant worker.
+The concept of “dependent” persons should be understood, under this provision of the Charter, 
+as being that of persons who depend, for their existence, on their family, in particular because of 
+economic reason or, as the case may be, for such reasons as continuation of education without 
+remuneration or of reasons of health.
+Given the above considerations, the committee moreover thought that the principle of family 
+reunion is but an aspect of the recognition in the Charter (Article 16) of the obligation of states 
+to ensure social, legal and economic protection of the family which is regarded as "the 
+fundamental unit of society". Consequently, the application of Article 19, paragraph 6 should in 
+any case take account of the need to fulfil this obligation.
+
+---
+
+[ADMISSIBILITY;MERITS] cc-82-2012-dadmissandmerits — Decision on admissibility and the merits: European Committee for Home-Based Priority Action for the Child and the Family (EUROCEF) v. France, Complaint No. 82/2012
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+8. EUROCEF asks the Committee to find:
+- a violation of Article 16 of the Charter because the right to family allowances
+should not be part of a conditional arrangement;
+- a violation of Article E read in conjunction with Article 16 because, firstly, only
+families receiving family allowances are affected and, secondly, when the
+measure is applied, all the siblings in the family are penalised;
+- a violation of Article 30 because families suffering or at risk of suffering poverty
+are affected;
+- a violation of Article E read in conjunction with Article 30 because families are
+treated unequally according to their stock of intellectual knowledge and their
+interpersonal skills. Some families without difficulties will be entirely capable of
+finding and giving legitimate reasons or valid excuses for the absence of their
+child whereas others, encountering language or literacy problems or failing to
+master the means of contacting the school, will be incapable of doing so,
+making them much more prone to economic sanctions.
+B – The respondent Government
+9. The Government asks the Committee to find that there was no violation of
+Articles 16 and 30, alone or read in conjunction with Article E of the Charter, on the
+ground that the purpose of re-establishing the system for the suspension of family
+allowances is to make use of every possible means of addressing truancy and
+enable appropriate measures to be taken in cases where the child’s absence reflects
+the abdication of parental responsibility. For this purpose, Act No. 2010-1127
+establishes a range of graduated responses and provides for the suspension of
+allowances only as a last resort, at the end of a process which enables every family
+to make comments and account for its difficulties and be offered parental support
+measures.
+- 4 -
+
+---
+
+[Observation/Statement] II_Ob_-16/Ob — Conclusions II - Statement of interpretation - Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8 
+The first Cyprus report gave the Committee an opportunity to interpret the terms "workers 
+lawfully residing within their territories" appearing in paragraph 8 of Article 19 of the Charter; 
+the Committee specified in this connection that in order to benefit from the protection here 
+provided for, a migrant worker must be in possession of all papers legally required by the 
+country of residence for regular residence, including if need be, a residence permit and a work 
+permit.
+
+---
+
+[MERITS] cc-90-2013-dmerits — Decision on the merits: Conference of European Churches (CEC) v. the Netherlands, Complaint No. 90/2013
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+14. The complainant organisation asks the Committee to find that the right of
+undocumented adult migrants to food, clothing and shelter has not been respected,
+in violation of Article 13§4 and 31§2 of the Charter.
+B – The respondent Government
+15. The Government primarily maintains that the persons at concern in the current
+complaint, namely foreigners staying within the territory of the Netherlands in an
+irregular manner, do not fall within the scope of application of the Charter. The
+complaint should accordingly be dismissed.
+16. It subsidiarily rejects the complainant organisations’ assertions in their entirety
+and asks the Committee to declare the complaint unfounded in all respects.
+
+---
+
+[Observation/Statement] XVII-1_035_01/Ob — Conclusions XVII-1 - Statement of interpretation - Personal scope of the Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Personal Scope of the Charter
+The personal scope of the Charter is defined in the Appendix. It covers: 
+i. nationals of other Parties lawfully resident or working regularly within their territory;
+ii. refugees and stateless persons lawfully staying in their territory.
+The Committee recalls that States Parties to the Charter can extend its scope beyond the 
+minimum laid down in the Appendix.
+The Committee notes that the Parties to the Charter (in its 1961 and revised 1996 versions) have 
+guaranteed to foreigners not covered by the Charter rights identical to or inseparable from those 
+of the Charter by ratifying human rights treaties – in particular the European Convention of 
+Human Rights – or by adopting domestic rules whether constitutional, legislative or otherwise 
+without distinguishing between persons referred to explicitly in the Appendix and other non-
+nationals. In so doing, the Parties have undertaken these obligations.
+Whereas these obligations do not in principle fall within the ambit of its supervisory functions, 
+the Committee does not exclude that the implementation of certain provisions of the Charter 
+could in certain specific situations require complete equality of treatment between nationals and 
+foreigners, whether or not they are nationals of member States, Party to the Charter.
+
+---
+
+[Observation/Statement] 2004_163_01/Ob — Conclusions 2004 - Statement of interpretation - Personal Scope of the Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Personal Scope of the Charter
+The personal scope of the Charter is defined in the Appendix. It covers: 
+i. nationals of other Parties lawfully resident or working regularly within their territory;
+ii. refugees and stateless persons lawfully staying in their territory.
+The Committee recalls that States Parties to the Charter can extend its scope beyond the 
+minimum laid down in the Appendix.
+The Committee notes that the Parties to the Charter (in its 1961 and revised 1996 versions) have 
+guaranteed to foreigners not covered by the Charter rights identical to or inseparable from those 
+of the Charter by ratifying human rights treaties – in particular the European Convention of 
+Human Rights – or by adopting domestic rules whether constitutional, legislative or otherwise 
+without distinguishing between persons referred to explicitly in the Appendix and other non-
+nationals. In so doing, the Parties have undertaken these obligations.
+Whereas these obligations do not in principle fall within the ambit of its supervisory functions, 
+the Committee does not exclude that the implementation of certain provisions of the Charter 
+could in certain specific situations require complete equality of treatment between nationals and 
+foreigners, whether or not they are nationals of member States, Party to the Charter.
+
+---
+
+[Observation/Statement] 2006_Ob_1-1/Ob — Conclusions 2006 - Statement of interpretation - General observations of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 
+Comments of a general nature 
+In recent years, whether at the request of certain states party to the Charter or of certain groups of 
+countries, or on its own initiative, the Committee has received national delegations or visited 
+certain states on a number of occasions.
+Such meetings have provided an opportunity to recall the fundamental principles governing the 
+Committee’s interpretation of the Charter, which have gradually emerged from its decisions on 
+the compliance of national situations with the Charter on the basis of its examinations of national 
+reports or, later, collective complaints.
+The Social Charter is a human rights treaty. Its purpose is to apply the Universal Declaration of 
+Human Rights within Europe, as a complement to the European Convention on Human Rights. It 
+reflects the concern of countries that have ratified it to give real meaning to the notion of the 
+indivisibility and interdependence of human rights.
+While recognising, therefore, the diversity of national traditions of the Council of Europe’s 
+member states, which constitute common European social values and should not be undermined 
+by the Charter or its application, it is important to:
+•strengthen commitment to the shared values of solidarity, non-discrimination and 
+participation;
+•identify principles to ensure that the rights embodied in the Charter are applied equally 
+effectively in all the Council of Europe member states.
+Primary responsibility for implementing the European Social Charter naturally rests with 
+national authorities.  Having regard to their constitutional arrangements and their welfare and 
+industrial relations systems, these authorities may in turn delegate certain powers to local 
+authorities or the social partners. However, if they are not accompanied by appropriate 
+safeguards, such implementation arrangements may threaten compliance with undertakings 
+under the Charter.
+The 10th anniversary of the Revised European Social Charter could be an opportunity to intensify 
+the dialogue between the Committee and the countries concerned, to secure broader 
+understanding and recognition of these principles and their scope.
+Change in terminology
+Since Conclusions 2006 and XVIII-1 are being published in the year of the 10th anniversary of 
+the Revised Charter and bearing in mind the growing number of states that have ratified or will 
+ratify the Revised Charter, the Committee has decided that when it refers to the “states party to 
+the Charter” the reference is to be understood as including the Contracting Parties to the 1961 
+Charter and the Parties to the Revised Charter.
+
+---
+
+[MERITS] cc-39-2006-dmerits — Decision on the merits:  European Federation of National Organisations working with the Homeless (FEANTSA) v. France, Collective Complaint No. 39/2006
+SUBMISSIONS OF THE PARTIES
+a) The complainant organisation
+15. FEANTSA asks the Committee to find a violation by France of Article 31 of the
+Revised European Social Charter on the ground that France does not ensure an
+effective right to housing for its residents. In particular, it considers that the measures
+in place in France to reduce the number of homeless people are insufficient, that the
+construction of social housing is also insufficient, that a significant number of
+households live in poor housing conditions, notably with regard to sanitation and
+overcrowding, and argues that the implementation of legislation on the prevention of
+evictions is dysfunctional. Feantsa also alleges that the system for allocating social
+housing and the associated remedies do not function properly and that there is
+discrimination in access to housing with regard to immigrants.
+b) The defending Government
+16. The Government maintains that Article 31 of the Revised Charter on the right to
+housing has not been breached. It considers that this provision only requires States
+to “take measures”, not to achieve “results”, and that the numerous laws, policies and
+plans on housing adopted by the authorities prove that France respects this
+provision. It therefore asks the Committee to dismiss the collective complaint lodged
+by FEANTSA as lacking in foundation.
+
+---
+
+[Observation/Statement] I_Ob_-61/Ob — Conclusions I - Statement of interpretation - Article 19 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19
+Statement of interpretation on Article 19 
+This article embodies a series of provisions intended to assist and improve the legal, social and 
+material position of migrant workers and their families.
+Its peculiarity consists in its containing certain specific elements which distinguish it from most 
+of the other provisions in Part II of the Charter.  In fact, it goes beyond merely guaranteeing 
+equality of treatment as between foreign and national workers in the sense that, recognising that 
+migrants are, in fact, handicapped, it provides for the institution by the Contracting States of 
+measures which are more favourable and more positive in regard to this category of persons than 
+in regard to the states’ own nationals.
+Such being the case, the Contracting Parties should not limit the fulfilment of their obligations 
+under this article to ensuring non-discrimination between their own nationals and foreigners but 
+should pursue a positive and continuous course of action.  It is in this sense that Paragraph 6 
+stipulates that the Contracting Parties are to "facilitate as far as possible the reunion of the family 
+of a foreign worker ...".
+The application of most of the provisions contained in this article can be extended also to self-
+employed workers (cf. para. 10 of Article 19), which, incidentally, is something new by 
+comparison with earlier international instruments in this field.
+Furthermore, each Contracting Party that has accepted the provisions of Paragraphs 1, 2, 3, 9 and 
+10 of this article stands committed to various obligations, both towards nationals of other 
+Contracting Parties who are within its territories or wish to come there to work or who may wish 
+to be accompanied or joined by members of their families and towards its own nationals wishing 
+to proceed abroad for similar reasons.
+As to the Committee’s interpretation on the field of application ratione personae of this article, 
+reference should be made to the comments on Article 18.
+It should also be noted that Article 19 has not been accepted by Denmark.
+Generally speaking, the Committee found, to its regret, that the attitude adopted by states which 
+have accepted the obligations deriving from this article, as represented in the first of the reports 
+submitted by their governments, remains far from satisfactory as regards the protection and 
+assistance given to migrant workers and their families.  The situation varies, of course, from 
+country to country and varies as regards the way in which the obligations implicit in the several 
+paragraphs of Article 19 are applied, but the overall impression gained from the reports is that 
+the states concerned are not always making a big enough effort on behalf of the migrants and 
+their families.  This applies mainly as follows:
+1.  To the reception of immigrants (Para. 2), regarding which the reports mention almost nothing 
+beyond purely administrative measures and mostly disregard the social and human aspect of the 
+problem.
+2.  To co-operation between the social services of the emigration and the immigration countries 
+(Para. 3), which seems to be totally disregarded.
+3.  To the provision of accommodation (Para. 4c), regarding which it is impossible to feel 
+satisfied by a mere affirmation of legal equality between immigrants and the local nationals 
+when no indication is given of measures taken to ensure that immigrants are not, in fact, at a 
+disadvantage, as is all too apt to happen when low-cost housing is being allocated.  The 
+inadequacy of the solutions to this problem has repercussions on re-uniting the families of 
+migrant workers (Para. 6), which depends not only on administrative and legal measures but also 
+on how easy or how difficult it is to find accommodation for the family.
+
+---
+
+[Observation/Statement] XVI-1_035_05/Ob — Conclusions XVI-1 - Statement of interpretation - Article 16 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 16
+Interpretative Statement on Article 16
+In addition, the Committee considers that with the entry into force of the Revised Charter, under 
+which single-parent families come within the scope of Article 16, the same personal scope 
+should apply to Article 16 of the European Social Charter of 1961. This reflects the reality of 
+family policy in Europe, as the Committee has already noted in its conclusions regarding most 
+Contracting Parties in recent years. Accordingly, the Committee will henceforth consider the 
+legal, economic and social protection of single-parent families under Article 16 only.
+
+---
+
+[Observation/Statement] IV_Ob_-16/Ob — Conclusions IV - Statement of interpretation - Article 19 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 2
+Statement of Interpretation on Article 19 paragraph 2 
+The Committee, reviewing its interpretation of this paragraph, concluded that the obligation to 
+"provide, within their own jurisdiction, appropriate services for health, medical attention and 
+good hygienic conditions during the journey" related to migrant workers and their families 
+travelling either collectively or under the public or private arrangements for collective 
+recruitment and that the Contracting Parties could obviously not provide such services for 
+migrant workers and their families making their own travel arrangements; however, in that case, 
+the need for reception facilities would be all the greater. It would also like to make it clear that 
+"reception" must be provided at the time of arrival and the period immediately following, that is 
+to say during the weeks in which immigrant workers and their families find themselves in a 
+particularly difficult position.
+
+---
+
+[Observation/Statement] 2011_163_07/Ob — Conclusions 2011 - Statement of interpretation - Article 19 paragraph 7 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7
+The Committee considers that migrant workers residing or working lawfully in the territory of 
+the states parties must benefit from both a treatment not less favourable than that of nationals, 
+and a treatment which takes account of their specific conditions. To this end, the Committee 
+considers that any migrant worker residing or working lawfully within the territory of a state 
+party who is involved in legal or administrative proceedings and does not have counsel of his or 
+her own choosing should be advised that he/she may appoint counsel and, whenever the interests 
+of justice so require, be provided with counsel, free of charge if he or she does not have 
+sufficient means to pay the latter, as is the case for nationals or should be by virtue of the 
+European Social Charter. Under the same conditions (involvement of a migrant worker in legal 
+or administrative proceedings), whenever the interests of justice so require, a migrant worker 
+must have the free assistance of an interpreter if he or she cannot properly understand or speak 
+the national language used in the proceedings and have any necessary documents translated. 
+Such legal assistance should be extended to obligatory pre-trial proceedings.
+
+---
+
+[Observation/Statement] XIX-4_035_07/Ob — Conclusions XIX-4 - Statement of interpretation - Article 19 paragraph 7 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7
+The Committee considers that migrant workers residing or working lawfully in the territory of 
+the states parties must benefit from both a treatment not less favourable than that of nationals, 
+and a treatment which takes account of their specific conditions. To this end, the Committee 
+considers that any migrant worker residing or working lawfully within the territory of a State 
+Party who is involved in legal or administrative proceedings and does not have counsel of his or 
+her own choosing should be advised that he/she may appoint counsel and, whenever the interests 
+of justice so require, be provided with counsel, free of charge if he or she does not have 
+sufficient means to pay the latter, as is the case for nationals or should be by virtue of the 
+European Social Charter. Under the same conditions (involvement of a migrant worker in legal 
+or administrative proceedings), whenever the interests of justice so require, a migrant worker 
+must have the free assistance of an interpreter if he or she cannot properly understand or speak 
+the national language used in the proceedings and have any necessary documents translated. 
+Such legal assistance should be extended to obligatory pre-trial hearings.
+
+---
+
+[MERITS] cc-67-2011-dmerits — Decision on the merits:  Médecins du Monde - International v. France, Collective Complaint No. 67/2011
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+6. The Complaint concerns migrant Roma, mostly from Romania and Bulgaria, living
+in France in great poverty. In Médecins du Monde’s view, their rights to housing,
+education for their children, social protection and health are not respected by France. In
+addition, following the announcement of the President of France in July 2010 of a more
+repressive policy towards the Roma, their situation has deteriorated further. There has
+been a major increase in forced evictions from their camps and mass expulsions.
+- 3 -
+7. Médecins du Monde requests the Committee to find that there has been a
+violation of several provisions of the Charter (read alone or in conjunction with Article E)
+with regards to the following rights: right to housing (Articles 16, 30 and 31), right of
+migrant workers and their families to protection and assistance (Article 19§8), rights of
+the child (Article 17), right to social protection and health (Articles 11 and 13).
+B – The Government
+8. The Government accepts that the migrant Roma live in difficult conditions.
+According to it, the French authorities are taking major steps to ensure that the Roma
+have proper access to their rights under the Charter and, in so doing, have shown a
+constant desire for improvement, which the Committee must acknowledge. It points out
+that the difficulties faced by the Roma are accounted for primarily by their extremely
+vulnerable position and on no account by discrimination against them in the sphere of
+public policy.
+9. The Government therefore asks the Committee to find that there has been no
+violation of the Articles invoked.
+
+---
+
+[Observation/Statement] XVI-1_035_03/Ob — Conclusions XVI-1 - Statement of interpretation - Article 12 paragraph 4, and Article 16 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 12 paragraph 4, 16
+Interpretative Statement on Articles 12 paragraph 4 and 16
+With respect to Article 12 paragraph 4 and Article 16 the Committee took note of the detailed arguments 
+provided by certain governments in reply to the question asked in the general introduction to 
+Conclusions XV-1 (p. 26) on the non-payment of family benefit for children who do not reside in 
+the country which pays the benefit. 
+In the light of the arguments presented, the Committee has decided no longer to address this 
+issue in its conclusions relating to Article 16. It emphasises that family members who are in the 
+territory of a Contracting Party in accordance with the right to family reunion guaranteed by 
+Article 19 paragraph 6 must be afforded equal treatment with nationals in all aspects related to the 
+protection of the family.
+At the same time, however, the Committee has decided to maintain its interpretation of Article 
+12 paragraph 4 in respect of the non-payment of family benefit for children who do not reside in the 
+country which pays the benefit.
+
+---
+
+[MERITS] cc-168-2018-dmerits — Decision on the merits: European Disability Forum (EDF) and Inclusion Europe v. France, Complaint No. 168/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+15. EDF and Inclusion Europe allege that by failing to implement measures to
+guarantee sufficient and effective access for persons with disabilities to personal
+assistance, services and facilities, including those necessary for the inclusion of
+children with disabilities into mainstream education, France does not respect the right
+of persons with disabilities to live an independent life within the community, social
+integration and full participation in the life of the community in violation of Article 15§3
+of the Charter. According to the complainant organisations, this situation also prevents
+the effective enjoyment by persons with disabilities of the right to benefit from social
+welfare services (Article 14§1), the right to protection from poverty and social exclusion
+(Article 30), the right to housing (Article 31§1 and 3) and the right to protection of health
+(Article 11§1).
+16. Moreover, EDF and Inclusion Europe allege that, in the absence of effective
+access for persons with disabilities to an independent life within the community, many
+families are placed in a vulnerable situation in violation of both their right to social,
+legal and economic protection (Article 16) and the right of workers with family
+responsibilities (namely those who support their disabled family member(s)) to equal
+opportunities and equal treatment (Article 27§1). Finally, the complainant
+organisations also allege that the lack of effective access for persons with disabilities
+to an independent life within the community constitutes discrimination in violation of
+Article E of the Charter, in conjunction with each of the substantive articles that they
+invoke except Article 30.
+17. EDF and Inclusion Europe therefore ask the Committee to find a violation of
+Articles 15§3, 14§1, 11§1, 31§1 and 3, 16 and 27§1, taken alone or in conjunction
+with Article E as well as of Article 30 of the Charter.
+B – The respondent Government
+18. The Government argues that measures in the framework of the Government’s
+overall disability policy outlined in particular at the 2020 National Disability Conference,
+have been put in place in a coordinated manner to ensure that persons with disabilities
+enjoy their rights guaranteed under the Charter. In particular, the Government points
+to different measures taken or envisaged to allow persons with disabilities to have the
+opportunity to choose their place of residence, to ensure the accessibility of public
+transport and public buildings and to overcome barriers to communication and
+mobility. In addition, the Government underlines the measures taken to guarantee
+effective access for persons with disabilities to healthcare and medico-social services,
+in particular through the deployment of appropriate facilities across all regions, and
+- 5 -
+through the measures envisaged to make the financial support for persons with
+disabilities more effective.
+19. As to the allegation that the lack of effective access for persons with disabilities
+to an independent life within the community has a negative impact on their families in
+violation of Articles 16 and 27 of the Charter, the Government refers to several
+initiatives and measures taken or envisaged in order to improve the working conditions
+of caregivers for older persons and persons with disabilities.
+20. On this basis, the Government asks the Committee to reject the complaint as
+unfounded in all respects.
+
+---
+
+[MERITS] cc-86-2012-dmerits — Decision on the Merits: European Federation of National Organisations working with the Homeless (FEANTSA) v. the Netherlands, Collective Complaint No. 86/2012
+THE PARTIES’ SUBMISSIONS
+A - The complainant organisation
+18. The complainant organisation asks the Committee to find that the legislation
+and practice in the Netherlands are not in conformity with Article 13, 16, 17, 19, 30
+and 31 of the Charter, as access to emergency shelter is made subject to what is
+known as the local connection criteria, as well as to other criteria. These limitations
+affect the rights of various groups in need of shelter, namely homeless persons who
+are nationals of the respondent state, as well as migrant workers and other migrants
+residing in the Netherlands either regularly or irregularly. It invokes the said Articles
+either separately or taken together with Article E.
+19. FEANTSA further alleges a violation of the said Articles on grounds that the
+availability and quality of emergency shelters are insufficient, compromising the
+rights of women, children and young persons in need of shelter services.
+- 4 -
+2 – The respondent Government
+20. In its first submissions, the Government rejects the complainant organisation's
+assertions in their entirety and asks the Committee to declare the complaint
+unfounded in all respects.
+21. In its letter of 9 September 2013, the Government however refers to a recent
+national survey on the nationwide accessibility to emergency shelters (see
+paragraph 92). Pursuant to the information contained therein, the Government
+admits that nationwide access to emergency shelters cannot be guaranteed at all
+times but measures are being taken to remedy the situation.
+
+---
+
+[Observation/Statement] XIX-2_035_02/Ob — Conclusions XIX-2 - Statement of interpretation - Article 14 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 14 paragraph 1
+Statement of interpretation on Article 14 paragraph 1
+Article 14 paragraph 1 guarantees the right to general social welfare services. The right to benefit from 
+social welfare services must potentially apply to the whole population, which distinguishes the 
+right guaranteed by Article 14 from “the various articles of the Charter which require States to 
+provide social welfare services with a narrowly specialised objective”.
+The provision of social welfare services concerns everybody who find themselves in a situation 
+of dependency, in particular the vulnerable groups and individuals who have a social problem. 
+The Committee therefore verifies that social services are available to all categories of the 
+population who are likely to need them. It has identified the following groups: children, the 
+elderly, people with disabilities, young people in difficulty and young offenders, minorities 
+(migrants, Roma, refugees, etc.), the homeless, alcoholics and drug addicts, battered women and 
+former detainees.
+The list is not exhaustive as the right to social welfare services must be open to all individuals 
+and groups in the community. It does, however, give an idea of the groups in which the 
+Committee systematically takes an interest because of their more vulnerable situation in society.
+Under Article 14 paragraph 1 the Committee reviews rules governing the eligibility conditions to benefit 
+from the right to social welfare services (effective and equal access) and the quality and 
+supervision of the social services as well as issues of rights of beneficiaries and their 
+participation in the establishment and maintenance of social welfare services (Article 14 paragraph 2). 
+Persons applying for social welfare services should receive any necessary advice and counselling 
+enabling them to benefit from the available services in accordance with their needs. 
+The other provisions of the Charter dealing with social services for specific target groups, 
+including those falling within the scope of Article 13 paragraph 3, concern – as noted above – services 
+“with a narrowly specialised objective”. When these various provisions have not been accepted 
+by a State Party the Committee proceeds to a summary and less exacting examination of the 
+situation with regard to social services for the specific target groups concerned under Article 14 
+(in so far as this article has been accepted).
+What distinguishes Article 14 from the other relevant provisions of the European Social Charter 
+such as Article 13 paragraph 3 and others which deals with social protection issues are the general scope of 
+coverage and specific methods of social work used by the social welfare services.
+
+---
+
+[Observation/Statement] I_Ob_-59/Ob — Conclusions I - Statement of interpretation - Article 17 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 17
+Statement of interpretation on Article 17 
+The wording of this article is less precise than that of the principle "Right of mothers and 
+children to social and economic protection".
+In this field, the Charter stipulates only that states shall take all appropriate and necessary 
+measures, including the establishment or maintenance of appropriate institutions or services, 
+which surely goes without saying since it would appear impossible otherwise to ensure the 
+effective exercise of this right.  However, the principle as formulated in Part I of the Charter 
+incorporates an additional concept, for there the right is affirmed "irrespective of marital status 
+and family relations".
+In view of the very general character of Article 17, the Committee wished to make it clear that it 
+expected to find in the government reports adequate information on general arrangements for the 
+social and economic protection of mothers and children, economic assistance available to 
+mothers before and after confinement, procedures for the establishment of paternity or maternity, 
+maintenance arrangements for illegitimate children, guardianship, custody, the legitimation and 
+inheritance rights of illegitimate children, the protection of unmarried mothers, the system of 
+guardianship for orphans, the protection of homeless children, the measures taken in regard to 
+adoption, and the treatment of juvenile delinquents.
+
+---
+
+[MERITS] cc-06-1999-dmerits — Decision on the merits: Syndicat national des Professions du tourisme v. France, Collective Complaint No. 6/1999
+EUROPEAN COMMITTEE OF SOCIAL RIGHTS
+COMITÉ EUROPÉEN DES DROITS SOCIAUX
+DECISION ON THE MERITS
+Adoption : 10 October 2000
+Notification : 17 October 2000
+Publicity : 31 January 2001
+COMPLAINT No. 6/1999
+By the Syndicat national des Professions du tourisme
+against France
+The European Committee of Social Rights, committee of independent experts of the
+European Social Charter established under Article 25 of the European Social Charter
+(hereafter referred to as “the Committee”), during its 172nd session attended by:
+Messrs. Matti MIKKOLA, President
+Rolf BIRK, Vice- President
+Stein EVJU, Vice-President
+Ms Suzanne GRÉVISSE, General Rapporteur
+Messrs. Konrad GRILLBERGER
+Alfredo Bruto DA COSTA
+Ms Micheline JAMOULLE
+Messrs. Nikitas ALIPRANTIS
+Tekin AKILLIOĞLU
+Assisted by Mr Régis Brillat, Executive Secretary to the European Social Charter
+In the presence of Ms Anna-Juliette POUYAT and Ms Jacqueline ANCEL-LENNERS,
+representatives of the International Labour Organisation
+On the basis of the report presented by Mr Nikitas ALIPRANTIS
+After having deliberated on 10 October 2000;
+Delivers the following decision adopted on the same date:
+- 2 -
+PROCEDURE
+1. On 10 February 2000, the Committee declared the complaint admissible.
+2. In accordance with Article 7 paras. 1 and 2 of the Protocol providing for a system
+of collective complaints and with the decision of 10 February 2000 on the admissibility
+of the complaint, the Executive Secretary to the European Social Charter
+communicated, on 17 February 2000, the text of the Committee’s admissibility decision
+to the French Government, to the Syndicat national des Professions du tourisme, the
+complainant organisation, and to the Contracting Parties to the Protocol, as well as the
+European Trade Union Confederation (ETUC), the Union of Industrial and Employers’
+Confederations of Europe (UNICE) and the International Organisation of Employers
+(IOE), inviting them to submit their observations on the merits of the complaint. The
+Executive Secretary also communicated the text of the decision to the Contracting
+Parties to the Charter and to the revised Charter for their information.
+3. The French Government submitted its observations on the merits on
+22 December 1999 at the same time as its observations on the admissibility of the
+complaint. The ETUC submitted observations on 19 April 2000 following an extension
+of the time limit. The complainant organisation submitted its observations on the merits,
+along with a number of enclosures, on 2 May 2000; it also submitted comments on the
+ETUC’s observations on 14 June 2000. The French Government submitted
+supplementary observations on 11 July 2000 following an extension of the time limit.
+4. In accordance with Article 7 paragraph 3 of the Protocol, each party received the
+information and supplementary observations of the other.
+SUBMISSIONS OF THE PARTICIPANTS IN THE PROCEDURE
+a) The complainant organisation
+5. The Syndicat national des Professions du tourisme (SNPT) requests the
+Committee to declare that France is in violation of Article 1 paras. 1, 2 and 4, Article 10
+paras. 1, 3a and b (Part II) and Article E (Part V) of the revised European Social
+Charter, which read as follows:
+Part II
+Article 1 ─ The right to work
+“With a view to ensuring the effective exercise of the right to work, the Parties undertake:
+1 to accept as one of their primary aims and responsibilities the achievement and maintenance of as
+high and stable a level of employment as possible, with a view to the attainment of full employment;
+- 3 -
+2 to protect effectively the right of the worker to earn his living in an occupation freely entered
+upon;
+[…]
+4 to provide or promote appropriate vocational guidance, training and rehabilitation.”
+Article 10 ─ The right to vocational training
+“With a view to ensuring the effective exercise of the right to vocational training, the Parties undertake:
+1 to provide or promote, as necessary, the technical and vocational training of all persons, including
+the handicapped, in consultation with employers’ and workers’ organisations, and to grant facilities
+for access to higher technical and university education, based solely on individual aptitude;
+[…]
+3 to provide or promote, as necessary:
+a adequate and readily available training facilities for adult workers;
+b special facilities for the retraining of adult workers needed as a result of technological development
+or new trends in employment;
+[…]”
+Part V
+Article E ─ Non-discrimination
+“The enjoyment of the rights set forth in this Charter shall be secured without discrimination on any
+ground such as race, colour, sex, language, religion, political or other opinion, national extraction or
+social origin, health, association with a national minority, birth or other status.”
+The SNPT alleges in its complaint, as outlined in paragraph 1 of the decision on
+admissibility, that all the bodies offering guided tours within the remit of the Ministry of
+Culture and Communication (notably, the National Museums Association (Réunion des
+Musées nationaux – RMN)), the museums of fine arts, the towns and regions belonging
+to the Villes et Pays d’Art et d’Histoire network, and the National Fund for Historic
+Monuments and Sites (Caisse nationale des Monuments Historiques et des Sites –
+CNMHS) discriminate between, on the one hand, lecturer guides approved by these
+bodies (conférenciers agréés) and, on the other, interpreter guides and national
+lecturers with a state diploma (guides interprètes et conférenciers nationaux diplomés
+d’Etat) and that this discrimination results in a denial of the right to work and to
+vocational training for interpreter guides and national lecturers with a state diploma.
+- 4 -
+The right to non-discrimination in employment
+6. The SNPT supports its allegations with practical examples of differences of
+treatment. It complains, for instance, that unlike approved lecturer guides, interpreter
+guides and national lecturers with a state diploma are prohibited from conducting
+guided tours in certain areas open to the public, and in certain museums have to pay a
+reservation fee or a charge for the “right to speak”.
+7. The SNPT bases it case in part on the decision of the Conseil d’Etat,
+No. 163528 of 28 February 1996 (in the case of the Public Corporation of the Louvre
+Museum), in which it found in substance that the services rendered to users in “free”
+groups were not significantly different from those received by users of the lecture tours
+organised by the Louvre museum and that there was, therefore, no reason of public
+interest to justify applying an exemption from the reservation fee solely to lecture tours
+conducted by the museum’s own lecturers.
+8. The SNPT also bases its claims on the rules concerning persons qualified to
+conduct guided tours, in particular Act No. 92-645 of 13 July 1992, laying down the
+conditions of performance of activities relating to the organisation and sale of trips and
+holidays and its implementing decree, No. 94-490 of 15 June 1994, as amended by
+Decree No. 99-296 of 15 April 1999:
+- firstly, in that the requirement imposed on tour operators to use qualified
+personnel (ie holders of the professional card) to conduct guided tours applies only in
+respect of museums and historic monuments, ie those places where approved lecturer
+guides are employed for this purpose - a situation which, according to the SNPT, in
+practice gives approved lecturer guides an advantage;
+- and, secondly, in that approved lecturer guides are improperly attributed with
+professional qualifications through the granting of the professional card.
+The right to vocational training
+9. The SNPT claims that various types of discrimination practised by the bodies
+within the ministry’s remit have the effect of depriving interpreter guides and national
+lecturers with a state diploma of the right to individual vocational training, including
+preparation of guided tours. It provides a number of specific examples in support of its
+claims: unlike approved lecturer guides, interpreter guides and national lecturers with a
+state diploma are excluded from entitlement to discount on catalogues and other
+publications at points of sale, from entitlement to free access to certain public places,
+and from exemption from queuing.
+- 5 -
+10. The SNPT also complains that “further” training organised by the Villes et Pays
+d’Art et d’Histoire network on behalf of the Ministry of Culture and Communication is
+either exclusively reserved for lecturer guides of the Villes et Pays d’Art de d’Histoire or
+they are given priority on preferential terms.
+b) The French government
+The right to non-discrimination in employment.
+11. The Government does not contest that the provisions of the revised Charter
+invoked by the SNPT are applicable.
+12. According to the Government, differences of treatment do exist with regard to
+working conditions, in particular access to certain public places by interpreter guides
+and national lecturers with a state diploma, on the one hand, and approved lecturer
+guides, on the other. It contends, however, that these differences are minimal and
+objectively justified. It points out that a distinction should be drawn here between the
+different systems of professional selection existing.
+13. With regard, firstly, to the Villes et Pays d’Art et d’Histoire network, the local and
+regional authorities that wish to use this label are bound by the agreement they sign
+with the Ministry of Culture and Communication to have recourse to staff who have
+been granted approval in respect of the particular town or region of artistic or historical
+interest. Approval is obtained by passing an examination open to anyone who has
+completed at least a two-year course of higher education.
+14. Secondly, in the case of the former National Fund for Historic Monuments and
+Sites (CNMHS), now known as the Centre for National Monuments, lecturers are
+recruited on the basis of a proficiency test, which is the requirement for granting
+approval to conduct guided tours of a given monument. The Government points out
+that any guide or lecturer is free to apply for such approval. Selection is determined by
+the need for guides who are able to speak about monuments in the most appropriate
+manner in keeping with the monument’s cultural strategy.
+15. Thirdly, the Government refers to RMN (National Museums Association) guides
+coming under the Ministry of Culture and Communication.
+- 6 -
+16. In their case, as in that of the CNMHS guides, the fact that only approved
+lecturer guides enjoy access to certain public areas is, according to the Government,
+an advantage justified on objective grounds of security of property and persons, and of
+the particular skills of the guides in question. The Government maintains that any
+challenge to this situation amounts to a challenge to professional selection per se and
+implies, by analogy, that any person who had failed an exam should be entitled to claim
+the same benefits as the successful candidates.
+17. The Government adds that if any unjustifiable discrepancies came to light
+concerning the treatment of approved lecturer guides and those without approval,
+especially in respect of museums’ rates of pay, these would be discriminatory and
+would be sanctioned by the national courts as was demonstrated by the decision of the
+Conseil d’Etat, No. 163528, of 28 February 1996 (in the case of the Public Corporation
+of the Louvre Museum).
+18. With regard to Act No. 92-645 of 13 July 1992, laying down the conditions of
+performance of activities relating to the organisation and sale of trips and holidays, and
+its associated implementing regulations, the Government states that, under the terms
+of the act, tour operators must use the services of qualified persons (ie holders of the
+professional card) to conduct tours of museums or historical monuments, the aim being
+to assure groups of visitors that their lecturers and guides will be fully qualified. It
+maintains that there is nothing discriminatory about this legislation inasmuch as it
+provides that categories of persons holding a particular professional qualification shall
+all enjoy the same favourable treatment. The Government also considers that the
+SNPT has failed to show that approved lecturer guides lack the proven professional
+proficiency required in order to be granted the professional card.
+The right to vocational training
+19. The Government contests the claim that interpreter guides and national lecturers
+with a state diploma have no right to training. It points out that the “initial” training run
+by the Villes et Pays d’Art et d’Histoire network on behalf of the Ministry of Culture and
+Communication, preparing trainees for the exam to qualify as approved lecturer guides,
+is open to all – including interpreter guides and national lecturers with a state diploma.
+20. As for the fact that the network’s “further” training is open only to approved
+lecturer guides, the Government maintains that this is justified because it is in-house
+training financed by the Ministry of Culture and Communication.
+- 7 -
+c) European Trade Union Confederation (ETUC)
+The right to non-discrimination in employment
+21. The ETUC, in its observations, takes the view that, and subject to more
+information from SNPT and the French Government, there is indeed a difference in
+treatment in the employment of interpreter guides and national lecturers with a state
+diploma, on the one hand, and approved lecturer guides, on the other, but deems this
+to be justified. It considers that the discrimination is based on objective grounds, which
+relate not only to security but also to the different status of the two groups of guides: on
+the one hand public servants who conduct tours free of charge, and, on the other,
+private guides conducting paid visits.
+The right to vocational training
+22. The ETUC considers that there is no discrimination in relation to initial training,
+which is open to all. It regards the difference of treatment concerning access to further
+training as acceptable because the training in question is an in-house training run and
+financed by the Ministry of Culture and Communication, which is thus entitled to impose
+selection criteria.
+ASSESSMENT OF THE COMMITTEE
+23. The Committee considers that the grievances pertain in substance to the right to
+non-discrimination in employment guaranteed by Article 1 para. 2 of the revised
+Charter and the right to vocational training guaranteed by Article 10 of the revised
+Charter (Part II) as well as Article E (Part V). It emphasises that the provisions of Part II
+involved by the SNPT are identical to the corresponding provisions of the 1961 Social
+Charter and that interpretative elements for these provisions have already been
+formulated in its Conclusions.
+The right to non-discrimination in employment
+24. The Committee points out that Article 1 para. 2 of the revised Charter requires
+those states which have accepted it to protect effectively the right of workers to earn
+their living in an occupation freely entered upon. This obligation requires inter alia the
+elimination of all forms of discrimination in employment whatever is the legal nature of
+the professional relationship.
+25. A difference in treatment between people in comparable situations constitutes
+discrimination in breach of the revised Charter if it does not pursue a legitimate aim and
+is not based on objective and reasonable grounds.
+- 8 -
+26. The Committee points out that “the aim and purpose of the Charter, being a
+human rights protection instrument, is to protect rights not merely theoretically, but also
+in fact” (Complaint No. 1/1998, International Commission of Jurists v. Portugal, para.
+32). It is therefore of the opinion that compliance with Article 1 para. 2 cannot result
+from the mere existence of legislation if the legislation in question is not applied in
+practice.
+27. Firstly, as regards the question to determine whether the two professional
+categories are in comparable situations, the Committee notes that approved lecturer
+guides and the interpreter guides and national lecturers with a state diploma are people
+qualified to conduct guided visits who have followed officially defined training and who
+are entitled to a professional card such as is required to conduct tours in museums and
+historic monuments under the terms of the Act of 13 July 1992.
+28. It also notes that the French Conseil d’Etat ruled in the decision cited by the
+SNPT (decision no. 163528 of 28 February 1996, Public Corporation of the Louvre
+Museum) that the services rendered by lecturers to so-called “free” groups could not on
+the whole be considered as differing significantly from, and are thus comparable to,
+those received by users of the visits organised by the Louvre Museum.
+29. In the light of these factors, the Committee considers that approved lecturer
+guides and interpreter guides and national lecturers with a state diploma are
+comparable professional categories for the purposes of Article 1 para. 2 of the revised
+Charter.
+30. Secondly, with respect to the question to determine whether there are any
+differences in treatment between the two professional categories and, if so, whether
+they are justified, the Committee considers that a distinction should be made between
+the alleged differences in treatment relating to the freedom to carry out guided visits (I.)
+and the differences in treatment pertaining to working conditions proper (II.).
+31. I. a) With regard to alleged restrictions on the freedom to conduct guided tours to
+the advantage of guide-lecturers of the Villes et Pays d’Art et d’Histoire network, the
+Committee observes that it is not contested that the agreement concluded with the
+Ministry of Culture and Communication lays down the requirement to employ approved
+staff – recruited in the majority of cases by the local tourism office or tourist information
+office.
+32. The SNPT argues that these are discriminatory practices tantamount to a de
+facto monopoly, all the more serious because the tourism offices and tourist information
+offices are often the only local employers and the prime point of contact for visitors and
+travel agencies. These organisations often also hold the keys to museums and
+monuments where they arrange tours conducted by their own approved personnel.
+- 9 -
+33. The Government argues that the recruitment examination is open to anyone who
+has successfully completed a two-year course of higher education and that any guide
+or lecturer, even persons who do not hold the approval in question, is able to serve as
+a guide to tourists in public areas. Accordingly, it maintains that the system is not at all
+discriminatory and in no way constitutes a monopoly.
+34. The Committee notes that the Government does not contest that in practice
+interpreter guides and national lecturers with a state diploma do not have access to all
+sites, as the tourism offices and tourist information offices hold the keys to museums
+and monuments where they arrange tours conducted by their own approved personnel.
+The Committee considers that these differences in treatment have no reasonable and
+objective justification and constitute de facto discrimination in employment to the
+detriment of interpreter guides and national lecturers with a state diploma. They are
+contrary to the right to non-discrimination in employment guaranteed by Article 1 para.
+2 of the revised Charter.
+35. I. b) With regard to the allegations of restrictions on the freedom to conduct visits
+to the advantage of lecturer guides approved by the CNMHS and the RMN (hereinafter
+referred to as “approved lecturer guides”) the Committee notes that there is no dispute
+over the fact that unlike approved lecturer guides, interpreter guides and national
+lecturers with a state diploma do not have access to all the sites under the remit of the
+Ministry of Culture and Communication. It appears from the file that the sites where
+access is restricted include the following: parts of the châteaux of Compiègne,
+Fontainebleau and Versailles, and the special exhibitions in the Grand Palais.
+36. The Government explains that in both the monuments managed by the CNMHS
+and the national museums, these restrictions are applied for reasons of security of
+persons and property. In the case of national museums, it states that “the staff
+employed by the Ministry of Culture and Communication exercise both a cultural and
+security role in respect of premises with which they are completely familiar.”
+37. The Government also points out that any guide or lecturer is free to apply for
+approval and that approved lecturer guides, “by passing the selection procedures
+leading to the award of approval, provide evidence of their aptitude, in terms of
+knowledge and handling and supervising members of the public, to work as effective
+and reliable employees of the public cultural service.”
+38. The SNPT, in response to these submissions, argues that restrictions on free
+access to certain sites for security reasons are acceptable only if they are applied
+equally to all guides and lecturers, which is not the case. Furthermore, it maintains that
+- 10 -
+staff qualified to conduct guided tours, whatever their category, and security staff have
+different duties and that if security considerations so dictate, security staff could
+accompany tour guides. Lastly, the SNPT states that if specific training in security
+matters were offered, the interpreter guides and national lecturers with a state diploma
+would be willing to participate.
+39. The Committee is of the opinion that the security of property and persons
+referred to by the Government cannot be ruled out as a legitimate aim. It remains to be
+seen whether with regard to the means employed, the application of a difference in
+treatment between approved lecturer guides and interpreter guides and national
+lecturers with a state diploma for access to certain sites, is proportionate and
+appropriate.
+40. The Committee notes that approved lecturer guides can conduct guided visits in
+areas where access is restricted for security reasons, either alone or accompanied by
+security staff, depending on the site in question.
+41. The Committee considers that the Government’s argumentation in this respect is
+not sufficient as it fails to demonstrate how – on the basis of selection criteria for sitting
+approval examinations or on the basis of the content of those examinations on the
+basis of an in-house training course – the use of approved lecturer guides, at least
+when they conduct visits unaccompanied by security staff, is a guarantee of security.
+More specifically, the Committee notes that the selection criteria for RMN lecturers –
+good knowledge of art history and archaeology, good awareness of all national
+collections, the ability to conduct guided tours at all levels and ability to speak two
+foreign languages – are not in any way linked to competencies in security matters. The
+Committee notes that the same applies to criteria for admission to the CNMHS
+lecturers’ examination.
+42. The Committee therefore holds that the use of approved lecturer guides cannot
+justify a difference in treatment such that the effect is to deprive qualified personnel
+from conducting guided tours of some of the principal tourist sites. Accordingly, it
+considers that this difference in treatment constitutes discrimination which is contrary to
+the right to non-discrimination in employment as guaranteed under Article 1 para. 2 of
+the revised Charter.
+43. II. With regard to working conditions at sites accessible to all guides and
+lecturers, the SNPT complains that approved lecturer guides enjoy advantages to
+which the interpreter guides and national lecturers with a state diploma are not entitled.
+These include special pricing conditions at certain sites such as the Louvre Museum,
+the Lille Fine Arts Museum, Versailles, in the form of a reservation fee or a charge for
+the right to speak applied only to non-approved guides and lecturers.
+- 11 -
+44. The Government does not strictly speaking acknowledge these differences in
+treatment but states that if they were to come to light, they would constitute unjustified
+differences in treatment and would not fail to be condemned by the national courts on
+account of their discriminatory nature, as shown by the decision of the Conseil d'Etat
+no. 163528 of 28 February 1996 (Public Corporation of the Louvre Museum) provided
+by the SNPT.
+45. The Committee points out that the fact that the national jurisdictions penalise
+abuses does not deprive the Committee of its competence under the Protocol providing
+for a system of collective complaints. Moreover, as the Committee asserted above,
+compliance with Article 1 para. 2 of the revised Charter cannot result from the mere
+existence of legislation if the it is not applied in practice.
+46. The Committee takes note of the above decision of the Conseil d’Etat which
+concludes that the Board of Directors of the Public Corporation of the Louvre Museum
+has no grounds for charging an obligatory reservation fee only to groups whose visit
+has not been organised by the museum itself, as there is no reason of public interest
+justifying this price discrimination.
+47. With regard to conformity with the revised Charter, the Committee notes that in
+the SNPT’s view, the differences in treatment in respect of pricing conditions are
+widespread and are not challenged by the Government. The Committee can see no
+objective or reasonable grounds for maintaining these differences in treatment.
+Accordingly, it considers that they constitute discrimination in employment contrary to
+Article 1 para. 2 of the revised Charter.
+48. The Committee considers that the other facts put forward by the participants in
+the procedure are not of a nature such as to change its assessment of the situation.
+The right to vocational training
+49. The Committee first of all examined the alleged discrimination against interpreter
+guides and national lecturers with a state diploma in exercising their right to vocational
+training.
+50. The SNPT maintains that this discrimination results from the various practices of
+the ministerial bodies such as discounts at certain points of sale on catalogues and
+other works, and free and immediate access to certain sites. The government does not
+reply to this point directly.
+- 12 -
+51. The Committee points out that Article 10 para. 1 of the Charter places essentially
+two obligations on states which have accepted it: first, the obligation to promote the
+technical and vocational training of all persons, and second, the obligation to provide
+facilities for access to higher technical and university education, subject to no other
+criterion than individual fitness (Conclusions 1, page 55).
+52. In the instant case, the Committee is of the opinion that the points put forward by
+the SNPT do not show that the advantages denied to the interpreter guides and national
+lecturers with a state diploma are related to vocational training within the meaning of
+Article 10 para.1 and consequently are not sufficient to establish that the Government has
+failed to comply with this provision. Accordingly, the Committee considers that there has
+been no violation of Article 10 para. 1 of the revised Charter.
+53. The Committee then looked at the alleged discrimination resulting from the
+exclusion of interpreter guides and national lecturers with a state diploma from further
+training. The SNPT refers to the further training run by the Villes et Pays d’Art et
+d’Histoire network on behalf of the Ministry of Culture and Communication which is
+reserved exclusively or on a priority basis and on preferential terms for the network’s
+guide-lecturers. The Government maintains that this situation is justified by the fact
+that it is an in-house training financed by the Ministry of Culture and Communication. It
+adds that the “initial” training run by the ministry in preparation for the approved guide-
+lecturers examination is open to all.
+54. The Committee points out that Article 10 para. 3 of the revised Charter calls on
+states which have accepted it to provide or promote as necessary adequate and readily
+available training facilities for adult workers.
+55. In the instant case, the Committee is of the opinion that the fact that the Ministry
+of Culture and Communication organises in-house further training aimed at approved
+lecturers is not in itself sufficient basis for concluding that there has been a violation of
+Article 10 para. 3 of the revised Charter.
+- 13 -
+CONCLUSION
+56. The Committee concludes
+i. that the differences in treatment between the approved lecturer guides of the Villes et
+Pays d’Art et d’Histoire network and the interpreter guides and national lecturers with a
+state diploma as regards the freedom to conduct guided tours constitute discrimination
+in breach of Article 1 para. 2 of the revised Charter;
+ii. that the differences in treatment between the approved lecturer guides of the
+CNMHS and national museums, on the one hand, and the interpreter guides and
+national lecturers with a state diploma, on the other, as regards the freedom to conduct
+guided tours constitute discrimination in breach of Article 1 para. 2 of the revised
+Charter;
+iii. that the differences in treatment between the approved lecturer guides of the
+CNMHS and national museums, on the one hand, and the interpreter guides and
+national lecturers with a state diploma, on the other, as regards working conditions
+constitute discrimination in breach of Article 1 para. 2 of the revised Charter
+iv. that the differences in treatment between the approved staff and the interpreter
+guides and national lecturers with a state diploma does not constitute a violation of the
+right to vocational training within the meaning of Article 10 paras. 1 or 3 of the revised
+Charter.
+Nikitas ALIPRANTIS Matti MIKKOLA Régis BRILLAT
+Rapporteur President of the Committee Executive Secretary
+
+---
+
+[Observation/Statement] V_Ob_-15/Ob — Conclusions V - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+In drawing up its conclusions as regards the application of this provision by the states concerned, 
+the committee, having noted that, in some European States Parties to the Charter, the age of 
+majority had been lowered to an age below 21, wished to point out that this does not affect the 
+definition of the term "family of a foreign worker" as laid down in the Appendix to Article 19, 
+paragraph 6. Therefore, for the purposes of the application of this provision, whatever the age of 
+majority in the various Contracting States, a dependent child of a foreign worker is considered to 
+be a member of his family if under the age of 21.
+
+Answer:

@@ -1,0 +1,895 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I am a factory worker in Gothenburg, Sweden. In 2020, my employer unilaterally changed the climate control settings in the manufacturing hall to reduce energy costs, bringing temperatures in summer to levels that the company's own occupational health advisor said were above safe working limits. There was no formal mechanism for workers to raise concerns about or participate in decisions affecting the physical working environment. What does the European Social Charter say about workers' rights to participate in shaping their own working conditions and environment?"
+
+Context:
+[doc_section] Part_I_Point_22 — Point 22
+Workers have the right to take part in the determination and improvement of the working conditions and working environment in the undertaking.
+
+---
+
+[doc_section] Part_II_Art_21_Para_b — Paragraph b
+to be consulted in good time on proposed decisions which could substantially affect the interests of workers, particularly on those decisions which could have an important impact on the employment situation in the undertaking.
+
+---
+
+[doc_section] Part_II_Art_22 — Article 22
+With a view to ensuring the effective exercise of the right of workers to take part in the determination and improvement of the working conditions and working environment in the undertaking, the Parties undertake to adopt or encourage measures enabling workers or their representatives, in accordance with national legislation and practice, to contribute:
+
+---
+
+[doc_section] Part_II_Art_3 — Article 3
+With a view to ensuring the effective exercise of the right to safe and healthy working conditions, the Parties undertake, in consultation with employers' and workers' organisations:
+
+---
+
+[doc_section] Part_II_Art_21 — Article 21
+With a view to ensuring the effective exercise of the right of workers to be informed and consulted within the undertaking, the Parties undertake to adopt or encourage measures enabling workers or their representatives, in accordance with national legislation and practice:
+
+---
+
+[doc_section] Part_II_Art_26 — Article 26
+With a view to ensuring the effective exercise of the right of all workers to protection of their dignity at work, the Parties undertake, in consultation with employers' and workers' organisations:
+
+---
+
+[doc_section] Part_V_Art_I_Para_2 — Paragraph 2
+Compliance with the undertakings deriving from the provisions of paragraphs 1, 2, 3, 4, 5 and 7 of Article 2, paragraphs 4, 6 and 7 of Article 7, paragraphs 1, 2, 3 and 5 of Article 10 and Articles 21 and 22 of Part II of this Charter shall be regarded as effective if the provisions are applied, in accordance with paragraph 1 of this article, to the great majority of the workers concerned.
+
+---
+
+[doc_section] Part_II_Art_27 — Article 27
+With a view to ensuring the exercise of the right to equality of opportunity and treatment for men and women workers with family responsibilities and between such workers and other workers, the Parties undertake:
+
+---
+
+[doc_section] Part_I_Point_21 — Point 21
+Workers have the right to be informed and to be consulted within the undertaking.
+
+---
+
+[doc_section] Part_I_Point_3 — Point 3
+All workers have the right to safe and healthy working conditions.
+
+---
+
+[doc_section] Part_II_Art_26_Para_2 — Paragraph 2
+to promote awareness, information and prevention of recurrent reprehensible or distinctly negative and offensive actions directed against individual workers in the workplace or in relation to work and to take all appropriate measures to protect workers from such conduct.
+
+---
+
+[doc_section] Part_II_Art_28 — Article 28
+With a view to ensuring the effective exercise of the right of workers' representatives to carry out their functions, the Parties undertake to ensure that in the undertaking:
+
+---
+
+[doc_section] Part_II_Art_22_Para_a — Paragraph a
+to the determination and the improvement of the working conditions, work organisation and working environment;
+
+---
+
+[doc_section] Part_II_Art_1 — Article 1
+With a view to ensuring the effective exercise of the right to work, the Parties undertake:
+
+---
+
+[doc_section] Part_II_Art_29 — Article 29
+With a view to ensuring the effective exercise of the right of workers to be informed and consulted in situations of collective redundancies, the Parties undertake to ensure that employers shall inform and consult workers' representatives, in good time prior to such collective redundancies, on ways and means of avoiding collective redundancies or limiting their occurrence and mitigating their consequences, for example by recourse to accompanying social measures aimed, in particular, at aid for the redeployment or retraining of the workers concerned.
+
+---
+
+[doc_section] Part_II_Art_6_Para_4 — Paragraph 4
+the right of workers and employers to collective action in cases of conflicts of interest, including the right to strike, subject to obligations that might arise out of collective agreements previously entered into.
+
+---
+
+[doc_section] Part_II_Art_4_Para_1 — Paragraph 1
+to recognise the right of workers to a remuneration such as will give them and their families a decent standard of living;
+
+---
+
+[doc_section] Part_II_Art_4_Para_2 — Paragraph 2
+to recognise the right of workers to an increased rate of remuneration for overtime work, subject to exceptions in particular cases;
+
+---
+
+[doc_section] Part_II_Art_24_Para_a — Paragraph a
+the right of all workers not to have their employment terminated without valid reasons for such termination connected with their capacity or conduct or based on the operational requirements of the undertaking, establishment or service;
+
+---
+
+[doc_section] Part_I_Point_2 — Point 2
+All workers have the right to just conditions of work.
+
+---
+
+[Observation/Statement] XIII-3_Ob_-3/Ob — Conclusions XIII-3 - Statement of interpretation - Article 2 Additional Protocol of the European Social Charter, and Article 3 Additional Protocol of the European Social Charter of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 21, 22
+Observation
+The Committee stressed the novelty, in comparison with the Charter, of Articles 2 and 3 of the 
+Protocol, which confer specific rights within the undertaking on workers themselves: the right to 
+information and consultation and the right to take part in determining working conditions and 
+the working environment.
+These rights must be accompanied by guarantees ensuring their effective exercise, in particular 
+the possibility for workers or their representatives of lodging a complaint where they have been 
+infringed.
+
+---
+
+[doc_section] Part_II_Art_2 — Article 2
+With a view to ensuring the effective exercise of the right to just conditions of work, the Parties undertake:
+
+---
+
+[doc_section] Part_I_Point_26 — Point 26
+All workers have the right to dignity at work.
+
+---
+
+[doc_section] Part_I_Point_28 — Point 28
+Workers' representatives in undertakings have the right to protection against acts prejudicial to them and should be afforded appropriate facilities to carry out their functions.
+
+---
+
+[doc_section] Part_II_Art_4_Para_6 — Paragraph 6
+The exercise of these rights shall be achieved by freely concluded collective agreements, by statutory wage-fixing machinery, or by other means appropriate to national conditions.
+
+---
+
+[doc_section] Part_I_Point_4 — Point 4
+All workers have the right to a fair remuneration sufficient for a decent standard of living for themselves and their families.
+
+---
+
+[doc_section] Part_II_Art_19_Para_4_a — Sub-paragraph a
+remuneration and other employment and working conditions;
+
+---
+
+[doc_section] Part_IV_Art_D_Para_1 — Paragraph 1
+The provisions of the Additional Protocol to the European Social Charter providing for a system of collective complaints shall apply to the undertakings given in this Charter for the States which have ratified the said Protocol.
+
+---
+
+[doc_section] Part_I_Point_20 — Point 20
+All workers have the right to equal opportunities and equal treatment in matters of employment and occupation without discrimination on the grounds of sex.
+
+---
+
+[doc_section] Part_I_Point_25 — Point 25
+All workers have the right to protection of their claims in the event of the insolvency of their employer.
+
+---
+
+[Observation/Statement] XX-2_035_01/Ob — Conclusions XX-2 - Statement of interpretation - Article 3 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 3
+Statement of interpretation on Article 3
+In relation to the application of the right to safe and healthy working conditions set out in Article 
+3, new trends such as increased competition; free movement of persons; new technology; 
+organisational constraints; self-employment, outsourcing and employment within small and 
+medium-sized enterprises; increased work intensity, produce constant change in the work 
+environment and new forms of employment which generate, increase and shift factors of risk to 
+the workers’ health and safety. In particular, new technology, organisational constraints and 
+psychological demands favour the development of psychosocial factors of risk, leading to work-
+related stress, aggression, violence and harassment. These may in turn cause mental health 
+problems for the persons concerned, with serious consequences on work performance, illness 
+rates, absenteeism, accidents and staff turnover. They have also been identified as some of the 
+most significant factors of disease and disability worldwide, cutting across age, sex and social 
+strata, impacting low-income and high-income countries alike. 
+Recent studies have also established that occupational health and safety policies and 
+psychosocial risk management are more common in larger undertakings, and that in practice, the 
+main drivers for addressing in particular psychosocial risks are compliance with legal obligations 
+and requests by workers. They further show that drivers for, and barriers to, psychosocial risk 
+management are per se multidimensional, insofar as the employers’ willingness to act depends 
+on a variety of factors such as organisational rationality, economic opportunity, or in any event 
+compliance with legal obligations. The Committee recognises that such complex and 
+multidimensional factors place greater demands on the competence, resources and institutional 
+capacity of labour inspection systems, which States Parties should consider when seeking to 
+fulfil their obligations under the Charter. 
+The Committee will take these new trends into account when examining situations under the 
+provisions of Article 3. 
+Under the provisions of Article 3 paragraph 1 of the 1961 Charter, which requires that most of the risks 
+listed in the General Introduction to Conclusions XIV-2 be specifically covered, the Committee 
+will: 
+•include work-related stress, aggression and violence when examining the risks covered 
+by occupational health and safety regulations; 
+•examine measures taken by public authorities to protect workers against work-related 
+stress, aggression and violence specific to work performed under atypical working 
+relationships, in examining the personal scope of occupational health and safety 
+regulations. 
+Under the provisions of Article 3 paragraph 2 of the 1961 Charter, which requires to provide for the 
+enforcement of safety and health regulations by measures of supervision; and in light of Part III 
+Article 20 paragraph 5 of the 1961 Charter, whereby State Parties shall maintain a system of labour 
+inspection appropriate to national conditions, the Committee will: 
+•examine measures taken by public authorities to address increasingly complex and 
+multidimensional demands on the competence, resources and institutional capacity of 
+labour inspection systems; 
+•examine measures taken by public authorities to focus labour inspection on small and 
+medium-sized enterprises (SMEs).
+
+---
+
+[Observation/Statement] 2013_163_01/Ob — Conclusions 2013 - Statement of interpretation - Article 3;; of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 3
+Statement of interpretation on Article 3
+In relation to the application of the right to safe and healthy working conditions set out in Article 
+3, new trends such as increased competition; free movement of persons; new technology; 
+organisational constraints; self-employment, outsourcing and employment within small and 
+medium-sized enterprises; increased work intensity, produce constant change in the work 
+environment and new forms of employment which generate, increase and shift factors of risk to 
+the workers’ health and safety. In particular, new technology, organisational constraints and 
+psychological demands favour the development of psychosocial factors of risk, leading to work-
+related stress, aggression, violence and harassment. These may in turn cause mental health 
+problems for the persons concerned, with serious consequences on work performance, illness 
+rates, absenteeism, accidents and staff turnover. They have also been identified as some of the 
+most significant factors of disease and disability worldwide, cutting across age, sex and social 
+strata, impacting low-income and high-income countries alike. 
+Recent studies have also established that occupational health and safety policies and 
+psychosocial risk management are more common in larger undertakings, and that in practice, the 
+main drivers for addressing in particular psychosocial risks are compliance with legal obligations 
+and requests by workers. They further show that drivers for, and barriers to, psychosocial risk 
+management are per se multidimensional, insofar as the employers’ willingness to act depends 
+on a variety of factors such as organisational rationality, economic opportunity, or in any event 
+compliance with legal obligations. The Committee recognises that such complex and 
+multidimensional factors place greater demands on the competence, resources and institutional 
+capacity of labour inspection systems, which States Parties should consider when seeking to 
+fulfil their obligations under the Charter. 
+The Committee will take these new trends into account when examining situations under the 
+provisions of Article 3. 
+Under the provisions of Article 3 paragraph 1 of the Revised Charter, which requires to formulate, 
+implement and periodically review a coherent national policy on occupational safety, 
+occupational health and the working environment, the Committee will: 
+•include work-related stress, aggression and violence when examining whether policies 
+are regularly assessed or reviewed in the light of emerging risks; 
+•examine research, knowledge and communication activities on psychosocial risks, when 
+examining the involvement of public authorities in the improvement of occupational 
+health and safety. 
+Under the provisions of Article 3 paragraph 2 of the Revised Charter (which relates to Article 3 paragraph 1 under 
+the 1961 Charter), which requires that most of the risks listed in the General Introduction to 
+Conclusions XIV-2 be specifically covered, the Committee will: 
+•include work-related stress, aggression and violence when examining the risks covered 
+by occupational health and safety regulations; 
+•examine measures taken by public authorities to protect workers against work-related 
+stress, aggression and violence specific to work performed under atypical working 
+relationships, in examining the personal scope of occupational health and safety 
+regulations. 
+Under the provisions of Article 3 paragraph 3 of the Revised Charter (which relates to Article 3 paragraph 1 under 
+the 1961 Charter), which requires to provide for the enforcement of safety and health regulations 
+by measures of supervision; and in light of Part III Article A§4 of the Revised Charter, whereby 
+States Parties shall maintain a system of labour inspection appropriate to national conditions, the 
+Committee will: 
+•examine measures taken by public authorities to address increasingly complex and 
+multidimensional demands on the competence, resources and institutional capacity of 
+labour inspection systems; 
+•examine measures taken by public authorities to focus labour inspection on small and 
+medium-sized enterprises (SMEs). 
+Under the provisions of Article 3 paragraph 4 of the Revised Charter, which requires to promote, in 
+consultation with employers’ and workers’ organisations, the progressive development of 
+occupational health services for all workers with essentially preventive and advisory functions, 
+the Committee will: 
+•examine whether occupational health services are trained, endowed and staffed to 
+identify, measure and prevent work-related stress, aggression and violence.
+
+---
+
+[doc_section] Part_II_Art_20_Para_c — Paragraph c
+terms of employment and working conditions, including remuneration;
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-4/Ob — Conclusions XIV-2 - Statement of interpretation - Article 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 3
+Observation
+Article 3, which requires of the Contracting Parties that they guarantee the right to safe and 
+healthy working conditions, protects individuals’ right to physical and mental integrity at work. 
+Its purpose is related to that of Article 2 of European Convention on Human Rights and 
+Fundamental Freedoms which recognises the right to life. Article 3 provides that this right be 
+ensured by requiring Contracting Parties to agree to three undertakings:
+―  to issue health and safety regulations;
+―  to provide for measures of supervision of the enforcement of these regulations;
+―  to consult employers’ and workers’ organisations on measures to improve industrial safety 
+and health.
+Article 3 para. 1 
+Article 3 para. 1 requires the Contracting Parties to issue regulations on health and safety at 
+work. In order to be in conformity with the Charter, the regulations in force should meet 
+requirements as to their content and personal scope.
+The regulations should provide for preventive and protective measures against most of the risks 
+provided in the international technical reference standards
+The Committee considers that reference to Community law is now necessary in this field, in 
+particular in the light of Directive 89/391/EEC which establishes the framework and principles 
+of the protection of workers’ health and safety and serves as a basis for a large number of more 
+specific directives.
+Consequently, the Committee has at its disposal a very complete set of international technical 
+reference standards which can be of use for defining and listing the main risks and occupations 
+concerning which regulations should provide for protection and prevention measures in order to 
+comply with Article 3 para. 1 of the Charter. Aware of the particularly changing nature in this 
+field with the progress made in technology, ergonomics and medicine, the Committee will 
+explain the new areas to which it will turn its attention each time it examines Article 3.
+Currently, the areas in which supervision is conducted are the following:
+Establishment, alterations and upkeep of workplaces — Work equipment
+―  Workplaces and equipment, in particular the protection of machines, manual handling of 
+loads, work with display screen equipment
+―  Hygiene (Commerce and Offices)
+―  Maximum Weight
+―  Air Pollution, Noise and Vibration
+―  Personal protective equipment
+―  Safety and/or health signs at work.
+Hazardous agents and substances
+―  Chemical, physical and biological agents in particular carcinogens, including: white lead 
+(painting), benzene, asbestos, vinyl chloride monomer, metallic lead and its ionic compounds, 
+ionizing radiation;
+―  Control of major accident hazards involving dangerous substances
+Risks connected with certain sectors or activities
+―  Marking of weight (packages transported by vessels)
+―  Protection of dockers against accidents
+―  Dock Work
+―  Building Safety Provisions, temporary or mobile construction sites
+―  Mines, mineral through drilling and underground mineral extracting industries
+―  Ships and fishing vessels
+―  Prevention of Major Industrial Accidents
+Risks connected with certain vulnerable categories of workers
+The protection of health and safety for certain categories of workers calls for special provisions:
+—   The Committee notes that there have been substantial changes in the characteristics of the 
+active population over the past years, and in particular an increased use of insecure types of 
+employment (temporary and fixed-term employment and self-employment). It observes that 
+these workers are more subject to a combination of risks in terms of health and safety, related 
+both to the nature of the work they are asked to perform (often in the building and industrial 
+sectors) and to their statute.
+This explains why the Committee decided to pay attention to the situation of workers in insecure 
+employment or working under fixed-term contracts.
+Risks connected with the organisation of work.
+These include prescriptions on working hours, weekly rest periods, paid leave, etc, covered as 
+such by Article 2, of which the aim is to protect the health and safety of workers, similarly to 
+Article 3.
+Regulations should provide for preventive and protective measures without any major gap
+Protection against asbestos
+International technical reference standards are ILO Convention No. 162 of 1986 on asbestos 
+(ratified by seven Contracting Parties to the Charter) and Community Directive 83/477 on the 
+protection of workers from the risks related to exposure to asbestos at work, amended by 
+Directive 91/382. The Committee also notes that the Parliamentary Assembly of the Council of 
+Europe adopted a recommendation on the dangers of asbestos for workers and the environment 
+(Recommendation No. 1369 (1998).
+The Committee concentrated its examination on the following measures:
+Threshold levels for exposure. The ILO Convention and the Directive oblige exposure to 
+asbestos to be reduced to the lowest levels and provide for the prescription of limits to exposure. 
+The Directive sets them at 0.6 fibres per cm² for chrysolite (ribbon fibres considered only 
+slightly dangerous) and at 0.3 fibres per cm² for the other types of asbestos. It also notes that the 
+ILO Convention requires limits to be revised and periodically updated to match technological 
+progress and developments in technical and scientific knowledge.
+The Committee considers that in order to comply with Article 3 para. 1, limits to exposure 
+should be at least equal to or lower than the limits set out in the Directive. In this respect it 
+observes that during the reference period, this was in fact the case in all the member states of the 
+European Union except Greece. 
+Measures of prohibition. The ILO Convention and the Directive prohibit asbestos spraying in 
+any form whatsoever. The ILO Convention also requires that where necessary and technically 
+possible, legislation should provide for the replacement by other less toxic materials or the 
+partial prohibition of the use of asbestos. At all events, the use at workplaces of asbestos in one 
+of its most harmful forms (crocidolite) should be prohibited. The Parliamentary Assembly’s 
+Recommendation states that asbestos must be eliminated where technical knowledge allows.
+The Committee holds that the total prohibition of asbestos is a measure which will ensure that 
+the right provided under Article 3 para. 1 of the Charter is more effectively guaranteed. It notes 
+from the information at its disposal that France, the Netherlands, Italy, Denmark, the United 
+Kingdom, Germany, Finland and Sweden have taken measures of general prohibition of 
+asbestos. These measures are very different, varying according to the scope of the ban (use, 
+handling, import, export, sale and manufacture), the exceptions allowed and the type of fibres 
+prohibited.
+In addition, bearing in mind the importance of this issue in the light of the right to health of the 
+population (Article 11 of the Charter), the Committee requests whether measures have been 
+taken to draw up an inventory of all contaminated buildings and materials.
+Protection against ionising radiation
+The Committee considers that effective protection against the risks related to ionising radiation 
+requires that the maximum levels prescribed in 1990 by the International Commission on 
+protection against radiation be respected and invites Parties which are members of the European 
+Union and parties to the Agreement on the European Economic Area that have not yet adjusted 
+their legislation according to these levels to do so in the framework of Directive 96/29/Euratom.
+The Committees points out that Article 3 of the revised Charter contains a requirement of 
+coherent risk prevention policy, such as reducing to the minimum the causes of risks inherent in 
+the working environment and providing for the institution of health services at work for all 
+workers. This will enable the Committee to focus on such prevention factors as the training and 
+informing of workers, the medical supervision of workers and the organisation of that 
+supervision, etc.
+All workers, regardless of their category and the sector of activity in which they are occupied, 
+must be protected
+As Article 33 does not apply, this aspect of Article 3 has always been systematically monitored 
+by the Committee and has led to negative conclusions in certain cases, generally connected with 
+a lack of adequate protection for the self-employed. The Committee recalls that it has recognised 
+that, "given the difference in the conditions in which an employee and a self-employed worker 
+carry out their activities, there may, to a certain extent, have to be different rules for applying 
+safety and health requirements. However, the objective of providing a safe and healthy working 
+environment must be the same for both employed and self-employed workers, and the 
+regulations and their enforcement must be adequate and suitable in view of the work being done" 
+(inter alia, Conclusions XIII-4, p. 342).
+
+---
+
+[doc_section] Part_IV_Art_D_Para_2 — Paragraph 2
+Any State which is not bound by the Additional Protocol to the European Social Charter providing for a system of collective complaints may when depositing its instrument of ratification, acceptance or approval of this Charter or at any time thereafter, declare by notification addressed to the Secretary General of the Council of Europe, that it accepts the supervision of its obligations under this Charter following the procedure provided for in the said Protocol.
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-5/Ob — Conclusions XIV-2 - Statement of interpretation - Article 3 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 3 paragraph 3
+Observation
+Article 3, which requires of the Contracting Parties that they guarantee the right to safe and 
+healthy working conditions, protects individuals’ right to physical and mental integrity at work. 
+Its purpose is related to that of Article 2 of European Convention on Human Rights and 
+Fundamental Freedoms which recognises the right to life. Article 3 provides that this right be 
+ensured by requiring Contracting Parties to agree to three undertakings:
+―  to issue health and safety regulations;
+―  to provide for measures of supervision of the enforcement of these regulations;
+―  to consult employers’ and workers’ organisations on measures to improve industrial safety 
+and health.
+Article 3 para. 3 
+The requirement to consult the social partners is restricted to "measures aimed at improving 
+safety and health at work". An important change is introduced by the revised Social Charter on 
+this point: the obligation to consult employers’ and workers’ organisations will now apply to all 
+the questions dealt with in Article 3, which means that the social partners should be consulted in 
+order to determine, implement and periodically review the "coherent national policy in matters of 
+safety and health of workers and the working environment" which is the aim of Article 3 para. 1 
+of the revised Charter.
+Observance of Article 3 para. 3 must be ensured at both the national and enterprise levels.
+Consultation at enterprise level
+The Committee considers that in setting up a specialist body representing workers’ interests, 
+which employers could consult in respect of health and safety measures, the right provided under 
+Article 3 para. 3 of the Charter is more effectively guaranteed.
+
+---
+
+[Observation/Statement] 2012_163_02/Ob — Conclusions 2012 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Statement of interpretation on Article 1 paragraph 2: workers’ right to privacy
+The Committee notes that the emergence of the new technologies which have revolutionised 
+communications have permitted employers to organise a continuous supervision of employees 
+and in practice enable employees to work for their companies at any time and in any place, 
+including their homes with the result that the frontier between professional and private life has 
+been weakened. The result is an increased risk of work encroaching upon all reaches of private 
+life, even outside working hours and outside the place of work. The Committee considers that the 
+right to undertake work freely includes the right to be protected against interferences with the 
+right to privacy. Therefore it is essential that the fundamental right of workers to privacy should 
+be asserted within the employment relationship so as to ensure that this right is properly 
+protected.
+
+---
+
+[Observation/Statement] XX-1_035_02/Ob — Conclusions XX-1 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Statement of interpretation on Article 1 paragraph 2: workers’ right to privacy
+The Committee notes that the emergence of the new technologies which have revolutionised 
+communications have permitted employers to organise a continuous supervision of employees 
+and in practice enable employees to work for their companies at any time and in any place, 
+including their homes with the result that the frontier between professional and private life has 
+been weakened. The result is an increased risk of work encroaching upon all reaches of private 
+life, even outside working hours and outside the place of work. The Committee considers that the 
+right to undertake work freely includes the right to be protected against interferences with the 
+right to privacy. Therefore it is essential that the fundamental right of workers to privacy should 
+be asserted within the employment relationship so as to ensure that this right is properly 
+protected.
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-1/Ob — Conclusions XIV-2 - Statement of interpretation - Article 2 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 1
+Observation
+The Committee recalls that the aim of Article 2 para. 1 is to "protect workers’ health and safety 
+of workers ― hence their lives ― without neglecting more general interests, particularly 
+economic ones" (Third report on certain provisions of the Charter which have not been accepted, 
+p. 11). In order to meet the requirements of Article 2 para. 1, Contracting Parties must set a 
+reasonable length to daily and weekly working time through legislation or regulations, collective 
+agreements or any other obligatory means involving supervision by an appropriate authority. In 
+addition, again in the Third report on certain provisions of the Charter which have not been 
+accepted, the Committee stated that working hours are assessed "by taking into account not only 
+normal working hours but also overtime, which should therefore also be regulated in the sense 
+that it should not be left to the discretion of the employer or the worker; the utilisation and/or the 
+length of overtime should be limited in order to avoid exposing the worker to the risks of 
+accidents at the end of a working day."
+When examining national reports, the Committee cannot give an opinion in the abstract on which 
+daily and weekly working hours are reasonable over a given period in time. It recalls that it has 
+held that what is reasonable under the Charter varied from place to place and from time to time. 
+Moreover, the progressive reduction of working hours depends on "the increase of productivity 
+and other relevant factors". Such other factors are the nature of the work, including the risks to 
+which the workers’ safety and health are exposed. As the Committee has pointed out on many 
+occasions, risks are higher for workers occupied for long hours over a considerable period of 
+time.  (…)
+The Committee considers that the conditions laid down in the relevant legislation are too general 
+and notes that there is no limit as to the sectors in which these measures may be provided. This 
+provision therefore appears to the Committee to be a risk to the health and safety of workers. It 
+also finds that even if a reasonable limit is set to weekly working hours, this cannot compensate 
+the fact that on a given day, hours may be above the authorised maximum.
+In recent years, statutory provisions introducing or authorising the flexibility of working time 
+entailing the averaging of working hours over periods of over a week have been adopted in many 
+Contracting Parties. The Committee considers that these measures are not as such in breach of 
+the Charter.
+Assessment of the conformity of schemes for flexible working hours with Article 2 para. 1 will 
+depend on a series of factors.
+Firstly, the maximum daily and weekly limits referred to above must not be exceeded, in any 
+event.
+Moreover, a legal framework must lay down rules which serve as the basis for flexibility 
+measures. If measures are introduced through collective agreements, the Committee ascertains at 
+what level these agreements have been signed.
+The Committee requires more safeguards if the flexible working hours have been agreed upon in 
+collective agreements reached at the enterprise level.
+It also takes into account the reference periods for the averaging of working hours: periods that 
+do not exceed four to six months are accepted, and periods of up to a maximum of one year may 
+also be acceptable in exceptional circumstances.
+For the purpose of protecting the private and family life of workers, the Committee attaches 
+importance to the fact that they must be clearly and duly informed about any changes to their 
+working hours.
+The Committee examines the situation of workers "on call" or working discontinuous hours 
+under this provision. It also recalls that adequate protection must be afforded to part-time 
+workers.
+The role played by the Labour Inspection in supervising that regulations and agreements on 
+working hours are observed is a factor taken into account by the Committee in its assessment of 
+whether a given country’s system for flexible working hours is acceptable for the purposes of 
+Article 2 para. 1 of the Charter.
+
+---
+
+[Observation/Statement] I_Ob_-26/Ob — Conclusions I - Statement of interpretation - Article 6 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 4
+Statement of interpretation on Article 6 paragraph 4 
+This provision concerns the right of workers and employers to take collective action in cases of 
+conflicts of interest.
+When examining the governmental reports, the Committee adopted the following interpretation 
+of this paragraph:
+(a)  It is clear from the text that this provision relates to both strikes and lock-outs – even though 
+the latter are not explicitly mentioned in the text of Article 6 paragraph 4 of the Charter or in the gloss to 
+this provision in the Appendix.  The Committee came to this conclusion because the lock-out is 
+the principal, if not the only, form of collective action which employers can take in defence of 
+their interests.
+(b)  This provision recognises the right to collective action only in cases of conflicts of interest.  
+It follows that it cannot be invoked in cases of conflicts of right, i.e., in particular, in cases of 
+disputes concerning the existence, validity or interpretation of a collective agreement or its 
+violation, e.g., through action taken during its currency with a view to the revision of its 
+contents.  This interpretation should be adopted even where a collective agreement contains 
+provisions purporting to permit such industrial action.
+(c)  It follows from the wording of the Charter that restrictions on recourse to collective action, 
+even in cases of conflicts of interest, are compatible with the Charter, if they are imposed by a 
+collective agreement.
+(d)  The same applies to a "cooling-off" period prescribed by legislation for periods of 
+negotiation or conciliation or arbitration proceedings between employers and workers; the 
+Committee is of the opinion that such a provision does not impose a real restriction of the right to 
+collective action, since it merely regulates the exercise thereof.
+(e)  Where the limits within which the right to strike may be exercised have been determined in a 
+state, not by legislation but by the courts, it is for the Committee to examine whether the case 
+law thus established is in accordance with the requirements of the Charter.
+(f)  Legislation denying the right to strike to persons employed in essential public services may, 
+by virtue of Article 31, be compatible with the Charter whether such restriction be total or 
+partial.  Whether or not, in a given case, it is so compatible depends on the extent to which the 
+life of the community depends on the services involved.  The same applies to legislation for the 
+compulsory settlement of conflicts of interest which are likely to expose the national economy to 
+serious danger.
+(g)  As regards the right of public servants to strike, the Committee recognises that, by virtue of 
+Article 31, the right to strike of certain categories of public servants may be restricted, including 
+members of the police and armed forces, judges and senior civil servants.  On the other hand, the 
+Committee takes the view that a denial of the right of strike to public servants as a whole cannot 
+be regarded as compatible with the Charter.
+(h)  The Committee is of the opinion that no violation of the Charter is involved in the 
+application of legal provisions or principles making individual members of trade unions or 
+employers’ associations criminally or civilly liable in the event of their organisation resorting to 
+illegal collective action, on the understanding that legislation enacted in this field be in keeping 
+with the Charter.
+(i)  Lastly, the Committee examined the compatibility with the Charter of a rule according to 
+which a strike terminates the contracts of employment.  In principle, the Committee takes the 
+view that this is not compatible with the respect of the right to strike as envisaged by the 
+Charter.  Whether, in a given case, a rule of this kind constitutes a violation of the Charter is, 
+however, a question which should not be answered in the abstract, but in the light of the 
+consequences which the legislation and industrial practice of a given country attaches to the 
+termination and resumption of the employment relationship.  If, in practice, those participating in 
+a strike are, after its termination, fully reinstated and if their previously acquired rights, e.g. as 
+regards pension, holidays and seniority, in general, are not impaired, the formal termination of 
+the contracts of employment by the strike does not, in the opinion of the Committee, constitute a 
+violation of the Charter.
+The Committee is satisfied from an examination of the governmental reports that, in general, the 
+states concerned fulfilled the undertakings deriving from Article 6 paragraph 4 of the Charter.  The 
+information furnished by the Italian Government was, however, insufficient to enable it fully to 
+assess the situation in the state in question regarding this provision of the Charter.  The 
+Committee noted that, under the legislation of Norway, the United Kingdom and Denmark, 
+strikes were regarded as constituting a termination of the contract of employment.  Anxious to 
+ascertain in particular how this works in practice, having regard to the interpretation given above, 
+the Committee expressed the hope that the second series of reports from these three states should 
+provide fuller information on the effective reinstatement of strikers at the end of the strike and on 
+their position as regards periods of notice and severance pay (dealt with in the United Kingdom 
+in the Contracts of Employment Act 1963) and also as regards holiday and pension rights and 
+any other right conferred by seniority.  The Committee considered that, even if the practice in 
+these countries were compatible with the Charter, it would still be desirable that their legislation 
+be amended in order to bring it into conformity with Article 6 paragraph 4 of the Charter.  It has therefore 
+proposed to the Committee of Ministers that a recommendation to this effect be addressed to the 
+governments concerned.
+
+---
+
+[Observation/Statement] VIII_Ob_-3/Ob — Conclusions VIII - Statement of interpretation - Article 6 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 4
+Observation
+The committee pointed out in the first place that if, by virtue of Article 6, paragraph 4, the 
+Charter recognises the right of workers and employers to collective action where conflicts of 
+interest arise, it does certainly not raise any obstacle to the existence of legislation regulating 
+the exercise of the right to call a lock-out, as well as of the right to strike, provided that neither 
+legislation nor judicial decisions affect the very existence of the right thus recognised.
+However, subject to the aforesaid the Charter does not necessarily imply that legislation and 
+case-law should establish full legal equality between the right to strike – which the Charter 
+indeed mentions explicitly and which is recognised as a fundamental right by the Constitution of 
+several member States – and the right to call a lock-out. Consequently, the committee thought, in 
+the first place, that a State party to the Charter cannot be found at fault for not having passed 
+legislation regulating the exercise of lock-out and, in the second place, that the competent 
+tribunals were entitled to place certain restrictions on the exercise of lock-out in specific cases 
+where it would in particular constitute an abuse of right or where it would be devoid of 
+justification on the ground of"force majeure" or of the disorganisation of the enterprise caused 
+by the workers’ collective action.
+
+---
+
+[Observation/Statement] 2015_163_03 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+14. Article 19 paragraph 4 – rights of posted workers 
+The Committee recalls that in its decision in Swedish Trade Union Confederation (LO) and 
+Swedish Confederation of Professional Employees (TCO) v Sweden, Complaint No. 85/2012, 
+decision on the merits of 3 July 2013 at para. 134, it stated as follows:
+“[T]he Committee recalls that posted workers are workers who, for a limited period, carry out 
+their work in the territory of a State other than the State in which they usually work, which is 
+often their national State. The Committee is aware that, in terms of length and stability of 
+presence in the territory of the so called “host State”, as well as of their relationship with such 
+State, the situation of posted workers is different from that of other category of migrants 
+workers, and in particular from the situation of those foreign workers who go to another State to 
+seek work and to be permanently embedded there. Nonetheless, the Committee considers that, 
+for the period of stay and work in the territory of the host State, posted workers are workers 
+coming from another State and lawfully within the territory of the host State. In this sense, they 
+fall within the scope of application of Article 19 of the Charter and they have the right, for the 
+period of their stay and work in the host State to receive treatment not less favourable than that 
+of the national workers of the host State in respect of remuneration, other employment and 
+working conditions, and enjoyment of the benefits of collective bargaining (Article 19 paragraph 4, a and 
+b).”
+The Committee therefore asks for information concerning the legal status of posted workers and 
+what legal and practical measures are taken to ensure their equal treatment in matters of 
+employment, trade union membership and collective bargaining.
+The Committee notes that States are responsible for the regulation in national law of the 
+conditions and rights of workers in cross-border postings. It notes that the situations of posted 
+workers are often distinct from that of other migrant workers; however it is also clear that in 
+some circumstances they share many of the same characteristics. The Committee recalls that 
+states must respect the principles of non-discrimination laid down by the Charter in respect of all 
+persons subject to their jurisdiction. It thus considers that in order to conform with the 
+requirements of the Charter, any restrictions on the right to equal treatment for posted workers, 
+which are imposed due to the nature of their sojourn, must be objectively justified by reference 
+to the specific situations and status of posted workers, having regard to the principles of Article 
+G of the Revised Charter (Article 31 of the 1961 Charter).
+
+---
+
+[Observation/Statement] XX-4_035_03 — Conclusions XX-4 - Statement of interpretation - Article 19 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+14. Article 19 paragraph 4 – rights of posted workers 
+The Committee recalls that in its decision in Swedish Trade Union Confederation (LO) and 
+Swedish Confederation of Professional Employees (TCO) v Sweden, Complaint No. 85/2012, 
+decision on the merits of 3 July 2013 at para. 134, it stated as follows:
+ “[T]he Committee recalls that posted workers are workers who, for a limited period, carry out 
+their work in the territory of a State other than the State in which they usually work, which is 
+often their national State. The Committee is aware that, in terms of length and stability of 
+presence in the territory of the so called “host State”, as well as of their relationship with such 
+State, the situation of posted workers is different from that of other category of migrants 
+workers, and in particular from the situation of those foreign workers who go to another State to 
+seek work and to be permanently embedded there. Nonetheless, the Committee considers that, 
+for the period of stay and work in the territory of the host State, posted workers are workers 
+coming from another State and lawfully within the territory of the host State. In this sense, they 
+fall within the scope of application of Article 19 of the Charter and they have the right, for the 
+period of their stay and work in the host State to receive treatment not less favourable than that 
+of the national workers of the host State in respect of remuneration, other employment and 
+working conditions, and enjoyment of the benefits of collective bargaining (Article 19 paragraph 4, a and 
+b).”
+The Committee therefore asks for information concerning the legal status of posted workers and 
+what legal and practical measures are taken to ensure their equal treatment in matters of 
+employment, trade union membership and collective bargaining.
+The Committee notes that States are responsible for the regulation in national law of the 
+conditions and rights of workers in cross-border postings. It notes that the situations of posted 
+workers are often distinct from that of other migrant workers; however it is also clear that in 
+some circumstances they share many of the same characteristics. The Committee recalls that 
+states must respect the principles of non-discrimination laid down by the Charter in respect of all 
+persons subject to their jurisdiction. It thus considers that in order to conform with the 
+requirements of the Charter, any restrictions on the right to equal treatment for posted workers, 
+which are imposed due to the nature of their sojourn, must be objectively justified by reference 
+to the specific situations and status of posted workers, having regard to the principles of Article 
+G of the Revised Charter (Article 31 of the 1961 Charter).
+
+---
+
+[Observation/Statement] XVIII-2_035_02/Ob — Conclusions XVIII-2 - Statement of interpretation - Article 2 paragraph 4 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 2 paragraph 4
+Interpretative Statement on Article 2 paragraph 4
+The Committee refers to the case of Marangopoulos Foundation for Human Rights (MFRH) v. 
+Greece, Complaint No. 30/2005, decision on the merits of 6 December 2006 where the 
+Committee set out its current interpretation of Article 2 paragraph 4 of the 1961 Charter:
+“The Committee points out that Article 2 paragraph 4 of the Charter requires states to grant workers 
+exposed to occupational health risks compensatory measures.
+•The Committee notes that for a number of years Greece, like the other states party to the 
+Charter, has been pursuing a policy of occupational risk prevention and elimination 
+rather than one of compensation. It considers that this development needs to be taken 
+into account in interpreting Article 2 paragraph 4 of the Charter, to ensure consistency with 
+Articles 3 (right to safe and healthy working conditions) and 11 (right to protection of 
+health). A literal reading of Article 2 paragraph 4, without taking other factors into consideration, 
+would point to the conclusion that there had been a violation of the Charter.
+•It follows from the newer interpretation that states’ obligation under Article 2 paragraph 4 of the 
+Charter consists in measures to compensate for residual risks. By this, the Committee 
+means situations in which workers are exposed to risks that it is not possible or has not 
+yet been possible to eliminate or sufficiently reduce despite the application of the 
+preventive and protective measures referred to in Articles 3 and 11 or in the absence of 
+their application. 
+(…)
+•Article 2 paragraph 4 mentions two forms of compensation, namely reduced daily working hours 
+and additional paid holidays. In its examination of reports under the revised Charter, the 
+Committee has stated that other means of reducing the length of exposure to risks may be 
+considered acceptable (Conclusions 2003, Bulgaria, Article 2 paragraph 4 of the revised Charter, 
+pp. 24-27). It states that under no circumstances can financial compensation be 
+considered an appropriate response under Article 2 paragraph 4. Apart from this particular 
+situation, the Committee will rule on the suitability of other approaches not in the 
+abstract but case by case. For example, in a situation where a measure of this type was 
+contemplated as a general solution, making no distinction according to the type and 
+nature of the risk involved, it ruled that a reduction in the number of years of exposure 
+was not an appropriate measure in all cases (ibid).”
+The Committee points out that this interpretation of Article 2 paragraph 4 of the 1961 Charter applies 
+thereon to all states bound by the 1961 Charter as reflected in the current volume of Conclusions 
+XVIII-2.
+
+---
+
+[Observation/Statement] I_Ob_-22/Ob — Conclusions I - Statement of interpretation - Article 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6
+Statement of interpretation on Article 6 
+This article seeks to ensure that both employers and workers can exercise the right to bargain 
+collectively.  It deals, in four paragraphs, with various aspects of the relations between 
+employers and workers and between their respective organisations and with the means which 
+should be used to develop these relations.
+The first three paragraphs of this article set forth the following methods of collaboration which 
+should be established between employers and workers.
+(a)  consultation on matters of common interest;
+(b)  negotiation with a view to the conclusion of collective agreements;
+(c)  conciliation and voluntary arbitration for the settlement of any labour disputes which may 
+arise.
+In its fourth paragraph, Article 6 deals with the right of employers and workers to take collective 
+action in cases of conflicts of interest, including the right to strike.  The Committee notes that, by 
+this provision, the right to strike is, for the first time, explicitly recognised in an international 
+convention.  Hence, the Committee had to elaborate to a great extent its own principles of 
+interpretation.
+A perusal of the first governmental reports shows that the right of collective bargaining is widely 
+recognised in the states concerned.  This observation must, however, be qualified in the 
+following two respects:
+(1)  In certain cases, the reports submitted do not contain sufficient information to enable the 
+Committee to judge whether or not a Contracting State is fulfilling its obligations under one or 
+other of the four paragraphs of Article 6 in practice;
+(2)  In some countries participation in a strike is, as a matter of law, regarded as a termination of 
+the contract of employment.  Subject to what is said below (see comment (i) to Paragraph 4) this 
+situation cannot, in the Committee’s opinion be considered as entirely compatible with the 
+obligations which this provision of the Charter imposes.
+In spite of these reservations, the Committee is favourably impressed by the situation regarding 
+collective bargaining in the majority of the countries in question.
+The Committee’s comments on the four paragraphs of Article 6 of the Charter are as follows:
+
+---
+
+[doc_section] Part_I_Point_29 — Point 29
+All workers have the right to be informed and consulted in collective redundancy procedures.
+
+---
+
+[MERITS] cc-09-2000-dmerits — Decision on the merits:  Confédération Française de l’Encadrement (CGC) v. France, Collective Complaint No. 9/2000
+SUBMISSIONS OF THE PARTICIPANTS IN THE PROCEDURE
+a) The Complainant Organisation
+9. The CFE-CGC asks the Committee:
+– to state that the provisions of the Aubry II Act of 19 January 2000
+infringe the provisions of Articles 2 para. 1, 4 para. 2, 6 para. 4 and Article 27
+of the revised European Social Charter and therefore give rise to a
+discrimination contrary to the revised European Social Charter, to the
+detriment of the entire managerial profession.
+– to order France to pay to the CFE-CGC damages of 78 billion French
+francs for damage suffered by the whole profession.
+b) The French Government
+10. The Government asks the Committee to reject the complaint as
+unfounded in each respect and to reject the claim for damages also, as under
+the Protocol the Committee is not competent to examine such a request, which
+in any event appears to be unfounded.
+c) The European Trade Union Confederation
+11. The ETUC considers that the situation does not infringe any of the
+provisions relied on by the CFE-CGC.
+
+---
+
+[Observation/Statement] I_Ob_-69/Ob — Conclusions I - Statement of interpretation - Article 2 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 3
+Statement of interpretation on Article 2 paragraph 3 
+When it examined the first Reports submitted by the Governments of the Federal Republic of 
+Germany and of Ireland, the Committee interpreted the provisions of this paragraph as laying 
+down the principle that workers must not be able to waive their right to annual holidays, even in 
+consideration of an extra payment by the employer. The Committee considered that the need to 
+protect the workers as fully as possible made such a waiver incompatible with the Charter, even 
+with the free consent of the workers concerned. The Committee recognised, however, that this 
+principle does not prevent the payment of a lump sum to an employee at the end of his 
+employment in compensation for the paid holiday to which he was entitled but which he had not 
+taken.
+During its examination of these two Reports the Committee also discussed whether Article 2 (3) 
+requires annual holiday to be taken in one uninterrupted period or allows it to be split up. The 
+French text of this paragraph, which talks of "un congé payé annuel de deux semaines", supports 
+the former interpretation, but the English text, which uses the phrase "two weeks annual holiday" 
+is ambiguous on this point. The Committee took note of the problem but decided not to deal with 
+it at this stage but to reserve judgment until its examination of the second biennial Reports.
+
+---
+
+[MERITS] cc-150-2017-dmerits — Decision on the merits: European European Youth Forum (YFJ) v. Belgium, Complaint No.150/2017
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+10. YFJ invites the Committee to find a violation of Articles 4§1 (the right of workers
+to a remuneration such as will give them and their families a decent standard of living)
+and 7§5 (the right of young workers and apprentices to a fair wage or other appropriate
+allowances) of the Charter, on the ground that in practice, the Belgian Volunteer Rights
+Act of 3 July 2005 results in widespread use of unpaid internships (outside of
+secondary and post-secondary education). Moreover, it is alleged that a number of
+legislative provisions aiming to curtail such unpaid internships are not duly enforced.
+According to the YFJ, the Labour Inspectorate has proven to be inefficient in detecting
+and preventing abusive replacing of paid jobs with unpaid internships. Under Article E
+of the Charter (non-discrimination) in conjunction with Articles 4§1 and 7§5, the YFJ
+alleges that non-payment of interns results in discrimination against those young
+people who are unable to afford to work for extended periods of time without pay, but
+also against the unpaid interns themselves by denying them the right to fair wages
+while guaranteeing this right to other categories of workers.
+B – The respondent Government
+11. The Government rejects YFJ’s allegations and requests the Committee to find
+that the situation in Belgium is in conformity with Articles 4 and 7 of the Charter and
+that the complaint is therefore unfounded.
+
+---
+
+[MERITS] cc-193-2020-dmerits — Decision on the merits: Union Syndicale Solidaires SDIS v. France, Complaint No. 176/2019 and Union Syndicale Solidaires SDIS v. France, Complaint No. 193/2020
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+21. SUD SDIS states that VFFs are not considered workers owing to the operation
+of the law, as provided for by Articles L723-5 and L723-8 of the Code of Internal
+Security, and alleges that therefore they are not able to enjoy their rights related to just
+conditions of work, to safe and healthy working conditions and to protection of health,
+among others. SUD SDIS alleges that young VFFs are similarly affected by these
+provisions.
+22. SUD SDIS further states that, pursuant to Articles R723-6 and R723-10 of the
+Code of Internal Security, young VFFs are permitted to participate in field operations,
+although, in accordance with Article L723-1 of the same law, the occupation of
+firefighter is acknowledged as being dangerous.
+23. In view of this, SUD SDIS asks the Committee to find that the situation in France
+is in breach of Articles 2, 3, 4, 7, 11 and 24 read alone, as well as of Article E in
+conjunction with Articles 2, 3, 4, 11 and 24 of the Charter.
+B – The respondent Government
+24. The Government states that the situation of VFFs is fundamentally different from
+that of professional firefighters (PFFs) in that their engagement is based on a personal
+decision freely taken to set aside a portion of their time to work for the public good,
+which justifies their differential treatment under the law. The Government accordingly
+takes the view that there is no violation of the Charter and requests the Committee to
+find the complaint unfounded in all respects.
+THIRD PARTY OBSERVATIONS
+European Trade Union Confederation (ETUC)
+25. The ETUC sets out the international standards pertaining to the concept of
+worker. Against that background, it argues that the concept of worker within the
+meaning of the Charter should be interpreted broadly. This would enable VFFs, who
+perform the same work as PFFs, to be classified as workers and enjoy the guarantees
+associated with that status. While acknowledging the altruistic impulse behind
+volunteer work, the ETUC draws attention to the risk that budgetary savings are
+prioritised to the detriment of fair working conditions for VFFs. The ETUC further
+submits that the definition of the concept of worker under the Charter should not be
+predicated on the payment of remuneration to those concerned.
+
+Answer:

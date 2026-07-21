@@ -1,0 +1,815 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"Due to rapidly rising rent prices, my family and I are facing eviction and the very real prospect of homelessness. We cannot find any affordable housing in our city. What obligations does the state have regarding access to adequate and affordable housing?"
+
+Context:
+[doc_section] Part_II_Art_31_Para_3 — Paragraph 3
+to make the price of housing accessible to those without adequate resources.
+
+---
+
+[doc_section] Part_II_Art_31_Para_1 — Paragraph 1
+to promote access to housing of an adequate standard;
+
+---
+
+[doc_section] Part_II_Art_23_Para_2_a — Sub-paragraph a
+provision of housing suited to their needs and their state of health or of adequate support for adapting their housing;
+
+---
+
+[doc_section] Part_II_Art_31_Para_2 — Paragraph 2
+to prevent and reduce homelessness with a view to its gradual elimination;
+
+---
+
+[MERITS] cc-64-2011-dmerits — Decision on the merits: European Roma and Travellers Forum (ERTF) v. France, Collective Complaint No. 64/2011
+SUBMISSIONS OF THE PARTIES
+A. – The complainant organisation
+6. The Forum alleges that the degrading living conditions in Travellers’ stopping
+places and Roma camps, the way in which they are being evicted from these and the
+overall difficulties they face in actually acquiring housing of an adequate standard
+and affordable cost are contrary to Article 31 and/or Article E taken in conjunction
+therewith and of Article 16 with regard to the right to housing of Traveller and Roma
+families.
+7. The Forum also argues that the expulsions of Roma of Romanian and
+Bulgarian origin are contrary to Article 19§8 and/or Article E taken in conjunction
+there with because these expulsions are aimed primarily at Roma of Romanian and
+Bulgarian origin.
+8. Lastly, the Forum maintains that the law that applies to Travellers is contrary
+to Article 30 and/or Article E taken in conjunction with this provision because of the
+different requirements they must fulfil to exercise their right to vote.
+B – The Government
+9. The Government, considering the Forum’s complaint imprecise and
+unsubstantiated, asks the Committee to find that there has been no violation of
+Articles 16, 19§8, 30 and 31 taken in conjunction with Article E of the Charter on the
+ground either that specific statutory measures have been taken in compliance with
+the Charter or that it is determined to improve Travellers’ and Roma’s access to the
+rights conferred on them by the Charter.
+
+---
+
+[doc_section] Part_I_Point_16 — Point 16
+The family as a fundamental unit of society has the right to appropriate social, legal and economic protection to ensure its full development.
+
+---
+
+[doc_section] Part_II_Art_13_Para_3 — Paragraph 3
+to provide that everyone may receive by appropriate public or private services such advice and personal help as may be required to prevent, to remove, or to alleviate personal or family want;
+
+---
+
+[doc_section] Part_II_Art_31 — Article 31
+With a view to ensuring the effective exercise of the right to housing, the Parties undertake to take measures designed:
+
+---
+
+[doc_section] Part_II_Art_17_Para_1_c — Sub-paragraph c
+to provide protection and special aid from the state for children and young persons temporarily or definitively deprived of their family's support;
+
+---
+
+[Observation/Statement] III_Ob_-19/Ob — Conclusions III - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+In response to a request made by the government of one of the Contracting Parties in the course 
+of the third cycle of supervision, the Committee confirmed its previous ruling that the wording of 
+paragraph 6 of Article 19 ("to facilitate ... the reunion of the family of a foreign worker") indeed 
+appears to oblige a State which accepts it to take special steps to aid foreign workers to find 
+accommodation, unless conditions on the housing market are such that no steps are necessary.
+
+---
+
+[ADMISSIBILITY;IMMEDIATE_MEASURE] cc-178-2019-dadmissandimmed — Decision on admissibility and on immediate measures: Amnesty International v. Italy, Complaint No.178/2019
+Having regard to the complaint dated and registered on 18 March 2019 as  No. 178/2019, lodged by Amnesty International against Italy and signed by Lucy  Claridge, Director Strategic Litigation of Amnesty International, requesting the  Committee to find that Italy has failed to fulfil its obligations under the European  Social Charter with regard to the right to housing for Roma people living in Italy in  breach of Article 31 read alone and Article E taken in conjunction with this provision  of the Revised European Social Charter (“the Charter”);  Having regard to the Charter and, in particular to Articles 31 and E, which read as  follows:  Article 31 – The right to housing  Part I: “Everyone has the right to housing.” Part II: “With a view to ensuring the effective exercise of the right to housing, the Parties  undertake to take measures designed:  1. to promote access to housing of an adequate standard; 2. to prevent and reduce homelessness with a view to its gradual elimination; 3. to make the price of housing accessible to those without adequate resources.”  Article E – Non-discrimination “The enjoyment of the rights set forth in this Charter shall be secured without discrimination on  any ground such as race, colour, sex, language, religion, political or other opinion, national  extraction or social origin, health, association with a national minority, birth or other status.” Having regard to the Rules adopted by the Committee on 29 March 2004 at its 201st  session and last revised on 26 January 2018 at its 297 th session (“the Rules”), in  particular to Rule 36, which reads as follows:   Rule 36 – Immediate measures   1. Since the adoption of the decision on the admissibility of a collective complaint or at any  subsequent time during the proceedings before or after the adoption of the decision on the merits the  Committee may, at the request of a party, or on its own initiative, indicate to the parties any  immediate measure the adoption of which seems necessary with a view to avoiding the risk of a  serious irreparable injury and to ensuring the effective respect for the rights recognised in the  European Social Charter.   2. In case of a request of immediate measures made by a complainant organisation, the request shall  specify the reasons therefore, the possible consequences if it is not granted, and the measures  requested. A copy of the request shall forthwith be transmitted to the respondent State. The President  shall fix a date for the respondent State to make written submissions on the request of immediate  measures.   3. The Committee’s decision on immediate measures shall be accompanied by reasons and be signed  by the President, the Rapporteur and the Executive Secretary. It shall be notified to the parties. The  Committee may request information from the respondent State on the implementation of the  indicated measures.” - 3 - Having regard to the 1995 Additional Protocol to the European Social Charter  providing for a system of collective complaints (“the Protocol”); Having deliberated on 3 and 4 July 2019; Delivers the following decision, adopted on the latter date: 1. Amnesty International alleges that Roma people in Italy continue to be victims  of widespread and systematic violations of their right to housing particularly with  respect to forced evictions, segregated and sub-standard housing and lack of access  to social housing  2. Specifically, the complainant organisation alleges that : - the continuation of forced evictions particularly affecting the Roma community  amounts to a violation of Article E in conjunction with Article 31§§1 and 2 of the  Charter; - the continued use of segregated and sub-standard housing for Roma amounts to a  violation of Article E in conjunction with Article 31§1 of the Charter;  - the failure to ensure equal access to social housing for Roma, including through the  application of discriminatory criteria for the allocation of social housing amounts to a  violation of Article E in conjunction with Article 31§3 of the Charter.  3. The Italian Government (“the Government”) has not submitted any  observations on the admissibility of the complaint. THE LAW As to the admissibility of the complaint 4. The Committee observes that, in accordance with Article 4 of the Protocol,  which was ratified by Italy on 3 November 1997 and entered into force for this State  on 1 July 1998, the complaint has been submitted in writing and concerns Article 31  of the Charter, provision accepted by Italy when it ratified the Charter on 5 July 1999,  as well as Article E. Italy is bound by these provisions since the entry into force of  this treaty in its respect on 1 September 1999. 5. Moreover, the grounds for the complaint are stated. 6. The Committee notes that, in accordance with Articles 1 (b) and 3 of the  Protocol, Amnesty International is an international non-governmental organisation  with participative status with the Council of Europe. It is included on the list,  established by the Governmental Committee, of international non-governmental  organisations that are entitled to lodge complaints before the Committee. - 4 - 7. The Committee also notes that Amnesty International’s mission is to conduct  research and activities to advance human rights at the international, regional and  national levels. The organisation has more than 7 million members and supporters  worldwide, including over 117,000 activists in Italy. The organisation is recognized as a  reliable source of research and analysis of human rights conditions around the world.  With specific regard to Roma, Amnesty International has conducted several research  missions documenting the situation of Roma with respect to the right to housing in a  number of different areas in Italy as well as in other European countries, including  France, Romania, Bulgaria and Serbia. On this basis, the Committee considers that  Amnesty International has particular competence for the purposes of the collective  complaints procedure within the meaning of Article 3 of the Protocol. 8. The complaint lodged on behalf of Amnesty International is signed by Lucy  Claridge, Director Strategic Litigation of Amnesty International, who is mandated to  sign in accordance with the organisation’s rules. 9. The Committee considers therefore that the complaint complies with Rule 23 of  its Rules. As to the adoption of immediate measures 10. While noting that the complainant organisation has not made a request for  immediate measures, the Committee recalls that it may “on its own initiative, indicate  to the parties any immediate measure the adoption of which seems necessary with a  view to avoiding the risk of a serious irreparable injury and to ensuring the effective  respect for the rights recognised in the European Social Charter” (Rule 36§1), insofar  as “the aim and purpose of the Charter, being a human rights protection instrument,  is to protect rights not merely theoretically, but also in fact” (International Commission  of Jurists v. Portugal, Complaint No. 1/1999, decision on the merits of 9 September  1999, § 32). The Committee underlines the exceptional character of immediate  measures, which are indicated only on the basis of elements establishing a tangible  situation in which the persons concerned by the complaint find themselves at risk of  serious and irreparable harm (see Conference of European Churches (CEC) v. the  Netherlands, Complaint No. 90/2013, decision on immediate measures of 25 October  2013 § 2; Association for the Protection of All Children (APPROACH) Ltd v. Belgium,  Complaint No. 98/2013, decision on immediate measures of 2 December 2013, § 2). 11. On the basis of information provided by Amnesty International, the Committee  notes that evictions carried out leave the Roma persons concerned exposed to  homelessness or to living in unacceptable living conditions. This situation gives rise  to a risk of serious and irreparable harm to the persons concerned. 12. In this context, the Committee also takes into account the decision of 17 May  2019 of the European Court of Human Rights in the case P.H. and others v. Italy,  application No. 25838/19 to apply an interim measure indicating to the Italian  Government that it should provide temporary accommodation to certain families who  were evicted from a settlement in the area of Giugliano near Naples, which is one of  the areas referred to by Amnesty International in its complaint. - 5 - 13. In light of Rule 36, the Committee considers that the Roma persons whose  rights are the subject of the complaint, find themselves at risk of serious and  irreparable harm. Under these circumstances, the Committee considers it necessary  to indicate immediate measures. 14. For these reasons, the Committee, on the basis of the report presented by  Eliane CHEMLA, and without prejudice to its decision on the merits of the complaint, UNANIMOUSLY DECLARES THE COMPLAINT ADMISSIBLE.  Pursuant to Article 7§1 of the Protocol, requests the Executive Secretary to notify the  complainant organisation and the Respondent State of the present decision, to  transmit it to the parties to the Protocol and the States having submitted a declaration  pursuant to Article D paragraph 2 of the Charter, and to publish it on the Council of  Europe's Internet site.   Invites the Government to make written submissions on the merits of the complaint  by 6 September 2019.   Invites Amnesty International to submit a response to the Government's submissions  by a deadline which it shall determine.   Invites the Parties to the Protocol and the States having submitted a declaration  pursuant to Article D paragraph 2 of the Charter to notify by 6 September 2019 any  observations they may wish to submit.  Pursuant to Article 7§2 of the Protocol, invites the international organisations of  employers or workers mentioned in Article 27§2 of the European Social Charter to  make observations by 6 September 2019. BY 13 VOTES AGAINST 1 DECIDES THAT IT IS NECESSARY TO INDICATE TO  THE GOVERNMENT IMMEDIATE MEASURES WHICH SHOULD BE ADOPTED  AS FOLLOWS: Adopt all possible measures to eliminate the risk of serious and irreparable harm to  which the persons evicted and concerned by the present complaint are exposed, in  particular: - 6 - - to ensure that persons evicted are not rendered homeless; - to ensure that evictions do not result in the persons concerned experiencing  unacceptable living conditions;  Ensure that all the relevant public authorities are made aware of this decision and  inform the Committee without delay of the measures taken to implement it
+
+---
+
+[Observation/Statement] 2015_163_09 — Conclusions 2015 - Statement of interpretation - Article 31 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 31 paragraph 2
+20. Article 31 paragraph 2 – eviction from shelters
+The Committee considers that eviction from shelters without the provision of alternative 
+accommodation must be prohibited.
+
+---
+
+[doc_section] Part_II_Art_19_Para_4_c — Sub-paragraph c
+accommodation;
+
+---
+
+[doc_section] Part_I_Point_31 — Point 31
+Everyone has the right to housing.
+
+---
+
+[MERITS] cc-47-2008-dmerits — Decision on the merits: Defence for Children International (DCI) v. The Netherlands, Collective Complaint No.47/2008
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+6. DCI asks the Committee to find that Dutch legislation and practice which deny
+children unlawfully present in its territory access to adequate housing, are in violation
+of Article 31 taken alone or in conjunction with Article E of the Revised Charter. DCI
+states that housing is a prerequisite for the preservation of human dignity and
+therefore that legislation or practice which denies entitlement to housing to foreign
+nationals, even if they are on the territory unlawfully, should be considered contrary
+to the Revised Charter. In addition, DCI refers to the United Nations Convention on
+the Rights of the Child, which the Netherlands has ratified, in that it guarantees
+protection to all children within the jurisdiction of a State Party, regardless of their legal
+status.
+3
+7. DCI further holds that due to the fact that housing is a basic and essential
+commodity for the well being of a child, the finding of a violation of the right to
+housing implies a violation of Articles 11, 13, 16, 17 and 30 taken alone or in
+conjunction with Article E of the Revised Charter. It therefore asks the Committee to
+also find such violations.
+B – The Government
+8. The Government asks the Committee to reject DCI’s complaint as unfounded
+as the children whose rights are allegedly violated by the contested Dutch legislation
+and practice fall outside the scope ratione personae of the Revised Charter since they
+do not meet the conditions laid down in paragraph 1 of the Appendix, namely, they are
+not lawfully residing in the country. The Government further argues that to rely on
+provisions of the United Nations Convention on the Rights of the Child to extend the
+scope ratione personae of the Revised Charter would amount to a de facto
+replacement of the system of one treaty by that of another.
+9. Subsidiarily the Government considers that the complaint is unfounded since
+law and practice in the Netherlands allow for the provision of accommodation as
+exceptions exist to the principle that unlawfully present children cannot enjoy
+entitlements to public provision.
+
+---
+
+[doc_section] Part_II_Art_23_Para_1_a — Sub-paragraph a
+adequate resources enabling them to lead a decent life and play an active part in public, social and cultural life;
+
+---
+
+[Observation/Statement] I_Ob_-65/Ob — Conclusions I - Statement of interpretation - Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8 
+The Committee is of the opinion that, in order to fulfil its obligations under this paragraph, a 
+state must not only have laws excluding, in principle, any possibility of expelling workers who 
+are legally resident in its territory – unless they endanger national security or offend against 
+public order or morality – but must, in addition, provide suitable guarantees against the 
+possibility of arbitrary decisions in this matter.
+
+---
+
+[doc_section] Part_II_Art_23_Para_2_b — Sub-paragraph b
+the health care and the services necessitated by their state;
+
+---
+
+[Observation/Statement] XX-4_035_05 — Conclusions XX-4 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+16. Article 19 paragraph 6 – housing requirements 
+The Committee recalls that restrictions on family reunion which take the form of requirements 
+for sufficient or suitable accommodation to house family members should not be so restrictive as 
+to prevent any family reunion (Conclusions IV (1975), Norway). The Committee considers that 
+states are entitled to impose such accommodation requirements in a proportionate manner so as 
+to protect the interests of the family. Nevertheless, taking into account the obligation to facilitate 
+family reunion as far as possible under Article 19 paragraph 6, States Parties should not apply such 
+requirements in a blanket manner which precludes the possibility for exemptions to be made in 
+respect of particular categories of cases, or for consideration of individual circumstances. 
+The Committee considers that restrictions on the exercise of the right to family reunion should be 
+subject to an effective mechanism of appeal or review, which provides an opportunity for 
+consideration of the individual merits of the case consistent with the principles of proportionality 
+and reasonableness.
+
+---
+
+[Observation/Statement] 2015_163_05 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+16. Article 19 paragraph 6 – housing requirements 
+The Committee recalls that restrictions on family reunion which take the form of requirements 
+for sufficient or suitable accommodation to house family members should not be so restrictive as 
+to prevent any family reunion (Conclusions IV (1975), Norway). The Committee considers that 
+states are entitled to impose such accommodation requirements in a proportionate manner so as 
+to protect the interests of the family. Nevertheless, taking into account the obligation to facilitate 
+family reunion as far as possible under Article 19 paragraph 6, States Parties should not apply such 
+requirements in a blanket manner which precludes the possibility for exemptions to be made in 
+respect of particular categories of cases, or for consideration of individual circumstances. 
+The Committee considers that restrictions on the exercise of the right to family reunion should be 
+subject to an effective mechanism of appeal or review, which provides an opportunity for 
+consideration of the individual merits of the case consistent with the principles of proportionality 
+and reasonableness.
+
+---
+
+[doc_section] Part_II_Art_30_Para_a — Paragraph a
+to take measures within the framework of an overall and co-ordinated approach to promote the effective access of persons who live or risk living in a situation of social exclusion or poverty, as well as their families, to, in particular, employment, housing, training, education, culture and social and medical assistance;
+
+---
+
+[IMMEDIATE_MEASURE] cc-86-2012-dimmed — Decision on immediate measures: European Federation of National Organisations working with the Homeless (FEANTSA) v. the Netherlands, Complaint No. 86/2012
+Having regard to the request for immediate measures registered on 1 July 2013 and  submitted by the European Federation of National Organisations working with the  Homeless (“FEANTSA”) “to invite the Netherlands authorities to suspend the  operation of provisions in law and policy, such as residency, local connection and  other criteria, that render the housing first principle ineffective”, in particular, since  according to the complainant organisation, “there is a discrepancy between policy  and practice, that limits access to shelter to those in need”, and since in the opinion  of FEANTSA, “given the often local nature of the policies concerned, and the  divergence between them, this invitation should be extended to all relevant  authorities, including the municipalities responsible and their mandate holders”; Having regard to the response of the Government of the Netherlands (“the  Government”) registered on 9 September 2013, in which the Government argues  that, in acknowledging that the situation addressed by the complaint is not  satisfactory, it is taking measures to improve the situation and, in light of these  developments, “invites the Committee to strike the complaint off the list of pending  complaints, as provided for in Rule 39 of the Committee’s Rules” since  “the  conditions for upholding the complaint are no longer met”, and alternatively, “ invites  the Committee to postpone its consideration of the merits of the complaint at least  until after a follow-up review has been carried out”;   - 2 - Having regard to the decision on admissibility of the complaint adopted by the  Committee on 1 July 2013;  Having regard to the Charter and to the Rules of the Committee (“the Rules”), in  particular to Rule 36, which reads as follows: Rule 36 – Immediate measures 1. Since the adoption of the decision on the admissibility of a collective complaint or at any  subsequent time during the proceedings before or after the adoption of the decision on the  merits the Committee may, at the request of a party, or on its own initiative, indicate to the  parties any immediate measure the adoption of which seems necessary with a view to  avoiding the risk of a serious irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter. 2. In case of a request of immediate measures made by a complainant organisation, the  request shall specify the reasons therefore, the possible consequences if it is not granted, and  the measures requested. A copy of the request shall forthwith be transmitted to the  respondent State. The President shall fix a date for the respondent State to make written  submissions on the request of immediate measures. 3. The Committee’s decision on immediate measures shall be accompanied by reasons and  be signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to  the parties. The Committee may request information from the respondent State on the  implementation of the indicated measures.” Having deliberated on 22, 24 and 25 October 2013; Delivers the following decision, adopted on the latter date: 1. The Committee underlines the exceptional character of immediate  measures, the adoption of which must appear “necessary with a view to avoiding the  risk of a serious and irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter” (Rule 36§1), insofar as “the aim  and purpose of the Charter, being a human rights protection instrument, is to protect  rights not merely theoretically, but also in fact” (International Commission of Jurists v.  Portugal, complaint No. 1/1999, decision on the merits of 9 September 1999, § 32). 2. In light of Rule 36, it considers that the persons concerned by the  complaint evidently find themselves at risk of serious irreparable harm to their lives  and their integrity when excluded from the access to shelter. The Government  acknowledges this risk by referring to a report by the Trimbos Institute (The  Netherlands Institute of Mental Health and Addiction) under the title “Is shelter  accessible nationwide? Study of the local connection and nationwide access to  community shelter services” (report carried out at the request of the State Secretary  for Health, Welfare and Sport). It acknowledges that this report shows “that under the  current system, nationwide accessibility of shelter cannot be adequately guaranteed”. 3. Assessing the information at its disposal, the Committee considers that  the requested measure of suspension of the operation of provision in law and policy  must be rejected. Nevertheless, in the Committee’s view, the Government is also  aware of the problematic situation at stake, as illustrated by different parts of its  submissions made in response to the request for immediate measures, in which it  - 3 - states: “there is room for improvement at various levels, (…) making explicit  agreements between municipalities and institutions providing shelter, and providing  better instructions for staff”; “According to the State Secretary, municipalities are  apparently failing in practice to fulfill their statutory obligation to make community  shelter accessible nationwide to anyone who needs it. […M]unicipalities should be  ensuring that those entitled to shelter have access to it, even if they have no ties to a  given region”; “if necessary, the State Secretary will also facilitate guidelines for  institutions that provide shelters, and he will encourage these institutions and  municipalities to clarify the agreements in place with regard to the local connection”;  “in the present case, the Government acknowledges that the situation addressed by  the complaint is less than satisfactory and, in addition, is taking measures to improve  the situation”. The Committee notes this to mean that, under the margin of  appreciation concerning immigration policy, as well as under the domestic legal  standards, it is possible to find solutions in order to ensure access to shelter. 4. Under these conditions, even when taking into account the  developments highlighted by the Government, the Committee cannot accept the  invitation to strike the complaint off the list of pending complaints (Rule 39 of the  Committee’s Rules) nor “to postpone its consideration of the merits of the complaint  at least until after a follow-up review has been carried out”. In this context, the  Committee considers necessary to indicate immediate measures. 5. For these reasons, the Committee,  INVITES THE RESPONDENT GOVERNMENT TO TAKE THE IMMEDIATE  MEASURES INDICATED BELOW: - Adopt all possible measures with a view to avoiding serious, irreparable injury to  the integrity of persons at immediate risk of destitution, through the  implementation of a co-ordinated approach at national and municipal levels with a  view to ensuring that their basic needs (shelter) are met; and - Ensure that all the relevant public authorities are made aware of this decision. Requests the Executive Secretary to notify the complainant organisation and the  Respondent State of the present decision, and to publish the decision on the Internet  site of the Council of Europe
+
+---
+
+[doc_section] Part_II_Art_13_Para_1 — Paragraph 1
+to ensure that any person who is without adequate resources and who is unable to secure such resources either by his own efforts or from other sources, in particular by benefits under a social security scheme, be granted adequate assistance, and, in case of sickness, the care necessitated by his condition;
+
+---
+
+[doc_section] Part_I_Point_13 — Point 13
+Anyone without adequate resources has the right to social and medical assistance.
+
+---
+
+[MERITS] cc-61-2010-dmerits — Decision on the merits: European Roma Rights Centre (ERRC) v. Portugal, Collective Complaint No. 61/2010
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+6. The ERRC maintains that the situation in Portugal is in violation of Articles 16, 30,
+31, alone or in conjunction with Article E of the Revised Charter, for failure to ensure the
+provision of adequate and integrated housing solutions for Roma. The ERRC considers
+that re-housing programmes have failed to integrate Roma and often, in fact, have
+resulted in spatial segregation and inadequately sized dwellings in areas with poor
+infrastructure and limited or no access to public services. It considers that the State has
+a positive obligation to improve the deplorable and constantly deteriorating housing
+conditions for Roma in informal settlements, where dwellings often consist of
+unprotected tents exposed to inclement weather conditions, makeshift shacks or
+3
+dilapidated concrete housing blocks. The ERRC considers that the approach of the
+Government to the housing situation of Roma points to, at least, indirect discriminatory
+practices, which keep Roma excluded and marginalised through residential segregation
+and substandard quality re-housing.
+B – The Government
+7. The Government asks the Committee to find that the housing situation of Roma in
+Portugal does not give rise to a violation of Articles 16, 30, 31 and E of the Revised
+Charter as the Portuguese authorities, at both State and municipal level, have
+developed social housing programmes aimed at persons affected by poverty and social
+exclusion which have significantly benefited the Roma community.
+
+---
+
+[Observation/Statement] I_Ob_-41/Ob — Conclusions I - Statement of interpretation - Article 10 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 10 paragraph 3
+Statement of interpretation on Article 10 paragraph 3 
+In the opinion of the Committee, this provision lays a particular obligation on any Contracting 
+State that still has a considerable number of unemployed.
+
+---
+
+[Observation/Statement] XVIII-1_035_04/Ob — Conclusions XVIII-1 - Statement of interpretation - Article 16 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 16
+Interpretative Statement on Article 16
+The Committee examines the means used by states to ensure the social, legal and economic 
+protection of the various types of families in the population, especially single parent families, 
+with a particular emphasis on vulnerable families, including Roma ones. States can choose such 
+means freely, with the proviso that they must not jeopardise the effective protection of Roma 
+families. 
+Since the focus of Article 16 is family protection, the Committee only deals with the housing 
+question from this standpoint. The Committee examines in particular whether Roma families 
+enjoy such protection in practice. It considers inter alia the availability of suitable temporary and 
+permanent accommodation, and whether evictions that do not comply with the relevant 
+procedural safeguards are prohibited. It points out that, as it stated in its decision on the merits of 
+complaint ERRC v. Greece of 8 December 2004 (Complaint No. 15/2003), “even if under 
+domestic law local or regional authorities, trade unions or professional organisations are 
+responsible for exercising a particular function, States party to the Charter are still responsible, 
+under their international obligations to ensure that such responsibilities are properly exercised. 
+[…] ultimate responsibility for implementation of official policy lies with the […] state.” (§29).
+Article 16 applies to all forms of domestic violence. Since violence against children is more 
+specifically addressed by Article 17, the Committee examines the issue under this provision. 
+With a view to interpreting States’ obligations in this field, the Committee refers to the European 
+Court of Human Rights (“the Court”) judgement X and Y v. the Netherlands of 26 March 1985. 
+The Court pointed out that Article 8 of the European Convention on Human Rights, which 
+guarantees the right to respect for private and family life, does not merely compel the state to 
+abstain from arbitrary interference but also implies positive obligations to ensure effective 
+respect for the rights guaranteed by Article 8. “These obligations may involve the adoption of 
+measures designed to secure respect for private life even in the sphere of the relations of 
+individuals between themselves” (§23).
+The same applies to Article 16. Hence, the Committee examines whether women are offered 
+protection, both in law (appropriate measures – including restraining orders – and punishments 
+for perpetrators, fair compensation for the pecuniary and non-pecuniary damage sustained by 
+victims, the possibility for victims – and associations acting on their behalf – to take their cases 
+to court and special arrangements for the examination of victims in court) and in practice 
+(recording and analysis of reliable data, training, particularly for police officers, and services to 
+reduce the risk of violence and support and rehabilitate victims). The Committee assesses these 
+issues in the light of the principles laid down in Recommendation Rec (2002)5 of the Committee 
+of Ministers of the Council of Europe on the protection of women against violence and 
+Parliamentary Assembly Recommendation 1681 (2004) on a campaign to combat domestic 
+violence against women in Europe.
+In the context of the present Conclusions, and in the interests of equal treatment between states, 
+the Committee has decided not to conclude on the situation regarding domestic violence until it 
+has full information on this issue. It asks for the next reports on Article 16 to provide a 
+comprehensive description of the situation (measures in law and practice, data, decisions of 
+justice), which the Committee will examine in the light of the aforementioned principles of 
+interpretation. It will attach particular importance to measures that have improved the situation. 
+The Committee examines the conditions governing access to family mediation services, which 
+help settle disputes and ensure that future relations between parents and between them and their 
+children are not unduly damaged, whether such services are free of charge and cover the whole 
+country, and how effective they are.
+To ensure consistency between the conclusions on Articles 12 paragraph 1, 13 paragraph 1 and 16, the Committee 
+has decided to use the "median equivalised income" indicator as calculated by Eurostat in its 
+assessment under all three provisions. It is recalled that the income of a household is established 
+by summing all monetary income received from any source by each member of the household. In 
+order to reflect differences in household size and composition, this total is divided by the number 
+of "equivalent adults" using a standard scale (the so-called modified OECD equivalence scale). 
+The resulting figure is attributed to each member of the household.
+To ensure that the views of families are taken into account when family policies are drawn up, 
+the Committee asks whether all the civil organisations representing families are consulted.
+
+---
+
+[MERITS] cc-86-2012-dmerits — Decision on the Merits: European Federation of National Organisations working with the Homeless (FEANTSA) v. the Netherlands, Collective Complaint No. 86/2012
+THE PARTIES’ SUBMISSIONS
+A - The complainant organisation
+18. The complainant organisation asks the Committee to find that the legislation
+and practice in the Netherlands are not in conformity with Article 13, 16, 17, 19, 30
+and 31 of the Charter, as access to emergency shelter is made subject to what is
+known as the local connection criteria, as well as to other criteria. These limitations
+affect the rights of various groups in need of shelter, namely homeless persons who
+are nationals of the respondent state, as well as migrant workers and other migrants
+residing in the Netherlands either regularly or irregularly. It invokes the said Articles
+either separately or taken together with Article E.
+19. FEANTSA further alleges a violation of the said Articles on grounds that the
+availability and quality of emergency shelters are insufficient, compromising the
+rights of women, children and young persons in need of shelter services.
+- 4 -
+2 – The respondent Government
+20. In its first submissions, the Government rejects the complainant organisation's
+assertions in their entirety and asks the Committee to declare the complaint
+unfounded in all respects.
+21. In its letter of 9 September 2013, the Government however refers to a recent
+national survey on the nationwide accessibility to emergency shelters (see
+paragraph 92). Pursuant to the information contained therein, the Government
+admits that nationwide access to emergency shelters cannot be guaranteed at all
+times but measures are being taken to remedy the situation.
+
+---
+
+[doc_section] Part_I_Point_30 — Point 30
+Everyone has the right to protection against poverty and social exclusion.
+
+---
+
+[Observation/Statement] XX-2_035_06/Ob — Conclusions XX-2 - Statement of interpretation - Stateless persons of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Statement of interpretation on the rights of stateless persons under the European Social Charter
+The Committee observes that statelessness remains a serious and pressing human rights problem 
+which according to UNHCR estimates affects at least 12 million people worldwide, including up 
+to 600,000 in Europe. Stateless persons tend to be vulnerable to abuse, poverty and 
+marginalization and may at least in practice face discrimination in accessing housing, health 
+care, education, employment, social protection and freedom of movement. 
+The Council of Europe has drawn up and adopted two conventions relating to statelessness and 
+nationality: the 1997 European Convention on Nationality (ETS No. 166) and the 2006 
+Convention on the Avoidance of Statelessness in Relation to State Succession (ETS No. 200). 
+The Council of Europe Commissioner for Human Rights has repeatedly highlighted the 
+protection needs of stateless persons and has stated that statelessness should prompt the 
+international human rights system to offer greater protection rather than exclude or forget 
+stateless persons from its scope.
+In this light and noting that 2014 will be the 60th anniversary of the 1954 United Nations 
+Convention on the Status of Stateless Persons the Committee takes the opportunity to clarify the 
+rights of stateless persons under the European Social Charter.
+The Committee recalls that in defining the scope of the European Social Charter in terms of 
+persons protected, the Appendix provides the following in respect of stateless persons:
+“3 Each Party will grant to stateless persons as defined in the Convention on the Status of 
+Stateless Persons done in New York on 28 September 1954 and lawfully staying in its territory, 
+treatment as favourable as possible and in any case not less favourable than under the obligations 
+accepted by the Party under the said instrument and under any other existing international 
+instruments applicable to those stateless prsons.”
+In the past, the Committee had considered stateless persons and refugees to be vulnerable groups 
+(for refugees, see for example Conclusions 2009, Statement of interpretation on Article 14 paragraph 1) 
+and it has addressed general questions to the States Parties concerning the extension of the right 
+to social security and the right to social and medical assistance to stateless persons and refugees 
+(see Conclusions XII, reference period 1991-1992) and in most cases the Committee was able to 
+ascertain that according to domestic legislation stateless persons were entitled to the same 
+treatment as nationals with respect to these rights.
+However, the Committee emphasises that the Charter’s protection of stateless persons goes 
+beyond social security and social and medical assistance extending also to the other social rights 
+referred to in the 1954 Convention. The Committee thus considers that treatment on an equal 
+footing with nationals and with nationals of other States Parties, as the case may be, must be 
+guaranteed to stateless persons as defined by the 1954 Convention in respect of matters covered 
+by the Charter and for which the 1954 Convention requires the same treatment as accorded to 
+nationals, such as education, labour legislation, fiscal charges and access to courts. In matters 
+covered by the Charter where the 1954 Convention requires treatment not less favourable than 
+that accorded to aliens generally, such as housing, freedom of movement, trade union 
+membership, access to wage-earning employment and self-employment, transfer of assets and 
+expulsion, the Committee considers that stateless persons must be guaranteed the protection of 
+the Charter on an equal footing with nationals of other States Parties to the Charter.
+Furthermore, recalling that the Charter is a living instrument which must be interpreted in the 
+light of its object and purpose based on the notion of human dignity, persons who are de facto 
+stateless (for example, because they are unable to obtain proof of their nationality or because 
+they have for valid reasons renounced the protection of the State of which they are a national) 
+must enjoy the same treatment as de jure stateless persons as recommended in the Final Act of 
+the 1954 Convention.
+Finally, having noted that not all States Parties are bound by the 1954 Convention and the 1961 
+United Nations Convention on the Reduction of Statelessness as well the two above-mentioned 
+Council of Europe conventions, the Committee wishes to encourage the States concerned to 
+ratify these international treaties as soon as possible.
+
+---
+
+[Observation/Statement] 2013_163_07/Ob — Conclusions 2013 - Statement of interpretation on the rights of stateless persons under the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Statement of interpretation on the rights of stateless persons under the European Social Charter
+The Committee observes that statelessness remains a serious and pressing human rights problem 
+which according to UNHCR estimates affects at least 12 million people worldwide, including up 
+to 600,000 in Europe. Stateless persons tend to be vulnerable to abuse, poverty and 
+marginalization and may at least in practice face discrimination in accessing housing, health 
+care, education, employment, social protection and freedom of movement. 
+The Council of Europe has drawn up and adopted two conventions relating to statelessness and 
+nationality: the 1997 European Convention on Nationality (ETS No. 166) and the 2006 
+Convention on the Avoidance of Statelessness in Relation to State Succession (ETS No. 200). 
+The Council of Europe Commissioner for Human Rights has repeatedly highlighted the 
+protection needs of stateless persons and has stated that statelessness should prompt the 
+international human rights system to offer greater protection rather than exclude or forget 
+stateless persons from its scope.
+In this light and noting that 2014 will be the 60th anniversary of the 1954 United Nations 
+Convention on the Status of Stateless Persons the Committee takes the opportunity to clarify the 
+rights of stateless persons under the European Social Charter.
+The Committee recalls that in defining the scope of the European Social Charter in terms of 
+persons protected, the Appendix provides the following in respect of stateless persons:
+“3 Each Party will grant to stateless persons as defined in the Convention on the Status of 
+Stateless Persons done in New York on 28 September 1954 and lawfully staying in its territory, 
+treatment as favourable as possible and in any case not less favourable than under the obligations 
+accepted by the Party under the said instrument and under any other existing international 
+instruments applicable to those stateless prsons.”
+In the past, the Committee had considered stateless persons and refugees to be vulnerable groups 
+(for refugees, see for example Conclusions 2009, Statement of interpretation on Article 14 paragraph 1) 
+and it has addressed general questions to the States Parties concerning the extension of the right 
+to social security and the right to social and medical assistance to stateless persons and refugees 
+(see Conclusions XII, reference period 1991-1992) and in most cases the Committee was able to 
+ascertain that according to domestic legislation stateless persons were entitled to the same 
+treatment as nationals with respect to these rights.
+However, the Committee emphasises that the Charter’s protection of stateless persons goes 
+beyond social security and social and medical assistance extending also to the other social rights 
+referred to in the 1954 Convention. The Committee thus considers that treatment on an equal 
+footing with nationals and with nationals of other States Parties, as the case may be, must be 
+guaranteed to stateless persons as defined by the 1954 Convention in respect of matters covered 
+by the Charter and for which the 1954 Convention requires the same treatment as accorded to 
+nationals, such as education, labour legislation, fiscal charges and access to courts. In matters 
+covered by the Charter where the 1954 Convention requires treatment not less favourable than 
+that accorded to aliens generally, such as housing, freedom of movement, trade union 
+membership, access to wage-earning employment and self-employment, transfer of assets and 
+expulsion, the Committee considers that stateless persons must be guaranteed the protection of 
+the Charter on an equal footing with nationals of other States Parties to the Charter.
+Furthermore, recalling that the Charter is a living instrument which must be interpreted in the 
+light of its object and purpose based on the notion of human dignity, persons who are de facto 
+stateless (for example, because they are unable to obtain proof of their nationality or because 
+they have for valid reasons renounced the protection of the State of which they are a national) 
+must enjoy the same treatment as de jure stateless persons as recommended in the Final Act of 
+the 1954 Convention.
+Finally, having noted that not all States Parties are bound by the 1954 Convention and the 1961 
+United Nations Convention on the Reduction of Statelessness as well the two above-mentioned 
+Council of Europe conventions, the Committee wishes to encourage the States concerned to 
+ratify these international treaties as soon as possible.
+
+---
+
+[MERITS] cc-104-2014-dmerits — Decision on the merits: European Roma and Travellers Forum (ERTF) v. Czech Republic , Complaint No.104/2014
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+10. The ERTF asks the Committee to find a violation of Article 16 of the 1961
+Charter either alone or in conjunction with the Preamble on the grounds that Roma
+suffer a) from a lack of accessible housing, b) residential segregation, c) inadequate
+living conditions and d) forced evictions. It also asks the Committee to find a breach
+of Article 11 of the 1961 Charter either alone or in conjunction with the Preamble of
+the 1961 Charter on the grounds that Roma face discrimination in access to health
+care and suffer from poor health status due inter alia to inadequate living conditions.
+11. Finally the ERTF asks the Committee to find a breach of Article 11 of the 1961
+Charter either alone or in conjunction with the Preamble of the 1961 Charter on the
+grounds that Romani children are often misdiagnosed with mental or health
+disabilities and enrolled in special schools.
+B – The respondent Government
+12. The Government rejects the allegations put forward by ERTF.
+
+---
+
+[doc_section] Part_II_Art_20_Para_a — Paragraph a
+access to employment, protection against dismissal and occupational reintegration;
+
+---
+
+[Observation/Statement] 2006_Ob_1-5/Ob — Conclusions 2006 - Statement of interpretation - Article 16 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 16
+Interpretative Statement on Article 16
+The Committee examines the means used by states to ensure the social, legal and economic 
+protection of the various types of families in the population, especially single parent families, 
+with a particular emphasis on vulnerable families, including Roma ones. States can choose such 
+means freely, with the proviso that they must not jeopardise the effective protection of Roma 
+families.
+Since the focus of Article 16 is family protection, the Committee only deals with the housing 
+question from this standpoint. The Committee examines in particular whether Roma families 
+enjoy such protection in practice. It considers inter alia the availability of suitable temporary and 
+permanent accommodation, and whether evictions that do not comply with the relevant 
+procedural safeguards are prohibited. It points out that, as it stated in its decision on the merits of 
+complaint ERRC v. Greece of 8 December 2004 (Collective Complaint No. 15/2003), “even if 
+under domestic law local or regional authorities, trade unions or professional organisations are 
+responsible for exercising a particular function, states party to the Charter are still responsible, 
+under their international obligations to ensure that such responsibilities are properly exercised. 
+[…] ultimate responsibility for implementation of official policy lies with the […] state.” (§ 29).
+Article 16 applies to all forms of domestic violence. Since violence against children is more 
+specifically addressed by Article 17, the Committee examines the issue under this provision.
+With a view to interpreting states’ obligations in this field, the Committee refers to the European 
+Court of Human Rights (“the Court”) judgement X and Y v. the Netherlands of 26 March 1985. 
+The Court pointed out that Article 8 of the European Convention on Human Rights, which 
+guarantees the right to respect for private and family life, does not merely compel the state to 
+abstain from arbitrary interference but also implies positive obligations to ensure effective 
+respect for the rights guaranteed by Article 8. “These obligations may involve the adoption of 
+measures designed to secure respect for private life even in the sphere of the relations of 
+individuals between themselves” (§23).
+The same applies to Article 16. Hence, the Committee examines whether women are offered 
+protection, both in law (appropriate measures – including restraining orders – and punishments 
+for perpetrators, fair compensation for the pecuniary and non-pecuniary damage sustained by 
+victims, the possibility for victims – and associations acting on their behalf – to take their cases 
+to court and special arrangements for the examination of victims in court) and in practice 
+(recording and analysis of reliable data, training, particularly for police officers, and services to 
+reduce the risk of violence and support and rehabilitate victims). The Committee assesses these 
+issues in the light of the principles laid down in Recommendation Rec (2002)5 of the Committee 
+of Ministers of the Council of Europe on the protection of women against violence and 
+Parliamentary Assembly Recommendation 1681 (2004) on a campaign to combat domestic 
+violence against women in Europe.
+In the context of the present Conclusions, and in the interests of equal treatment between states, 
+the Committee has decided not to conclude on the situation regarding domestic violence until it 
+has full information on this issue. It asks for the next reports on Article 16 to provide a 
+comprehensive description of the situation (measures in law and practice, data, decisions of 
+justice), which the Committee will examine in the light of the aforementioned principles of 
+interpretation. It will attach particular importance to measures that have improved the situation.
+The Committee examines the conditions governing access to family mediation services, which 
+help settle disputes and ensure that future relations between parents and between them and their 
+children are not unduly damaged, whether such services are free of charge and cover the whole 
+country, and how effective they are.
+To ensure consistency between the conclusions on Articles 12 paragraph 1, 13 paragraph 1 and 16, the Committee 
+has decided to use the "median equivalised income" indicator as calculated by Eurostat in its 
+assessment under all three provisions. It is recalled that the income of a household is established 
+by summing all monetary income received from any source by each member of the household. In 
+order to reflect differences in household size and composition, this total is divided by the number 
+of "equivalent adults" using a standard scale (the so-called modified OECD equivalence scale). 
+The resulting figure is attributed to each member of the household.
+To ensure consistency between the conclusions on Articles 12, 13 and 16, the Committee has 
+decided to apply the "median equivalised income" indicator, as calculated by Eurostat in relation 
+to the at-risk-of-poverty threshold, to Article 16 as well.
+To ensure that the views of families are taken into account when family policies are drawn up, 
+the Committee asks whether all the civil organisations representing families are consulted.
+
+---
+
+[doc_section] Part_II_Art_4_Para_1 — Paragraph 1
+to recognise the right of workers to a remuneration such as will give them and their families a decent standard of living;
+
+---
+
+[Observation/Statement] VIII_Ob_-6/Ob — Conclusions VIII - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Observation
+When examining the application of paragraph 6 of article 19, the committee was let to state more 
+clearly the content of this provision in the light of the problems which its application seems to 
+raise in certain states.
+The aim of paragraph 6 is to oblige states to create the conditions which make family reunion 
+possible. The extent of the effort of each state is made conditional, by this provision, on the 
+objective possibilities which shape its action in this sense.
+Therefore, as paragraph 6 provides for the obligation to “facilitates as far as possible the 
+reunion…”, it should not be interpreted in the sense that it permits the adoption of restrictions 
+likely to deprive this obligation of its content.
+The Appendix to the Charter completes this rule by defining the terms “family of a foreign 
+worker” as meaning “at least his wife and dependent children under the age of 21 years”. In this 
+respect, the committee underlined that given the very terms of this Appendix, it should by no 
+means be interpreted as permitting the establishment, under the form of a general rule, of an age 
+limit lower than 21 years. But since the persons concerned must also be “independent” on the 
+migrant worker, in accordance with the said Appendix, those fulfilling the age condition could be 
+deprived o the right to family reunion in the case where it is established that they are no longer 
+dependent on the migrant worker.
+The concept of “dependent” persons should be understood, under this provision of the Charter, 
+as being that of persons who depend, for their existence, on their family, in particular because of 
+economic reason or, as the case may be, for such reasons as continuation of education without 
+remuneration or of reasons of health.
+Given the above considerations, the committee moreover thought that the principle of family 
+reunion is but an aspect of the recognition in the Charter (Article 16) of the obligation of states 
+to ensure social, legal and economic protection of the family which is regarded as "the 
+fundamental unit of society". Consequently, the application of Article 19, paragraph 6 should in 
+any case take account of the need to fulfil this obligation.
+
+---
+
+[MERITS] cc-51-2008-dmerits — Decision on the merits: European Roma Rights Centre (ERRC) v. France, Collective Complaint No. 51/2008
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+7. The ERRC alleges that the housing situation of Travellers in France
+amounts to a violation of Articles 16, 30 and 31, taken alone or in conjunction
+with Article E of the Revised Charter. In particular, it maintains that Travellers
+are denied an effective right to housing, leading to social exclusion and racial
+discrimination, because of the shortage of halting sites, substandard living
+conditions, lack of access to permanent housing and lack of security of tenure. It
+further considers that France has failed to take measures to address the
+deplorable living conditions of Romani migrants from other States Parties, in
+breach of Article 19§4c taken alone or in conjunction with Article E of the Revised
+Charter.
+B- The Government
+8. The Government considers that the French authorities are doing
+everything possible to ensure that the legislation intended to guarantee access to
+adequate housing for Travellers grants them effective rights. The Government
+accordingly concludes that there has been no violation of Articles 16, 19§4c, 30
+and 31 of the Revised Social Charter, read in conjunction with Article E, and asks
+the Committee to dismiss the collective complaint submitted by the ERRC as
+being unfounded.
+
+---
+
+[MERITS] cc-110-2014-dmerits — Decision on the merits: International Federation for Human Rights (FIDH) v. Ireland, Complaint No. 110/2014
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. FIDH invites the Committee to find that Ireland is in violation of Articles 11, 16,
+17, 30 either alone or in conjunction with Article E of the Charter on the grounds that
+the legal, policy and administrative framework of housing in Ireland is insufficient, that
+the adequacy, habitability and suitability of some Local Authority housing is
+inadequate and the Regeneration Programmes of the State in key Local Authority
+housing estates do not respect the rights set out in the Charter.
+B – The respondent Government
+12. The Government rejects the complainant organisation’s allegations in their
+entirety and asks the Committee to declare the complaint unfounded in all respects.
+
+---
+
+[doc_section] Part_I_Point_4 — Point 4
+All workers have the right to a fair remuneration sufficient for a decent standard of living for themselves and their families.
+
+---
+
+[MERITS] cc-49-2008-dmerits — Decision on the merits:  International Centre for the Legal Protection of Human Rights (INTERIGHTS) v. Greece, Collective Complaint No. 49/2008
+THE PARTIES’ SUBMISSIONS
+A – The complainant organisation
+6. INTERIGHTS submits that the situation in Greece is not in conformity with
+Article 16 of the Charter, in light of the Preamble on the grounds that the Government
+continues to forcibly evict Roma without providing suitable alternative
+accommodation or effective remedies. Further INTERIGHTS alleges that the
+significant numbers of Roma in Greece continue to live in conditions that fail to meet
+adequate standards and continue to suffer discrimination in access to housing in
+violation of Article 16 of the Charter in light of the Preamble.
+B- The respondent Government
+7. The Government asks the Committee to reject INTERIGHTS’ application in all
+its aspects.
+3
+
+---
+
+[MERITS] cc-203-2021-dmerits — Decision on the merits: European Federation of National Organisations working with
+the Homeless (FEANTSA) v. Belgium, Complaint No. 203/2021
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+13. FEANTSA requests the Committee to find that the situation in Belgium is in
+violation of Articles 11, 16, 17, 19§4.c and 30 read alone and in conjunction with Article
+E of the Charter on the ground that the measures taken to the realise the right to
+housing of vulnerable groups in the Flemish Region are insufficient. More specifically,
+- 4 -
+FEANTSA alleges that there is a shortage of social housing and that other housing
+support measures for vulnerable households are insufficient, that certain eligibility
+conditions for social housing are discriminatory, that vulnerable households are forced
+to live in inadequate rental dwellings, that the practical implementation of the
+prohibition of discrimination as regards access to rental dwellings is deficient, and that
+the measures taken to prevent and reduce homelessness are insufficient.
+B – The respondent Government
+14. The Government invites the Committee to find the complaint unfounded, as it
+has taken sufficient measures to ensure the progressive realisation of the right to
+housing for vulnerable groups. The Government also considers that the eligibility
+requirements for social housing are based on objective and reasonable grounds and
+that it has ensured the practical implementation of the prohibition of discrimination
+through awareness raising measures and by encouraging self-regulation in the real
+estate sector.
+
+---
+
+[MERITS] cc-191-2020-dmerits — Decision on the merits: European Federation of National Organisations working with the Homeless (FEANTSA) v. Czech Republic, Complaint No. 191/2020
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. FEANTSA alleges that the legislation, policy and practice in the Czech Republic
+with regard to housing are not compatible with Article 16 of the 1961 Charter read alone
+or in the light of the non-discrimination clause contained in the Preamble of the 1961
+Charter because of:
+- ongoing threats to security of tenure and risk of eviction for poor households
+living in hostels (substandard flats/rooms in private buildings where residents
+do not have standard rental contract) in socially excluded localities, in particular
+affecting the Roma minority;
+- absence of social housing legislation and disproportionate reductions in housing
+supplements (housing allowance and housing benefit) despite the continuing
+need for such supplements;
+- designation of some territorial areas as ineligible for certain forms of housing
+benefit by municipalities;
+- intensification of social and racial discrimination, including racial segregation as
+well as social control measures that have a negative impact on the effective
+exercise of housing rights, in particular the requirements of RPR to which certain
+categories of persons do not have access.
+B – The respondent Government
+10. The Government states that the population’s housing needs are duly examined
+through analyses and surveys which are carried out in order to devise relevant
+strategies to satisfy the needs identified for the most vulnerable groups, including the
+Roma minority. Different measures have been taken in favour of the integration of
+Roma and their access to adequate housing and the efficiency of such measures are
+monitored on a yearly basis. On this basis, the Government considers that the situation
+complies with Article 16 of the 1961 Charter read alone or in the light of the non-
+discrimination clause in the Preamble.
+-- 4 --
+
+---
+
+[ADMISSIBILITY;IMMEDIATE_MEASURE] cc-206-2022-dadmissandimmed — Decision on admissibility and immediate measures: Defence for Children International (DCI) and Others v. Spain, Complaint No. 206/2022
+Having regard to the complaint registered on 2 March 2022 as No. 206/2022, lodged  by Defence for Children International (DCI), European Federation of National  Organisations working with the Homeless (FEANTSA), Magistrats Européens pour la  Démocratie et les Libertés (MEDEL), Confederación Sindical de Comisiones Obreras  and International Movement ATD Fourth World against Spain and signed by Abdul  Manaff Kemokai and Margaret Tuite on behalf of DCI, Kjell Larsson on behalf of  FEANTSA, Filipe Marques on behalf of MEDEL, Cristina Faciaben on behalf of CCOO  and Bruno Dabout on behalf of ATD Fourth World, asking the Committee to find that  the situation in Spain is not in conformity with Articles 11, 15, 16, 17, 20, 23, 27, 30  and 31 alone as well as Article E, in conjunction with each provision concerned of the  Revised European Social Charter (“the Charter”);  Having regard to the observations of the Government of Spain (“the Government”) on  admissibility of the complaint and the request for immediate measures, registered on  31 May 2022; Having regard to the Charter, and in particular to Articles 11, 15, 16, 17, 20, 23, 27, 30,  31 and E, which read as follows:  Article 11 – The right to protection of health Part I: “Everyone has the right to benefit from any measures enabling him to enjoy the highest  possible standard of health attainable.”  Part II: “With a view to ensuring the effective exercise of the right to protection of health, the  Parties undertake, either directly or in cooperation with public or private organisations, to take  appropriate measures designed inter alia: 1. to remove as far as possible the causes of ill-health; 2. to provide advisory and educational facilities for the promotion of health and the  encouragement of individual responsibility in matters of health; 3. to prevent as far as possible epidemic, endemic and other diseases, as well as accidents.”  Article 15 – The right of persons with disabilities to independence, social integration and  participation in the life of the community   Part I: “Disabled persons have the right to independence, social integration and participation in  the life of the community.”  Part II: “With a view to ensuring to persons with disabilities, irrespective of age and the nature  and origin of their disabilities, the effective exercise of the right to independence, social  integration and participation in the life of the community, the Parties undertake, in particular: 1. to take the necessary measures to provide persons with disabilities with guidance,  education and vocational training in the framework of general schemes wherever possible or,  where this is not possible, through specialised bodies, public or private; 2. to promote their access to employment through all measures tending to encourage  employers to hire and keep in employment persons with disabilities in the ordinary working  environment and to adjust the working conditions to the needs of the disabled or, where this is  not possible by reason of the disability, by arranging for or creating sheltered employment  according to the level of disability. In certain cases, such measures may require recourse to  specialised placement and support services; - 3 - 3. to promote their full social integration and participation in the life of the community in  particular through measures, including technical aids, aiming to overcome barriers to  communication and mobility and enabling access to transport, housing, cultural activities and  leisure.” Article 16 – The right of the family to social, legal and economic protection Part I: “The family as a fundamental unit of society has the right to appropriate social, legal and  economic protection to ensure its full development.” Part II: “With a view to ensuring the necessary conditions for the full development of the family,  which is a fundamental unit of society, the Parties undertake to promote the economic, legal  and social protection of family life by such means as social and family benefits, fiscal  arrangements, provision of family housing, benefits for the newly married and other appropriate  means.”  Article 17 – The right of children and young persons to social, legal and economic  protection Part I: “Children and young persons have the right to appropriate social, legal and economic  protection.” Part II: “With a view to ensuring the effective exercise of the right of children and young persons  to grow up in an environment which encourages the full development of their personality and of  their physical and mental capacities, the Parties undertake, either directly or in co-operation with  public and private organisations, to take all appropriate and necessary measures designed: 1. a to ensure that children and young persons, taking account of the rights and duties of their  parents, have the care, the assistance, the education and the training they need, in particular  by providing for the establishment or maintenance of institutions and services sufficient and  adequate for this purpose; b. to protect children and young persons against negligence, violence and exploitation; c. to provide protection and special aid from the state for children and young persons  temporarily or definitely deprived of their family’s support;  1. to provide to children and young persons a free primary and secondary education as well  as to encourage regular attendance at schools.” Article 20 – Right to equal opportunities and equal treatment in employment and  occupation without sex discrimination Part I: “All workers have the right to equal opportunities and equal treatment in matters of  employment and occupation without discrimination on the grounds of sex.” Part II: “With a view to ensuring the effective exercise of the right to equal opportunities and  equal treatment in matters of employment and occupation without discrimination on the grounds  of sex, the Parties undertake to recognise that right and to take appropriate measures to ensure  or promote its application in the following fields: a access to employment, protection against dismissal and occupational reintegration; b vocational guidance, training, retraining and rehabilitation; c terms of employment and working conditions, including remuneration; d career development, including promotion. - 4 - Article 23 – The right of elderly persons to social protection   Part I: “Every elderly person has the right to social protection.”   Part II: “With a view to ensuring the effective exercise of the right of elderly persons to social  protection, the Parties undertake to adopt or encourage, either directly or in co-operation with  public or private organisations, appropriate measures designed in particular:   - to enable elderly persons to remain full members of society for as long as possible, by  means of:   a.   adequate resources enabling them to lead a decent life and play an active part in public,  social and cultural life;   b.    provision of information about services and facilities available for elderly persons and their  opportunities to make use of them;   - to enable elderly persons to choose their life-style freely and to lead independent lives in  their familiar surroundings for as long as they wish and are able, by means of:   a.   provision of housing suited to their needs and their state of health or of adequate support  for adapting their housing;   b.    the health care and the services necessitated by their state;   - to guarantee elderly persons living in institutions appropriate support, while respecting their  privacy, and participation in decisions concerning living conditions in the institution.” Article 27 – The right of workers with family responsibilities to equal opportunities and  equal treatment   Part I: “All persons with family responsibilities and who are engaged or wish to engage in  employment have a right to do so without being subject to discrimination and as far as possible  without conflict between their employment and family responsibilities.” Part II: “With a view to ensuring the exercise of the right to equality of opportunity and treatment  for men and women workers with family responsibilities and between such workers and other  workers, the Parties undertake:   1 to take appropriate measures:   a.to enable workers with family responsibilities to enter and remain in employment, as well  as to re-enter employment after an absence due to those responsibilities, including measures  in the field of vocational guidance and training; b.to take account of their needs in terms of conditions of employment and social security; c.to develop or promote services, public or private, in particular child daycare services and other childcare arrangements; 2 to provide a possibility for either parent to obtain, during a period after maternity leave, parental leave to take care of a child, the duration and conditions of which should be determined by national legislation, collective agreements or practice; 3 to ensure that family responsibilities shall not, as such, constitute a valid reason for termination of employment.…” Article 30 – The right to protection against poverty and social exclusion Part I: “Everyone has the right to protection against poverty and social exclusion." - 5 - Part II: “With a view to ensuring the effective exercise of the right to protection against poverty  and social exclusion, the Parties undertake: a. to take measures within the framework of an overall and co-ordinated approach to promote  the effective access of persons who live or risk living in a situation of social exclusion or poverty,  as well as their families, to, in particular, employment, housing, training, education, culture and  social and medical assistance; b. to review these measures with a view to their adaptation if necessary." Article 31 – The right to housing  Part I: “Everyone has the right to housing.” Part II: “With a view to ensuring the effective exercise of the right to housing, the Parties  undertake to take measures designed:  1. to promote access to housing of an adequate standard;  2. to prevent and reduce homelessness with a view to its gradual elimination; 3. to make the price of housing accessible to those without adequate resources.”  Article E – Non-discrimination “The enjoyment of the rights set forth in this Charter shall be secured without discrimination on  any ground such as race, colour, sex, language, religion, political or other opinion, national  extraction or social origin, health, association with a national minority, birth or other status.” Having regard to the 1995 Additional Protocol to the European Social Charter providing  for a system of collective complaints (“the Protocol”); Having regard to the Rules adopted by the Committee on 29 March 2004 at its 201st  session and last revised on 6 July 2022 at its 328 th session (“the Rules”), in particular  to Rules 26 and 36, which read as follows: Rule 26: Order in which to examine a complaint  Complaints shall be registered with the Secretariat in the order in which they are received. The  Committee shall deal with complaints in the order in which they become ready for examination.  It may, however, decide to give priority to the examination of a particular complaint. Rule 36 – Immediate measures   “1. At any stage of proceedings, the Committee may, at the request of a party, or on its own  initiative, indicate to the parties any immediate measure, the adoption of which is necessary to  avoid irreparable injury or harm to the persons concerned.  2. In case of a request for immediate measures made by a complainant organisation, the  request shall specify the reasons therefore, the possible consequences if it is not granted, and  the measures requested. A copy of the request shall forthwith be transmitted to the respondent  State. The President shall fix a date for the respondent State to make written submissions on  the request of immediate measures.  - 6 - 3. The Committee’s decision on immediate measures shall be accompanied by reasons and  be signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to  the parties. In the decision, the Committee shall fix a deadline for the respondent State to provide  comprehensive information on the implementation of the immediate measures.”  Having deliberated on 19 October 2022; Delivers the following decision, adopted on this date: 1. The complainant organisations allege that power outages, which started in  October 2020 and are still ongoing, affect parts of the Cañada Real Galiana  shantytown in Madrid, Spain, and have a serious negative impact on the lives of at  least 4,500 inhabitants, including about 1,800 children, constituting a breach of several  provisions of the Charter, namely Articles 11, 15, 16, 17, 20(a), 23, 27§1(a), 30 and 31  taken alone or in conjunction with Article E.  2. The complainant organisations further ask the Committee to indicate  immediate measures to the Government in accordance with Rule 36 of the  Committee’s Rules. The complainant organisations argue that with a view to avoiding  serious and irreparable injury to the life, physical and moral integrity of the population  concerned, the Government should immediately: - ensure that all concerned persons have access to electricity and heating,  taking into account the needs of the vulnerable groups concerned (including  children, persons with disabilities and elderly persons); and - ensure that any measures adopted are based on a coordinated approach by  the competent authorities at national, regional and municipal levels. 3. Finally, the complainant organisations ask the Committee to decide to give  priority to the examination of the complaint in view of the seriousness of the situation,  pursuant to Rule 26 in fine.   4. In its observations, the Government does not contest the admissibility of the  complaint. However, as regards immediate measures the Government considers that  the request should be rejected for several reasons. It states in particular that the issues  raised by the request are inextricably linked to the assessment of the merits of the  complaint. Moreover, it argues that the conditions prevailing during the winter 2020-21  were extraordinary and unlikely to occur again. It further states that several domestic  court rulings have already addressed the issues raised by the request. Finally, the  Government states that many different measures have been taken to mitigate the  adverse effects of the power outage. Sector 5 does have electricity and, in the case of  an outage, it is restored promptly. As regards sector 6, the Government asserts that  electricity cannot be restored, but several remedial measures have been taken and  there is a plan to reallocate the families living there.  THE LAW As to the admissibility conditions set out in the Protocol and the Committee’s Rules  - 7 - 5. The Committee observes that Spain accepted the collective complaints  procedure by a declaration made at the time of ratification of the Revised Charter on  19 May 2021 and that this procedure entered into force in respect of Spain on 1 July  2021. In accordance with Article 4 of the Protocol, the complaint has been submitted  in writing and concerns Articles 11, 15, 16, 17, 20, 23, 27, 30 and 31 of the Charter,  provisions accepted by Spain when it ratified this treaty on 19 May 2021, as well as  Article E. Spain is bound by these provisions since the entry into force of the treaty in  its respect on 1 July 2021.  6. The Committee notes that, in accordance with Articles 1 (b) and 3 of the Protocol,  Defence for Children International (DCI), European Federation of National  Organisations working with the Homeless (FEANTSA), Magistrats Européens pour la  Démocratie et les Libertés (MEDEL) and International Movement ATD Fourth World  are international non-governmental organisations with participatory status with the  Council of Europe. They are included on the list established by the Governmental  Committee of international non-governmental organisations entitled to lodge  complaints before the Committee.  7. Regarding the particular competence of the above-mentioned organisations  within the meaning of Article 3 of the Protocol,  it further notes that: - Concerning DCI, the Committee has already considered its particular  competence in the framework of the collective complaints procedure (DCI v.  Belgium, Complaint No. 69/2011, decision on admissibility of 7 December 2011,  §7; DCI v. the Netherlands, Complaint No. 47/2008, decision on admissibility of  23 September 2008, §5). In this instance, the Committee considers that the  complaint relates to a matter in which DCI has particular competence.  - Concerning FEANTSA, the Committee has also already found its particular  competence in the framework of the collective complaints procedure (see, inter  alia, FEANTSA v. Belgium, Complaint No. 203/2021, decision on admissibility  of 6 July 2022, §5; FEANTSA v. Czech Republic, Complaint No. 191/2020,  decision on admissibility of 9 December 2020, §7; FEANTSA v. the Netherlands,  Complaint No. 86/2012, decision on admissibility of 1 July 2013, §11; FEANTSA  v. Slovenia, Complaint No. 53/2008, decision on admissibility of 2 December  2008, §6; FEANTSA v. France, Complaint No. 39/2006, decision on  admissibility of 19 March 2007, §6). In this instance, the Committee considers  that the complaint relates to a matter in which FEANTSA has particular  competence. - Concerning ATD Fourth World, the Committee has also already noted the  particular competence of ATD Fourth World in the framework of the collective  complaints procedure (see ATD Fourth World v. France, Complaint No.  33/2006, decision on admissibility of 12 June 2006, §6). In this instance, the  Committee considers that the complaint relates to a matter in which ATD Fourth  World has particular competence.  - Concerning MEDEL, the Committee notes that it is an organisation founded in  1985 which currently brings together 23 organisations of judges and  prosecutors, representing 18,000 judges from 16 European countries.  According to its statutes, one of MEDEL's objectives is to ensure defence of the  rights of minorities and of differences, particularly the rights of immigrants and  the most deprived, in a perspective of social emancipation of the weakest. On  - 8 - this basis, the Committee considers that the complaint relates to a matter in  which MEDEL has particular competence within the meaning of Article 3 of the  Protocol. 8. With regard to Confederación Sindical de Comisiones Obreras (CCOO), the  Committee notes that this is a trade union confederation which has more than one  million members and it is the largest trade union in Spain in terms of membership and  delegates elected in trade union elections. The CCOO is affiliated to the European  Trade Union Confederation (ETUC). Moreover, since it exercises its activities in Spain,  CCOO is a trade union within the jurisdiction of this country as required by Article 1 (c)  of the Protocol. In this context, the Committee therefore considers that CCOO is a  representative trade union for the purposes of the collective complaints procedure. 9. The complaint is signed by Abdul Manaff Kemokai, President of DCI, and  Margaret Tuite, Vice President Europe of DCI, who are entitled to represent DCI under  Article 37 of its Statutes and who received a mandate from the DCI International  Executive Council on 2 March 2022 to represent DCI in this complaint. The complaint  is also signed by Kjell Larsson, President of FEANTSA, who is entitled to represent  FEANTSA before any authority or court under Article 18 of its statutes and whose  FEANTSA Administrative Council decided to join the present complaint by a vote on 9  February 2022. The complaint is also signed by Filipe Marques, President of MEDEL,  who is MEDEL's legal representative pursuant to Article 5.6 of its articles of association  and who, following a vote by MEDEL's board of directors on 5 January 2022, has been  mandated to represent MEDEL in this complaint. The complaint is also signed, on  behalf of CCOO, by Cristina Faciaben who was mandated for this purpose on 18  October 2017 by Unai Sordo Calvo, Secretary General of CCOO, pursuant to Article  32 of its statutes. Finally, the complaint is signed by Bruno Dabout, General Delegate  of the International Movement ATD Fourth World, who, according to the Statutes of the  Movement and by virtue of Article 6a of its Rules, can act as its legal representative.  The Committee therefore considers that the complaint complies with Rule 23 of its  Rules. 10. The Committee notes that for each of the provisions invoked, the grounds of the  complaint are indicated, detailing in what respect the complainant organisations allege  that Spain has not ensured the satisfactory application of the Charter as follows: - Violation of Article 11, and particularly §§1 and 3, because the power outages  have had a clear negative impact on the health of the affected persons, including  an increase in respiratory infections, cold-related dermatologic and circulatory  diseases, difficulties in the use of essential medical devices, cases of carbon  monoxide poisoning, burns, etc.   - Violation of Article 15, and particularly Article 15§3, as the lack of electricity  prevents persons with disabilities from fully exercising their right to  independence, social integration and participation in the life of the community; - Violation of Article 16 of the Charter, as the power outages in Sectors 5 and 6  of the Cañada Real and the State’s failure to guarantee the participation of  family associations when formulating policies related to the neighbourhood  amount to a continuing breach of this provision, read alone and in conjunction  with Article E;  - 9 - - Violation of Articles 17§1(a) and (b) and 17§2 because without access to  electricity, the full development of the personality of children and young persons  is hindered and the resulting living conditions impact their access to education,  fostering absenteeism and making it harder to study, revise or do homework; - Violation of Articles 20(a) and Article 27§1(a) as the power outages have a  disproportionate effect on the lives of women workers, including those with  family responsibilities, inasmuch as they carry out most of the housework and  unpaid work, which in turn makes it harder for them to enter, remain in or re- enter employment. This also amounts to intersectional discrimination of the  women workers concerned; - Violation of Article 23 because the State has failed to implement adequate  measures designed to protect older persons affected by the power outages; - Violation of  Article 30 because the State has failed to take measures within the  framework of an overall and coordinated approach to promote the effective  access of people living in Sectors 5 and 6 of the Cañada Real to electricity and,  thus, to enjoyment of basic human rights, failing to protect them against poverty  and social exclusion; - Violation of Article 31, because the State has not adopted any effective  measures to prevent the interruption of essential services, including supply of  electricity.  11. On this basis, the Committee considers that the complaint satisfies Article 4 of  the Protocol for the purposes of admissibility.  As to the request for immediate measures 12. The Committee underlines the exceptional character of immediate measures.  The adoption of said measures must appear “necessary to avoid irreparable injury or  harm to the persons concerned” (Rule 36§1), insofar as “the aim and purpose of the  Charter, being a human rights protection instrument, is to protect rights not merely  theoretically, but also in fact” (International Commission of Jurists v. Portugal,  Complaint No. 1/1998, decision on the merits of 9 September 1999, §32). 13. Any request for immediate measures must establish a tangible situation in which  the persons concerned by the complaint find themselves at risk of serious irreparable  injury or harm (Conference of European Churches (CEC) v. the Netherlands,  Complaint No. 90/2013, decision on immediate measures of 25 October 2013, §2;  Association for the Protection of all Children (APPROACH) Ltd v. Belgium, Complaint  No. 98/2013, decision on immediate measures of 2 December 2013, §2).   14.  The Government objects to the request for  immediate measures as it considers  that the immediate measures requested are inextricably linked to the assessment of  the merits of the complaint. The Government also points to the fact that domestic courts  have had an opportunity to review the situation, including in respect of whether and to  what extent the power outages are the result of the operation of extensive marijuana  plantations and other illegal activities (see also supra at §4).  15. The Committee notes that the complainant organisations allege that the situation  is tangible and presents a clear risk of serious and irreparable harm, leading to serious  medical problems and worsening pre-existing health conditions, as well as precarious  - 10 - living conditions and inadequate standards of living affecting particularly vulnerable  groups. The complainant organisations state that this is the result of the prolonged  deprivation of electricity.  16. The Committee further notes that the Government acknowledges the  seriousness and complexity of the situation and the need for a solution to the  precarious, unhealthy and inadequate living conditions of the residents of the specific  sectors concerned of Cañada Real Galiana. However, the Government asserts that  the power outage is no longer ongoing in sector 5 except very occasionally, and that it  would be impossible to safely restore the electricity in sector 6 due to the fact that the  high energy demand leads to the immediate activation of the overload protection  mechanisms. The Government states that electricity therefore cannot be restored in  sector 6 and that this is why a decision has been taken to dismantle that sector and to  rehouse the residents of that section over the course of the next five to eight years.  Moreover, other grants and measures to provide for laundry services, distribution of  firewood, catalytic cookers, butane bottles and financing of basic goods for vulnerable  families have been put in place, together with specific measures for individuals or  families in particularly vulnerable situations. According to the Government, during the  severe Storm Filomena of January 2021, accommodation and maintenance facilities  were installed, as well as cookers, blankets and the distribution of food and water to  alleviate the effects of this extraordinary circumstance. 17. The Committee finally notes that there has been a long-standing lack of  electricity in parts of the Cañada Real Galiana shantytown. This has affected the lives  of at least 4,500 inhabitants, including about 1,800 children, as well as members of  other different vulnerable groups, including older persons, persons with disabilities,  persons with medical conditions, persons of foreign origin and Roma.  18. The Committee considers that the prolonged and recurrent lack of electricity  has  had a very serious negative effect on living conditions of the population concerned by  the complaint, especially in respect of the housing, heating and health of the population  concerned. It recalls that “living conditions are a clear aggravator and, most likely, the  root cause of (…) illness” (International Commission of Jurists (ICJ) and European  Council for Refugees and Exiles (ECRE) v. Greece, decision on admissibility and on  immediate measures of 23 May 2019, Complaint No.173/2018, §14). The Committee  considers that the residents of the Cañada Real Galiana shantytown who are wholly  or partially deprived of electricity are at risk of serious and irreparable harm to their  lives due to the lack of access to electricity. This is particularly so given the  approaching winter 2022-2023 and the persistent risk of adverse climate conditions  that may further exacerbate the situation of the population.  19. While the Committee notes the domestic court rulings cited by the Government,  it recalls that the Charter sets out international law obligations which are legally binding  on the States Parties. Furthermore, the Committee has a treaty-based and exclusive  responsibility for making legal assessments of whether the Charter’s provisions have  been satisfactorily applied. It also falls to the Committee to decide on whether  immediate measures are necessary to avoid irreparable injury or harm to the persons  concerned. As such, the existence of domestic decisions related to the issue under  consideration does not prevent the Committee from indicating immediate measures in  the context of the collective complaints procedure. - 11 - 20. Under these conditions, the Committee considers it necessary to indicate  immediate measures. 21. For these reasons, the Committee, on the basis of the report presented by Aoife  NOLAN, and without prejudice to its decision on the merits of the complaint, DECLARES THE COMPLAINT ADMISSIBLE  In accordance with Rule 26 in fine and in view of the seriousness of the allegations,  decides to give priority to this complaint and thus sets time limits for the proceedings  which will not be extended. Pursuant to Article 7§1 of the Protocol, requests the Executive Secretary to notify the  complainant organisation and the Respondent State of the present decision, to  transmit it to the parties to the Protocol and the States having submitted a declaration  pursuant to Article D§2 of the Charter, and to publish it on the Council of Europe's  Internet site. Invites the Government to make written submissions on the merits of the complaint by  15 December 2022. Invites the ERRC to submit a response to the Government's submissions by a deadline  which the Committee shall determine. Invites the Parties to the Protocol and the States having submitted a declaration  pursuant to Article D§2 of the Charter to notify by [15 December 2022] any  observations they may wish to submit.  Pursuant to Article 7§2 of the Protocol, invites the international organisations of  employers or workers mentioned in Article 27§2 of the European Social Charter to  make observations by 15 December 2022. UNANIMOUSLY DECIDES THAT IT IS NECESSARY TO INDICATE IMMEDIATE  MEASURES TO THE GOVERNMENT WHICH SHOULD BE ADOPTED AS  FOLLOWS: - Adopt all possible measures with a view to avoiding serious, irreparable injury to the  integrity of persons living in the Cañada Real Galiana shantytown who do not have  adequate access to electricity and therefore are exposed to risks to life and physical  and moral integrity, in particular: - to ensure that all affected persons have access to electricity and heating, in  particular taking into account the needs of the vulnerable groups concerned  (including children, persons with disabilities, persons with medical conditions,  persons with foreign origin, older persons and Roma); - to offer appropriate alternative accommodation to the affected persons where  it is not possible, to safely ensure access to electricity and heating. - 12 - - Ensure that all the relevant public authorities are made aware of this decision and  inform the Committee by 15 December 2022 of the measures foreseen to implement  it
+
+---
+
+[MERITS] cc-27-2004-dmerits — Decision on the merits: European Roma Rights Centre (ERRC) v. Italy, Collective Complaint No. 27/2004
+SUBMISSIONS OF THE PARTIES
+a) The Complainant Organisation
+5. The ERRC alleges that the housing situation of Roma in Italy amounts to a
+violation of Article 31 of the Revised European Social Charter. In particular the
+ERRC alleges that Roma are denied an effective right to housing because of the
+shortage of and inadequate living conditions in camping sites, the forced evictions
+Roma are often subject to, and the fact that Roma have no access to
+accommodation other than camping sites. In addition, it alleges that segregationist
+policies and practices in the field of housing constitute racial discrimination contrary
+to Article 31 read alone or in conjunction with Article E.
+3
+b) The Defending State
+6. The Government asks the Committee to find the complaint unfounded in all
+respects. It first considers the complaint as falling outside the scope of the Charter
+since the majority of Roma people in Italy are not covered by the personal scope of
+the Revised Charter as they do not meet the conditions laid down in Article 1 of the
+Appendix to the Revised Charter, namely that they be nationals of other Parties
+lawfully resident or working regularly within the territory of the Party concerned.
+Regarding the Roma who are Italian citizens or nationals of other Parties to the
+Charter, the Government considers it impossible to distinguish them within the Roma
+population for the purposes of the application of Article 31. Furthermore, the
+Government denies any violation by either legislation or practice of Article 31, taken
+alone or in conjunction with Article E.
+
+---
+
+[doc_section] Part_II_Art_27_Para_1_b — Sub-paragraph b
+to take account of their needs in terms of conditions of employment and social security;
+
+---
+
+[MERITS] cc-39-2006-dmerits — Decision on the merits:  European Federation of National Organisations working with the Homeless (FEANTSA) v. France, Collective Complaint No. 39/2006
+SUBMISSIONS OF THE PARTIES
+a) The complainant organisation
+15. FEANTSA asks the Committee to find a violation by France of Article 31 of the
+Revised European Social Charter on the ground that France does not ensure an
+effective right to housing for its residents. In particular, it considers that the measures
+in place in France to reduce the number of homeless people are insufficient, that the
+construction of social housing is also insufficient, that a significant number of
+households live in poor housing conditions, notably with regard to sanitation and
+overcrowding, and argues that the implementation of legislation on the prevention of
+evictions is dysfunctional. Feantsa also alleges that the system for allocating social
+housing and the associated remedies do not function properly and that there is
+discrimination in access to housing with regard to immigrants.
+b) The defending Government
+16. The Government maintains that Article 31 of the Revised Charter on the right to
+housing has not been breached. It considers that this provision only requires States
+to “take measures”, not to achieve “results”, and that the numerous laws, policies and
+plans on housing adopted by the authorities prove that France respects this
+provision. It therefore asks the Committee to dismiss the collective complaint lodged
+by FEANTSA as lacking in foundation.
+
+---
+
+[doc_section] Part_I_Point_17 — Point 17
+Children and young persons have the right to appropriate social, legal and economic protection.
+
+---
+
+[doc_section] Part_II_Art_30 — Article 30
+With a view to ensuring the effective exercise of the right to protection against poverty and social exclusion, the Parties undertake:
+
+---
+
+[Observation/Statement] XIX-3_035_02/Ob — Conclusions XIX-3 - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1
+The Committee holds that a ’decent standard of living’ which is at heart of this provision of the 
+Charter, goes beyond merely material basic necessities such as food, clothing and housing, and 
+includes resources necessary to participate in cultural, educational and social activities. It follows 
+that guaranteeing a decent standard of living means ensuring a minimum wage (and 
+supplemented by any additional benefits where applicable) the level of which should be 
+sufficient to meet these needs.
+
+---
+
+[Observation/Statement] 2010_163_02/Ob — Conclusions 2010 - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1
+The Committee holds that a ’decent standard of living’ which is at heart of this provision of the 
+Charter, goes beyond merely material basic necessities such as food, clothing and housing, and 
+includes resources necessary to participate in cultural, educational and social activities. It follows 
+that guaranteeing a decent standard of living means ensuring a minimum wage (and 
+supplemented by any additional benefits where applicable) the level of which should be 
+sufficient to meet these needs.
+
+Answer:

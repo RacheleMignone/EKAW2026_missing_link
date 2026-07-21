@@ -1,0 +1,2310 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"My employer sent around a memo stating that anyone who joins a trade union will be ineligible for the annual bonus and might face termination. I want to organize with my coworkers to negotiate better conditions. What protections does the Charter offer?"
+
+Context:
+[doc_section] Part_II_Art_6_Para_1 — Paragraph 1
+to promote joint consultation between workers and employers;
+
+---
+
+[doc_section] Part_I_Point_21 — Point 21
+Workers have the right to be informed and to be consulted within the undertaking.
+
+---
+
+[doc_section] A_96_20_3 — Appendix to: Article 24
+For the purpose of this article the following, in particular, shall not constitute valid reasons for termination of employment:  a. trade union membership or participation in union activities outside working hours, or, with the consent of the employer, within working hours;  b. seeking office as, acting or having acted in the capacity of a workers' representative;  c. the filing of a complaint or the participation in proceedings against an employer involving alleged violation of laws or regulations or recourse to competent administrative authorities;  d. race, colour, sex, marital status, family responsibilities, pregnancy, religion, political opinion, national extraction or social origin;  e. maternity or parental leave;  f. temporary absence from work due to illness or injury.
+
+---
+
+[doc_section] Part_V_Art_I_Para_1_b — Sub-paragraph b
+agreements between employers or employers' organisations and workers' organisations;
+
+---
+
+[MERITS] cc-158-2017-dmerits — Decision on the merits: Confederazione Generale Italiana del Lavoro (CGIL) v. Italy,
+Complaint No.158/2017
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+10. The CGIL asks the Committee to rule that the provisions contained in Articles
+3, 4, 9 and 10 of Legislative Decree No. 23 of 4 March 2015 violate Article 24 (the right
+to protection in cases of termination of employment) of the Charter as, in cases of
+unlawful dismissal in the private sector, they provide for compensation that has a
+ceiling, which precludes any ability of the courts to assess and acknowledge any
+additional losses suffered by the worker as a result of the dismissal.
+B – The respondent government
+11. The Government invites the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[doc_section] Part_II_Art_6_Para_2 — Paragraph 2
+to promote, where necessary and appropriate, machinery for voluntary negotiations between employers or employers' organisations and workers' organisations, with a view to the regulation of terms and conditions of employment by means of collective agreements;
+
+---
+
+[doc_section] Part_I_Point_22 — Point 22
+Workers have the right to take part in the determination and improvement of the working conditions and working environment in the undertaking.
+
+---
+
+[doc_section] Part_II_Art_24_Para_b — Paragraph b
+the right of workers whose employment is terminated without a valid reason to adequate compensation or other appropriate relief.
+
+---
+
+[doc_section] Part_I_Point_24 — Point 24
+All workers have the right to protection in cases of termination of employment.
+
+---
+
+[doc_section] Part_II_Art_4 — Article 4
+With a view to ensuring the effective exercise of the right to a fair remuneration, the Parties undertake:
+
+---
+
+[doc_section] Part_II_Art_4_Para_4 — Paragraph 4
+to recognise the right of all workers to a reasonable period of notice for termination of employment;
+
+---
+
+[MERITS] cc-171-2018-dmerits — Decision on the merits: Confédération Générale du Travail Force Ouvrière (CGT-FO) v. France, Complaint No. 160/2018 and Confédération générale du travail (CGT) . France, Complaint No. 171/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[MERITS] cc-160-2018-dmerits — Decision on the merits: Confédération Générale du Travail Force Ouvrière (CGT-FO) v. France, Complaint No. 160/2018 and Confédération générale du travail (CGT) v. France, Complaint No. 171/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[doc_section] Part_II_Art_21_Para_b — Paragraph b
+to be consulted in good time on proposed decisions which could substantially affect the interests of workers, particularly on those decisions which could have an important impact on the employment situation in the undertaking.
+
+---
+
+[doc_section] Part_II_Art_2 — Article 2
+With a view to ensuring the effective exercise of the right to just conditions of work, the Parties undertake:
+
+---
+
+[doc_section] Part_II_Art_3 — Article 3
+With a view to ensuring the effective exercise of the right to safe and healthy working conditions, the Parties undertake, in consultation with employers' and workers' organisations:
+
+---
+
+[doc_section] Part_V_Art_E — Article E
+The enjoyment of the rights set forth in this Charter shall be secured without discrimination on any ground such as race, colour, sex, language, religion, political or other opinion, national extraction or social origin, health, association with a national minority, birth or other status.
+
+---
+
+[doc_section] Part_II_Art_26 — Article 26
+With a view to ensuring the effective exercise of the right of all workers to protection of their dignity at work, the Parties undertake, in consultation with employers' and workers' organisations:
+
+---
+
+[doc_section] Part_VI_Art_O_Para_g — Paragraph g
+any other act, notification or communication relating to this Charter.
+
+---
+
+[doc_section] Part_I_Point_6 — Point 6
+All workers and employers have the right to bargain collectively.
+
+---
+
+[MERITS] cc-207-2022-dmerits — Decision on the merits:Unión General de Trabajadores (UGT) v. Spain, Complaint No. 207/2022
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+12. UGT alleges that the mechanism for compensation in cases of termination of
+employment without a valid reason provided for in national legislation and as
+interpreted in domestic case law, does not allow victims of dismissal without a valid
+reason to obtain a compensation which is adequate to cover the damage suffered and
+does not have a dissuasive effect for employers, in violation of Article 24 of the Charter.
+In particular, the worker is only entitled to compensation automatically by law that sets
+a maximum ceiling and does not take into account the actual damage suffered.
+B – The respondent Government
+13. The Government rejects the allegations of UGT and asks the Committee to find
+that there is no violation of the Charter provision invoked.
+
+---
+
+[Observation/Statement] IV_Ob_-5/Ob — Conclusions IV - Statement of interpretation - Article 5 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 5
+Statement of Interpretation on Article 5 
+During this fourth cycle of supervision, the Committee felt the need to define the scope and 
+significance of Article 5 of the Charter in greater detail. It pointed out that the right to organise, 
+as defined in Article 5, implied that the main object of worker’s and employers’ right to form 
+organisations was to engage in collective bargaining for the defence of their interests, and that in 
+principle, this could not be qualified by any requirement to deposit money in order to obtain a 
+negotiating licence. At most, the Committee might Concede that the Charter has been respected 
+if everyone wishing to organise for purposes that are not prejudicial to "l’ordre public" were 
+automatically entitled to such a license, or if payment demanded covered only minimal 
+administrative costs.
+
+---
+
+[doc_section] Part_I_Point_5 — Point 5
+All workers and employers have the right to freedom of association in national or international organisations for the protection of their economic and social interests.
+
+---
+
+[MERITS] cc-56-2009-dmerits — Decision on the merits: Confédération française de l'encadrement CFE-CGC v. France,  Collective Complaint No. 56/2009
+SUBMISSIONS OF THE PARTIES
+A – The complainant trade union
+7. The CFE-CGC, referring in particular to Act No. 2008-789 of 20 August 2008
+on the reform of social democracy and working time (Official Gazette of the French
+Republic of 21 August 2008), claims that:
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to work provided by Article 1§1 of the Revised
+Charter in that it induces an increase in employees’ workload which has a
+detrimental effect on job creation;
+3
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to reasonable working hours provided by Article
+2§1 of the Revised Charter;
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to safe and healthy working conditions provided by
+Article 3 of the Revised Charter by reason of its adverse consequences on
+employees’ health;
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to a fair remuneration provided by Article 4§2 of
+the Revised Charter;
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to equal treatment in matters of employment and
+occupation without discrimination on the grounds of sex provided by Article
+20, the right of workers with family responsibilities to equal treatment
+provided by Article 27 and the right not to be discriminated against in the
+enjoyment of the rights protected by the Revised Charter provided by Article
+E, in that the annual working days system applies only to certain employees
+and violates their rights to reasonable working hours and to a fair
+remuneration.
+B – The Government
+8. The Government concludes that the complaints, which derive from a
+misunderstanding of the articles of the Revised Charter referred to by the
+complainant, are unfounded and asks the Committee to reject the complaint.
+
+THE LAW
+INTRODUCTORY OBSERVATION ON THE RELATIONSHIP BETWEEN
+EUROPEAN UNION LAW AND THE EUROPEAN SOCIAL CHARTER
+29. The Government of Finland submitted observations in which it draws the
+attention of the Committee to Directive 2003/88/EC of the European Parliament and
+of the Council of 4 November 2003 concerning certain aspects of the organisation of
+working time. In respect of another complaint examined in parallel by the Committee
+and which also deals with the annual working time system (CGT v. France,
+complaint No. 55/2009), the French Government considers that the national
+situation is in compliance with the aforementioned Directive and, as a result, that it
+is in conformity with the Charter.
+30. In reply to this argument, the Committee reiterates that the fact that the
+provisions at stake are based on a European Union directive does not remove them
+from the ambit of the Charter (CFE-CGC v. France, complaint No. 16/2003, decision
+on the merits of 12 October 2004, §30; see also, mutatis mutandis, Cantoni v.
+France, judgment of the European Court of Human Rights of 15 November 1996,
+§30).
+31. In this regard, the Committee has already stated that it is neither competent
+to assess the conformity of national situations with a directive of the European
+Union nor to assess compliance of a directive with the European Social Charter.
+However, when member states of the European Union agree on binding measures
+in the form of directives which relate to matters within the remit of the European
+Social Charter, they should – both when preparing the text in question and when
+transposing it into national law – take full account of the commitments they have
+taken upon ratifying the European Social Charter. It is ultimately for the Committee
+to assess compliance of a national situation with the Charter, including when a
+European Union directive has been transposed into domestic law.
+12
+32. The Committee notes that the European Court of Human Rights has already
+found that in certain circumstances there may be a presumption of conformity of
+European Union Law with the European Convention on Human Rights (“the
+Convention”) by reason of a certain number of indicators resulting from the place
+given in European Union law to civil and political rights guaranteed by the
+Convention.
+33. The Committee considers that neither the situation of social rights in the
+European Union legal order nor the process of elaboration of secondary legislation
+would justify a similar presumption – even rebuttable – of conformity of legal texts of
+the European Union with the European Social Charter.
+34. Furthermore, the lack of political will of the European Union and its member
+states to consider at this stage acceding to the European Social Charter at the same
+time as to the European Convention on Human Rights reinforces the Committee’s
+assessment.
+35. The Committee will carefully follow developments resulting from the gradual
+implementation of the reform of the functioning of the European Union following the
+entry into force of the Treaty of Lisbon, including the Charter of fundamental rights.
+It will review its assessment on a possible presumption of conformity as soon as it
+considers that factors which the Court has identified when pronouncing on such a
+presumption in respect of the Convention and which are currently missing insofar
+as the European Social Charter is concerned have materialised.
+36. In the meantime, whenever it has to assess situations where states take into
+account or are bound by legal texts of the European Union, the Committee will
+examine on a case-by-case basis whether respect for the rights guaranteed by the
+Charter is ensured in domestic law.
+37. In the instant case, the Committee must first indicate how it will assess
+conformity with the European Social Charter of the situation in states bound by
+Directive 2003/88/EC of the European Parliament and the Council of 4 November
+2003 concerning certain aspects of the organisation of working time.
+38. The Committee notes from the outset that, whilst the European Social
+Charter has been ratified by all member states of the European Union and the
+Treaty on the European Union explicitly refers to it on several occasions, the
+preamble of this Directive does not make any reference to it.
+39. Notwithstanding this oversight, the Committee considers that the concerns
+underlying the text of this Directive undoubtedly show the authors’ intention to
+comply with the rights enshrined in the Charter. It believes that the practical
+arrangements agreed between member states of the European Union, if properly
+applied, do not prevent a concrete and effective exercise of the rights contained in
+particular in Articles 2§1 and 4§2 of the Revised Charter.
+13
+40. However, the Committee notes that the Directive at stake provides for many
+exceptions and exemptions which may adversely affect respect for the Charter by
+States in practice. It thus considers that depending on how Member States of the
+European Union make use of those exemptions and exceptions or combine them,
+the situation may be compatible or incompatible with the Charter.
+I. ALLEGED VIOLATION OF ARTICLE 1§1 OF THE REVISED CHARTER
+Article 1 – The right to work
+Part I: Everyone shall have the opportunity to earn his living in an occupation freely entered upon.
+Part II: With a view to ensuring the effective exercise of the right to work, the Parties undertake:
+1 to accept as one of their primary aims and responsibilities the achievement and maintenance
+of as high and stable a level of employment as possible, with a view to the attainment of full
+employment;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+41. The complainant trade union states that the fulfilment of the objective of full
+employment must be assessed in the light of the impact on employment of the
+measures taken to reach this goal. It alleges in this respect that increasing the
+workload of employees has a negative effect on employment. It criticises the notion,
+which is allegedly embraced by the government, according to which an increase in
+employees’ work time results in increased wages and in turn a higher purchasing
+power, higher consumption and finally overall economic growth. It illustrates its
+allegation by the fact that within the framework of the annual working days system
+overtime work of those employees concerned are not remunerated. Finally it
+provides certain statistics which show a surge in unemployment during the period
+which followed directly the introduction of the Act of 20 August 2008. It thus
+concludes that an increase in the number of hours worked by employees is an
+obstacle to the hiring of new staff and therefore the attainment of the objective of full
+employment.
+2. The respondent Government
+42. The Government first underlines that the annual working days system has
+been devised in order to adapt regulations on the length and organisation of working
+time for certain employees and that such a system is not in contradiction with job
+creation for these categories of employees. Therefore it asks that the complaint
+brought by the CFE-CGC be rejected as ill-founded.
+14
+B – Assessment of the Committee
+43. The Committee considers that the core of the complaint raised by the
+complainant union under Article 1§1 relates to the annual working days system and
+in particular its impact both on working time of the categories of workers concerned
+and the remuneration of overtime work performed by these workers.
+44. Article 1§1 deals with the employment policy pursued by states in order to
+achieve full employment as reflected by evidence of legal or declaratory
+commitment to full employment as well as by figures demonstrating actual state
+effort, such as the scope of the employment measures implemented (e.g. number of
+participants as a proportion of all unemployed, average duration of unemployment
+spent before being offered participation in a measure), the amount of resources
+devoted to the various measures (e.g. total expenditure as a share of GDP, balance
+between active and passive measures). The Committee takes into consideration the
+output side of employment policy, notably the effects of different active measures
+(training, guidance, subsidised jobs, etc.) in terms of creating lasting employment.
+The Committee also takes account of constraints on state policy resulting from
+international economic trends and the complexity of effectively combating
+unemployment.
+45. The Committee takes note of the statistics provided by the complainant union
+which show a certain deterioration of employment during the period that followed the
+entry into force of the Act of 20 August 2008. However, it does not consider that the
+causal link alleged by the CFE-CGC between the deterioration of employment and
+the annual working days system is pertinent and that the annual working days
+system is a decisive factor to explain this deterioration.
+46. The Committee notes that the arguments put forward by the CFE-CGC deal
+with the question of the length of working time and that of remuneration of overtime
+work, both linked to the annual working days system. Therefore, these arguments
+fall essentially within the ambit both of Article 2 on the right to just conditions of
+work, in particular paragraph 1 on reasonable working time, and Article 4 on the
+right to a fair remuneration, in particular paragraph 2 which guarantees increased
+remuneration for overtime work. The Committee thus refers to its examination of the
+specific issues raised under Articles 2§1 and 4§2.
+47. The Committee holds that the claim concerning the impact of the annual
+working days system in terms of length of working time and remuneration of
+overtime work does not come within the scope of Article 1§1 of the Revised Charter.
+II. ALLEGED VIOLATION OF ARTICLE 2§1 OF THE REVISED CHARTER
+Article 2 – The right to just conditions of work
+Part I: All workers have the right to just conditions of work.
+Part II: With a view to ensuring the effective exercise of the right to just conditions of work, the
+Contracting Parties undertake:
+15
+1 to provide for reasonable daily and weekly working hours, the working week to be progressively
+reduced to the extent that the increase of productivity and other relevant factors permit;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+48. The CFE-CGC considers that the annual working days system established by
+the Act of 19 January 2000, and retained by the Acts of 17 January 2003 and 20
+August 2008, is contrary to Article 2§1 of the Revised Charter.
+49. It first contends that the daily and weekly working time remain unreasonable
+under the current legislation in the same way as they were under the Aubry II and
+Fillon II Acts. It argues that, under the annual working days system, employees
+concerned work and are remunerated without any reference to the number of hours
+worked per day or week. The only limits are to be found in Articles L. 3131-1 and L.
+3132-2 of the Labour Code which state that employees are entitled to a daily period
+of rest of 11 hours and a weekly period of rest of 24 consecutive hours. Employees
+concerned can therefore find themselves working up to 13 hours a day and 78 hours
+a week. The CFE-CGC considers that not only a weekly working time of 78 hours is
+unreasonable, but that the same is true of 13 hours of daily worked hours, in the
+absence of conditions that can justify such length of working time and a mechanism
+that ensures compensatory periods of rest.
+50. The CFE-CGC considers secondly that the Act of 20 August 2008 does not
+offer sufficient guarantees, in leaving the organisation of working time essentially to
+enterprises or works agreements without laying down any statutory limits (Articles L.
+3121-39, L. 3121-44, and L. 3121-45 of the Labour Code).
+51. Concerning the existence of reasonable reference period to calculate the
+average length of working time, the complainant trade union refers to the General
+Introduction to Conclusions XIV-2 which specifies that “periods of up to one year
+may also be acceptable in exceptional circumstances”. It considers that the extent of
+the category of staff to whom the annual working days system applies pursuant to
+the Act at issue is not compatible with the exceptional character mentioned by the
+Committee.
+52. Finally, the complainant trade union considers that the annual working days
+system results in an increase in the working time of employees concerned. This is in
+breach of paragraph 1 of Article 2 which provides that a progressive reduction of the
+working week should be achieved to the extent that the increase of productivity and
+other relevant factors allow it.
+16
+2. The respondent Government
+53. The Government underlines that the statutory daily and weekly rest periods
+mean that a reasonable length of working time is ensured and provide a framework
+which sets a limit to the weekly working time. Furthermore, it stresses that while the
+daily working time can reach 13 hours as a result of reducing weekly periods of rest,
+this represents a hypothetical ceiling and does not automatically lead to a week of
+78 hours worked. In this respect it contends that certain collective agreements have
+laid down limits on daily and weekly working time.
+54. As to the existence a legal framework providing sufficient guarantees, the
+Government mentions the statutory obligation to conclude a collective agreement at
+enterprise or branch level. It underlines the benefit of such agreements which
+involve negotiations between social partners and constitute a means of efficiently
+safeguarding the rights of employees. It considers that a second guarantee lies in
+the fact that employers must from now on organise annual interviews with members
+of staff coming under the annual working days system which should deal with the
+burden of work, the organisation of work, the division between professional and
+private life, and remuneration (Article L. 3121-46). Furthermore, the staff committee
+must be consulted every year on the use of conventions on annual working days
+and their follow-up (Article L. 2323-29). As to enterprise agreements, the
+Government indicates that the Act of 20 August 2008 provides for new rules
+concerning trade unions’ representativeness and the validity of collective
+agreements which have strengthened the legitimacy of collective agreements at
+enterprise level. Finally, it mentions the additional guarantee resulting from the Act
+of 20 August 2008 which lays down a ceiling of 235 worked days per year when no
+limit is fixed by the agreement (Article L. 3121-45).
+55. Finally, concerning the argument on the progressive reduction of the working
+week, the Government recognises that the general principle that managers must
+enjoy an effective reduction of their working time has not been retained in the Act of
+20 August 2008. However, it argues that a great number of branch agreements
+which have been concluded since do provide for modalities of follow-up regarding
+the burden of work, limits on the daily working time or specific days of rest which
+lead to a reduction of the working time.
+B – Assessment of the Committee
+56. The Committee refers to its assessment of the annual working days system
+under the previous legislation, which led it to hold that the situation was in breach of
+Article 2§1 (CFE-CGC v. France, complaint No. 9/2000, decision on the merit of 16
+November 2001, §§28 to 38, and CFE-CGC v. France, complaint No. 16/2003,
+decision on the merits of 12 October 2004, §§ 31 to 41). It will thus examine whether
+the changes resulting from the Act of 20 August 2008 lead it to change its
+assessment of the situation.
+17
+57. The Committee has already considered that flexible measures regarding
+working time are not as such in breach of the Revised Charter (see in particular
+General Introduction, Conclusions XIV-2, p. 33). In order to be found in conformity
+with the Revised Charter, national laws or regulations must fulfil three criteria:
+i. they must prevent unreasonable daily and weekly working time
+ii. they must operate within a legal framework providing adequate
+guarantees
+iii. they must provide for reasonable reference periods for the calculation
+of average working time.
+i. Length of daily and weekly working time
+58. The Committee observes that the system of annual working days does not
+set any limit to the daily working time of staff concerned. Consequently, the right to a
+daily rest period of 11 hours provided for by Article L. 3131-1 of the Labour Code
+applies. No derogation is permitted. Therefore, staff concerned cannot work for
+more than 13 hours on any day worked over the year, whatever the circumstances.
+This daily limit is in conformity with Article 2§1 of the Revised Charter.
+59. There is no specific limit to weekly working time either in the annual working
+days system. Here again it is the minimum rest period provided for in Article L.
+3132-2 of the Labour Code which sets a limit to weekly working time. The weekly
+rest period must be for 35 consecutive hours, i.e. 24 hours of weekly rest provided
+for by Article L. 3132-2 and 11 hours of daily rest in accordance with Article L. 3131-
+1. This means that, whatever the circumstances, staff concerned cannot work for
+more than 78 hours per week. The Committee is nevertheless of the view that this
+length of working time is manifestly excessive and therefore cannot be considered
+reasonable within the meaning of Article 2§1 of the Revised Charter.
+60. In view of the above, the Committee does not consider it necessary to
+examine the argument on the progressive reduction of the working week which
+cannot be separated from the argument already examined.
+ii. a legal framework providing adequate guarantees
+61. In order to be in conformity with the Revised Charter, a flexible working time
+system must operate within a precise legal framework which clearly circumscribes
+the discretion left to employers and employees to vary, by means of a collective
+agreement, working time.
+18
+62. In the instant case, the annual working days system can only be adopted on
+the basis of collective agreements. Such agreements are required by law to lay
+down the annual working time and the main characteristics of the annual working
+time system.
+63. However, the Committee observes that the law does not require that
+collective agreements provide for a maximum daily or weekly limit. It notes that,
+while they may in practice do so, such agreements are no longer required by law to
+specify the procedures to monitor the working time of the staff concerned, especially
+their daily working time and their workload. This is now essentially left to annual
+individual interviews with the employer (Article L. 3121-46) and an annual
+consultation of the staff committee (Article L. 2323-29). Therefore, the Committee
+considers that the guarantees afforded by collective bargaining are not sufficient to
+comply with Article 2§1.
+64. The Committee further observes that collective agreements may be
+concluded at enterprise level. It considers that the possibility to do so regarding
+working time is in conformity with Article 2§1 only if specific guarantees are provided
+for. It observes in this respect that the procedure for contesting collective
+agreements under Articles L. 2232-12, L. 2232-13 and L. 2232-27 of the Labour
+Code do not constitute such a guarantee since its use is too hypothetical.
+Consequently, the Committee holds that the situation is not in conformity with Article
+2§1 of the Revised Charter.
+iii. a reasonable period for the calculation of average working time.
+65. In light of the findings above on the first two criteria, the Committee considers
+that it is not necessary in the present case to pronounce on the third criterion.
+66. In conclusion, the Committee holds that the situation of staff who come under
+the annual working days system constitutes a violation of Article 2§1 of the Revised
+Charter given the excessive length of weekly working time permitted and the
+absence of adequate guarantees.
+III. ALLEGED VIOLATION OF ARTICLE 3 OF THE REVISED CHARTER
+Article 3 – The right to safe and healthy working conditions
+Part I: All workers have the right to safe and healthy working conditions.
+Part II: With a view to ensuring the effective exercise of the right to safe and healthy working
+conditions, the Parties undertake, in consultation with employers’ and workers’ organisations:
+1 to formulate, implement and periodically review a coherent national policy on occupational
+safety, occupational health and the working environment. The primary aim of this policy shall be to
+improve occupational safety and health and to prevent accidents and injury to health arising out of,
+linked with or occurring in the course of work, particularly by minimising the causes of hazards
+inherent in the working environment;
+19
+2 to issue safety and health regulations;
+3 to provide for the enforcement of such regulations by measures of supervision;
+4 to promote the progressive development of occupational health services for all workers with
+essentially preventive and advisory functions.
+A – Arguments of the parties
+1. The complainant trade union
+67. The complainant trade union contends that the imbalance in the organisation
+of working time and periods of rest and leisure which is caused by the annual
+working days system as retained by the Act of 20 August 2008, is in breach of
+Article 3 by reason of its detrimental effects on the health of employees concerned.
+It is not clear from the arguments put forward by the CFE-CGC which paragraph of
+Article 3 is allegedly breached.
+2. The respondent Government
+68. The Government contends that the national policy on the prevention of
+occupational risks remains a priority. It notes that the Act of 20 August 2008
+contains more protective provisions according to which a collective agreement can
+set a limit to the length of annual working time (in full compliance with paid leave,
+rest periods as well as non-worked bank holidays) and, if not it fails to do so, an
+absolute limit of 235 days per year has now been laid down in law.
+B – Assessment of the Committee
+69. The Committee stresses that the provisions of the Revised Charter
+concerning working time are intended to protect workers’ safety and health in an
+effective manner. The Committee observes that the arguments put forward by the
+CFE-CGC do not deal with the non-implementation of measures to improve health
+at work or reduce the number of accidents at work, but exclusively with risks related
+to the organisation of work, and more specifically to working time. It is true that no
+worker must be imposed an excessive length of working time and all of them must
+receive rest periods adequate for recovering from the fatigue of work and of
+preventive value in reducing risks of health impairment which could result from the
+accumulation of periods of work without the necessary rest (mutatis mutandis, CGT
+v. France, complaint No. 22/2003, decision on the merits of 7 December 2004, §34).
+However, these aspects come within the scope of Article 2§1, not Article 3, and
+have already been examined.
+71. The Committee holds that the claim concerning risks related to the
+organisation of work, in particular the working time, does not come within the scope
+of Article 3 of the Revised Charter.
+20
+IV. ALLEGED VIOLATION OF ARTICLE 4§2 OF THE REVISED CHARTER
+Article 4 – The right to a fair remuneration
+Part I: All workers have the right to a fair remuneration sufficient for a decent standard of living for
+themselves and their families.
+Part I: With a view to ensuring the effective exercise of the right to a fair remuneration, the Parties
+undertake:
+(…)
+2. to recognise the right of workers to an increased rate of remuneration for overtime work,
+subject to exceptions in particular cases;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+72. The complainant trade union notes that the disputed provisions set at 218 the
+number of days worked beyond which an increase rate must be applied to
+remuneration without however using any time reference in terms of daily, weekly,
+monthly or annual working hours. Consequently it deems that it is not possible to
+take account of overtime carried out by employees coming under the annual
+working days system. It considers that the situation is thus contrary to Article 4
+paragraph 2.
+2. The respondent Government
+73. The Government underlines that, since the Act of 31 March 2005 on the
+organisation of work in enterprises, any employee coming under the annual working
+days system which, by an individual convention, work over 218 days, by
+relinquishing days of leave, receives a remuneration at a higher rate in
+compensation for overtime. The Act of 20 August 2008 provides that the increased
+rate should not be lower than 10%. Furthermore, the possibility of bringing legal
+proceedings under Article L. 3121-47 guarantees respect of the right to fair
+remuneration.
+B – Assessment of the Committee
+74. The Committee notes that, in essence, the legislation in force does not
+modify the situation of employees who come under the annual working days system
+regarding remuneration of overtime work. It thus refers to its findings in previous
+complaints which raised the same issue where it found that the situation was in
+breach of Article 4§2 (CFE-CGC v. France, complaint No. 9/2000, decision on the
+merits of 16 November 2001, §45; CFE-CGC v. France, complaint No. 16/2003,
+decision on the merits of 12 October 2004, §§57-59). It will thus examine whether
+the changes resulting from the Act of 20 August 2008 lead it to change its
+assessments of the situation.
+75. Article 4§2 does authorise exceptions to the right to an increased rate of
+remuneration for overtime work. The Committee has stated that these exceptions
+21
+may apply to certain categories of public officials or managers, who must be few in
+number (Conclusions IX-2 p. 38).
+76. The Committee considers that, in the instant case, the number of employees
+concerned and the nature of their duties clearly excludes them from the scope of the
+exceptions referred to in Article 4§2. They are therefore entitled for the right
+embodied in this Article.
+77. The Committee considers that the number of hours of work performed by
+employees who come under the annual working days system and who, under this
+flexible working time system, do not benefit from a higher rate for overtime is
+abnormally high. The fact that an increased remuneration is now laid down for the
+days worked which correspond to the days of leave which the employee under the
+annual working days system has relinquished cannot be considered sufficient under
+paragraph 2 of Article 4. In such circumstances, a reference period of one year is
+excessive.
+78. Therefore, the Committee holds that the situation is contrary to Article 4§2 of
+the Revised Charter on the ground of the remuneration of overtime work as
+provided for under the annual working days system.
+V. ALLEGED VIOLATION OF ARTICLE E TAKEN IN CONJUNCTION WITH
+ARTICLES 20 AND 27 OF THE REVISED CHARTER
+Article E – Non-discrimination
+The enjoyment of the rights set forth in this Charter shall be secured without discrimination on any
+ground such as race, colour, sex, language, religion, political or other opinion, national extraction or
+social origin, health, association with a national minority, birth or other status.
+Article 20 – The right to equal opportunities and equal treatment in matters of employment
+and occupation without discrimination on the grounds of sex
+Part I: All workers have the right to equal opportunities and equal treatment in matters of employment
+and occupation without discrimination on the grounds of sex.
+Part II: With a view to ensuring the effective exercise of the right to equal opportunities and equal
+treatment in matters of employment and occupation without discrimination on the grounds of sex, the
+Parties undertake to recognise that right and to take appropriate measures to ensure or promote its
+application in the following fields:
+(…)
+c terms of employment and working conditions, including remuneration;
+(…)
+Article 27 – The right of workers with family responsibilities to equal opportunities and equal
+treatment
+Part I: All persons with family responsibilities and who are engaged or wish to engage in employment
+have a right to do so without being subject to discrimination and as far as possible without conflict
+between their employment and family responsibilities.
+22
+Part II: With a view to ensuring the exercise of the right to equality of opportunity and treatment for
+men and women workers with family responsibilities and between such workers and other workers,
+the Parties undertake:
+1 to take appropriate measures:
+a to enable workers with family responsibilities to enter and remain in employment, as
+well as to re-enter employment after an absence due to those responsibilities,
+including measures in the field of vocational guidance and training;
+b to take account of their needs in terms of conditions of employment and social
+security;
+c to develop or promote services, public or private, in particular child day care services
+and other childcare arrangements;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+79. The complainant union’s reasoning is entirely based on a general allegation
+of discrimination against employees coming under the annual working days system
+insofar as both the reasonableness of their working time and their right to a fair
+remuneration in particular for overtime work are at stake.
+2. The respondent Government
+80. The Government considers that the annual working days system does not
+interfere whether directly or indirectly with the exercise of the rights that the state
+has pledge to respect pursuant to Articles 20 and 27 as well as Article E.
+B – Assessment of the Committee
+81. The Committee has already stated that Article E cannot be invoked on its
+own, and has to be combined with one of the rights guaranteed by Charter. This
+means that it does not constitute an autonomous right which can in itself provide
+independent grounds for a complaint (Autisme Europe v. France, complaint
+No. 13/2000, Decision on the merits of 4 November 2003, §51). However, in the
+instant case, the reasoning of the CFE-CGC relies solely on Article E without any
+direct link being established between the alleged discrimination and the
+requirements of Articles 20 and 27, which were raised jointly.
+82. The Committee notes incidentally that the impact of the impugned Act cannot
+be duly assessed without an indepth examination of the situation in the light of the
+aims of Article 20 or Articles 27, i.e. the right to equal opportunities and treatment in
+employment and occupation without discrimination between workers based on
+gender or family responsibilities (see, mutatis mutandis, CFE-CGC v. France,
+complaint No. 9/2000, Decision on the merits of 16 November 2001, §54). The
+complainant union does not put forward any argument that would establish the
+existence of discrimination under Articles 20 and 27.
+23
+83. Subsidiarily, the Committee notes that the complainant union’s arguments
+are based on the alleged discrimination faced by workers under the annual working
+days system in terms of reasonable working time and fair remuneration. Given that
+these issues are dealt with under Articles 2 paragraph 1 and 4 paragraph 2 which
+have been raised separately in this complaint, the Committee therefore decides to
+refer to its findings under both provisions and considers that it is not necessary to
+examine here the arguments put forward by the CFE-CGC.
+84. The Committee therefore holds that the claim under Article E taken in
+conjunction with Articles 20 and 27 regarding the impact of the working time and
+overtime work of employees coming under the annual working days systems is not
+founded.
+V. REQUEST FOR COMPENSATION
+A – Arguments of the parties
+1. The complainant trade union
+85. The CFE-CGC asks the Committee to require France to pay € 7 000 which
+correspond to the costs incurred for bringing this complaint and the bill issued by the
+barrister having represented the union.
+2. The respondent Government
+86. The Government considers that the claim for compensation concerning the
+costs engaged in lodging this complaint is disproportionate and leaves the matter to
+the Committee’s discretion.
+B – Assessment of the Committee
+87. The Committee has already stated that, whilst the Protocol does not regulate
+the issue of compensation for expenses incurred in connection with complaints, it
+considers that as a consequence of the quasi-judicial nature of the proceedings
+under the Protocol in case of a finding of a violation of the Charter, the respondent
+State should meet at least some of the costs incurred. Furthermore, the Committee
+of Ministers accepted the principle of such a form of compensation (CFE-CGC v.
+France, complaint No. 16/2003, decision on the merits of 12 October 2004, §§75-
+76).
+88. Consequently, when such a claim is made, the Committee will examine it and
+submit its opinion regarding it to the Committee of Ministers, leaving it to the latter to
+decide how it might invite the Government to meet all or part of these expenses
+(CFE-CGC v. France, ibid., §77). For costs to be taken into consideration by the
+Committee, it must be established that they were actually and necessarily incurred
+and reasonable as to quantum (see, mutatis mutandis, judgment of the European
+Court of Human Rights, Nikolova v. Bulgaria, 25 March 1999, paragraph 79).
+89. The Committee first notes that in the instant case the complainant union has
+produced their barrister’s bill as supporting document of the costs incurred for
+lodging the complaint which amount € 7 000. However the Committee draws
+24
+attention to a similar complaint where, in the absence of any supporting documents,
+it recommended payment a lump sum of € 2 000 as compensation, without the
+Committee of Ministers giving any follow-up to this recommendation (CFE-CGC v.
+France, ibid., §80). In the light of the case-file, the Committee considers that in the
+instant case the amount claimed by the complainant organisation which
+corresponds to the lawyer’s fees is excessive. Therefore, making its assessment on
+an equitable basis, the Committee considers that it would be fair to award the
+complainant union a lump sum of € 2 000. It thus invites the Committee of Ministers
+to recommend that France pay this sum to the complainant trade union.
+CONCLUSION
+90. For these reasons, the Committee concludes:
+- by 12 votes to 1, that the claim concerning the impact of the annual working
+days system in terms of length of working time and remuneration of overtime work
+does not come within the scope of Article 1§1 of the Revised Charter;
+- unanimously, that there is a violation of Article 2§1 of the Revised Charter on
+the ground of the excessive length of weekly working time permitted and the
+absence of adequate guarantees under the annual working days system;
+- by 12 votes to 1, that the claim concerning risks related to the organisation of
+work, in particular the working time, does not come within the scope of Article 3 of
+the Revised Charter;
+- unanimously, that that there has been a violation of Article 4§2 of the Revised
+Charter on the ground of the remuneration of overtime work as provided for under
+the annual working days system;
+- by 8 votes to 5, that the claim under Article E taken in conjunction with
+Articles 20 and 27 regarding the impact of the working time and overtime work of
+employees coming under the annual working days systems is not founded.
+and invites the Committee of Ministers to recommend that France pay the
+complainant the sum of € 2 000 as compensation for expenses incurred.
+
+---
+
+[MERITS] cc-189-2020-dmerits — Decision on the merits: Confédération française démocratique du travail (CFDT) v. France, Complaint No. 189/2020
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+13. CFDT alleges that Articles L. 2232-21, L. 2232-22, L. 2232-22-1 and L. 2232-
+23 of the Labour Code enable employers in small companies to avoid collective
+bargaining with trade union representatives, in breach of Article 6§2 of the Charter.
+B – The respondent Government
+14. The Government invites the Committee to find that Articles L. 2232-21, L. 2232-
+22, L. 2232-22-1 and L. 2232-23 of the Labour Code are in conformity with Article 6§2
+of the Charter.
+THIRD PARTY OBSERVATIONS
+European Trade Union Confederation (ETUC)
+15. ETUC’s observations focus on what it considers to be the core allegation of the
+complaint, namely that it is possible to bypass social partners and the right to collective
+bargaining, by concluding collective agreements through an “employers’ referendum”
+(ratification of draft agreements by a two-thirds majority of workers), especially in very
+small companies where no staff elections are required and/or there are no elected staff
+representatives.
+16. ETUC provides a detailed overview of international law instruments
+guaranteeing the right to bargain collectively, in particular conventions of the
+International Labour Organisation (ILO) (notably conventions Nos. 87, 98, 135 and
+- 4 -
+154), Article 6§2 of the European Social Charter, Article 8 of the International Covenant
+of Economic, Social and Cultural Rights as well as Article 28 of the EU Charter of
+Fundamental Rights and other EU texts. According to ETUC this right was established
+to regulate working conditions on a collective basis through negotiation between
+employers (or their organisations) and trade unions. This collective approach was
+intended to offset individual workers’ lack of bargaining power. Moreover, these
+principles may not be limited or undermined by national legislation or practice,
+including through any kind of “flexibility” based on the size of companies.
+17. ETUC goes on to analyse the judgment in which the Conseil d’Etat dismissed
+the applications lodged in 2018 by several trade unions, including the CFDT, calling
+for Decree No. 2017-1767 on the procedures for the approval of agreements in very
+small companies to be set aside (judgment No. 417652 of 1 April 2019).
+18. Contrary to the Conseil d’Etat, ETUC considers it “more than questionable”
+whether the impugned legislation pursues a legitimate aim. According to ETUC, the
+new legislation denies trade unions their prerogatives. Moreover, the legislation
+effectively denies the main features of collective bargaining in allowing employers to
+put a draft “agreement” to a vote despite the lack of worker representatives and the
+absence of genuine negotiations. ETUC argues that the sum total of the workers in a
+company cannot be regarded as a collective body for collective bargaining purposes;
+in effect there is a “disguised collectivisation” of individual workers. ETUC takes the
+view that for collective bargaining to be meaningful, it must be possible to influence the
+content of a draft agreement in real negotiations and this is not the case where workers
+are simply called upon to vote on a draft text prepared by their employer and in the
+absence of trade union representatives.
+19. ETUC adds that the period of fifteen days provided for in Article L. 2232-21 of
+the Labour Code (“the staff referendum shall take place after a minimum period of
+fifteen days […] from submission of the draft agreement to each worker”) does not
+offset the individual worker’s lack of bargaining power. This period cannot therefore
+justify the restriction to the right to collective bargaining.
+20. ETUC also criticises the Conseil d’Etat for failing to conduct a detailed
+examination of the case law of the European Committee of Social Rights. In this
+connection it refers to the Committee’s conclusions in which it considered that national
+legislation which enables employers to make unilateral decisions not to apply clauses
+agreed on in collective agreements was not in conformity with the right to collective
+bargaining enshrined in Article 6§2 of the Charter (Conclusions XX-3 (2014) and XXI-
+3 (2018) Spain).
+21. Unlike the Conseil d’Etat, ETUC is also of view that these agreements by
+referendum are often used to provide a lower level of protection by deviating from
+existing (higher-level) collective agreements, for example with regard to working time
+arrangements, and thus run counter to the aim of ensuring that the right to collective
+bargaining “represents an essential basis for the fulfilment of other fundamental rights
+- 5 -
+guaranteed by the Charter, including for example those relating to just conditions of
+work (Article 2) …” (Swedish Trade Union Confederation (LO) and Swedish
+Confederation of Professional Employees (TCO) v. Sweden, Complaint No. 85/2012,
+decision on admissibility and the merits of 3 July 2013, §109).
+22. In conclusion, ETUC asserts that it is clear from a variety of international labour
+standards as well from the case law of international treaty bodies that the right to
+collective bargaining is and should remain the prerogative of trade unions (workers’
+organisations). States should therefore refrain from introducing measures that would
+undermine trade union prerogatives such as measures allowing for and promoting
+agreements concluded directly between employers and workers without the
+involvement of trade unions. ETUC maintains that collective bargaining in the meaning
+of Article 6§2 of the Charter should not be limited, but instead better protected.
+
+THE LAW
+I. ALLEGED VIOLATION OF ARTICLE 6§2 OF THE CHARTER
+52. Article 6§2 of the Charter reads as follows:
+Article 6 – The right to bargain collectively
+Part I: “All workers and employers have the right to bargain collectively.”
+Part II: “With a view to ensuring the effective exercise of the right to bargain collectively, the
+Parties undertake:
+[…]
+2 to promote, where necessary and appropriate, machinery for voluntary negotiations
+between employers or employers' organisations and workers' organisations, with a view to the
+regulation of terms and conditions of employment by means of collective agreements;
+[…]”.
+A – Arguments of the parties
+1. The complainant organisation
+53. CFDT points out firstly that Order No. 2017-1385 on strengthening the collective
+bargaining process forms part of a series of orders adopted with a view to reforming
+labour law. It is the last component of a series of large-scale reforms whose aim was
+to strengthen and legitimise social dialogue.
+54. In the course of these reforms, more and more matters were made a priority
+subject of company-level bargaining as part of a process of preserving employee
+safeguards and protections and of introducing regulatory measures at branch level and
+in legislation.
+55. Order No. 2017-1385 however marks a backwards step in this approach to
+social dialogue, preparing the ground for the social partners to be bypassed,
+employers’ unilateral power to be strengthened and a form of social monologue to be
+created with no worker safeguards in companies with fewer than 11 workers and 11 to
+20 workers, even though such staff are the most at risk from this point of view. In short,
+CFDT takes the view that Order No. 2017-1385 undermines the right to collective
+- 16 -
+bargaining and the recognition of trade unions’ special role in negotiating company-
+level agreements.
+On lack of prior negotiations with trade unions
+56. Before Order No. 2017-1385 came into force, the Labour Code made a
+distinction between companies with fewer than 50 workers which have no trade union
+representative and ones with 50 workers or more. For companies with fewer than 50
+workers, employers wishing to negotiate a collective agreement were first obliged to
+inform representative trade unions at branch level, or in their absence, national cross-
+industry level, who would then designate an employee to undertake the negotiations.
+This meant that representative trade unions were not bypassed.
+57. Since the entry into force of Order No. 2017-1385, it has been possible to draw
+up “collective agreements” without involving representative trade unions in the
+negotiations at all. On the basis of Articles L. 2232-21, L. 2232-22, L. 2232-22-1 and
+L. 2232-23 of the Labour Code, in companies with fewer than 11 workers and no union
+representative and ones with 11 to 20 workers where there is no elected member of
+the staff delegation to the undertaking’s social and economic committee, employers
+can present workers with a draft agreement (or amendment to an agreement) drawn
+up unilaterally and have it validated through simple ratification by a two-thirds majority
+of the workers.
+58. CFDT acknowledges that Article L. 2232-21 of the Labour Code provides for a
+minimum period of 15 days between the submission of a draft agreement to workers
+and the point at which consultation with them can be held – a period which should
+enable workers to make contact with the département section of representative trade
+unions at branch or national, cross-industry level and with the Social Dialogue and
+Collective Bargaining Study and Support Centre. However, nowhere is it provided that
+employers must inform workers that these bodies exist and that they can consult them.
+Since there is no such requirement, it is rare for workers to think of turning to these
+bodies despite the fact that they play an essential role. The 15-day consideration period
+also seems exceedingly short for workers who know little about trade unionism. The
+result is that representative trade unions are left completely out of the picture.
+59. In CFDT’s view, Article 6§2 of the Charter specifies clearly that negotiating
+procedures should be held with “workers’ organisations”. These are, primarily,
+representative trade unions or, failing that, elected workers’ representatives who may
+or may not be mandated by representative trade unions to exercise the right to
+negotiate. Individual workers cannot be regarded as workers’ organisations able to
+exercise the right to collective bargaining unless they are designated to do so by a
+representative trade union. This is borne out by ILO standards (see for example
+Articles 2 and 3 of its Collective Bargaining Convention (No. 154), Article 3 of its
+Workers' Representatives Convention (No.135), Article 2(1) of its Collective
+Agreements Recommendation (No. 91) and paragraph 199 of Report III (part 1B) of
+the ILO Committee of Experts on Application of Conventions and Recommendations,
+2012).
+- 17 -
+60. CFDT acknowledges that Articles L. 2232-21 to L. 2232-23 of the Labour Code
+do not prohibit the involvement of trade unions. However, neither do they encourage
+or enable it within the meaning of Article 6§2 of the Charter as the system for the
+ratification of draft agreements by a two-thirds majority of workers does not entail any
+negotiation.
+61. CFDT also acknowledges how difficult it is for trade unions to establish
+themselves in small companies but argues that the Government could have adopted
+an arrangement other than an “employers’ referendum” as an alternative negotiating
+procedure. Trade unions can be involved through arrangements which truly promote
+and strengthen collective bargaining within companies. It would have been possible
+– and preferable – for instance, to correct, add to and improve existing arrangements,
+such as: (i) designation of an employee by a representative trade union in companies
+with fewer than 11 workers (a procedure which was done away with in 2017 in
+companies with fewer than 11 workers with no other justification than it had not “proved
+its worth”, but maintained for companies with 11 to 20 workers; (ii) negotiation at the
+level of the regional joint cross-industry commissions set up by Law No. 2015-994 on
+social dialogue and employment with a view to ensuring local and regional
+representation of workers in companies with fewer than 11 workers (to date these
+commissions have not been permitted to take part in bargaining); (iii) standard branch
+agreements for small companies (which are still all too rare in practice).
+On obstacles to trade union presence in small companies
+62. CFDT contends that it is impossible for trade unions to establish themselves in
+companies with fewer than 11 workers by appointing a trade union representative, as
+employers are not required to hold elections. Furthermore, the new rules on calculating
+the threshold of 11 workers beyond which it is legally possible to set up a social and
+economic committee within an undertaking make fulfilling the conditions still more
+difficult.
+63. Under Article L. 2143-3 of the Labour Code, the right to designate a union
+representative is confined to representative trade unions in companies of 50 workers
+or more who have set up a union branch.
+64. In companies with fewer than 50 workers, representative unions in the
+undertaking concerned can appoint a member of the staff delegation to the
+undertaking’s social and economic committee as the union representative (Article
+L. 2143-6 of the Labour Code). The Labour Code also authorises the appointment of
+a union representative by agreement. Collective and other forms of agreement may
+include more favourable provisions such as the right to designate locally or centrally-
+based trade union representatives in all cases where this is not already legally binding
+(L. 2141-10 of the Labour Code). This possibility is still extremely hypothetical
+however.
+- 18 -
+65. CFDT points out that before Order No. 2017-1385, it was possible for
+representative trade unions to designate an employee to negotiate company-level
+agreements. This applied specifically to companies with fewer than 11 workers (former
+Article L. 2232-24). Under the new legislation, the Labour Code no longer provides for
+such designations in companies with fewer than 11 workers, creating yet another
+barrier to trade unions’ access to small businesses.
+66. In companies with 11 to 20 workers, it is still possible in theory for a union
+representative (a member of the staff delegation to the social and economic
+committee) to negotiate agreements. However, in practice, the application of the new
+rules tends to hinder the establishment of staff representation in companies of this size,
+particularly in those which have a staff approaching 11 workers. This is true with regard
+to the rules on the organisation of workplace elections (trade unions are no longer
+automatically informed that they are being held), designation (priority designation by a
+trade union where there is no trade union representative has been done away with)
+and the method of calculating staff numbers (there must now have been 11 workers or
+more for the last 12 consecutive months as opposed previously, before the entry into
+force of the 2017 Orders, to 12 months in total (consecutive or not) in the last three
+years).
+67. In CFDT’s opinion, the new method of calculating staff numbers has only one
+effect, namely to make it more difficult to get over the 11-employee threshold. It is
+wrong to claim that this has the virtue of avoiding staff fluctuations resulting in abrupt
+changes and an instability in the provisions that applied with regard to representative
+staff bodies in companies.
+68. It is also wrong, in CFDT’s view, to say that in companies with 11 to 20 workers,
+the lack of elected representatives is the result of a shortage of candidates. Order No.
+2017-1386 on the new organisation of social and economic dialogue in companies
+clearly hampered means of triggering the electoral process in such companies. Article
+L. 2314-5(5) of the Labour Code provides that by derogation from ordinary law, in
+companies with 11 to 20 workers, employers must invite trade unions to negotiate a
+pre-electoral memorandum of understanding provided that at least one employee has
+registered as a candidate for the elections within 30 days following the launch of the
+electoral process. In other words, it is in companies in which it has been objectively
+noted that it has been more difficult to find candidates that the law has now made the
+requirements for an electoral process to be triggered even more restrictive (as it
+requires a candidature to materialise even before the pre-electoral memorandum of
+understanding is negotiated, whereas it should in fact be the task of this memorandum
+to lay down the conditions for the presentation of candidatures).
+On whether employers’ unilateral power is strengthened to the detriment of
+workers’ rights
+69. In CFDT’s view, the provisions of the Labour Code to which its complaint relates
+infringe the right to collective bargaining because the consultation of workers (i) takes
+- 19 -
+place without any prior negotiation and through direct dialogue with workers; (ii) results
+in employers’ unilateral powers being strengthened; and (iii) does not make it possible
+to ensure that negotiations will be fair and equal.
+70. CFDT states that the lack of negotiation can be perceived in various features of
+the new law. Firstly, employers prepare draft agreements alone. Articles L. 2232-21 to
+L. 2232-22-1 have been incorporated into a paragraph of the Labour Code entitled
+“methods of ratifying agreements”, which confirms that there is no question of any
+negotiation occurring. In practice, workers cannot do anything to change the content
+of the collective agreement when the draft is presented by the employer or during the
+review procedure. Secondly, in companies with fewer than 21 workers, a two-thirds
+majority is rapidly achieved and employers can easily identify who has voted for the
+draft and who has voted against. It is highly likely therefore that workers will not dare
+to object in the light of the pressure that the employer can exert on them. Third, an
+assessment of the “agreements” ratified by a two-thirds majority of workers in January
+and February 2020 reveals that none of these agreements was negotiated (i.e. their
+preamble generally only reflects the employer’s views). Fourth, Articles L. 2232-22 and
+L. 2232-22-1 of the Labour Code on the review and termination of the ratified
+agreement by a two-thirds majority of workers fails to make satisfactory arrangements
+for workers. Fifth, the consultation which may be held 15 days at the earliest after the
+presentation of the agreement by the employer to the workers (Article L. 2232-21 of
+the Labour Code) does not seem to be very effective (see §58 above).
+71. CFDT adds that it is the representation of the collective will which makes for
+equality in collective bargaining. In the “employer’s referendum” however, workers vote
+according to their own interests; “consultation” of workers merely reflects the sum of
+an expression of individual interests (not the expression of the workers’ collective will,
+which is provided by a trade union representative, an elected representative or a
+designated employee). Trade union designation makes it possible to restore the
+balance of power.
+72. It follows that collective bargaining must involve the presence of trade union or
+elected representatives. It cannot consist in direct “negotiation” with workers. Nor can
+collective bargaining, as defined in international and European texts, take the form of
+an informal social dialogue between employers and workers.
+73. In CFDT’s view, the “employer’s referendum” favours a unilateral employer’s
+decision over a branch agreement, thus amounting to interference by the employer in
+the right of trade unions to negotiation at branch level.
+74. In addition, there is no guarantee in practice that negotiations will be fair and
+equal. Evidence of this can be seen in some of the reports of referendums that have
+taken place. Nor is there any particular protection against possible reprisals for workers
+(whether they vote for or against the draft agreement), as is the case for trade union
+or staff representatives. All of this shows that the system for ratification of the draft
+agreement by a two-thirds majority of workers is intended to strengthen the employer’s
+unilateral power while undermining collective bargaining, as any system of this kind is
+by nature devoid of any negotiation within the meaning of Article 6§2 of the Charter.
+- 20 -
+75. According to CFDT, the referendum procedure is, in most cases, harmful to
+workers, resulting in the adoption of “agreements”, which restrict their rights without
+any real compensation from the employer in return. This is the case for example with
+collective performance agreements (APCs), which enshrine the principle that APCs
+have precedence over employment contracts.
+76. CFDT gives examples of agreements (APCs and others) and two studies by the
+Ministry of Labour’s Directorate of Research, Studies and Statistics (DARES) in
+support of its claim that workers’ rights have been curbed. CFDT also points out that
+on 1 December 2020, 573 agreements were “equivalent in nature” to APCs and (as in
+2019) 7%, i.e. a not insignificant proportion, had been endorsed through ratification by
+two-thirds of the workers.
+2. The respondent Government
+On lack of prior negotiations with trade unions
+77. In the Government’s opinion, the fact that there is no prior negotiation with trade
+unions is not in itself a breach of the principle of worker participation.
+78. In this connection, the Government notes firstly, that Article 6§2 does not make
+provision for situations in which there is no trade union representation within an
+undertaking and secondly, that the words of this provision (“where necessary and
+appropriate”) grant States Parties a great deal of discretion. Accordingly, it cannot be
+inferred from the wording of Article 6 of the Charter that the right to collective bargaining
+can only be exercised properly with trade unions. In other words, the lack of prior
+negotiation with trade unions cannot, in itself, be regarded as an infringement of the
+right to collective bargaining within the meaning of Article 6§2 of the Charter, which
+does not confer a monopoly on such organisations where it comes to negotiations but
+also seeks to foster joint consultation between workers and employers.
+79. The Government adds that contrary to what is alleged by CFDT, the impugned
+provisions of the Labour Code work towards the goals pursued by Article 6§2 of the
+Charter by enabling employers faced with a situation where there is no trade union
+representative or elected staff representative to consult workers and seek their
+approval on measures to be taken which will affect their working conditions.
+80. The Government points out that Articles L. 2232-21 and L. 2232-23 of the
+Labour Code apply only when there are no trade union representatives, in other words
+when there are no representative trade unions acting within a company or elected
+members of the staff delegation to the social and economic committee. It was in order
+to ensure that small companies were not structurally barred from the possibilities
+offered by company-level agreements, that it was necessary to establish negotiating
+procedures geared to their specific features. The contested procedure was designed
+precisely to cater for a scenario in which negotiation with trade unions was impossible
+because the persons entitled to negotiate did not exist.
+- 21 -
+81. The report to the President of the Republic on Order No. 2017-385 specifies
+that these provisions seek pragmatic solutions to enable agreements to be reached in
+very small companies: “This right to bargaining for small and medium-sized companies
+will be universal and relate to all negotiable topics. The reform enables all the
+companies in France, whatever their number of workers, to have direct and simple
+access to the negotiation process, which is at the very core of this project. The reform
+is particularly concerned with the situation faced by very small companies, which lack
+either a trade union representative or an elected representative to carry out
+negotiations. Employers of very small companies now have the option of negotiating
+directly with their workers on every subject. Very small companies will therefore benefit
+from the same flexibility and the same ability to apply the relevant legislation as large
+companies …” (JORF No. 0223 of 23 September 2017, text No. 28).
+82. In the Government’s view, the impugned provisions cannot therefore be
+considered to infringe the obligation of prior negotiation when it cannot, by definition,
+be implemented.
+83. It points out that there are in fact very few trade union representatives within
+small businesses: only 4 to 5% of companies with 11 to 50 workers have a trade union
+representative to negotiate collective agreements. The reports from the bilateral
+meetings held before the draft orders were drawn up confirmed the lack of trade union
+representation in very small and small to medium-sized businesses despite the fact
+that for decades the law has made provision for their presence. This situation affects
+a large number of workers. There are over a million companies with one to nine
+workers, employing nearly 19% of private sector workers, or 3.3 million people (data
+from DARES for 31 December 2018).
+84. Thus, a very large number of small companies do not have a trade union
+representative through whom collective company-level agreements can be negotiated
+by means of the usual procedure, making it necessary to use alternative negotiating
+procedures.
+85. The Government also argues that the referendum of workers cannot be
+regarded as a means of circumventing trade union designation, this being a procedure
+that is practically never used in small companies. Article L. 2232-23 of the Labour Code
+does not mean that negotiation with one or more specifically designated workers or
+members of the staff delegation to the social and economic committee is prohibited in
+companies with 11 to 20 workers. In fact, this possibility is specifically provided for by
+Article L. 2232-23-1 of the Labour Code for companies with 11 to 50 workers.
+86. Article L. 2232-23 of the Labour Code authorises a referendum of workers only
+when there is neither a trade union representative nor an elected member of the social
+and economic committee within the undertaking. While, as CFDT points out, this
+means that an employer is free either to negotiate an agreement with a designated
+- 22 -
+worker or to make use of a referendum, the former is actually still very rare. Law No.
+2015-994 of 17 August 2015 on social dialogue and employment opened up the
+possibility for workers to be designated by representative trade unions at branch or
+cross-industry level to negotiate and conclude agreements in companies with fewer
+than 11 workers. However, this procedure has not proved its worth in very small
+companies. For instance, in 2017, only 197 of the 30,000 company-level agreements
+concluded were negotiated with a designated employee. In companies with fewer than
+11 workers, only 31 agreements were negotiated by a designated worker. According
+to figures from DARES, the use of designation is still exceptional and relates to less
+than 1% of companies which open negotiations (Collective negotiations geared more
+towards employment in 2013, DARES analyses, No. 094, December 2015).
+87. In short, Article 6 of the Charter does not restrict negotiating rights to trade
+unions alone and does not preclude direct dialogue between employers and their
+workers provided that it does not bypass social partners where they exist.
+On obstacles to trade union presence in small companies
+88. The Government confirms that it is not obligatory to set up a social and
+economic committee in companies with fewer than 11 workers. Employers are
+encouraged to do so nonetheless because of the “traditional” remit of such committees,
+namely staff representation assigned the task of submitting individual and collective
+claims to management. In addition, the 11-worker threshold may be lowered through
+a company-level or branch agreement. Lastly, even if there is no such agreement, a
+trade union is still authorised to set up in a very small company by establishing a trade
+union section under the conditions set out in Article L. 2142-1 of the Labour Code.
+89. The aim of the new rules on surpassing the 11-worker threshold (12 consecutive
+months as opposed to a total of 12 months over three years), is to ensure that
+fluctuations in staff numbers do not result in an abrupt change and instability of the
+measures that apply with regard to representative staff bodies within companies,
+particularly for those whose staff numbers frequently change.
+90. The Government points out that, in companies with 11 to 20 workers, the fact
+that there is no elected representative does not stem from a lack of encouragement
+from the employer to find a negotiating partner but from the absence of any election
+candidates. Under Article L. 2311-2 of the Labour Code it is obligatory to set up a social
+and economic committee once a company has 11 workers or more. This is moreover
+the reason why, before a consultation with workers may be conducted in such
+companies, it must be recorded in an official report that there is no elected
+representative.
+91. Secondly, as pointed out above, trade unions may establish a trade union
+section in any undertaking. In companies with 11 to 20 workers where no election for
+a social and economic committee has been held, the trade union section may ask the
+- 23 -
+employer to hold an election and put forward a candidate (Article L. 2314-8 of the
+Labour Code). It even has a monopoly in the first round of elections, which is reserved
+for trade union lists, with the second round being open to workers only if the requisite
+number of positions of representative have not been filled (Article L. 2314-29 of the
+Labour Code).
+92. Third, as explained above, the designation system is still intact, as Article L.
+2232-23 of the Labour Code does not rule out the application of Article L. 2232-23-1,
+which authorises the use of worker designation (a measure which is rarely used
+however and is not an effective means of strengthening trade union presence within
+companies, according to the Government).
+On whether employers’ unilateral power is strengthened to the detriment of
+workers’ rights
+93. The Government takes the view that the lack of prior negotiation with trade
+unions does not mean that there has been no negotiation between the employer and
+the workers consulted.
+94. In companies without a trade union representative, social dialogue is informal in
+nature. In practice, the draft agreement proposed by the employer is negotiated
+informally with the workers before the employer presents it for ratification. The large
+majority (two-thirds majority requirement) to which approval of the draft agreement is
+subject forces employers to establish a dialogue with their workers, who become de
+facto parties to the agreement.
+95. In addition, Article L. 2232-21 of the Labour Code provides for a minimum period
+of 15 days between the date on which the employer presents the draft agreement to
+the workers and that on which consultation of the staff can be held. The purpose of this
+delay is to enable the workers to make contact with the regional (département) sections
+of the representative trade unions at branch or national and cross-industry level and
+with the Social Dialogue and Collective Bargaining Study and Support Centre of the
+département in which the undertaking is located (these centres were set up by Order
+No. 2017-1385, which seeks to foster and encourage collective bargaining, particularly
+in small companies, and is made up both of representatives of the administrative
+authority and employers and of workers designated by representative trade unions in
+the département).
+96. The aim both of département sections and of the Study and Support Centre is
+to provide workers with information on the organisation and content of agreements
+presented to them, enabling workers to be fully informed during consultation and thus
+guaranteeing equality during negotiations.
+97. The Government adds that consultation of workers is not an extension of the
+employer’s unilateral decision-making powers, and that there are two reasons for this.
+- 24 -
+98. Firstly, Article L. 2232-22 of the Labour Code provides that draft agreements
+are regarded as valid company-level agreements when they are approved by a two-
+thirds majority of workers. Approval by a two-thirds majority guarantees the meeting of
+wills which mark proper agreement and makes it impossible to label such agreements
+as unilateral decisions, especially as they are the outcome of informal negotiations, as
+clarified above. Involvement of trade union representatives is not therefore a
+prerequisite for the workers’ collective will to be taken into account since all workers
+are consulted and a two-thirds majority is required thus ensuring that their interest is
+collectively expressed.
+99. Secondly, the Government points out that the contested legislation includes
+safeguards guaranteeing that negotiations are fair and equal. Article R. 2232-10 of the
+Labour Code guarantees the personal and secret nature of the consultation, for which
+employers are not present, so as to protect workers from any interference by the
+employer in their decision-making process. This secrecy is also intended to protect
+workers from any arbitrary decision taken against them because of their position.
+100. The Government maintains that the few collective performance agreements
+(APCs) mentioned by the complainant organisation do not amount to proof of the
+almost systematic curbing of workers’ rights which it alleges. In the absence of further
+details about the context in which these agreements were signed in the companies
+concerned, it is impossible to gauge how much these measures were needed and
+assess the scale of the restrictions to rights and the benefits granted in compensation
+(in short to ascertain how appropriate they were in the specific context of the
+companies concerned).
+101. Moreover, according to the Government, in small companies the adoption of
+collective performance agreements through referendum is a rare event. At the end of
+December 2019, 297 collective performance agreements had been concluded since
+the introduction of the measure and of these, only 21 had been adopted by consultation
+(7%), 19 of which related to companies with fewer than 11 workers (figures which
+should be compared with the 22,370 agreements negotiated through consultation and
+the 13,940 agreements concluded in companies with fewer than 11 workers in 2019).
+B – Assessment of the Committee
+General principles
+102. The Committee recalls that the objective of Article 6§2 is to promote free and
+voluntary collective bargaining between employers or employers’ organisations and
+workers’ organisations. According to the Committee’s interpretation, in accepting the
+terms of this provision, the States Parties undertake not only to recognise, in their
+legislation, that employers’ and workers’ organisations may settle their mutual relations
+by means of collective agreements, but also actively to promote the conclusion of such
+agreements if their spontaneous development is not satisfactory and, in particular, to
+ensure that each side is prepared to bargain collectively with the other. Where
+adequate machinery for voluntary negotiation is set up spontaneously, however, the
+Government in question is not, in the Committee’s opinion, bound to intervene in the
+- 25 -
+manner prescribed in this paragraph (Statement of Interpretation on Article 6§2,
+Conclusions I).
+103. Further to the above and having regard to the complaint before it, the Committee
+wishes to underline that Article 6§2 expressly refers to collective bargaining between
+employers or employers’ organisations on one side and workers’ organisations, i.e.
+trade unions, on the other side. The Committee acknowledges that the States Parties
+have a margin of appreciation as to the nature of measures taken to promote collective
+bargaining in accordance with national systems and traditions, however such
+measures must not undermine or counteract the access of trade unions to conduct
+collective bargaining on behalf of workers nor should they, as a point of departure,
+favour or incentivise bargaining directly between employers and their workers without
+the mediating negotiation power of trade unions as this would likely lead to
+perpetuating the weaker position of the workers’ side contrary to a fundamental
+principle of the Charter’s collective labour rights provisions.
+104. Where national legislation provides for a possibility to conclude collective
+agreements directly between employers and workers without the intermediary of trade
+unions, the Committee considers that adequate safeguards should be in place at
+several levels. Firstly, the scope of such a possibility should be narrowly defined to
+those situations where trade unions are manifestly unable or unwilling to conduct
+bargaining on behalf of the workers concerned; secondly, measures must be taken not
+only to ensure that all relevant trade unions have the necessary information and access
+to conduct collective bargaining on behalf of the workers concerned, but also to actively
+encourage and accompany the engagement of trade unions at the level of small
+companies; and thirdly, there must be guarantees, notably of a procedural nature,
+ensuring that any agreements concluded directly with the workers in this way represent
+a genuinely negotiated outcome as well as the genuinely collective will of the workers
+concerned.
+Application of these principles to the present complaint
+105. The Committee considers that it is called upon to assess whether the measures
+introduced by Order No. 2017-1385 amending the Labour Code in its Articles L. 2232-
+21, L. 2232-22, L. 2232-22-1 and L. 2232-23, which enables the conclusion of
+company-level agreements directly between the employer and the workers in small
+companies (20 or fewer workers) where there is no trade union representative or
+elected workers’ representative, are compatible with obligation laid down by Article 6§2
+to promote collective bargaining and the conclusion of collective agreements between
+employers, or their organisations, and trade unions.
+106. In this respect, while taking note of the argumentation of the parties around the
+issue of the 11-worker threshold (which must be met over a period of 12 consecutive
+months) which when met leads to the establishment of a social and economic
+committee in the company becoming obligatory, the Committee does not consider it to
+be of decisive importance for its assessment under Article 6§2 of the Charter in the
+- 26 -
+present complaint. In any event, the Committee considers that States Parties have a
+margin appreciation in fixing such thresholds for workers’ representation bodies.
+107. The Committee firstly notes that the stated aim of the reforms introduced by
+Order No. 2017-1385 was to strengthen collective bargaining, in particular in small
+companies with 20 or fewer workers. In this respect, it notes the Government’s
+observation that trade union representation in small and medium-sized companies is
+weak with only 4 to 5% of companies with between 11 and 50 workers having a trade
+union representative (see §83 above). From this relative lack of trade union presence,
+the Government concluded that there was a need to devise alternative bargaining
+procedures in small companies.
+108. Article 2232-21 of the Labour Code provides that in companies with no trade
+union representative and with fewer than 11 workers, the employer may submit to the
+workers a draft agreement for vote (“agreement by referendum”). The referendum shall
+take place after a minimum period of 15 days from the submission of the draft
+agreement. In terms of content, the agreement may concern the entirety of subjects
+which are open to company-level bargaining under the Labour Code. Moreover,
+pursuant to Article L. 2232-23 of the Labour Code the same possibility applies in
+respect of companies having between 11 and 20 workers and where there is no elected
+member of the staff delegation to the social and economic committee of the company.
+109. Article L. 2232-22 of the Labour Code stipulates that where the draft agreement
+is approved by a majority of two-thirds of the workers in a company it shall constitute
+a valid company agreement. This provision also lays down rules on termination and
+amendment of agreements. Article L. 2232-22-1 of the Labour Code further stipulates
+that the rules on termination and amendment shall be applicable to any agreement
+whatever the modalities of its conclusion when the company subsequently meets the
+above-mentioned requirements of Articles L. 2232-21 and L. 2232-23.
+110. The Committee notes that these provisions entail that an employer in a small
+company may simply submit a draft agreement stipulating terms and conditions of work
+to a vote (or a “referendum”) of the workers in that company. As pointed out by the ILO
+Committee of Experts (ILO CEACR) this means in effect that under the legislation in
+force since 2017 there are three main ways of concluding collective agreements in
+small companies: (i) the conclusion of an agreement with one or more trade union
+delegates or one or more workers mandated by a trade union; (ii) the conclusion of an
+agreement with one or more elected staff representatives not mandated by a trade
+union; and (iii) the approval of an employer’s proposal by a direct vote (referendum) of
+the workers of the company by a two-thirds majority (see Direct request (CEACR),
+adopted 2021, published 2022).
+111. Having regard to general principles outlined above (§§102-104), the Committee
+is unable to consider that this system of agreements by referendum may be regarded
+as promoting collective bargaining between employers and trade unions in the
+meaning of Article 6§2 of the Charter. Although the provisions in question could be
+- 27 -
+said to foster a certain form of “worker participation” at company level as argued by the
+Government (see §§77-78) - other forms of which are guaranteed by other Charter
+provisions (for example Articles 21 and 22) – the fact that these provisions facilitate
+the conclusion of agreements without the participation of trade unions does not pursue
+or contribute to the express objective laid down by Article 6§2 of the Charter.
+112. Notwithstanding this holding, the Committee does not interpret Article 6§2 to
+prohibit or prevent bargaining and conclusion of agreements between employers and
+workers without the participation of trade unions provided that this does not result in
+undermining or marginalising the role of trade unions in collective bargaining
+processes in small companies and provided that guarantees are in place to ensure that
+any such agreements reflect a genuinely negotiated outcome agreed between free and
+empowered parties and not a de facto imposed outcome shaped by an imbalance of
+bargaining power.
+113. As to the role of trade unions, the Committee notes their limited presence in
+small companies (see §107 above) and considers that ensuring that small companies
+have the possibility of concluding company-level collective agreements in the meaning
+of the Labour Code even where there is no trade union presence is in itself a legitimate
+objective.
+114. The Committee also notes that prior to Order No. 2017-1385 employers in
+companies with less than 50 workers and wishing to conclude a collective agreement
+were obliged to inform representative trade unions at branch level (or in their absence,
+trade unions at national cross-industry level). Furthermore, following Order No. 2017-
+1385 it is no longer possible for trade unions to designate a worker for the purposes of
+collective bargaining in small companies with less than 11 workers. This possibility is
+maintained only for small companies with 11 or more workers. However, the
+Committee also notes that designation was and is rarely used in very small companies
+(see §§86 and 92) and it therefore does not see the situation as a significant restriction
+on the access of trade unions to collective bargaining.
+115. From the statistical information at its disposal, the Committee notes that since
+the 2017 reforms, the number of company-level agreements in small companies has
+increased significantly. The number of these agreements concluded with trade unions
+has declined modestly until 2020 before picking up slightly in 2021, whereas there has
+been a strong growth in the number of agreements by referendum and in the number
+of agreements concluded with elected staff representatives (see, inter alia, DARES,
+La négociation collective en 2021, Edition 2022). However, the Committee does not
+consider that this development in itself is indicative of any interference with the right
+guaranteed by Article 6§2 of the Charter.
+116. More importantly, the Committee notes that nothing in French law and practice
+prevents trade unions from persuading workers in small companies to become
+unionised and from establishing trade union sections within these companies (cf.
+Article L. 2142-1 of the Labour Code) and thus being able to access the collective
+bargaining process. The Committee wishes to point out in this respect that the Charter
+- 28 -
+does not require workers to be unionised and does not offer any guarantee that trade
+unions will obtain the conclusion of collective agreements in all situations. Collective
+bargaining is an entirely voluntary process between free parties which may or may not
+result in an agreement.
+117. The Committee notes the parties’ arguments concerning the so-called collective
+performance agreements (APCs) but it considers that the information and figures
+presented are neither conclusive nor are they essential for the assessment of the issue
+at stake in this complaint. Moreover, CFDT mentions in passing (see §73) that
+agreements by referendum amounts to “interference by the employer in the right of
+trade unions to negotiation at branch level.” While the Committee considers that it
+would be a matter of serious concern were agreements by referendum to override more
+protective and essential clauses of collective agreements concluded with trade unions
+at branch level, CFDT does not further substantiate this claim and the Committee will
+therefore not assess it in this decision.
+118. With respect to procedural safeguards of a genuinely negotiated outcome the
+Committee firstly notes the minimum period of 15 days from the employers’ submission
+of the draft agreement and until the vote of the workers takes place, a period during
+which negotiation of the draft agreement can take place and during which the workers
+also have the possibility of consulting with representative trade unions at branch or
+national cross-industry level and with the Social Dialogue and Collective Bargaining
+Study and Support Centre (cf. Articles L. 2234-4 et seq. of the Labour Code). While
+considering that the period in question is relatively short and acknowledging that the
+workers concerned may not always be aware of these possibilities, the Committee
+nevertheless considers that this opens a real avenue for trade unions to engage with
+the company-level processes and to be pro-active in raising awareness among the
+workers concerned.
+119. Secondly, the Committee notes that the referendum takes place by secret ballot,
+which indeed offers the individual workers a safeguard against possible pressure and
+retaliatory measures by the employer. The Committee considers in this respect that
+the provisions of Article R. 2232-10 of the Labour Code, which guarantee the personal
+and confidential nature of the referendum, are adequately protective of the workers in
+this process.
+120. Moreover, the Committee notes that at least two-thirds of the workers in the
+company concerned must vote in favour in order for an agreement to be validly
+concluded. Although this requirement does not in itself guarantee a genuinely
+negotiated outcome, it does in the Committee’s view ensure that the agreement by
+referendum has relatively strong support among the individual workers concerned and
+conversely that it is relatively easy for workers to reject a draft agreement deemed to
+be unfavourable.
+121. In conclusion, it appears to the Committee that there is a need in France to take
+specific measures to promote collective bargaining in small companies in the meaning
+of Article 6§2 and that the possibility to conclude agreements without the participation
+of trade unions does not represent such a measure. However, it does not consider that
+the possibility of agreement by referendum provided for by the impugned provisions
+amounts to a breach of Article 6§2 in view of the fact that possibilities remain in place
+- 29 -
+for trade trade unions to engage with workers and collective bargaining processes in
+small companies and having regard to the safeguards in place which it views as not
+precluding a negotiated outcome and as sufficiently protective of the weaker party,
+including the minimum 15 day period from the submission of a draft agreement, the
+secrecy of the ballot and the strong majority requirement for an agreement by
+referendum to be validly concluded.
+122. The Committee holds therefore that there is no violation of Article 6§2 of the
+Charter.
+- 30 -
+CONCLUSION
+For these reasons, the Committee concludes :
+- by 9 votes to 3 that there is no violation of Article 6§2 of the Charter.
+George THEODOSIS Aoife NOLAN Henrik KRISTENSEN
+Rapporteur President Deputy Executive Secretary
+In accordance with Rule 35§1 of the Rules of the Committee, a separate dissenting
+opinion of Carmen SALCEDO BELTRÁN is appended to this decision.
+- 31 -
+
+---
+
+[doc_section] A_96_20_4 — Appendix to: Article 24
+It is understood that compensation or other appropriate relief in case of termination of employment without valid reasons shall be determined by national laws or regulations, collective agreements or other means appropriate to national conditions.
+
+---
+
+[doc_section] Part_II_Art_24 — Article 24
+To this end the Parties undertake to ensure that a worker who considers that his employment has been terminated without a valid reason shall have the right to appeal to an impartial body.
+
+---
+
+[doc_section] Part_II_Art_24_Para_a — Paragraph a
+the right of all workers not to have their employment terminated without valid reasons for such termination connected with their capacity or conduct or based on the operational requirements of the undertaking, establishment or service;
+
+---
+
+[doc_section] Part_I_Point_25 — Point 25
+All workers have the right to protection of their claims in the event of the insolvency of their employer.
+
+---
+
+[doc_section] Part_II_Art_19_Para_4_a — Sub-paragraph a
+remuneration and other employment and working conditions;
+
+---
+
+[doc_section] Part_II_Art_4_Para_1 — Paragraph 1
+to recognise the right of workers to a remuneration such as will give them and their families a decent standard of living;
+
+---
+
+[doc_section] Part_II_Art_25 — Article 25
+With a view to ensuring the effective exercise of the right of workers to the protection of their claims in the event of the insolvency of their employer, the Parties undertake to provide that workers' claims arising from contracts of employment or employment relationships be guaranteed by a guarantee institution or by any other effective form of protection.
+
+---
+
+[doc_section] Part_I_Point_2 — Point 2
+All workers have the right to just conditions of work.
+
+---
+
+[Observation/Statement] I_Ob_-24/Ob — Conclusions I - Statement of interpretation - Article 6 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 2
+Statement of interpretation on Article 6 paragraph 2 
+According to the Committee’s interpretation, in accepting the terms of this provision, the 
+Contracting Parties undertake not only to recognise, in their legislation, that employers and 
+workers may settle their mutual relations by means of collective agreements, but also actively to 
+promote the conclusion of such agreements if their spontaneous development is not satisfactory 
+and, in particular, to ensure that each side is prepared to bargain collectively with the other.  
+Where adequate machinery for voluntary negotiation is set up spontaneously, however, the 
+government in question is not, in the Committee’s opinion, bound to intervene in the manner 
+prescribed in this paragraph.
+In the same context, the Committee takes the view that in order to enable it to discharge the 
+supervisory duties assigned to it by the Charter, the States must provide it with complete 
+information on existing machinery for voluntary negotiation, including statistics concerning, 
+particularly, the categories of enterprises and workers concerned and the number and categories 
+of organisations on both sides.  The first governmental reports showed that in all the countries 
+considered employers and workers were, in accordance with legislation or industrial practice, at 
+liberty to conclude collective agreements.  Unfortunately, some governments failed to supply the 
+information and, particularly, the statistics required by the Committee in order to assess the 
+quantitative significance of collective agreements or to judge whether the state in question was 
+making a real effort to promote the conclusion of collective agreements in cases where their 
+spontaneous development was not satisfactory.
+
+---
+
+[Observation/Statement] XIII-3_Ob_-3/Ob — Conclusions XIII-3 - Statement of interpretation - Article 2 Additional Protocol of the European Social Charter, and Article 3 Additional Protocol of the European Social Charter of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 21, 22
+Observation
+The Committee stressed the novelty, in comparison with the Charter, of Articles 2 and 3 of the 
+Protocol, which confer specific rights within the undertaking on workers themselves: the right to 
+information and consultation and the right to take part in determining working conditions and 
+the working environment.
+These rights must be accompanied by guarantees ensuring their effective exercise, in particular 
+the possibility for workers or their representatives of lodging a complaint where they have been 
+infringed.
+
+---
+
+[doc_section] Part_V_Art_G_Para_2 — Paragraph 2
+The restrictions permitted under this Charter to the rights and obligations set forth herein shall not be applied for any purpose other than that for which they have been prescribed.
+
+---
+
+[Observation/Statement] 2014_163_01/Ob — Conclusions 2014 - Statement of interpretation - Article 29 of the European Social Charter
+Références des pays liés : 
+AND, ARM, AUT, AZE, BEL, BIH, BGR, CYP, EST, RUS, FIN, FRA, GEO, HUN, IRL, ITA, 
+LTU, MLT, MDA, MNE, NLD, PRT, SVK, ROU, SRB, SVN, SWE, TUR, UKR, MKD
+Références des articles liés : 29
+  
+“With a view to ensuring the effective exercise of the right of workers to be informed and 
+consulted in situations of collective redundancies, the Parties undertake to ensure that employers 
+shall inform and consult workers’ representatives, in good time prior to such collective 
+redundancies, on ways and means of avoiding collective redundancies or limiting their 
+occurrence and mitigating their consequences, for example accompanying social measures 
+aimed, in particular, at aid for the redeployment or retraining of the workers concerned. 
+Article 29 of the Charter requires that state parties establish an information and consultation 
+procedure which should precede the process of collective redundancies. Its provisions are 
+directed – on the one hand – towards ensuring that workers are made aware of reasons and scale 
+of planned redundancies, and – on the other hand – towards ensuring that the position of workers 
+is taken into account when their employer is planning collective redundancies, in particular as 
+regards the scope, mode and manner of such redundancies and the extent to which their 
+consequences can be avoided, limited and/or mitigated. 
+In order to give effect to the requirements of Article 29, national law must thus provide for the 
+following guarantees. 
+When employers implement information and consultation procedures preceding collective 
+redundancies, employees should be represented by persons acting on behalf of all workers 
+employed in the workplace. Such representatives may be either bodies operating in the 
+employer’s enterprise (for example, trade unions or workers’ councils) or ad hoc representatives 
+appointed to take part in this processes. National law should ensure that employees may appoint 
+representatives even when they are not otherwise represented in the context of a particular 
+workplace by a trade union or other representative body. Such representatives should represent 
+all employees who may be potentially subject to collective redundancies and should not suffer 
+any negative consequences as a consequence of their activities in this regard. 
+Employers should be required to provide employees’ representatives with all the relevant 
+information necessary to ensure the integrity and effectiveness of the information and 
+consultation process. This information should in particular include the reasons for the proposed 
+redundancies, the criteria for determining which employees are to be made redundant, the 
+proposed order and scheduling of such redundancies, the amount of any cash benefits or other 
+forms of compensation and the scope and content of any planned social measures which are 
+designed to mitigate the consequences of this process. 
+In principle, all relevant information should be provided to employees’ representatives prior to 
+the commencement of the consultation process, but national law should also guarantee the right 
+of employees’ representatives to be provided with all relevant information throughout the entire 
+duration of the consultation process. 
+The information and consultation process should be conducted ’in good time prior to collective 
+redundancies’ as required by the text of Article 29. National law should thus ensure that 
+employers are obliged to provide employees with information about planned collective 
+redundancies sufficiently far in advance of the process, so as to enable employees and their 
+representatives to become familiar with the key aspects of the planned redundancies. 
+Consultation should also be conducted within a time period that is sufficient to ensure that 
+employees’ representatives have an opportunity to present suitable proposals with a view to 
+avoiding, limiting or mitigating the effect of the proposed redundancies. 
+The information and consultation process should be directed towards not only the possible 
+avoidance or minimisation of the scope of collective redundancies, but also at mitigating their 
+consequences. It should therefore cover the possibility of undertaking actions aimed at retraining 
+and redeployment of the workers concerned. As part of this process, employers should be 
+required to cooperate with administrative authorities or public agencies which are responsible for 
+the policy counteracting unemployment, by for example notifying them about planned collective 
+redundancies and/or cooperating with them in relation to retraining employees who are made 
+redundant or providing them with other forms of assistance with a view to obtaining a new job.”
+
+---
+
+[doc_section] Part_II_Art_6_Para_4 — Paragraph 4
+the right of workers and employers to collective action in cases of conflicts of interest, including the right to strike, subject to obligations that might arise out of collective agreements previously entered into.
+
+---
+
+[doc_section] Part_II_Art_5 — Article 5
+With a view to ensuring or promoting the freedom of workers and employers to form local, national or international organisations for the protection of their economic and social interests and to join those organisations, the Parties undertake that national law shall not be such as to impair, nor shall it be so applied as to impair, this freedom. The extent to which the guarantees provided for in this article shall apply to the police shall be determined by national laws or regulations. The principle governing the application to the members of the armed forces of these guarantees and the extent to which they shall apply to persons in this category shall equally be determined by national laws or regulations.
+
+---
+
+[MERITS] cc-140-2016-dmerits — Decision on the merits : Confederazione Generale Italiana del Lavoro (CGIL) v. Italy, Complaint No. 140/2016
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+12. CGIL invites the Committee to conclude that Italy :
+- violates Article 5 of the Charter because it prohibits the members of the Guardia di
+Finanza from establishing professional trade unions or joining other trade unions;
+- violates Article 6§1 of the Charter because it does not promote joint consultations
+between the members of the Guardia di Finanza and the Ministry of Economy and
+Finances/employer;
+- violates Article 6§2 of the Charter because it does not promote voluntary
+negotiations between the members of the Guardia di Finanza and the Ministry of
+Economy and Finances/employer in order to regulate employment conditions by
+collective agreements;
+- violates Article 6§4 of the Charter because it prohibits members of the Guardia di
+Finanza from exercising the right to strike.
+B – The respondent Government
+13. The Government invites the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[Observation/Statement] 2010_163_05/Ob — Conclusions 2010 - Statement of interpretation - Article 2 paragraph 2. of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 28
+Statement of interpretation on Article 28
+The Committee recalls that the rights recognised in the Social Charter must take a practical and 
+effective, rather than purely theoretical form (International Movement ATD Fourth World v. 
+France, Complaint No. 33/2006, decision on the merits of 5 December 2007, §59). To this end, 
+the protection afforded to workers shall be extended for a reasonable period after the effective 
+end of period of their office. 
+The Committee considers that protected workers must be granted the following facilities: paid 
+time off to represent employees, financial contributions to work councils, the use of premises and 
+materials for works councils, as well as other facilities mentioned by the R143 Recommendation 
+concerning protection and facilities to be afforded to workers representatives within the 
+undertaking adopted by the ILO General Conference of 23 June 1971 (support in terms of 
+benefits and other welfare benefits because of the time off to perform their functions, access for 
+workers representatives or other elected representatives to all premises, where necessary, the 
+access without any delay to the undertaking’s management board if necessary, the authorisation 
+to regularly collect subscriptions in the undertaking, the authorization to post bills or notices in 
+one or several places to be determined with the management board, the authorization to 
+distribute information sheets, factsheets and other documents on general trade unions’ 
+activities). The Committee also considers that participation in training courses on economic, 
+social and union issues should not result on a loss of pay. Training costs should not be borne by 
+the workers’ representatives.
+
+---
+
+[Observation/Statement] 2022_163_03 — Conclusions 2022 - Statement of interpretation - Article 26 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 26 paragraph 1, 26 paragraph 2
+• Article 26: Statement of interpretation on online harassment related to work
+The Committee notes that the Charter applies to harassment in all places and circumstances 
+related to work. These include a worker’s usual workplace, as well as in situations in which a 
+worker is working remotely (including at home) or where the worker works at a client’s or 
+contractor’s workplace or home. It also applies where a worker is engaging in work-related 
+activities such as conferences, training, work trips, work-related corporate events or social 
+activities. The Committee considers that the rights and obligations deriving from Article 26 of 
+the Charter apply to incidents of online harassment. Online harassment may occur through a 
+range of different media, including digital technologies/information and communication 
+technologies (“ICT”), such as e-mails, text messages, chats/instant messages as well as video 
+conference and social media platforms and virtual spaces. Online harassment may result in very 
+speedy propagation of information, mass dissemination and the availability of information for a 
+long period of time.
+The Committee recalls that Article 26 of the Charter imposes positive obligations on States 
+Parties to take appropriate preventive measures against online harassment and to take all 
+appropriate measures to protect workers from such conduct. In particular, States Parties should, 
+after consulting employers’ and workers’ organisations, provide information, carry out 
+awareness-raising and training programmes in order to help workers identify, understand and be 
+aware of online work-related harassment and its manifestation and effects, as well as their rights 
+and responsibilities in this regard. Furthermore, information should be provided to workers on 
+how to report and respond to online harassment (such as reporting the harassment to their 
+employer, the online platform, the labour inspection or the police, or blocking/closing accounts). 
+Moreover, workers should be informed about the procedure to follow and the remedies available. 
+There must be protection from retaliation where workers report incidents of online harassment.
+Furthermore, Article 26 of the Charter requires that victims enjoy effective protection in law and 
+in practice against online harassment. This protection shall include the right to challenge the 
+offensive behaviour before an independent body, the right to obtain adequate compensation and 
+the right not to be retaliated against for having pursued the respect of these rights. Victims of 
+online harassment must have effective judicial remedies to seek reparation for pecuniary and 
+non-pecuniary damage. In addition, the right to reinstatement should be guaranteed to workers 
+who have been dismissed or pressured to resign for reasons linked to online harassment.
+Finally, responsible persons should be held accountable with a view to preventing the recurrence 
+of online harassment. It must be possible for employers to be held liable when online harassment 
+occurs in relation to work. States Parties shall ensure that the employer is under a formal 
+obligation to report alleged incidents of online harassment to the competent investigating 
+authorities.
+
+---
+
+[doc_section] Part_I_Point_12 — Point 12
+All workers and their dependents have the right to social security.
+
+---
+
+[doc_section] Part_I_Point_3 — Point 3
+All workers have the right to safe and healthy working conditions.
+
+---
+
+[doc_section] Part_II_Art_20_Para_c — Paragraph c
+terms of employment and working conditions, including remuneration;
+
+---
+
+[MERITS] cc-199-2021-dmerits — Decision on the merits: European Organisation of Military Associations and Trade Unions (EUROMIL) v. Portugal, Complaint No. 199/2021
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. EUROMIL alleges that the professional military associations in Portugal do not
+enjoy the right to organise, nor to bargain collectively in violation of Article 5 and
+Article 6 §§1, 2 and 4 of the Charter with restrictions going beyond the conditions laid
+down by Article G. More specifically, EUROMIL claims that they do not have trade
+union rights, i.e. they may not establish trade unions, engage in trade union activities,
+represent their members to protect their economic and social interests, and negotiate
+collective agreements.
+10. In particular, EUROMIL alleges that Portugal is in violation of:
+- Article 5 of the Charter because it prohibits professional military
+associations from exercising activities of a trade union nature and therefore
+from collectively representing members for the protection of their economic
+and social interests,
+- Article 6§1 of the Charter because it does not promote joint consultations
+between professional military associations as workers' organisations and the
+Ministry of Defence as an employer,
+- Article 6§2 of the Charter because it does not promote machinery for
+voluntary negotiations between professional military associations as workers'
+organisations and the Ministry of Defence as an employer in order to regulate
+employment conditions by collective agreements,
+- Article 6§4 of the Charter because it prohibits professional military
+associations as workers' organisations from exercising the right to strike.
+B – The respondent Government
+11. The Government states that Portugal’s constitutional and legal framework
+ensures its compliance with international norms and standards for the protection of
+human rights. The Government accordingly requests the Committee to find the
+complaint unfounded in all respects.
+
+THE LAW
+I. ALLEGED VIOLATION OF ARTICLE 5 OF THE CHARTER
+39. Article 5 and Article G of the Charter read as follows:
+Article 5 – The right to organise
+Part I: “All workers and employers have the right to freedom of association in national or
+international organisations for the protection of their economic and social interests.”
+Part II: “With a view to ensuring or promoting the freedom of workers and employers to form
+local, national or international organisations for the protection of their economic and social
+interests and to join those organisations, the Parties undertake that national law shall not be
+such as to impair, nor shall it be so applied as to impair, this freedom. The extent to which the
+guarantees provided for in this article shall apply to the police shall be determined by national
+laws or regulations. The principle governing the application to the members of the armed
+forces of these guarantees and the extent to which they shall apply to persons in this category
+shall equally be determined by national laws or regulations.”
+Article G – Restrictions
+“1. The rights and principles set forth in Part I when effectively realised, and their effective
+exercise as provided for in Part II, shall not be subject to any restrictions or limitations not
+specified in those parts, except such as are prescribed by law and are necessary in a
+democratic society for the protection of the rights and freedoms of others or for the protection
+of public interest, national security, public health, or morals.
+2. The restrictions permitted under this Charter to the rights and obligations set forth herein
+shall not be applied for any purpose other than that for which they have been prescribed.”
+A – Arguments of the parties
+1. The complainant organisation
+40. EUROMIL argues that Portugal violates Article 5 of the Charter, due to a
+restricted form of worker’s representation through the existing professional military
+associations which, according to EUROMIL, does not constitute satisfactory
+implementation of the said Article. EUROMIL further argues that Article G of the
+Charter allows States to impose restrictions upon the right to organise of members of
+the armed forces and grants them a wide margin of appreciation in this regard, but
+these restrictions may not entirely suppress the right to organise and prohibit the
+establishment of professional associations of a trade union nature as is the case in
+Portugal.
+41. According to EUROMIL, although the right to freedom of association was
+granted to them in 2001, the role and competencies of military associations have
+been extremely restricted and resulted in impediment of professional military
+associations from collectively representing the “workers in uniform”. The restrictions
+on the right to organise prescribed for military personnel and their representatives by
+the Organic Laws 3/2001 (Law on the right to the professional association of military
+personnel) and 4/2001 (National Defence) prohibit activities of a trade union nature
+which, in EUROMIL’s view, are not proportionate and necessary in a democratic
+society.
+- 21 -
+42. Furthermore, EUROMIL argues that as employed in public service, military
+personnel should be treated as “workers in uniform” and not only as “citizens in
+uniform”, meaning that they should be entitled to the same rights as any other
+worker. They should be treated equally and have the same rights as recognised to
+other public services, especially security forces, such as the personnel of the Public
+Security Police (PSP) or the National Republican Guard (GNR), which have genuine
+trade union rights.
+43. EUROMIL refers to Article 92 para. 2 of the Portuguese Constitution, which
+defines the composition of the Economic and Social Council which includes
+representatives of the Government, of the organisations that represent workers,
+economic activities, and families, of the autonomous regions and of local authorities.
+It states that Article 27 para. 3 of the Organic Law No. 5/2014 (National Defence)
+inadequately restricts the fundamental rights of military personnel. Specifically,
+according to this provision, the constitutional rules concerning the rights of workers
+are not applicable to military personnel on active duty, whose right to the freedom of
+association is restricted precluding their enjoyment of normal trade union
+prerogatives, i.e. that they do not have the right to establish and participate in works
+councils nor do they enjoy the right to strike.
+44. Moreover, EUROMIL recalls that according to Article 24 para. 1 of the Labour
+Code (Law No. 7/2009, as amended), workers are entitled to equal opportunities and
+treatment regarding access to employment, training and promotion or professional
+career and working conditions and may not be impaired, disadvantaged or deprived
+of any right or exempted from any duty on various grounds listed in the provision, and
+the State must promote equal access to such rights. EUROMIL states that Law No.
+39/2004 laid down general principles for the exercise of the right to freedom of
+association for the members of the GNR, who were subsequently engaged (in 2020)
+in social dialogue with the authorities on issues such as pay, health and safety at
+work. The same applies to members of the PSP. According to the complainant
+organisation, associations of other military personnel do not enjoy these rights,
+resulting in unjust and strikingly differential treatment.
+45. EUROMIL concludes that invoking Article G of the Charter, in order to justify
+restrictions on the right to organise of military personnel should be considered
+unproportionate and unnecessary in a democratic society. In its view, the restrictions
+to Article 5 of the Charter must not suppress entirely the right to organise and prohibit
+professional associations of a trade union nature. In support of its argument,
+EUROMIL recalls the Committee’s decisions in European Council of Trade Unions
+(CESP) v. France, Complaint No. 101/2013, decision on the merits of 27 January
+2016, §84 and European Organisaiton of Military Associations (EUROMIL) v. Ireland,
+Complaint No. 112/2014, decision on the merits of 12 September 2017, §§55-56.
+2. The respondent Government
+46. The Government states that restrictions on the exercise of trade union rights
+by military personnel may only apply to the rights expressly referred to in Article 270
+- 22 -
+of the Portuguese Constitution. These restrictions are subject to the principle of
+proportionality and limited to the “strict measure of the demands inherent to military
+functions”, which takes into account the adequacy, necessity and enforceability of the
+measure. The national laws that established the mentioned restrictions were
+approved in line with Articles 164 and 168 para. 6e of the Constitution. It means they
+were approved by a 2/3 majority of members of the Parliament.
+47. The rights and duties of armed forces are guaranteed and regulated by
+Articles 29 (freedom of assembly), 30 (right to demonstrate), and 31 (right to
+association) of the National Defence Law (Organic Law No. 1-B/2009). Freedom of
+association is further regulated (Article 2) and restricted (Article 3) by Organic Law
+No. 3/2001. In the Government’s view, in international law, it is widely recognised
+that in matters concerning the armed forces and National Defence, national
+sovereignty must take precedence, due to the specific nature of the functions the
+armed forces are invited to perform. In support of its view, the Government recalls the
+final sentence of Article 5 of the Charter regarding the armed forces.
+48. The Government argues that the Constitution, the National Defence Law, the
+Military Associations Law and the Statute of Leaders of Military Associations laid
+down the restrictions on the right to organise after taking into consideration the
+specificities of the duties of the armed forces. In line with the Constitution, the
+restrictions are established in accordance with the requirements of the respective
+function. For example, the Law on the Rights of Professional Association of Military
+Personnel stipulates that the exercise of associative activities cannot, under any
+circumstances and by any means, conflict with legally defined duties and functions or
+with the fulfilment of service mission and that the exercise of these rights must
+always respect the National Defence Law.
+49. The Government notes that the rights to freedom of association are effective
+and freely exercised, which is demonstrated by the existence of various associations,
+and in the close communication between these associations and the Ministry of
+National Defence. The Government concludes that there are several associations of
+Military personnel rightfully established in Portugal. They actively represent their
+members in accordance with laws and their statutes. Among these associations, the
+Government mentions Associação de Oficiais das Forças Armadas (AOFA),
+Associação dos Militares na Reserva e Reforma (ASMIR), Associação Nacional de
+Sargentos (ANS), Associação de Praças (AP) and Associação de Contratados do
+Exército (ANCE).
+B – Assessment of the Committee
+50. The Committee considers that Article 5 of the Charter allows States Parties to
+impose restrictions upon the right to organise of members of the armed forces and
+grants them a wide margin of appreciation in this regard, subject to the terms set out
+in Article G of the Charter (see CESP v. France, Complaint No.101/2013, op. cit.,
+§80). However, these restrictions may not go as far as to suppress entirely the right
+to organise, such as the blanket prohibition of professional associations of a trade
+union nature and the affiliation of such associations to national
+- 23 -
+federations/confederations (see CESP v. France, op. cit., §§84-86 and EUROMIL v.
+Ireland, Complaint No. 112/2014, op. cit., §47).
+51. The Committee considers that the members of the armed forces who may be
+excluded from the right to freedom of association should be defined in a restrictive
+manner and that the complete suppression of the right to organise (which involves
+freedom to establish organisations/trade unions as well as the freedom to join or not
+to join trade unions) is not a measure which is necessary in a democratic society for
+the protection of, inter alia, national security (see Confederazione Generale Italiana
+del Lavoro (CGIL) v. Italy, Complaint No. 140/2016, decision on the merits of 22
+January 2019, §92).
+52. Moreover, in the case of military representative associations, a complete ban
+on affiliation to national workers' organisations is not necessary or proportionate and
+therefore does not fulfil the conditions laid down by Article G of the Charter, in
+particular when the restriction has the factual effect of depriving the representative
+associations of an effective means of negotiating the conditions of employment on
+behalf of their members, in so far as national umbrella organisations of workers
+possess significant bargaining power in national negotiations (see CGIL v. Italy,
+Complaint No. 140/2016, op.cit., §90).
+53. In the present complaint, based on the submissions of the two parties, the
+Committee notes that Portugal allows members of the armed forces to form and join
+professional associations and that there are several military associations established
+in Portugal. These associations are subject to certain restrictions prescribed by
+national legislation.
+54. The Committee notes that Article 270 of the Portuguese Constitution does not
+restrict the right to organise and form trade unions but allows for it to be restricted by
+laws. In that respect, the Committee also recalls that the Charter cannot be regarded
+as permitting interference with the rules for drafting legislation as provided for by
+constitutional provisions because this process is the prerogative of sovereign States
+(Centrale générale des services publics (C.G.S.P.) v. Belgium, Complaint No.
+25/2004, decision on the merits, 9 May 2005, §41). However, the Committee notes
+that the legal provisions, referred to by the two parties, on the freedom of association
+of military personnel are formulated similarly and not only restrict but prohibit entirely
+military personnel from forming associations of a trade union nature (see e.g. Articles
+31 and 31D of the Organic Law No. 4/2001, Articles 29 and 31 of Organic Law No. 1-
+B/2009 and Article 27 of Organic Law No. 5/2014).
+55. According to Article 16a of the Decree-Law No. 90/2015 as amended by Law
+No. 10/2018, military personnel have the right to establish professional associations
+to represent their members on an institutional, welfare, ethical or socio-professional
+basis. As trade union rights are not listed in this provision, such rights are not
+recognised.
+- 24 -
+56. In support of its allegations, as regards the exercise of trade union rights,
+EUROMIL invokes the differential treatment of military personnel and other
+professions of a similar nature, namely the security forces, GNR and PSP, who were
+able to negotiate with the authorities on issues such as pay, health and safety at
+work. In this respect, the Committee points out that Article 5 differentiates between
+the police and armed forces and recalls its case law according to which the
+assessment depends on whether the duties of the national guard are equivalent to
+duties of the police or of the armed forces (see CESP v. France, Complaint No.
+101/2013, op. cit., §§ 61, 80).
+57. Although Article 5 read in the light of Article G allows for a margin of
+appreciation in prescribing the restrictions on the right to organise for military
+personnel, in the Committee’s view, the extent of the restrictions imposed by the
+Portuguese legal provisions referred to, which do not allow for any establishment of
+associations with trade union prerogatives, is not in conformity with Article 5 going
+beyond the conditions laid down by Article G of the Charter.
+58. The Committee consequently holds that there is a violation of Article 5 of the
+Charter, as the restrictions applied are disproportionate and do not meet the
+necessary criteria outlined in Article G.
+II. ALLEGED VIOLATION OF ARTICLE 6§1 OF THE CHARTER
+59. Article 6§1 of the Charter reads as follows:
+Article 6 – The right to bargain collectively
+Part I: “All workers and employers have the right to bargain collectively.”
+Part II: “With a view to ensuring the effective exercise of the right to bargain collectively, the
+Parties undertake:
+1. to promote joint consultation between workers and employers;
+[…]”
+A – Arguments of the parties
+1. The complainant organisation
+60. EUROMIL argues that Article 6§1 is violated on the ground that Portugal does
+not promote joint consultation between members of the armed forces and the
+Ministry of Defence.
+61. EUROMIL recalls that according to the Organic Law No. 4/2001 (on National
+Defence and Armed Forces), military associations have the right to be heard on
+issues regarding remuneration, and the professional and social status of their
+members. It further states that contrary to these provisions, the above mentioned
+right is not ensured in practice, since there is no social dialogue, associations are not
+consulted, their opinions are not considered, and fair and equal joint consultations
+are not promoted.
+- 25 -
+62. According to EUROMIL, military personnel associations may not exercise their
+right to joint consultation as a social partner, since they are not identified as such.
+More specifically, EUROMIL recalls that Law No. 108/91, which regulates the
+functioning of the Economic and Social Council as a body for consultation in the field
+of economic and social policies that participates in the preparation of economic and
+social development plans (Article 1) and promotes dialogue and consultation of the
+social partners (Article 2 para. 1g) does not include any military association or
+representative of military personnel in the list of social partners identified in Article 3.
+2. The respondent Government
+63. The Government emphasises that military personnel of the armed forces enjoy
+a set of special rights that are consistent with their military status, different from the
+regime of workers in public functions and workers subject to the private sector. More
+specifically, the Government refers to the Decree-Law No. 90/2015 (Statute of the
+Armed Military Forces) as amended by Law No. 10/2018, specifically Chapter II of
+Title II (Articles 16 to 25), and states that these provisions enshrine rights inherent to
+the military condition, namely the right of association, legal protection, religious
+assistance, housing and transportation, training, career progression, as well as a
+special remuneration status and special health care and social security system,
+extendable to their families.
+64. The Government further states that within the scope of a governmental policy
+of strengthening the participation of the military representative associations in the
+decision-making process, their interaction with the Ministry of National Defence is
+constantly increasing, in particular regarding legislative proposals and aspects
+related to the working conditions of the military personnel. In support of this
+argument, the Government provides a list of meetings held from 2017 to 2022 with
+various associations representing military personnel (such as Associação de Oficiais
+das Forças Armadas (AOFA), Associação dos Militares na Reserva e Reforma
+(ASMIR), Associação Nacional de Sargentos (ANS), Associação de Praças (AP) and
+Associação de Contratados do Exército (ANCE)). These meetings addressed issues
+such as the exercise of the right of association, negotiation, and representation of the
+military, including statutory rights, remunerations and social rights in the area of
+National Defence.
+65. Lastly, the Government furnishes the 2022 statement of AOFA according to
+which the situation regarding consultations has evolved. In particular, the
+Government provides the Committee with evidence that AOFA stated during a
+meeting between military personnel representatives and political decision-makers
+(i.e. the Socialist Party that had the parliamentary majority at the time) held in May
+2022 in Parliament that the meeting in question was a sign of full recognition of the
+Association’s credibility and representativeness and that the dialogue thus
+established opened up very important, concrete prospects for resolving various
+labour and social security issues concerning the military personnel.
+B – Assessment of the Committee
+- 26 -
+66. Article 6§1 requires States Parties to promote joint consultation between
+workers and employers. In the Committee's view joint consultation is held on all
+matters of mutual interest (Conclusions I (1969), Statement of Interpretation of Article
+6§1). Matters of mutual interest are health and safety, working conditions, vocational
+training, productivity issues, economic and social matters such as the economic
+situation, working hours, social insurance, social welfare, etc. (Conclusions I, 1969,
+Statement of Interpretation of Article 6§1). It should cover private and public sectors,
+including the civil service (Conclusions III, Denmark). The Committee interprets
+Article 6§1 to require States Parties to take positive steps to encourage consultation
+between trade unions and employers' organisations (see CGSP v. Belgium,
+Complaint No. 25/2004, op. cit., §41).
+67. The Committee observes EUROMIL's allegation that the provisions of Organic
+Law 4/2001 regarding consultations are not respected in practice, but EUROMIL
+does not provide evidence in support of this argument. It merely refers to provisions
+of Law No. 108/91 on the functioning of the Economic and Social Council which does
+not list representatives of military personnel as social partners. EUROMIL does not
+further develop its argument regarding the violation of Article 6§1.
+68. The Committee considers that under Article 6§1 military associations should
+be recognised as social partners and be enabled to participate to an appropriate
+extent in social dialogue and consultations. Consequently, Law No. 108/91, which
+regulates the functioning of the Economic and Social Council would not be in
+conformity with the requirements of Article 6§1 of the Charter. However, the
+Committee assesses Article 6§1 in a wider context, namely by taking into account
+developments regarding the social dialogue in practice.
+69. The Committee notes that matters of mutual interest are regulated by recent
+legislation (Decree-Law No. 90/2015 approving the Statute of the Armed Military
+Forces, as amended by Law No. 10/2018). It also notes that, in practice, according to
+evidence furnished by the Government, consultations with military associations
+increased in 2022 in comparison with previous years (2017-2021, see §§64-65). In
+the Committee’s view, the enhancement of the existing consultation mechanisms,
+enabling military associations to engage in a dialogue with the government
+representatives is in line with Article 6§1 of the Charter.
+70. Therefore, the Committee holds that there is no violation of Article 6§1 of the
+Charter.
+III. ALLEGED VIOLATION OF ARTICLE 6§2 OF THE CHARTER
+71. Article 6§2 and Article G of the Charter read as follows:
+Article 6 – The right to bargain collectively
+Part I: “All workers and employers have the right to bargain collectively.”
+- 27 -
+Part II: “With a view to ensuring the effective exercise of the right to bargain collectively, the
+Parties undertake:
+[…]
+2. to promote, where necessary and appropriate, machinery for voluntary negotiations between
+employers or employers' organisations and workers' organisations, with a view to the regulation
+of terms and conditions of employment by means of collective agreements;
+[…]”
+Article G – Restrictions
+“1 The rights and principles set forth in Part I when effectively realised, and their effective
+exercise as provided for in Part II, shall not be subject to any restrictions or limitations not
+specified in those parts, except such as are prescribed by law and are necessary in a
+democratic society for the protection of the rights and freedoms of others or for the protection
+of public interest, national security, public health, or morals.
+2 The restrictions permitted under this Charter to the rights and obligations set forth herein
+shall not be applied for any purpose other than that for which they have been prescribed.”
+A – Arguments of the parties
+1. The complainant organisation
+72. EUROMIL alleges that Portugal is in violation of Article 6§2 of the Charter on
+the grounds that it does not promote any machinery for voluntary negotiations
+between trade unions representing the armed forces and the Ministry of Defence in
+order to regulate working conditions through collective agreements. Professional
+military associations cannot negotiate since they are denied trade union status (see
+above §§ 51, 54, and 58).
+73. EUROMIL further argues that the right to be heard or consulted is not
+equivalent to the right to negotiate as understood under Article 6§2 of the Charter,
+and that mere hearing of a military representative association does not result in the
+efficient exercise of the right to bargain collectively. Military associations do not
+participate in the determination and improvement of the working conditions and
+environment. Their trade union rights are restricted to such an extent that they cannot
+effectively negotiate the terms of collective agreements.
+74. In support of their arguments, EUROMIL refers to the record of the meeting
+held on 26 June 2018 in the Portuguese Parliament, where the Minister of National
+Defence, then Secretary of State for Defence (Mr Marcos Perestrello) stated that the
+negotiation process with the trade union structures of State bodies (public sector)
+and those of the military are of a completely different nature, to the extent it does not
+resemble negotiation process at all.
+75. As for the Organic Law 4/2001 (see above §§ 41 and 61), EUROMIL alleges
+that the right for military associations to be heard on the issues of the professional
+status, remuneration, and social status of their members is violated, since military
+associations are deprived of expressing their demands regarding the working
+conditions and pay in an appropriate and effective manner.
+- 28 -
+76. Concerning Decree-Law No. 90/2015 (Statute of the Armed Military Forces) as
+amended by Law No. 10/2018, and specifically Articles 16 to 25, EUROMIL states
+that it similarly does not provide any right of representation and bargaining to the
+members of the armed forces as public workers.
+77. EUROMIL concludes that the prohibition of trade union rights for military
+personnel in Portugal is neither compatible with the requirements of Article 6§2 nor is
+it necessary or appropriate within the meaning of Article G of the Charter. In support
+of its argument, EUROMIL recalls the Committee’s decision in EUROMIL v. Ireland,
+Complaint No. 112/2014, op. cit., §97.
+2. The respondent Government
+78. In its submissions, the Government argues that there is no total prohibition of
+the right to bargain collectively in Portugal, but merely proportionate restrictions in
+accordance with the specificities of armed forces functions. It asserts that significant
+rights are ensured, such as the right to form professional associations, develop
+collective activities and to be consulted or issue opinions on legal measures within
+the scope of the National Defence framework.
+79. As to the statement of the former Secretary of State for Defence (see §74), the
+Government recalls that the point of that statement was not a denial of the need to
+engage in negotiations with the military, but rather that a conclusion regarding the
+nature of negotiations still had to be reached.
+B – Assessment of the Committee
+80. Article 6§2 of the Charter obliges the States Parties to promote, where
+necessary and appropriate, machinery for voluntary negotiations on, inter alia, the
+regulation of terms and conditions of employment (European Council of Police Trade
+Unions (CESP) v. Portugal, Complaint No. 11/2002, decision on the merits of 21 May
+2002, §§51 and 63).
+81. The Committee recalls that States Parties may enact restrictions on the right
+of the armed forces to bargain collectively laid down by Article 6§2 as long as the
+conditions provided for by Article G are met. The extent to which collective bargaining
+applies to public officials, including members of the police and armed forces, may be
+regulated by law (European Council of Police Trade Unions (CESP) v. Portugal,
+Complaint 11/2001, decision on the merits 21 May 2002, §58).
+82. The Committee notes that the allegations made by EUROMIL bear certain
+similarities to those made in EUROMIL v. Ireland, Complaint No. 112/2014, op. cit..
+Although Article 5 differentiates between the police and armed forces (see above
+§56), the Committee recalls that regarding Article 6§2 of the Charter, it adopted the
+same approach to the assessment of conformity as concerning the right of police in
+terms of collective bargaining (EUROMIL v. Ireland, op.cit., §88). More precisely, the
+Committee referred to its position where it examined, under Article 6§2 of the Charter
+- 29 -
+whether, based on practical examples, a police trade union had effectively been
+consulted and its opinions taken into account (EuroCOP v. Ireland, Complaint No.
+83/2012, decision on admissibility and merits of 2 December 2013, §§161-178).
+83. Although the extent to which ordinary collective bargaining applies to public
+officials may be determined by law, such officials retain the right to participate in any
+processes that are directly relevant for the determination of procedures applicable to
+them (Conclusions III (1973), Germany, CESP v. Portugal, Complaint No. 11/2002,
+op. cit., §58).
+84. A mere hearing of a party on a predetermined outcome will not satisfy the
+requirements of Article 6§2 of the Charter, but there must be a possibility for the
+military association to influence it. In a situation where the trade union rights have
+been restricted with reference to Article G, an association must maintain its ability to
+argue on behalf of its members through at least one effective mechanism. In order to
+satisfy this requirement, the mechanism for collective bargaining must be such as to
+genuinely provide for a possibility of a negotiated outcome in favour of the workers’
+side (EuroCOP v. Ireland, Complaint No. 83/2012, op. cit., §177).
+85. The Committee notes that while in Portugal the military associations are
+consulted (see the Committee’s assessment regarding Article 6§1 on promotion of
+joint consultation between workers and employers of the present complaint, §§ 66-
+70), they are not directly involved in the negotiations with a view to the regulation of
+terms and conditions of employment as required by Article 6§2 This means that
+.
+there is no mechanism through which the general issues relating to conditions of
+service of the armed forces are effectively negotiated as required by the Charter.
+86. The Committee notes that the Government merely states that the legislation
+which restricts the right of military personnel to negotiations was adopted by the
+Parliament. The Committee considers that the Government does not adequately
+justify the exclusion in law and practice of the armed forces from genuine collective
+bargaining on terms and conditions of work is necessary for the protection of public
+interest and national security. The Committee therefore considers that the restriction
+cannot be considered necessary within the meaning of Article G of the Charter.
+87. Having regard to the purpose of the collective bargaining mechanism as
+guaranteed by Article 6§2, the Committee considers that Portugal fails to ensure
+sufficient access for military representative associations to participate in collective
+bargaining which would allow for the possibility to effectively negotiate outcomes in
+favour of the interests of military personnel.
+88. The Committee consequently holds that there is a violation of Article 6§2 of
+the Charter.
+IV. ALLEGED VIOLATION OF ARTICLE 6§4 OF THE CHARTER
+89. Article 6§4 and Article G of the Charter read as follows:
+- 30 -
+Article 6 – The right to bargain collectively
+Part I: “All workers and employers have the right to bargain collectively.”
+Part II: “With a view to ensuring the effective exercise of the right to bargain collectively, the
+Parties undertake:
+[…]
+and recognise:
+4 the right of workers and employers to collective action in cases of conflicts of interest, including
+the right to strike, subject to obligations that might arise out of collective agreements previously
+entered into.”
+Article G – Restrictions
+“1 The rights and principles set forth in Part I when effectively realised, and their effective
+exercise as provided for in Part II, shall not be subject to any restrictions or limitations not
+specified in those parts, except such as are prescribed by law and are necessary in a
+democratic society for the protection of the rights and freedoms of others or for the protection
+of public interest, national security, public health, or morals.
+2 The restrictions permitted under this Charter to the rights and obligations set forth herein
+shall not be applied for any purpose other than that for which they have been prescribed.”
+A – Arguments of the parties
+1. The complainant organisation
+90. EUROMIL argues that the prohibition of the right to strike of military personnel
+amounts to a violation of the right to collective action under Article 6§4 of the Charter,
+as it is a fundamental trade union right that must be guaranteed to all workers as the
+most effective means to achieve a favourable outcome from a bargaining process,
+although it should only be utilised as a last resort.
+91. The prohibition of the right to collective action by way of strike is established
+by Organic Law No. 4/2001 on National Defence. EUROMIL further argues that the
+absolute prohibition of the right to strike is not justified nor acceptable in Portugal,
+because the social dialogue and the right to bargain collectively are not sufficiently
+organised nor effective. In support of its argument, EUROMIL refers to the
+Committee’s decision in CGIL v. Italy, Complaint No. 140/2016, op. cit., §145.
+92. In EUROMIL’s view, the prohibition prescribed in the above Organic Law is not
+necessary in a democratic society and should be replaced by a partial prohibition.
+2. The respondent Government
+93. The Government’s arguments are provided under Article 5 and Article 6§2
+(see above §§ 46-49 and 78-79). It does not provide specific arguments on the right
+to strike.
+- 31 -
+B – Assessment of the Committee
+94. Under Article 6§4 the right to strike is inextricably linked to the right to
+collective bargaining in the meaning of Article 6§2 of the Charter, as it represents the
+most effective means to achieve a favourable result in the context of a bargaining
+process. It is therefore of specific relevance to trade unions. (CGIL v. Italy, Complaint
+No. 140/2016, op. cit., §143). Consequently, restrictions on this right will only be
+acceptable under specific conditions as laid down by Article G of the Charter.
+Requirements that need to be met so that such a restriction is compatible with the
+Charter are that the restriction is established by law, pursues a legitimate aim and is
+objectively necessary in a democratic society, i.e. proportionate to the aim pursued
+(CGIL v. Italy, Complaint No. 140/2016, op. cit., §152).
+95. In the instant case, the Committee notes that Article 270 of the Portuguese
+Constitution, Article 31 of Organic Law No. 4/2001 and Article 27 of the Organic Law
+No. 5/2014 prohibits the right to strike for military personnel.
+96. Although the margin of appreciation accorded to States Parties in terms of the
+right to strike of the armed forces is greater than that afforded to States Parties in
+respect of the police (EUROMIL v. Ireland, Complaint No. 112/2014, op. cit., §116)
+the Committee draws certain parallels between the two categories in its case-law. In
+similar cases concerning the police, whose right to collective action may be restricted
+if the requirements of Article G are met, the Committee previously noted the diversity
+of legal approaches to this issue across Europe and took note of the increasing
+tendency towards recognising the armed forces’ right to strike. Concerning police
+officers, an absolute prohibition on the right to strike can be considered in conformity
+with Article 6§4 only if there are compelling reasons justifying it. On the other hand,
+the imposition of restrictions as to the mode and form of such strike action can be in
+conformity to the Charter (EuroCOP v. Ireland, Complaint No. 83/2012, §§203-204).
+97. The Committee recognised the right to strike of police forces (EuroCOP v.
+Ireland, Complaint No. 83/2012, decision cited above). It held, for example, in the
+context of the regulation of the collective bargaining rights of police officers, states
+must demonstrate compelling reasons as to why an absolute prohibition on the right
+to strike is justified in the specific national context in question, as distinct from the
+imposition of restrictions as to the mode and form of such strike action (EuroCOP v.
+Ireland, Complaint No. 83/2012, decision cited above, §§211-214).
+98. The Committee recalls that it has held that restrictions on the right to strike for
+members of the armed forces may be in conformity with the Charter provided that the
+requirements of Article G are met, namely the restrictions are prescribed by law,
+pursue a legitimate aim such as the protection of the rights and freedoms of others or
+the protection of public interest, national security, public health, or morals and are
+necessary in a democratic society (Conclusions I (1969), Statement of Interpretation
+on Article 6§4), EUROMIL v. Ireland, Complaint No. 112/2014, op. cit., §§113-117).
+- 32 -
+99. Furthermore, in EUROMIL v. Ireland, Complaint No. 112/2014, op. cit., §115
+the Committee held that the restriction in question was established by law, pursued a
+legitimate aim that seeking to maintain public order, national security and the rights
+and freedoms of others by ensuring that the armed forces remain fully operational
+and available to respond at all times. It also noted that “most Council of Europe
+states prohibit members of the armed forces from striking (with the exception of
+Austria and Sweden)” (EUROMIL v. Ireland, Complaint No. 112/2014, op. cit., §117) .
+Furthermore, “having regard to the specific nature of the tasks carried out by
+members of the armed forces, the special circumstances of members of the armed
+forces who operate under a system of military discipline, the potential that any
+industrial action could disrupt operations in a way that threatens national security” the
+Committee considered that there was a justification for the imposition of the absolute
+prohibition on the right to strike. It concluded that the particular statutory provision
+was proportionate to the legitimate aim pursued and could therefore be regarded as
+necessary in a democratic society. Given the comparable context the Committee
+finds that the above principles are also applicable to Portugal.
+100. The Committee notes that the right to strike provided by Article 6§4 is not the
+only means for effectively achieving the result aimed by negotiations (collective
+bargaining). There are alternatives to the right to strike provided by the Charter,
+specifically under 6§3.
+101. On the basis of the above, the Committee holds that the prohibition of the right
+to strike of members of the armed forces does not amount to a violation of Article 6§4
+of the Charter.
+- 33 -
+CONCLUSION
+For these reasons, the Committee concludes:
+- unanimously that there is a violation of Article 5 of the Charter;
+- by 13 votes to 2 that there is no violation of Article 6§1 of the Charter;
+- unanimously that there is a violation of Article 6§2 of the Charter;
+- by 14 votes to 1 that there is no violation of Article 6§4 of the Charter.
+Tatiana PUIU Aoife NOLAN Henrik KRISTENSEN
+Rapporteur President Deputy Executive Secretary
+In accordance with Rule 35§1 of the Rules of the Committee, a separate dissenting
+opinion of Carmen SALCEDO BELTRÁN is appended to this decision.
+- 34 -
+
+---
+
+[Observation/Statement] I_Ob_-16/Ob — Conclusions I - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1 
+As interpreted by the Committee, this provision which obliges Contracting States to take 
+appropriate measures to ensure a decent standard of living for workers and their families, 
+requires those states to make a continuous effort to achieve the objectives set by this provision of 
+the Charter.  This being so, account must be taken of the fact that the socio-economic status of 
+the worker and his family changes and that his basic needs, which at first are centred on the 
+provision of purely material basic necessities such as food and housing, subsequently move 
+towards concerns of a more advanced and complex nature, such as educational facilities and 
+cultural and social benefits.
+One particular point in this first paragraph relates, moreover, to a question of great importance: 
+methods of fixing wages when these are not provided for by collective agreements or legislation.  
+While all workers are free to decide whether or not to join a union, the Committee noted that the 
+first governmental reports quoted high percentages of non-union workers.  For this reason, the 
+Committee wondered whether these workers were not in fact placed at a disadvantage where the 
+fixing of wage rates was concerned.  It took the view, however, that existing wage procedures 
+did have their effect on the determination of wage levels for non-union workers.  The Committee 
+was unable to express a precise opinion on the basis of the reports submitted and hoped that the 
+second two-yearly reports would provide clarification on this point.
+Generally speaking, moreover, in the absence of adequate information, the Committee was 
+unable to judge from the first governmental reports whether or not the Contracting States 
+fulfilled the obligation arising under this paragraph.
+
+---
+
+[Observation/Statement] VIII_Ob_-3/Ob — Conclusions VIII - Statement of interpretation - Article 6 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 4
+Observation
+The committee pointed out in the first place that if, by virtue of Article 6, paragraph 4, the 
+Charter recognises the right of workers and employers to collective action where conflicts of 
+interest arise, it does certainly not raise any obstacle to the existence of legislation regulating 
+the exercise of the right to call a lock-out, as well as of the right to strike, provided that neither 
+legislation nor judicial decisions affect the very existence of the right thus recognised.
+However, subject to the aforesaid the Charter does not necessarily imply that legislation and 
+case-law should establish full legal equality between the right to strike – which the Charter 
+indeed mentions explicitly and which is recognised as a fundamental right by the Constitution of 
+several member States – and the right to call a lock-out. Consequently, the committee thought, in 
+the first place, that a State party to the Charter cannot be found at fault for not having passed 
+legislation regulating the exercise of lock-out and, in the second place, that the competent 
+tribunals were entitled to place certain restrictions on the exercise of lock-out in specific cases 
+where it would in particular constitute an abuse of right or where it would be devoid of 
+justification on the ground of"force majeure" or of the disorganisation of the enterprise caused 
+by the workers’ collective action.
+
+---
+
+[Observation/Statement] XIX-3_035_03/Ob — Conclusions XIX-3 - Statement of interpretation - Article 5 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 5
+Statement of interpretation on Article 5
+Unemployed and retired workers may join and remain in trade unions. However, States are not 
+required to allow them to form trade unions, as long as they are entitled to form organisations 
+which can take part in consultation processes that may impact on their rights and interests.
+
+---
+
+[Observation/Statement] 2010_163_03/Ob — Conclusions 2010 - Statement of interpretation - Article 5 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 5
+Statement of interpretation on Article 5
+Unemployed and retired workers may join and remain in trade unions. However, States are not 
+required to allow them to form trade unions, as long as they are entitled to form organisations 
+which can take part in consultation processes that may impact on their rights and interests.
+
+Answer:

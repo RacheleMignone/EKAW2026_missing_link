@@ -1,0 +1,4 @@
+,Recall en,Recall fr,Recall avg,MRR en,MRR fr,MRR avg
+Hybrid Graph RAG,"0,552","0,54","0,546","0,66","0,522","0,591"
+Semantic Graph RAG,"0,559","0,553","0,556","0,557","0,502","0,5295"
+Flat RAG,"0,674","0,63","0,652","0,435","0,32","0,3775"

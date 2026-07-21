@@ -1,0 +1,1239 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources: 
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I am a Ukrainian construction worker who moved to Stockholm, Sweden in early 2022. I am doing the same work as my Swedish colleagues but I am paid approximately 30% less, my health insurance coverage is through a lower-grade scheme, and my employer says this is because my employment is 'temporary'. No written contract was provided to me in a language I understand. Does the European Social Charter protect migrant workers from wage and benefit discrimination compared to national workers performing the same work?"
+
+Context:
+[Charter Section] Part_II_Art_19_Para_10 — Paragraph 10
+to extend the protection and assistance provided for in this article to self-employed migrants insofar as such measures apply;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_11 — Paragraph 11
+to promote and facilitate the teaching of the national language of the receiving state or, if there are several, one of these languages, to migrant workers and members of their families;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_5 — Paragraph 5
+to secure for such workers lawfully within their territories treatment not less favourable than that of their own nationals with regard to employment taxes, dues or contributions payable in respect of employed persons;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_8 — Paragraph 8
+to secure that such workers lawfully residing within their territories are not expelled unless they endanger national security or offend against public interest or morality;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_4 — Paragraph 4
+to secure for such workers lawfully within their territories, insofar as such matters are regulated by law or regulations or are subject to the control of administrative authorities, treatment not less favourable than that of their own nationals in respect of the following matters:
+
+---
+
+[Charter Section] Part_II_Art_19_Para_3 — Paragraph 3
+to promote co-operation, as appropriate, between social services, public and private, in emigration and immigration countries;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_7 — Paragraph 7
+to secure for such workers lawfully within their territories treatment not less favourable than that of their own nationals in respect of legal proceedings relating to matters referred to in this article;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_12 — Paragraph 12
+to promote and facilitate, as far as practicable, the teaching of the migrant worker's mother tongue to the children of the migrant worker.
+
+---
+
+[Charter Section] Part_II_Art_20_Para_a — Paragraph a
+access to employment, protection against dismissal and occupational reintegration;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_1 — Paragraph 1
+to maintain or to satisfy themselves that there are maintained adequate and free services to assist such workers, particularly in obtaining accurate information, and to take all appropriate steps, so far as national laws and regulations permit, against misleading propaganda relating to emigration and immigration;
+
+---
+
+[Observation/Statement] I_Ob_-61/Ob — I_Ob_-61/Ob
+Références des pays liés : 
+Références des articles liés : 19
+Statement of interpretation on Article 19 
+This article embodies a series of provisions intended to assist and improve the legal, social and 
+material position of migrant workers and their families.
+Its peculiarity consists in its containing certain specific elements which distinguish it from most 
+of the other provisions in Part II of the Charter.  In fact, it goes beyond merely guaranteeing 
+equality of treatment as between foreign and national workers in the sense that, recognising that 
+migrants are, in fact, handicapped, it provides for the institution by the Contracting States of 
+measures which are more favourable and more positive in regard to this category of persons than 
+in regard to the states’ own nationals.
+Such being the case, the Contracting Parties should not limit the fulfilment of their obligations 
+under this article to ensuring non-discrimination between their own nationals and foreigners but 
+should pursue a positive and continuous course of action.  It is in this sense that Paragraph 6 
+stipulates that the Contracting Parties are to "facilitate as far as possible the reunion of the family 
+of a foreign worker ...".
+The application of most of the provisions contained in this article can be extended also to self-
+employed workers (cf. para. 10 of Article 19), which, incidentally, is something new by 
+comparison with earlier international instruments in this field.
+Furthermore, each Contracting Party that has accepted the provisions of Paragraphs 1, 2, 3, 9 and 
+10 of this article stands committed to various obligations, both towards nationals of other 
+Contracting Parties who are within its territories or wish to come there to work or who may wish 
+to be accompanied or joined by members of their families and towards its own nationals wishing 
+to proceed abroad for similar reasons.
+As to the Committee’s interpretation on the field of application ratione personae of this article, 
+reference should be made to the comments on Article 18.
+It should also be noted that Article 19 has not been accepted by Denmark.
+Generally speaking, the Committee found, to its regret, that the attitude adopted by states which 
+have accepted the obligations deriving from this article, as represented in the first of the reports 
+submitted by their governments, remains far from satisfactory as regards the protection and 
+assistance given to migrant workers and their families.  The situation varies, of course, from 
+country to country and varies as regards the way in which the obligations implicit in the several 
+paragraphs of Article 19 are applied, but the overall impression gained from the reports is that 
+the states concerned are not always making a big enough effort on behalf of the migrants and 
+their families.  This applies mainly as follows:
+1.  To the reception of immigrants (Para. 2), regarding which the reports mention almost nothing 
+beyond purely administrative measures and mostly disregard the social and human aspect of the 
+problem.
+2.  To co-operation between the social services of the emigration and the immigration countries 
+(Para. 3), which seems to be totally disregarded.
+3.  To the provision of accommodation (Para. 4c), regarding which it is impossible to feel 
+satisfied by a mere affirmation of legal equality between immigrants and the local nationals 
+when no indication is given of measures taken to ensure that immigrants are not, in fact, at a 
+disadvantage, as is all too apt to happen when low-cost housing is being allocated.  The 
+inadequacy of the solutions to this problem has repercussions on re-uniting the families of 
+migrant workers (Para. 6), which depends not only on administrative and legal measures but also 
+on how easy or how difficult it is to find accommodation for the family.
+
+---
+
+[Charter Section] Part_II_Art_19_Para_4_a — Sub-paragraph a
+remuneration and other employment and working conditions;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_2 — Paragraph 2
+to adopt appropriate measures within their own jurisdiction to facilitate the departure, journey and reception of such workers and their families, and to provide, within their own jurisdiction, appropriate services for health, medical attention and good hygienic conditions during the journey;
+
+---
+
+[Observation/Statement] XX-4_035_04 — XX-4_035_04
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+15. Article 19 paragraph 6 – language and integration tests
+The Committee acknowledges that States may take measures to encourage the integration of 
+migrant workers and their family members. It notes the importance of such measures in 
+promoting economic and social cohesion. However, the Committee considers that requirements 
+that family members pass language and/or integration tests or complete compulsory courses, 
+whether imposed prior to or after entry to the State, may impede rather than facilitate family 
+reunion and therefore are contrary to Article 19 paragraph 6 of the Charter where they:
+a) have the potential effect of denying entry or the right to remain to family members of a 
+migrant worker, or
+b) otherwise deprive the right guaranteed under Article 19 paragraph 6 of its substance, for example by 
+imposing prohibitive fees, or by failing to consider specific individual circumstances such as age, 
+level of education or family or work commitments.
+
+---
+
+[Observation/Statement] 2015_163_04 — 2015_163_04
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+15. Article 19 paragraph 6 – language and integration tests
+The Committee acknowledges that States may take measures to encourage the integration of 
+migrant workers and their family members. It notes the importance of such measures in 
+promoting economic and social cohesion. 
+However, the Committee considers that requirements that family members pass language and/or 
+integration tests or complete compulsory courses, whether imposed prior to or after entry to the 
+State, may impede rather than facilitate family reunion and therefore are contrary to Article 19 paragraph 6 
+of the Charter where they:
+a) have the potential effect of denying entry or the right to remain to family members of a 
+migrant worker, or
+b) otherwise deprive the right guaranteed under Article 19 paragraph 6 of its substance, for example by 
+imposing prohibitive fees, or by failing to consider specific individual circumstances such as age, 
+level of education or family or work commitments.
+
+---
+
+[Charter Section] Part_II_Art_19_Para_6 — Paragraph 6
+to facilitate as far as possible the reunion of the family of a foreign worker permitted to establish himself in the territory;
+
+---
+
+[Observation/Statement] IV_Ob_-17/Ob — IV_Ob_-17/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+Statement of Interpretation on Article 19 paragraph 4 
+When examining the parts of the biennial reports on this provision of the Charter, the Committee 
+thought appropriate to state down that the obligation deriving from this paragraph to grant the 
+migrant worker equality of treatment in respect of employment is increasing in importance and 
+poses particular problems in a period when most Contracting Parties are suffering from 
+economic recession. The countries concerned should take specific action to avoid discrimination 
+to the extent that an increase of the level of unemployment is likely to have a particular impact 
+on this category of workers.
+
+---
+
+[Charter Section] Part_II_Art_19 — Article 19
+With a view to ensuring the effective exercise of the right of migrant workers and their families to protection and assistance in the territory of any other Party, the Parties undertake:
+
+---
+
+[Observation/Statement] V_Ob_-14/Ob — V_Ob_-14/Ob
+Références des pays liés : 
+Références des articles liés : 19
+Interpretative Statement on Article 19
+In drawing up its conclusions as regards the application of this provision by the states concerned, 
+the committee found that efforts had been made in several states with a view to ensuring, 
+amongst other things, equality of treatment between nationals and foreign workers in various 
+fields. If, on the one hand, it was pleased to note this development, which had brought about a 
+higher degree of social justice, on the other, it expressed some concern over possible adverse 
+effects resulting from a strict application of the principle of equality of treatment in certain areas.
+In effect, equality in law does not always and necessarily ensure equality in practice. Hence, 
+additional action becomes necessary owing to the different situation of migrant workers as 
+compared with nationals. This is the case, for example, with measures taken in certain states in 
+connection with allocation of government financed housing for which a period of residence is 
+required, or as regards restrictions which might be imposed on the transfer abroad of the earnings 
+of migrant workers when all residents are subject to restrictions on the export of currencies.
+The committee wished to draw the Contracting Parties’ attention to the fact that any measures of 
+this kind, although not specifically intended to limit migrant workers’ rights, would in practice 
+operate in this sense and thus constitute a violation of one or more of the provisions of Article 19 
+of the Charter.
+The committee intended therefore to examined very carefully whether any situations of this kind 
+affecting foreign workers exist in the various Contracting States bound by this provision of the 
+Charter.
+
+---
+
+[Observation/Statement] II_Ob_-16/Ob — II_Ob_-16/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8 
+The first Cyprus report gave the Committee an opportunity to interpret the terms "workers 
+lawfully residing within their territories" appearing in paragraph 8 of Article 19 of the Charter; 
+the Committee specified in this connection that in order to benefit from the protection here 
+provided for, a migrant worker must be in possession of all papers legally required by the 
+country of residence for regular residence, including if need be, a residence permit and a work 
+permit.
+
+---
+
+[Observation/Statement] IV_Ob_-18/Ob — IV_Ob_-18/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+The Committee considered that the term "worker" as used in the Charter applied equally to 
+female workers except in cases where the context demands a different interpretation. 
+Consequently the definition of the family of a migrant worker appearing in the Appendix of the 
+Charter includes the children (but not the husband) of a female worker.
+
+---
+
+[Charter Section] Part_II_Art_19_Para_9 — Paragraph 9
+to permit, within legal limits, the transfer of such parts of the earnings and savings of such workers as they may desire;
+
+---
+
+[Observation/Statement] 2011_163_07/Ob — 2011_163_07/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7
+The Committee considers that migrant workers residing or working lawfully in the territory of 
+the states parties must benefit from both a treatment not less favourable than that of nationals, 
+and a treatment which takes account of their specific conditions. To this end, the Committee 
+considers that any migrant worker residing or working lawfully within the territory of a state 
+party who is involved in legal or administrative proceedings and does not have counsel of his or 
+her own choosing should be advised that he/she may appoint counsel and, whenever the interests 
+of justice so require, be provided with counsel, free of charge if he or she does not have 
+sufficient means to pay the latter, as is the case for nationals or should be by virtue of the 
+European Social Charter. Under the same conditions (involvement of a migrant worker in legal 
+or administrative proceedings), whenever the interests of justice so require, a migrant worker 
+must have the free assistance of an interpreter if he or she cannot properly understand or speak 
+the national language used in the proceedings and have any necessary documents translated. 
+Such legal assistance should be extended to obligatory pre-trial proceedings.
+
+---
+
+[Observation/Statement] 2015_163_06 — 2015_163_06
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6, 19 paragraph 8
+17. Article 19 paragraph 6 and 19 paragraph 8 – the right of families to remain 
+The Committee considers that upon a proper construction of the text of the Charter, the 
+possibility of the expulsion of the family members of a migrant worker is more properly dealt 
+with under Article 19 paragraph 6 on the facilitation of family reunion, rather than under Article 19 paragraph 8 
+which concerns only the expulsion of a migrant worker. It therefore decides henceforth to assess 
+whether the expulsion of family members of a migrant worker is in conformity with the Charter 
+under Article 19 paragraph 6.
+
+---
+
+[Observation/Statement] XX-4_035_06 — XX-4_035_06
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6, 19 paragraph 8
+17. Article 19 paragraph 6 and 19 paragraph 8 – the right of families to remain
+The Committee considers that upon a proper construction of the text of the Charter, the 
+possibility of the expulsion of the family members of a migrant worker is more properly dealt 
+with under Article 19 paragraph 6 on the facilitation of family reunion, rather than under Article 19 paragraph 8 
+which concerns only the expulsion of a migrant worker. It therefore decides henceforth to assess 
+whether the expulsion of family members of a migrant worker is in conformity with the Charter 
+under Article 19 paragraph 6.
+
+---
+
+[Observation/Statement] XIX-4_035_07/Ob — XIX-4_035_07/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7
+The Committee considers that migrant workers residing or working lawfully in the territory of 
+the states parties must benefit from both a treatment not less favourable than that of nationals, 
+and a treatment which takes account of their specific conditions. To this end, the Committee 
+considers that any migrant worker residing or working lawfully within the territory of a State 
+Party who is involved in legal or administrative proceedings and does not have counsel of his or 
+her own choosing should be advised that he/she may appoint counsel and, whenever the interests 
+of justice so require, be provided with counsel, free of charge if he or she does not have 
+sufficient means to pay the latter, as is the case for nationals or should be by virtue of the 
+European Social Charter. Under the same conditions (involvement of a migrant worker in legal 
+or administrative proceedings), whenever the interests of justice so require, a migrant worker 
+must have the free assistance of an interpreter if he or she cannot properly understand or speak 
+the national language used in the proceedings and have any necessary documents translated. 
+Such legal assistance should be extended to obligatory pre-trial hearings.
+
+---
+
+[Observation/Statement] 2015_163_03 — 2015_163_03
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+14. Article 19 paragraph 4 – rights of posted workers 
+The Committee recalls that in its decision in Swedish Trade Union Confederation (LO) and 
+Swedish Confederation of Professional Employees (TCO) v Sweden, Complaint No. 85/2012, 
+decision on the merits of 3 July 2013 at para. 134, it stated as follows:
+“[T]he Committee recalls that posted workers are workers who, for a limited period, carry out 
+their work in the territory of a State other than the State in which they usually work, which is 
+often their national State. The Committee is aware that, in terms of length and stability of 
+presence in the territory of the so called “host State”, as well as of their relationship with such 
+State, the situation of posted workers is different from that of other category of migrants 
+workers, and in particular from the situation of those foreign workers who go to another State to 
+seek work and to be permanently embedded there. Nonetheless, the Committee considers that, 
+for the period of stay and work in the territory of the host State, posted workers are workers 
+coming from another State and lawfully within the territory of the host State. In this sense, they 
+fall within the scope of application of Article 19 of the Charter and they have the right, for the 
+period of their stay and work in the host State to receive treatment not less favourable than that 
+of the national workers of the host State in respect of remuneration, other employment and 
+working conditions, and enjoyment of the benefits of collective bargaining (Article 19 paragraph 4, a and 
+b).”
+The Committee therefore asks for information concerning the legal status of posted workers and 
+what legal and practical measures are taken to ensure their equal treatment in matters of 
+employment, trade union membership and collective bargaining.
+The Committee notes that States are responsible for the regulation in national law of the 
+conditions and rights of workers in cross-border postings. It notes that the situations of posted 
+workers are often distinct from that of other migrant workers; however it is also clear that in 
+some circumstances they share many of the same characteristics. The Committee recalls that 
+states must respect the principles of non-discrimination laid down by the Charter in respect of all 
+persons subject to their jurisdiction. It thus considers that in order to conform with the 
+requirements of the Charter, any restrictions on the right to equal treatment for posted workers, 
+which are imposed due to the nature of their sojourn, must be objectively justified by reference 
+to the specific situations and status of posted workers, having regard to the principles of Article 
+G of the Revised Charter (Article 31 of the 1961 Charter).
+
+---
+
+[Observation/Statement] XX-4_035_03 — XX-4_035_03
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+14. Article 19 paragraph 4 – rights of posted workers 
+The Committee recalls that in its decision in Swedish Trade Union Confederation (LO) and 
+Swedish Confederation of Professional Employees (TCO) v Sweden, Complaint No. 85/2012, 
+decision on the merits of 3 July 2013 at para. 134, it stated as follows:
+ “[T]he Committee recalls that posted workers are workers who, for a limited period, carry out 
+their work in the territory of a State other than the State in which they usually work, which is 
+often their national State. The Committee is aware that, in terms of length and stability of 
+presence in the territory of the so called “host State”, as well as of their relationship with such 
+State, the situation of posted workers is different from that of other category of migrants 
+workers, and in particular from the situation of those foreign workers who go to another State to 
+seek work and to be permanently embedded there. Nonetheless, the Committee considers that, 
+for the period of stay and work in the territory of the host State, posted workers are workers 
+coming from another State and lawfully within the territory of the host State. In this sense, they 
+fall within the scope of application of Article 19 of the Charter and they have the right, for the 
+period of their stay and work in the host State to receive treatment not less favourable than that 
+of the national workers of the host State in respect of remuneration, other employment and 
+working conditions, and enjoyment of the benefits of collective bargaining (Article 19 paragraph 4, a and 
+b).”
+The Committee therefore asks for information concerning the legal status of posted workers and 
+what legal and practical measures are taken to ensure their equal treatment in matters of 
+employment, trade union membership and collective bargaining.
+The Committee notes that States are responsible for the regulation in national law of the 
+conditions and rights of workers in cross-border postings. It notes that the situations of posted 
+workers are often distinct from that of other migrant workers; however it is also clear that in 
+some circumstances they share many of the same characteristics. The Committee recalls that 
+states must respect the principles of non-discrimination laid down by the Charter in respect of all 
+persons subject to their jurisdiction. It thus considers that in order to conform with the 
+requirements of the Charter, any restrictions on the right to equal treatment for posted workers, 
+which are imposed due to the nature of their sojourn, must be objectively justified by reference 
+to the specific situations and status of posted workers, having regard to the principles of Article 
+G of the Revised Charter (Article 31 of the 1961 Charter).
+
+---
+
+[Observation/Statement] IV_Ob_-16/Ob — IV_Ob_-16/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 2
+Statement of Interpretation on Article 19 paragraph 2 
+The Committee, reviewing its interpretation of this paragraph, concluded that the obligation to 
+"provide, within their own jurisdiction, appropriate services for health, medical attention and 
+good hygienic conditions during the journey" related to migrant workers and their families 
+travelling either collectively or under the public or private arrangements for collective 
+recruitment and that the Contracting Parties could obviously not provide such services for 
+migrant workers and their families making their own travel arrangements; however, in that case, 
+the need for reception facilities would be all the greater. It would also like to make it clear that 
+"reception" must be provided at the time of arrival and the period immediately following, that is 
+to say during the weeks in which immigrant workers and their families find themselves in a 
+particularly difficult position.
+
+---
+
+[Observation/Statement] I_Ob_-64/Ob — I_Ob_-64/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7 
+On examining the governmental reports submitted to it, the Committee felt it necessary to state 
+that it could not judge whether a Contracting State that has accepted this provision satisfied its 
+requirements or not, unless that state gave adequate information in its two-yearly reports as to 
+whether the forms of legal assistance available to necessitous nationals (exemption from costs or 
+their payment or part-payment from public funds) were also available to migrant workers and 
+their families.
+
+---
+
+[Observation/Statement] XX-4_035_07 — XX-4_035_07
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+18. Article 19 paragraph 8 – expulsions in case of threat to national security, or offence against public interest or morality
+The Committee has previously interpreted Article 19 paragraph 8 as obliging ‘States to prohibit by law the 
+expulsion of migrants lawfully residing in their territory, except where they are a threat to 
+national security, or offend against public interest or morality’ (Conclusions VI, Cyprus, p. 126.)
+Such expulsions can only be in conformity with the Charter if they are ordered by a court or a 
+judicial authority, or an administrative body whose decisions are subject to judicial review. Any 
+such expulsion should only be ordered in situations where the individual concerned has been 
+convicted of a serious criminal offence, or has been involved in activities which constitute a 
+substantive threat to national security, the public interest or public morality. Expulsion orders 
+must be proportionate, taking into account all aspects of the non-nationals’ behaviour as well as 
+the circumstances and the length of time of his/her presence in the territory of the State. The 
+individual’s connection or ties with both the host state and the state of origin, as well as the 
+strength of any family relationships that he/she may have formed during this period, must also be 
+considered to determine whether expulsion is proportionate.
+All foreign migrants served with expulsion orders must have also a right of appeal to a court or 
+other independent body.
+
+---
+
+[Observation/Statement] 2015_163_07 — 2015_163_07
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+18. Article 19 paragraph 8 – expulsions in case of threat to national security, or offence against public interest or morality
+The Committee has previously interpreted Article 19 paragraph 8 as obliging ‘States to prohibit by law the 
+expulsion of migrants lawfully residing in their territory, except where they are a threat to 
+national security, or offend against public interest or morality’ (Conclusions VI, Cyprus, p. 126.)
+Such expulsions can only be in conformity with the Charter if they are ordered by a court or a 
+judicial authority, or an administrative body whose decisions are subject to judicial review. Any 
+such expulsion should only be ordered in situations where the individual concerned has been 
+convicted of a serious criminal offence, or has been involved in activities which constitute a 
+substantive threat to national security, the public interest or public morality. Expulsion orders 
+must be proportionate, taking into account all aspects of the non-nationals’ behaviour as well as 
+the circumstances and the length of time of his/her presence in the territory of the State. The 
+individual’s connection or ties with both the host state and the state of origin, as well as the 
+strength of any family relationships that he/she may have formed during this period, must also be 
+considered to determine whether expulsion is proportionate.
+All foreign migrants served with expulsion orders must have also a right of appeal to a court or 
+other independent body.
+
+---
+
+[Observation/Statement] I_Ob_-63/Ob — I_Ob_-63/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 2
+Statement of interpretation on Article 19 paragraph 2 
+In its interpretation of this paragraph, the Committee considered that its requirements concerning 
+health services, medical attention and hygienic conditions devolving upon the Contracting States 
+relate only to journeys by migrant workers and/or their families, between the country of origin 
+and that of destination; this paragraph therefore does not oblige the Contracting States that have 
+accepted it to take any such measures either before or after such journeys.
+As regards, more particularly, actions taken to facilitate the reception of immigrants, the 
+Committee found that the first reports submitted by the governments concerned related almost 
+exclusively to purely administrative measures and, as often as not, made no reference to the 
+social and human aspect of the problem, which, in the Committee’s view, is of capital 
+importance.
+
+---
+
+[Observation/Statement] IV_Ob_-15/Ob — IV_Ob_-15/Ob
+Références des pays liés : 
+Références des articles liés : 19
+Statement of Interpretation on Article 19 
+As there have been considerable developments in recent years in the oil industry, particularly 
+exploration for and production of hydrocarbons in certain areas of the North Sea, the Committee, 
+when examining those parts of the biennial reports submitted for the present supervisory review 
+which concern more particularly Article 19, discussed the position of the migrant workers who 
+are apparently employed in these activities. It expressed the opinion that it would be appropriate 
+for the governments of those states which are bound by the charter and border on the North Sea 
+to include, in the biennial reports which they will present for the 5th cycle of supervision, 
+adequate information on this point and particularly on how such workers are effectively provided 
+with the protection guaranteed by the Charter.
+
+---
+
+[Observation/Statement] III_Ob_-18/Ob — III_Ob_-18/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+Statement of Interpretation on Article 19 paragraph 4 
+As during the previous cycles of supervision, the Committee considered the scope of the 
+provisions of Article 19, paragraph 4, it recalled its earlier ruling (Conclusions II (1971), 
+Sweden, article 19 paragraph 4) that it is not enough for a government to prove that no discrimination 
+exists in law alone but that it is obliged to prove, in addition, that no discrimination is practised 
+in fact or to inform the supervisory organs of the practical measures taken to remedy it.
+
+---
+
+[Observation/Statement] 2011_163_06/Ob — 2011_163_06/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 6
+Statement of interpretation on Article 19 paragraph 6
+The Committee notes that with regard to the implementation of Article 19 paragraph 6, several States have 
+invoked the application of the Directive of the European Union (EU) 2003/86/EC on the right to 
+family reunification. In this regard, the Committee recalls that it rules on the Charter and not on 
+EU law. In any case, it notes that the above directive, expressis verbis, is without prejudice to 
+more favourable provisions of the Charter.
+Referring to its decision of 23 June 2010 on the merits of Complaint No. 55/2009, Confédération 
+générale du Travail (CGT) v. France (§§ 31-42), the Committee concludes that the above-
+mentioned directive contains provisions allowing the member states concerned to adopt and 
+apply rules that infringe Article 19 paragraph 6 of the Charter. 
+These provisions concern in particular:
+a) the length of residence requirement for migrant workers wishing to be joined by members of 
+their family. 
+In this connection, the Committee has always considered (cf. Conclusions I, Germany), taking 
+account of the provisions of the European Convention on the Legal Status of Migrant Workers 
+(ETS No. 93), that a length of more than one year is excessive and, consequently, in breach of 
+the Charter.
+b) the exclusion of social assistance from the calculation of the income of a migrant worker who 
+has applied for family reunion (in connection with the criteria relating to available means). 
+The Committee notes that the Court of Justice of the EU (CJEU) has already limited the 
+possibility provided by the above-mentioned Directive to restrict family reunification on the 
+ground of available income (see CJEU judgment of 4 March 2010, case Chakroun, C-578/ 08, 
+paragraph 48). 
+The Committee recalls in this respect that migrant workers who have sufficient income to 
+provide for the members of their families should not be automatically denied the right to family 
+reunion because of the origin of such income, in so far as they are legally entitled to the benefits 
+they may receive. 
+In view of the above and of the relevant case-law of the European Court of Human Rights 
+(ECtHR) – see judgment of 19 February 1996, Gül v. Switzerland, No. 23218/94 – the 
+Committee considers that the above-mentioned exclusion is such as to prevent family reunion 
+rather than facilitating it. It accordingly constitutes a restriction likely to deprive the obligation 
+laid down in Article 19 paragraph 6 of its substance and is consequently not in conformity with the 
+Charter.
+c) the requirement that members of the migrant worker’s family sit language and/or integration 
+tests to be allowed to enter the country, or pass these tests once they are in the country to be 
+granted leave to remain. 
+In this connection, the Committee considers that, in so far as this requirement, because of its 
+particularly stringent nature, discourages applications for family reunion, it constitutes a 
+condition likely to prevent family reunion rather than facilitating it. It accordingly constitutes a 
+restriction likely to deprive the obligation laid down in Article 19 paragraph 6 of its substance and is 
+consequently not in conformity with the Charter.
+
+---
+
+[Observation/Statement] 2011_163_10/Ob — 2011_163_10/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 12
+Statement of interpretation on Article 19 paragraph 12
+In respect of Article 19 paragraph 12 the Committee considers that the teaching of a migrant worker’s 
+mother tongue to his or her children contributes to the preservation of the cultural identity of all 
+the migrants concerned while promoting a psychological and mental balance. The Committee 
+considers that the more that is done to preserve cultural identity as a reference point in the daily 
+lives of migrants and in particular their children, without prejudice to the customs, lifestyle and 
+traditions of the host societies, the more migrants assert themselves firstly as persons having and 
+owing rights and obligations and secondly as active members of society rather than bystanders at 
+odds with their cultural identities. For this reason the Committee is of the view that the States 
+should undertake to promote and facilitate the teaching of the languages most represented among 
+the migrants present on their territories within their school systems or in other contexts such as 
+voluntary associations or non-governmental organisations.
+
+---
+
+[Observation/Statement] V_Ob_-15/Ob — V_Ob_-15/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+In drawing up its conclusions as regards the application of this provision by the states concerned, 
+the committee, having noted that, in some European States Parties to the Charter, the age of 
+majority had been lowered to an age below 21, wished to point out that this does not affect the 
+definition of the term "family of a foreign worker" as laid down in the Appendix to Article 19, 
+paragraph 6. Therefore, for the purposes of the application of this provision, whatever the age of 
+majority in the various Contracting States, a dependent child of a foreign worker is considered to 
+be a member of his family if under the age of 21.
+
+---
+
+[Observation/Statement] XIX-4_035_08/Ob — XIX-4_035_08/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8
+Article 19 paragraph 8 of the Charter prohibits the expulsion of migrant workers lawfully residing within 
+the territory of a State Party, except where they endanger national security or offend against 
+public interest or morality.
+The legislation of a number of countries has already gone beyond this requirement by providing 
+that neither may expulsion be imposed, even where the right to reside is forfeited especially in 
+connection with circumstances of unemployment, upon migrant workers who have previously 
+resided lawfully in their territory for a certain time and/or entered into marriage there or had 
+offspring.
+Both in these countries and in those whose legislation embodies no provision of this kind, several 
+types of problem are posed by the situation of migrant workers who, being without employment, 
+are ineligible for renewal of their residence permits and thereby at risk of removal from the 
+territory:
+1. Firstly, if they have conferred the right of residence on a spouse and/or children, loss of 
+their own right of residence cannot affect their family members’ independent rights of 
+residence, which may have a longer term of validity than their own, a contagious effect, 
+so the Committee has consistently held.
+2. Secondly, for as long as a migrant workers’ family members hold a right of residence it 
+must not be possible to remove even a foreigner, who has personally lost this right except 
+where they endanger national security or offend against public interest or morality; such 
+is the implication of Article 8 of the European Convention for the Protection of Human 
+Rights as often interpreted by the ECtHR, especially by the decisions in the cases of 
+Berrehab v. Netherlands of 21 June 1988 and Mengesha Kimfe and Agrau v. Switzerland 
+of 2010. The Berrehab decision found that the "economic well-being of the country" was 
+not apt to justify the expulsion or removal of a foreigner whose daughter also resided in 
+the territory of the state wishing to take this measure. The Kimfe and Agrau decisions 
+disallow the same ground with regard to a restricted residence measure in two different 
+cantons imposed on two spouses whose removal does not seem feasible at least for some 
+time.
+3. Thirdly, the impossibility of expelling or removing a migrant worker which follows 
+either from a State Party’s undertakings pursuant to the Charter or from choices specific 
+to that state and enshrined in its legislation, presupposes that the migrant worker is not 
+placed in a situation of non-law as regards residence, i.e. holds the necessary documents 
+to travel both in the country and beyond its borders and to obtain the social benefits 
+which can be claimed by migrant workers whose situation is in order.
+4. Lastly, national legislation should reflect the legal implications of Article 18 paragraph 1 of the 
+Charter read in conjunction with Article 19 paragraph 8 as informed by the case-law of the ECtHR, 
+in keeping with the developments which, for several decades now, have transformed 
+migratory trends. Foreign nationals who have been resident for a sufficient length of time 
+in a state, either legally or with the tacit acceptance of their illegal status by the 
+authorities in view of the host country’s needs, should be covered by the rules that 
+already protect other foreign nationals from deportation. In order to assess the current 
+practices of States Parties to the Charter, either in accordance with their legislation or in 
+parallel with it, the Committee therefore invites the States to notify it of their usual 
+practices in this respect.”
+
+---
+
+[Observation/Statement] 2011_163_08/Ob — 2011_163_08/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8
+Article 19 paragraph 8 of the Charter prohibits the expulsion of migrant workers lawfully residing within 
+the territory of a State Party, except where they endanger national security or offend against 
+public interest or morality.
+The legislation of a number of countries has already gone beyond this requirement by providing 
+that neither may expulsion be imposed, even where the right to reside is forfeited especially in 
+connection with circumstances of unemployment, upon migrant workers who have previously 
+resided lawfully in their territory for a certain time and/or entered into marriage there or had 
+offspring.
+Both in these countries and in those whose legislation embodies no provision of this kind, several 
+types of problem are posed by the situation of migrant workers who, being without employment, 
+are ineligible for renewal of their residence permits and thereby at risk of removal from the 
+territory:
+1. Firstly, if they have conferred the right of residence on a spouse and/or children, loss of 
+their own right of residence cannot affect their family members’ independent rights of 
+residence, which may have a longer term of validity than their own, a contagious effect, 
+so the Committee has consistently held.
+2. Secondly, for as long as a migrant workers’ family members hold a right of residence it 
+must not be possible to remove even a foreigner, who has personally lost this right except 
+where they endanger national security or offend against public interest or morality; such 
+is the implication of Article 8 of the European Convention for the Protection of Human 
+Rights as often interpreted by the ECtHR, especially by the decisions in the cases of 
+Berrehab v. Netherlands of 21 June 1988 and Mengesha Kimfe and Agrau v. Switzerland 
+of 2010. The Berrehab decision found that the "economic well-being of the country" was 
+not apt to justify the expulsion or removal of a foreigner whose daughter also resided in 
+the territory of the state wishing to take this measure. The Kimfe and Agrau decisions 
+disallow the same ground with regard to a restricted residence measure in two different 
+cantons imposed on two spouses whose removal does not seem feasible at least for some 
+time.
+3. Thirdly, the impossibility of expelling or removing a migrant worker which follows 
+either from a State Party’s undertakings pursuant to the Charter or from choices specific 
+to that state and enshrined in its legislation, presupposes that the  migrant worker is not 
+placed in a situation of non-law as regards residence, i.e. holds the necessary documents 
+to travel both in the country and beyond its borders and to obtain the social benefits 
+which can be claimed by migrant workers whose situation is in order.
+4. Lastly, national legislation should reflect the legal implications of Article 18 paragraph 1 of the 
+Charter read in conjunction with Article 19 paragraph 8 as informed by the case-law of the ECtHR, 
+in keeping with the developments which, for several decades now, have transformed 
+migratory trends. Foreign nationals who have been resident for a sufficient length of time 
+in a state, either legally or with the tacit acceptance of their illegal status by the 
+authorities in view of the host country’s needs, should be covered by the rules that 
+already protect other foreign nationals from deportation. In order to assess the current 
+practices of States Parties to the Charter, either in accordance with their legislation or in 
+parallel with it, the Committee therefore invites the States to notify it of their usual 
+practices in this respect.”
+
+---
+
+[Observation/Statement] XIX-4_035_09/Ob — XIX-4_035_09/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 9
+Statement of interpretation on Article 19 paragraph 9
+The right of migrant workers to transfer their earnings and savings includes the right to transfer 
+movable property in their possession.
+
+---
+
+[Observation/Statement] 2011_163_09/Ob — 2011_163_09/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 9
+Statement of interpretation on Article 19 paragraph 9
+The right of migrant workers to transfer their earnings and savings includes the right to transfer 
+movable property in their possession.
+
+---
+
+[MERITS] cc-67-2011-dmerits — cc-67-2011-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+6. The Complaint concerns migrant Roma, mostly from Romania and Bulgaria, living
+in France in great poverty. In Médecins du Monde’s view, their rights to housing,
+education for their children, social protection and health are not respected by France. In
+addition, following the announcement of the President of France in July 2010 of a more
+repressive policy towards the Roma, their situation has deteriorated further. There has
+been a major increase in forced evictions from their camps and mass expulsions.
+- 3 -
+7. Médecins du Monde requests the Committee to find that there has been a
+violation of several provisions of the Charter (read alone or in conjunction with Article E)
+with regards to the following rights: right to housing (Articles 16, 30 and 31), right of
+migrant workers and their families to protection and assistance (Article 19§8), rights of
+the child (Article 17), right to social protection and health (Articles 11 and 13).
+B – The Government
+8. The Government accepts that the migrant Roma live in difficult conditions.
+According to it, the French authorities are taking major steps to ensure that the Roma
+have proper access to their rights under the Charter and, in so doing, have shown a
+constant desire for improvement, which the Committee must acknowledge. It points out
+that the difficulties faced by the Roma are accounted for primarily by their extremely
+vulnerable position and on no account by discrimination against them in the sphere of
+public policy.
+9. The Government therefore asks the Committee to find that there has been no
+violation of the Articles invoked.
+
+---
+
+[Charter Section] Part_II_Art_19_Para_4_b — Sub-paragraph b
+membership of trade unions and enjoyment of the benefits of collective bargaining;
+
+---
+
+[Observation/Statement] XIX-4_035_06/Ob — XIX-4_035_06/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 6
+Statement of interpretation on Article 19 paragraph 6
+The Committee notes that with regard to the implementation of Article 19 paragraph 6, several States have 
+invoked the application of the Directive of the European Union (EU) 2003/86/EC on the right to 
+family reunification. In this regard, the Committee recalls that it rules on the Charter and not on 
+EU law. In any case, it notes that the above directive, expressis verbis, is without prejudice to 
+more favourable provisions of the 1961 Charter.
+Referring to its decision of 23 June 2010 on the merits of Collective Complaint No. 55 
+Confédération générale du Travail (CGT) v. France (§§ 31-42), the Committee concludes that 
+the above-mentioned directive contains provisions allowing the member states concerned to 
+adopt and apply rules that infringe Article 19 paragraph 6 of the 1961 Charter. 
+These provisions concern in particular:
+a) the length of residence requirement for migrant workers wishing to be joined by members of 
+their family. 
+In this connection, the Committee has always considered (cf. Conclusions I, Germany), taking 
+account of the provisions of the European Convention on the Legal Status of Migrant Workers 
+(ETS No. 93), that a length of more than one year is excessive and, consequently, in breach of 
+the 1961 Charter.
+b) the exclusion of social assistance from the calculation of the income of a migrant worker who 
+has applied for family reunion (in connection with the criteria relating to available means). 
+The Committee notes that the Court of Justice of the EU (CJEU) has already limited the 
+possibility provided by the above-mentioned Directive to restrict family reunification on the 
+ground of available income (see CJEU judgment of 4 March 2010, case Chakroun, C-578/ 08, 
+paragraph 48). 
+The Committee recalls in this respect that migrant workers who have sufficient income to 
+provide for the members of their families should not be automatically denied the right to family 
+reunion because of the origin of such income, in so far as they are legally entitled to the benefits 
+they may receive. 
+In view of the above and of the relevant case-law of the European Court of Human Rights 
+(ECtHR) – see judgment of 19 February 1996, Gül v. Switzerland, No. 23218/94 – the 
+Committee considers that the above-mentioned exclusion is such as to prevent family reunion 
+rather than facilitating it. It accordingly constitutes a restriction likely to deprive the obligation 
+laid down in Article 19 paragraph 6 of its substance and is consequently not in conformity with the 1961 
+Charter.
+c) the requirement that members of the migrant worker’s family sit language and/or integration 
+tests to be allowed to enter the country, or pass these tests once they are in the country to be 
+granted leave to remain. 
+In this connection, the Committee considers that, in so far as this requirement, because of its 
+particularly stringent nature, discourages applications for family reunion, it constitutes a 
+condition likely to prevent family reunion rather than facilitating it. It accordingly constitutes a 
+restriction likely to deprive the obligation laid down in Article 19 paragraph 6 of its substance and is 
+consequently not in conformity with the 1961 Charter.
+d) the fact that family reunion is ruled out for children between the ages of 18 and 21 in member 
+states of the European Union where the statutory age of majority is eighteen. 
+In this connection, in view of the appendix to the 1961 Charter on its scope as regards protected 
+persons and the statements of interpretation previously issued on the subject (cf. Conclusions V, 
+1977 and Conclusions VII, 1984), the Committee recalls that the rejection of applications for 
+family reunion in respect of children between the ages of 18 and 21 – for economic or for health 
+reasons – is not compatible with the 1961 Charter.
+
+---
+
+[Observation/Statement] I_Ob_-66/Ob — I_Ob_-66/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 9
+Statement of interpretation on Article 19 paragraph 9 
+The text of this paragraph includes a commitment by the Contracting Parties "to permit, within 
+legal limits, the transfer of such parts of the earnings and savings of such workers as they may 
+desire".  The Committee felt it necessary to scrutinise the intended scope of the words "within 
+legal limits", which, if taken literally, would deprive the paragraph of any real meaning.  It 
+considered that this restriction, while authorising some limit on what might be transferred for 
+currency reasons, could not be understood as permitting a state which had accepted Paragraph 9 
+to place any obstacles in the way of transferring a reasonable amount of earnings and savings, 
+having regard to the situation of the migrant and his family.  Information given in the reports 
+received has been interpreted on this basis.
+After examining the reports submitted by the Italian, Swedish, Norwegian and British 
+Governments, the Committee could say that these states are fulfilling the undertaking deriving 
+from Paragraph 9 of Article 19.
+
+---
+
+[Observation/Statement] III_Ob_-19/Ob — III_Ob_-19/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+In response to a request made by the government of one of the Contracting Parties in the course 
+of the third cycle of supervision, the Committee confirmed its previous ruling that the wording of 
+paragraph 6 of Article 19 ("to facilitate ... the reunion of the family of a foreign worker") indeed 
+appears to oblige a State which accepts it to take special steps to aid foreign workers to find 
+accommodation, unless conditions on the housing market are such that no steps are necessary.
+
+---
+
+[MERITS] cc-86-2012-dmerits — cc-86-2012-dmerits
+State Party: NLD
+THE PARTIES’ SUBMISSIONS
+A - The complainant organisation
+18. The complainant organisation asks the Committee to find that the legislation
+and practice in the Netherlands are not in conformity with Article 13, 16, 17, 19, 30
+and 31 of the Charter, as access to emergency shelter is made subject to what is
+known as the local connection criteria, as well as to other criteria. These limitations
+affect the rights of various groups in need of shelter, namely homeless persons who
+are nationals of the respondent state, as well as migrant workers and other migrants
+residing in the Netherlands either regularly or irregularly. It invokes the said Articles
+either separately or taken together with Article E.
+19. FEANTSA further alleges a violation of the said Articles on grounds that the
+availability and quality of emergency shelters are insufficient, compromising the
+rights of women, children and young persons in need of shelter services.
+- 4 -
+2 – The respondent Government
+20. In its first submissions, the Government rejects the complainant organisation's
+assertions in their entirety and asks the Committee to declare the complaint
+unfounded in all respects.
+21. In its letter of 9 September 2013, the Government however refers to a recent
+national survey on the nationwide accessibility to emergency shelters (see
+paragraph 92). Pursuant to the information contained therein, the Government
+admits that nationwide access to emergency shelters cannot be guaranteed at all
+times but measures are being taken to remedy the situation.
+
+---
+
+[Charter Section] Part_II_Art_19_Para_4_c — Sub-paragraph c
+accommodation;
+
+---
+
+[Observation/Statement] XIX-4_035_05/Ob — XIX-4_035_05/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 4
+Statement of interpretation on Article 19 paragraph 4
+Under Article 19 paragraph 4b the States Parties undertake to secure for migrant workers lawfully within 
+their territories treatment not less favourable than that of their own nationals in respect of 
+membership of trade unions and enjoyment of the benefits of collective bargaining.
+ The Committee has consistently held that by way of the expression "membership of trade 
+unions" Article 19 paragraph 4b guarantees not only the right to join a trade union, but also to participate 
+in trade union activities, including the right to be founding member of a trade union (see, inter 
+alia, Conclusions XIV-1, Turkey).
+
+---
+
+[Observation/Statement] 2011_163_05/Ob — 2011_163_05/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 4
+Statement of interpretation on Article 19 paragraph 4
+Under Article 19 paragraph 4b the States Parties undertake to secure for migrant workers lawfully within 
+their territories treatment not less favourable than that of their own nationals in respect of 
+membership of trade unions and enjoyment of the benefits of collective bargaining.
+ The Committee has consistently held that by way of the expression "membership of trade 
+unions" Article 19 paragraph 4b guarantees not only the right to join a trade union, but also to participate 
+in trade union activities, including the right to be founding member of a trade union (see, inter 
+alia, Conclusions XIV-1, Turkey).
+
+---
+
+[Observation/Statement] I_Ob_-65/Ob — I_Ob_-65/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8 
+The Committee is of the opinion that, in order to fulfil its obligations under this paragraph, a 
+state must not only have laws excluding, in principle, any possibility of expelling workers who 
+are legally resident in its territory – unless they endanger national security or offend against 
+public order or morality – but must, in addition, provide suitable guarantees against the 
+possibility of arbitrary decisions in this matter.
+
+---
+
+[Observation/Statement] VIII_Ob_-6/Ob — VIII_Ob_-6/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Observation
+When examining the application of paragraph 6 of article 19, the committee was let to state more 
+clearly the content of this provision in the light of the problems which its application seems to 
+raise in certain states.
+The aim of paragraph 6 is to oblige states to create the conditions which make family reunion 
+possible. The extent of the effort of each state is made conditional, by this provision, on the 
+objective possibilities which shape its action in this sense.
+Therefore, as paragraph 6 provides for the obligation to “facilitates as far as possible the 
+reunion…”, it should not be interpreted in the sense that it permits the adoption of restrictions 
+likely to deprive this obligation of its content.
+The Appendix to the Charter completes this rule by defining the terms “family of a foreign 
+worker” as meaning “at least his wife and dependent children under the age of 21 years”. In this 
+respect, the committee underlined that given the very terms of this Appendix, it should by no 
+means be interpreted as permitting the establishment, under the form of a general rule, of an age 
+limit lower than 21 years. But since the persons concerned must also be “independent” on the 
+migrant worker, in accordance with the said Appendix, those fulfilling the age condition could be 
+deprived o the right to family reunion in the case where it is established that they are no longer 
+dependent on the migrant worker.
+The concept of “dependent” persons should be understood, under this provision of the Charter, 
+as being that of persons who depend, for their existence, on their family, in particular because of 
+economic reason or, as the case may be, for such reasons as continuation of education without 
+remuneration or of reasons of health.
+Given the above considerations, the committee moreover thought that the principle of family 
+reunion is but an aspect of the recognition in the Charter (Article 16) of the obligation of states 
+to ensure social, legal and economic protection of the family which is regarded as "the 
+fundamental unit of society". Consequently, the application of Article 19, paragraph 6 should in 
+any case take account of the need to fulfil this obligation.
+
+---
+
+[Observation/Statement] I_Ob_-80/Ob — I_Ob_-80/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 10
+Statement of interpretation on Article 19 paragraph 10 
+When it examined the first Reports submitted by the Governments of the Federal Republic of 
+Germany and of Ireland, the Committee took into account the general remarks and the 
+interpretation applied to Article 19 (10) in the "Conclusions I", to which the present document is 
+a Supplement. As this provision relates solely to the extension to self-employed workers of the 
+protection and assistance provided by the other paragraphs of Article 19, the Committee wished 
+to emphasise that the following comments should not be considered in isolation, but in 
+conjunction with those made about each of the other paragraphs of Article 19. Hence the finding 
+that one or other of these two States satisfies the obligation arising from paragraph 10 is only 
+valid in respect of those of the other paragraphs on which the Committee was able to reach a 
+similar conclusion with regard to the State concerned.
+
+---
+
+[Observation/Statement] I_Ob_-62/Ob — I_Ob_-62/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 1
+Statement of interpretation on Article 19 paragraph 1 
+As already pointed out, in the view of the Committee, this paragraph is one of those provisions 
+under Article 19 that apply both to the nationals of any given Contracting State who are located 
+in the territory of another or who wish to go there and to any nationals of a state who are moving 
+out of it or wish to do so for the same reasons.  The Committee finds that, as a general rule, the 
+governments that have accepted this paragraph appear to have taken appropriate measures for 
+meeting its requirements but to have done so for the benefit of either one or the other of the two 
+categories of persons, not for both categories at the same time.
+
+---
+
+[Observation/Statement] I_Ob_-79/Ob — I_Ob_-79/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7 
+When it examined the first Reports submitted by the Governments of the Federal Republic of 
+Germany and of Ireland, the Committee took into account the general remarks and the 
+interpretation applied to Article 19 (7) in the "Conclusions I", to which the present document is a 
+Supplement. It also took the opportunity to make it clear that, according to the wording of this 
+paragraph, the equality of treatment which it lays down must include everything covered by 
+Article 19, and that it was therefore insufficient for a State to guarantee it only in some fields for 
+example in criminal law and the law concerning contracts of employment.
+
+---
+
+[MERITS] cc-51-2008-dmerits — cc-51-2008-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+7. The ERRC alleges that the housing situation of Travellers in France
+amounts to a violation of Articles 16, 30 and 31, taken alone or in conjunction
+with Article E of the Revised Charter. In particular, it maintains that Travellers
+are denied an effective right to housing, leading to social exclusion and racial
+discrimination, because of the shortage of halting sites, substandard living
+conditions, lack of access to permanent housing and lack of security of tenure. It
+further considers that France has failed to take measures to address the
+deplorable living conditions of Romani migrants from other States Parties, in
+breach of Article 19§4c taken alone or in conjunction with Article E of the Revised
+Charter.
+B- The Government
+8. The Government considers that the French authorities are doing
+everything possible to ensure that the legislation intended to guarantee access to
+adequate housing for Travellers grants them effective rights. The Government
+accordingly concludes that there has been no violation of Articles 16, 19§4c, 30
+and 31 of the Revised Social Charter, read in conjunction with Article E, and asks
+the Committee to dismiss the collective complaint submitted by the ERRC as
+being unfounded.
+
+---
+
+[IMMEDIATE_MEASURE] cc-86-2012-dimmed — cc-86-2012-dimmed
+State Party: NLD
+Having regard to the request for immediate measures registered on 1 July 2013 and  submitted by the European Federation of National Organisations working with the  Homeless (“FEANTSA”) “to invite the Netherlands authorities to suspend the  operation of provisions in law and policy, such as residency, local connection and  other criteria, that render the housing first principle ineffective”, in particular, since  according to the complainant organisation, “there is a discrepancy between policy  and practice, that limits access to shelter to those in need”, and since in the opinion  of FEANTSA, “given the often local nature of the policies concerned, and the  divergence between them, this invitation should be extended to all relevant  authorities, including the municipalities responsible and their mandate holders”; Having regard to the response of the Government of the Netherlands (“the  Government”) registered on 9 September 2013, in which the Government argues  that, in acknowledging that the situation addressed by the complaint is not  satisfactory, it is taking measures to improve the situation and, in light of these  developments, “invites the Committee to strike the complaint off the list of pending  complaints, as provided for in Rule 39 of the Committee’s Rules” since  “the  conditions for upholding the complaint are no longer met”, and alternatively, “ invites  the Committee to postpone its consideration of the merits of the complaint at least  until after a follow-up review has been carried out”;   - 2 - Having regard to the decision on admissibility of the complaint adopted by the  Committee on 1 July 2013;  Having regard to the Charter and to the Rules of the Committee (“the Rules”), in  particular to Rule 36, which reads as follows: Rule 36 – Immediate measures 1. Since the adoption of the decision on the admissibility of a collective complaint or at any  subsequent time during the proceedings before or after the adoption of the decision on the  merits the Committee may, at the request of a party, or on its own initiative, indicate to the  parties any immediate measure the adoption of which seems necessary with a view to  avoiding the risk of a serious irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter. 2. In case of a request of immediate measures made by a complainant organisation, the  request shall specify the reasons therefore, the possible consequences if it is not granted, and  the measures requested. A copy of the request shall forthwith be transmitted to the  respondent State. The President shall fix a date for the respondent State to make written  submissions on the request of immediate measures. 3. The Committee’s decision on immediate measures shall be accompanied by reasons and  be signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to  the parties. The Committee may request information from the respondent State on the  implementation of the indicated measures.” Having deliberated on 22, 24 and 25 October 2013; Delivers the following decision, adopted on the latter date: 1. The Committee underlines the exceptional character of immediate  measures, the adoption of which must appear “necessary with a view to avoiding the  risk of a serious and irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter” (Rule 36§1), insofar as “the aim  and purpose of the Charter, being a human rights protection instrument, is to protect  rights not merely theoretically, but also in fact” (International Commission of Jurists v.  Portugal, complaint No. 1/1999, decision on the merits of 9 September 1999, § 32). 2. In light of Rule 36, it considers that the persons concerned by the  complaint evidently find themselves at risk of serious irreparable harm to their lives  and their integrity when excluded from the access to shelter. The Government  acknowledges this risk by referring to a report by the Trimbos Institute (The  Netherlands Institute of Mental Health and Addiction) under the title “Is shelter  accessible nationwide? Study of the local connection and nationwide access to  community shelter services” (report carried out at the request of the State Secretary  for Health, Welfare and Sport). It acknowledges that this report shows “that under the  current system, nationwide accessibility of shelter cannot be adequately guaranteed”. 3. Assessing the information at its disposal, the Committee considers that  the requested measure of suspension of the operation of provision in law and policy  must be rejected. Nevertheless, in the Committee’s view, the Government is also  aware of the problematic situation at stake, as illustrated by different parts of its  submissions made in response to the request for immediate measures, in which it  - 3 - states: “there is room for improvement at various levels, (…) making explicit  agreements between municipalities and institutions providing shelter, and providing  better instructions for staff”; “According to the State Secretary, municipalities are  apparently failing in practice to fulfill their statutory obligation to make community  shelter accessible nationwide to anyone who needs it. […M]unicipalities should be  ensuring that those entitled to shelter have access to it, even if they have no ties to a  given region”; “if necessary, the State Secretary will also facilitate guidelines for  institutions that provide shelters, and he will encourage these institutions and  municipalities to clarify the agreements in place with regard to the local connection”;  “in the present case, the Government acknowledges that the situation addressed by  the complaint is less than satisfactory and, in addition, is taking measures to improve  the situation”. The Committee notes this to mean that, under the margin of  appreciation concerning immigration policy, as well as under the domestic legal  standards, it is possible to find solutions in order to ensure access to shelter. 4. Under these conditions, even when taking into account the  developments highlighted by the Government, the Committee cannot accept the  invitation to strike the complaint off the list of pending complaints (Rule 39 of the  Committee’s Rules) nor “to postpone its consideration of the merits of the complaint  at least until after a follow-up review has been carried out”. In this context, the  Committee considers necessary to indicate immediate measures. 5. For these reasons, the Committee,  INVITES THE RESPONDENT GOVERNMENT TO TAKE THE IMMEDIATE  MEASURES INDICATED BELOW: - Adopt all possible measures with a view to avoiding serious, irreparable injury to  the integrity of persons at immediate risk of destitution, through the  implementation of a co-ordinated approach at national and municipal levels with a  view to ensuring that their basic needs (shelter) are met; and - Ensure that all the relevant public authorities are made aware of this decision. Requests the Executive Secretary to notify the complainant organisation and the  Respondent State of the present decision, and to publish the decision on the Internet  site of the Council of Europe
+
+---
+
+[ADMISSIBILITY;MERITS] cc-85-2012-dadmissandmerits — cc-85-2012-dadmissandmerits
+State Party: SWE
+SUBMISSIONS OF THE PARTIES
+A – The complainant trade unions
+8. The complaint alleges that the legislative amendments made in April 2010
+(so called “Lex Laval”), following the Government’s proposal No. 2009/10:48, to
+the Co-determination Act (1976:580) and the Foreign Posting of Employees Act
+(1999:678), in the aftermath of the judgment of the Court of Justice of the
+European Union (“CJEU”) of 18 December 2007, Case C-341/05 - Laval un
+Partneri Ltd. v. Svenska Byggnadsarbetareförbundet, Svenska
+Byggnadsarbetareförbundets avdelning 1, Byggettan and Svenska
+Elektrikerförbundet (“the Laval case”), violate Articles 4, 6 and 19§4 of the Charter.
+9. LO and TCO point out that the above-mentioned legislative amendments:
+- do not promote the use of collective agreements, rather the opposite, thus
+constitute an infringement of Article 6§2 of the Charter;
+- represent a severe restriction on the right to industrial action, which cannot
+be said to be in line with Article G, and therefore constitute an infringement
+of Article 6§4 of the Charter;
+- restrict the content of the collective agreements that Swedish trade unions,
+with the backing of a possibility to take collective action, can ask the
+employers of posted workers to sign, to minimum standards and to certain
+subject matters. In this respect, the complainant trade unions claim that the
+Swedish State effectively denies posted workers equal treatment with
+respect of remuneration, other employment conditions and the enjoyment of
+the benefits of collective bargain on the same terms as nationals and
+conclude that the Swedish State is thus in violation of Article 19§4 a and b
+of the Charter.
+10. The complaint also alleges that the changes made in December 2009 to the
+Foreign Branch Offices Act (1992:160) and the Foreign Branch Offices Ordinance
+(1992:308), which removed for companies within the European Economic Area
+(“EEA”) the obligation to have a legal representative in Sweden when they conduct
+economic activities in Sweden, violate Articles 4, 6 and 19§4 of the Charter on the
+ground that the above-mentioned changes are contrary to the State’s duty to
+promote collective agreements and secure for migrant posted workers treatment
+not less favourable than that of nationals with respect to the enjoyment of the
+benefits of collective bargaining. More specifically, the complainant trade unions
+argue that the above-mentioned changes, adopted in order to implement Directive
+2006/123/EC on services in the internal market, undermine the possibility for
+establishing collective agreements because, as regards EEA, they force Swedish
+trade unions to establish contacts with employers abroad.
+- 4 -
+B – The respondent Government
+11. The Government considers that the changes made, on the one hand, to the
+Co-determination Act (1976:580) and the Foreign Posting of Employees Act
+(1999:678), and, on the other hand, to the Foreign Branch Offices Act (1992:160),
+do not violate Articles 4, 6 and 19§4 of the Charter.
+12. Moreover, the Government draws the attention of the Committee on a
+number of new legislative initiatives regarding posted workers temporarily in
+Sweden.
+
+---
+
+[Observation/Statement] 2015_163_05 — 2015_163_05
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+16. Article 19 paragraph 6 – housing requirements 
+The Committee recalls that restrictions on family reunion which take the form of requirements 
+for sufficient or suitable accommodation to house family members should not be so restrictive as 
+to prevent any family reunion (Conclusions IV (1975), Norway). The Committee considers that 
+states are entitled to impose such accommodation requirements in a proportionate manner so as 
+to protect the interests of the family. Nevertheless, taking into account the obligation to facilitate 
+family reunion as far as possible under Article 19 paragraph 6, States Parties should not apply such 
+requirements in a blanket manner which precludes the possibility for exemptions to be made in 
+respect of particular categories of cases, or for consideration of individual circumstances. 
+The Committee considers that restrictions on the exercise of the right to family reunion should be 
+subject to an effective mechanism of appeal or review, which provides an opportunity for 
+consideration of the individual merits of the case consistent with the principles of proportionality 
+and reasonableness.
+
+---
+
+[Observation/Statement] XX-4_035_05 — XX-4_035_05
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+16. Article 19 paragraph 6 – housing requirements 
+The Committee recalls that restrictions on family reunion which take the form of requirements 
+for sufficient or suitable accommodation to house family members should not be so restrictive as 
+to prevent any family reunion (Conclusions IV (1975), Norway). The Committee considers that 
+states are entitled to impose such accommodation requirements in a proportionate manner so as 
+to protect the interests of the family. Nevertheless, taking into account the obligation to facilitate 
+family reunion as far as possible under Article 19 paragraph 6, States Parties should not apply such 
+requirements in a blanket manner which precludes the possibility for exemptions to be made in 
+respect of particular categories of cases, or for consideration of individual circumstances. 
+The Committee considers that restrictions on the exercise of the right to family reunion should be 
+subject to an effective mechanism of appeal or review, which provides an opportunity for 
+consideration of the individual merits of the case consistent with the principles of proportionality 
+and reasonableness.
+
+---
+
+[MERITS] cc-203-2021-dmerits — cc-203-2021-dmerits
+State Party: BEL
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+13. FEANTSA requests the Committee to find that the situation in Belgium is in
+violation of Articles 11, 16, 17, 19§4.c and 30 read alone and in conjunction with Article
+E of the Charter on the ground that the measures taken to the realise the right to
+housing of vulnerable groups in the Flemish Region are insufficient. More specifically,
+- 4 -
+FEANTSA alleges that there is a shortage of social housing and that other housing
+support measures for vulnerable households are insufficient, that certain eligibility
+conditions for social housing are discriminatory, that vulnerable households are forced
+to live in inadequate rental dwellings, that the practical implementation of the
+prohibition of discrimination as regards access to rental dwellings is deficient, and that
+the measures taken to prevent and reduce homelessness are insufficient.
+B – The respondent Government
+14. The Government invites the Committee to find the complaint unfounded, as it
+has taken sufficient measures to ensure the progressive realisation of the right to
+housing for vulnerable groups. The Government also considers that the eligibility
+requirements for social housing are based on objective and reasonable grounds and
+that it has ensured the practical implementation of the prohibition of discrimination
+through awareness raising measures and by encouraging self-regulation in the real
+estate sector.
+
+---
+
+[Observation/Statement] I_Ob_-67/Ob — I_Ob_-67/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 10
+Statement of interpretation on Article 19 paragraph 10 
+As this provision relates solely to extending the protection and assistance embodied in the other 
+paragraphs of Article 19 to self-employed workers, it is important that the following comments 
+should be considered not in isolation, but together with those made on each of the other 
+paragraphs of Article 19.  Hence, any statement that a particular state has fulfilled its obligations 
+deriving from Paragraph 10 is valid only in so far as the Committee has been able to reach a like 
+conclusion in respect of the other paragraphs also.
+
+---
+
+[Observation/Statement] II_Ob_-14/Ob — II_Ob_-14/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+Statement of interpretation on Article 19 paragraph 4 
+When examining the second biennial reports presented by the Contracting States concerned, the 
+Committee had occasion to interpret the import of this paragraph in the light of the following 
+passages quoted from it: "insofar as such matters are regulated by law or regulations or are 
+subject to the control of administrative authorities". In this connection, the Committee desired to 
+make clear that if, in a given State, the matters in question were not covered by legislation or 
+regulations, nor subject to the control of the administrative authorities of that State, the latter 
+could not be regarded as failing to comply with the provisions of the said paragraph.
+
+---
+
+[MERITS] cc-64-2011-dmerits — cc-64-2011-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A. – The complainant organisation
+6. The Forum alleges that the degrading living conditions in Travellers’ stopping
+places and Roma camps, the way in which they are being evicted from these and the
+overall difficulties they face in actually acquiring housing of an adequate standard
+and affordable cost are contrary to Article 31 and/or Article E taken in conjunction
+therewith and of Article 16 with regard to the right to housing of Traveller and Roma
+families.
+7. The Forum also argues that the expulsions of Roma of Romanian and
+Bulgarian origin are contrary to Article 19§8 and/or Article E taken in conjunction
+there with because these expulsions are aimed primarily at Roma of Romanian and
+Bulgarian origin.
+8. Lastly, the Forum maintains that the law that applies to Travellers is contrary
+to Article 30 and/or Article E taken in conjunction with this provision because of the
+different requirements they must fulfil to exercise their right to vote.
+B – The Government
+9. The Government, considering the Forum’s complaint imprecise and
+unsubstantiated, asks the Committee to find that there has been no violation of
+Articles 16, 19§8, 30 and 31 taken in conjunction with Article E of the Charter on the
+ground either that specific statutory measures have been taken in compliance with
+the Charter or that it is determined to improve Travellers’ and Roma’s access to the
+rights conferred on them by the Charter.
+
+---
+
+[MERITS] cc-58-2009-dmerits — cc-58-2009-dmerits
+State Party: ITA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. COHRE alleges that the situation of Roma and Sinti in Italy amounts to a
+violation of Articles 16, 19§1, 19§4.c, 19§8, 30, 31§1, 31§2 and 31§3 of the
+Revised Charter, as well as a violation of Article E taken in conjunction with
+each of these provisions.
+10. In its written submissions the complainant organisation had also alleged
+a violation of Article 19§7. However, during the public hearing, responding to a
+question by the Committee, the counsel of COHRE decided not to maintain the
+specific allegation based on Article 19§7. She in fact clarified that the issue
+concerning legal proceedings was linked to the lack of guarantees in relation to
+forced evictions under Article 31§2.
+11. COHRE, in particular, asks the Committee to find that:
+ the adoption of “Pacts for Security” (as of November 2006) and of so called
+“Nomad” state of emergency Decrees (as of May 2008) and their
+implementing Orders and Guidelines constitute deliberate retrogressive
+steps which fail to address the violations found by the Committee in
+Complaint No. 27/2004 and in subsequent conclusions relating to the right to
+housing of Roma and Sinti in Italy;
+ both de facto and de jure segregation regarding the housing of Roma and
+Sinti, as well as obstacles to gain or retain legal status for Roma and Sinti,
+have worsened their living conditions, whereas the Revised Charter requires
+a coordinated approach to combat poverty and social exclusion;
+ furthermore, the policy and practice of segregating Roma and Sinti families
+in “ghettos” by using discriminatory identification procedures, denies them
+access to adequate housing and protection of family life;
+ reference to “nomads” as a threat to national security has contributed to the
+racist and xenophobic propaganda relating to emigration and immigration of
+Roma and Sinti. As a result, Roma and Sinti migrants have been deprived of
+protection and assistance notably as regards access to housing and in
+cases of forced evictions from their housing or expulsions from the territory.
+B – The Government
+12. The Government asks the Committee to find that the situation of Roma
+and Sinti in Italy does not give rise to a violation of the Revised Charter as the
+Italian authorities have allocated resources and taken concrete measures to
+guarantee effectively Article E combined with Articles 16, 19, 30 and 31.
+4
+
+---
+
+[MERITS] cc-63-2010-dmerits — cc-63-2010-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A. – The complainant organisation
+6. The COHRE alleges that the situation of Roma in France deteriorated
+significantly following the announcement on 21 and 28 July 2010 by the President of the
+French Republic that a new concerted policy of forced eviction of so-called unlawful
+camps and mass expulsions from France was to be implemented.
+7. In COHRE’s view, the forced evictions and the mass expulsions which were
+carried out during the summer of 2010 took place against a background of coercion and
+violence, amounting to a violation of Articles 31§2 and 19§8 of the Revised Charter, as
+well as a violation of Article E taken in conjunction with each of these provisions.
+8. Moreover, since the circular of 5 August 2010 addressed to police chiefs by the
+Director of the Minister of the Interior's private office, instructed them to evict the
+unlawful Roma settlements as a priority, the COHRE considers that the situation was
+characterised by a clear intention to discriminate against Roma, amounting to a violation
+of Article E taken in conjunction with Articles 31§2 and 19§8.
+B – The Government
+9. The Government asks the Committee to find that there has been no violation of
+the Charter because the expulsion of Roma from France was based on strictly individual
+decisions and, since they were in the country unlawfully, the Charter provisions on the
+right to housing were not applicable to them.
+10. The Government also draws the Committee's attention to the fact that the circular
+of 5 August 2010 has been replaced by a new circular of 13 September 2010, signed by
+the Minister of the Interior, in which all reference to Roma has been deleted.
+11. Finally, the Government also states that the evictions and expulsions of Roma in
+the summer of 2010 were declared to be compatible with European Union law by the
+European Commission.
+
+Answer:

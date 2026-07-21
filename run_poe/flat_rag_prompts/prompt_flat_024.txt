@@ -1,0 +1,1763 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I am a zero-hours contract warehouse worker in Leicester, UK, in 2018. In busy periods I work up to 50 hours a week, but in quiet periods I may receive no hours at all. I receive no paid sick leave, no guaranteed holiday pay and my schedule changes at 24 hours' notice, making consistent childcare arrangements impossible. Despite working very long hours in peak weeks, my annual income keeps me below the poverty line. Does the European Social Charter say anything about protecting people who are in employment but remain in poverty because of precarious contract structures?"
+
+Context:
+[doc_section] Part_II_Art_27_Para_1_b — Sub-paragraph b
+to take account of their needs in terms of conditions of employment and social security;
+
+---
+
+[doc_section] Part_II_Art_2_Para_3 — Paragraph 3
+to provide for a minimum of four weeks' annual holiday with pay;
+
+---
+
+[doc_section] Part_II_Art_2_Para_1 — Paragraph 1
+to provide for reasonable daily and weekly working hours, the working week to be progressively reduced to the extent that the increase of productivity and other relevant factors permit;
+
+---
+
+[doc_section] Part_II_Art_20_Para_c — Paragraph c
+terms of employment and working conditions, including remuneration;
+
+---
+
+[doc_section] Part_I_Point_30 — Point 30
+Everyone has the right to protection against poverty and social exclusion.
+
+---
+
+[doc_section] Part_II_Art_2_Para_6 — Paragraph 6
+to ensure that workers are informed in written form, as soon as possible, and in any event not later than two months after the date of commencing their employment, of the essential aspects of the contract or employment relationship;
+
+---
+
+[doc_section] A_96_3 — Appendix to: Article 2, paragraph 6
+Parties may provide that this provision shall not apply:  a. to workers having a contract or employment relationship with a total duration not exceeding one month and/or with a working week not exceeding eight hours;  b. where the contract or employment relationship is of a casual and/or specific nature, provided, in these cases, that its non-application is justified by objective considerations.
+
+---
+
+[doc_section] Part_II_Art_7_Para_7 — Paragraph 7
+to provide that employed persons of under 18 years of age shall be entitled to a minimum of four weeks' annual holiday with pay;
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-4/Ob — Conclusions XIV-2 - Statement of interpretation - Article 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 3
+Observation
+Article 3, which requires of the Contracting Parties that they guarantee the right to safe and 
+healthy working conditions, protects individuals’ right to physical and mental integrity at work. 
+Its purpose is related to that of Article 2 of European Convention on Human Rights and 
+Fundamental Freedoms which recognises the right to life. Article 3 provides that this right be 
+ensured by requiring Contracting Parties to agree to three undertakings:
+―  to issue health and safety regulations;
+―  to provide for measures of supervision of the enforcement of these regulations;
+―  to consult employers’ and workers’ organisations on measures to improve industrial safety 
+and health.
+Article 3 para. 1 
+Article 3 para. 1 requires the Contracting Parties to issue regulations on health and safety at 
+work. In order to be in conformity with the Charter, the regulations in force should meet 
+requirements as to their content and personal scope.
+The regulations should provide for preventive and protective measures against most of the risks 
+provided in the international technical reference standards
+The Committee considers that reference to Community law is now necessary in this field, in 
+particular in the light of Directive 89/391/EEC which establishes the framework and principles 
+of the protection of workers’ health and safety and serves as a basis for a large number of more 
+specific directives.
+Consequently, the Committee has at its disposal a very complete set of international technical 
+reference standards which can be of use for defining and listing the main risks and occupations 
+concerning which regulations should provide for protection and prevention measures in order to 
+comply with Article 3 para. 1 of the Charter. Aware of the particularly changing nature in this 
+field with the progress made in technology, ergonomics and medicine, the Committee will 
+explain the new areas to which it will turn its attention each time it examines Article 3.
+Currently, the areas in which supervision is conducted are the following:
+Establishment, alterations and upkeep of workplaces — Work equipment
+―  Workplaces and equipment, in particular the protection of machines, manual handling of 
+loads, work with display screen equipment
+―  Hygiene (Commerce and Offices)
+―  Maximum Weight
+―  Air Pollution, Noise and Vibration
+―  Personal protective equipment
+―  Safety and/or health signs at work.
+Hazardous agents and substances
+―  Chemical, physical and biological agents in particular carcinogens, including: white lead 
+(painting), benzene, asbestos, vinyl chloride monomer, metallic lead and its ionic compounds, 
+ionizing radiation;
+―  Control of major accident hazards involving dangerous substances
+Risks connected with certain sectors or activities
+―  Marking of weight (packages transported by vessels)
+―  Protection of dockers against accidents
+―  Dock Work
+―  Building Safety Provisions, temporary or mobile construction sites
+―  Mines, mineral through drilling and underground mineral extracting industries
+―  Ships and fishing vessels
+―  Prevention of Major Industrial Accidents
+Risks connected with certain vulnerable categories of workers
+The protection of health and safety for certain categories of workers calls for special provisions:
+—   The Committee notes that there have been substantial changes in the characteristics of the 
+active population over the past years, and in particular an increased use of insecure types of 
+employment (temporary and fixed-term employment and self-employment). It observes that 
+these workers are more subject to a combination of risks in terms of health and safety, related 
+both to the nature of the work they are asked to perform (often in the building and industrial 
+sectors) and to their statute.
+This explains why the Committee decided to pay attention to the situation of workers in insecure 
+employment or working under fixed-term contracts.
+Risks connected with the organisation of work.
+These include prescriptions on working hours, weekly rest periods, paid leave, etc, covered as 
+such by Article 2, of which the aim is to protect the health and safety of workers, similarly to 
+Article 3.
+Regulations should provide for preventive and protective measures without any major gap
+Protection against asbestos
+International technical reference standards are ILO Convention No. 162 of 1986 on asbestos 
+(ratified by seven Contracting Parties to the Charter) and Community Directive 83/477 on the 
+protection of workers from the risks related to exposure to asbestos at work, amended by 
+Directive 91/382. The Committee also notes that the Parliamentary Assembly of the Council of 
+Europe adopted a recommendation on the dangers of asbestos for workers and the environment 
+(Recommendation No. 1369 (1998).
+The Committee concentrated its examination on the following measures:
+Threshold levels for exposure. The ILO Convention and the Directive oblige exposure to 
+asbestos to be reduced to the lowest levels and provide for the prescription of limits to exposure. 
+The Directive sets them at 0.6 fibres per cm² for chrysolite (ribbon fibres considered only 
+slightly dangerous) and at 0.3 fibres per cm² for the other types of asbestos. It also notes that the 
+ILO Convention requires limits to be revised and periodically updated to match technological 
+progress and developments in technical and scientific knowledge.
+The Committee considers that in order to comply with Article 3 para. 1, limits to exposure 
+should be at least equal to or lower than the limits set out in the Directive. In this respect it 
+observes that during the reference period, this was in fact the case in all the member states of the 
+European Union except Greece. 
+Measures of prohibition. The ILO Convention and the Directive prohibit asbestos spraying in 
+any form whatsoever. The ILO Convention also requires that where necessary and technically 
+possible, legislation should provide for the replacement by other less toxic materials or the 
+partial prohibition of the use of asbestos. At all events, the use at workplaces of asbestos in one 
+of its most harmful forms (crocidolite) should be prohibited. The Parliamentary Assembly’s 
+Recommendation states that asbestos must be eliminated where technical knowledge allows.
+The Committee holds that the total prohibition of asbestos is a measure which will ensure that 
+the right provided under Article 3 para. 1 of the Charter is more effectively guaranteed. It notes 
+from the information at its disposal that France, the Netherlands, Italy, Denmark, the United 
+Kingdom, Germany, Finland and Sweden have taken measures of general prohibition of 
+asbestos. These measures are very different, varying according to the scope of the ban (use, 
+handling, import, export, sale and manufacture), the exceptions allowed and the type of fibres 
+prohibited.
+In addition, bearing in mind the importance of this issue in the light of the right to health of the 
+population (Article 11 of the Charter), the Committee requests whether measures have been 
+taken to draw up an inventory of all contaminated buildings and materials.
+Protection against ionising radiation
+The Committee considers that effective protection against the risks related to ionising radiation 
+requires that the maximum levels prescribed in 1990 by the International Commission on 
+protection against radiation be respected and invites Parties which are members of the European 
+Union and parties to the Agreement on the European Economic Area that have not yet adjusted 
+their legislation according to these levels to do so in the framework of Directive 96/29/Euratom.
+The Committees points out that Article 3 of the revised Charter contains a requirement of 
+coherent risk prevention policy, such as reducing to the minimum the causes of risks inherent in 
+the working environment and providing for the institution of health services at work for all 
+workers. This will enable the Committee to focus on such prevention factors as the training and 
+informing of workers, the medical supervision of workers and the organisation of that 
+supervision, etc.
+All workers, regardless of their category and the sector of activity in which they are occupied, 
+must be protected
+As Article 33 does not apply, this aspect of Article 3 has always been systematically monitored 
+by the Committee and has led to negative conclusions in certain cases, generally connected with 
+a lack of adequate protection for the self-employed. The Committee recalls that it has recognised 
+that, "given the difference in the conditions in which an employee and a self-employed worker 
+carry out their activities, there may, to a certain extent, have to be different rules for applying 
+safety and health requirements. However, the objective of providing a safe and healthy working 
+environment must be the same for both employed and self-employed workers, and the 
+regulations and their enforcement must be adequate and suitable in view of the work being done" 
+(inter alia, Conclusions XIII-4, p. 342).
+
+---
+
+[doc_section] Part_II_Art_19_Para_4_a — Sub-paragraph a
+remuneration and other employment and working conditions;
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-5/Ob — Conclusions XIV-2 - Statement of interpretation - Article 3 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 3 paragraph 3
+Observation
+Article 3, which requires of the Contracting Parties that they guarantee the right to safe and 
+healthy working conditions, protects individuals’ right to physical and mental integrity at work. 
+Its purpose is related to that of Article 2 of European Convention on Human Rights and 
+Fundamental Freedoms which recognises the right to life. Article 3 provides that this right be 
+ensured by requiring Contracting Parties to agree to three undertakings:
+―  to issue health and safety regulations;
+―  to provide for measures of supervision of the enforcement of these regulations;
+―  to consult employers’ and workers’ organisations on measures to improve industrial safety 
+and health.
+Article 3 para. 3 
+The requirement to consult the social partners is restricted to "measures aimed at improving 
+safety and health at work". An important change is introduced by the revised Social Charter on 
+this point: the obligation to consult employers’ and workers’ organisations will now apply to all 
+the questions dealt with in Article 3, which means that the social partners should be consulted in 
+order to determine, implement and periodically review the "coherent national policy in matters of 
+safety and health of workers and the working environment" which is the aim of Article 3 para. 1 
+of the revised Charter.
+Observance of Article 3 para. 3 must be ensured at both the national and enterprise levels.
+Consultation at enterprise level
+The Committee considers that in setting up a specialist body representing workers’ interests, 
+which employers could consult in respect of health and safety measures, the right provided under 
+Article 3 para. 3 of the Charter is more effectively guaranteed.
+
+---
+
+[doc_section] Part_II_Art_20_Para_a — Paragraph a
+access to employment, protection against dismissal and occupational reintegration;
+
+---
+
+[Observation/Statement] I_Ob_-6/Ob — Conclusions I - Statement of interpretation - Article 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2
+Statement of interpretation on Article 2 
+Article 2 of the Charter covers matters (hours of work, rest, holidays, etc.) which were among the 
+original concerns of the labour movement and among the early standards established by 
+international labour law.  In this Article the Contracting Parties who have accepted it undertake 
+too ensure the effective exercise of the right to just conditions of work by applying five groups of 
+measures providing for reasonable working hours, for paid public holidays as part of the 
+conditions of employment, for at least two weeks’ annual holiday with pay, for additional paid 
+holidays or reduced working hours for workers engaged in dangerous or unhealthy occupations 
+and for the establishment of a weekly rest day.  These five points are laid down in the five 
+paragraphs which constitute Article 2.  The first paragraph calls for a dynamic interpretation 
+since it stipulates a progressive reduction in the daily and weekly working hours.
+A study of the first reports submitted by the governments concerned, in accordance with Article 
+21, satisfied the Committee that, on the whole, the Contracting States comply with Article 2.  
+The Committee found nonetheless that the standards laid down in Article 2 appear to have been 
+achieved in very varying degrees in different branches of industry and different sectors of the 
+economy; this may be explained by variations in the extent to which the trade unions have 
+extended their influence.  In the same connection, but on a different level, it should be noted that, 
+of the five States with whose reports these "Conclusions" are concerned, only two have accepted 
+Article 2 in its entirety.
+The Committee also noted that on a rather large number of points, notably in the matter of annual 
+holidays (Article 2 paragraph 3), the first reports submitted by governments gave inadequate information, 
+so that it was not always in a position to say definitely whether or not a Contracting State was in 
+fact fulfilling the undertakings deriving from one or other of the five paragraphs of Article 2.
+The uncertainty created by this lack of precise information was also one of the reasons why the 
+Committee concentrated its attention on the most important problems when studying the first 
+governmental reports.  This does not mean, however, that the questions passed over on this 
+occasion may not be taken up again when subsequent reports are considered.  Where Article 2 is 
+concerned, one of these questions will no doubt be whether or not annual holiday may be 
+interrupted by a period of sick leave.
+As for Paragraph 1 the meaning of the term "reasonable" confronted the Committee with a 
+problem of interpretation; the question will be dealt with in greater detail hereunder.
+
+---
+
+[doc_section] Part_I_Point_24 — Point 24
+All workers have the right to protection in cases of termination of employment.
+
+---
+
+[doc_section] Part_I_Point_2 — Point 2
+All workers have the right to just conditions of work.
+
+---
+
+[doc_section] Part_I_Point_4 — Point 4
+All workers have the right to a fair remuneration sufficient for a decent standard of living for themselves and their families.
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-1/Ob — Conclusions XIV-2 - Statement of interpretation - Article 2 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 1
+Observation
+The Committee recalls that the aim of Article 2 para. 1 is to "protect workers’ health and safety 
+of workers ― hence their lives ― without neglecting more general interests, particularly 
+economic ones" (Third report on certain provisions of the Charter which have not been accepted, 
+p. 11). In order to meet the requirements of Article 2 para. 1, Contracting Parties must set a 
+reasonable length to daily and weekly working time through legislation or regulations, collective 
+agreements or any other obligatory means involving supervision by an appropriate authority. In 
+addition, again in the Third report on certain provisions of the Charter which have not been 
+accepted, the Committee stated that working hours are assessed "by taking into account not only 
+normal working hours but also overtime, which should therefore also be regulated in the sense 
+that it should not be left to the discretion of the employer or the worker; the utilisation and/or the 
+length of overtime should be limited in order to avoid exposing the worker to the risks of 
+accidents at the end of a working day."
+When examining national reports, the Committee cannot give an opinion in the abstract on which 
+daily and weekly working hours are reasonable over a given period in time. It recalls that it has 
+held that what is reasonable under the Charter varied from place to place and from time to time. 
+Moreover, the progressive reduction of working hours depends on "the increase of productivity 
+and other relevant factors". Such other factors are the nature of the work, including the risks to 
+which the workers’ safety and health are exposed. As the Committee has pointed out on many 
+occasions, risks are higher for workers occupied for long hours over a considerable period of 
+time.  (…)
+The Committee considers that the conditions laid down in the relevant legislation are too general 
+and notes that there is no limit as to the sectors in which these measures may be provided. This 
+provision therefore appears to the Committee to be a risk to the health and safety of workers. It 
+also finds that even if a reasonable limit is set to weekly working hours, this cannot compensate 
+the fact that on a given day, hours may be above the authorised maximum.
+In recent years, statutory provisions introducing or authorising the flexibility of working time 
+entailing the averaging of working hours over periods of over a week have been adopted in many 
+Contracting Parties. The Committee considers that these measures are not as such in breach of 
+the Charter.
+Assessment of the conformity of schemes for flexible working hours with Article 2 para. 1 will 
+depend on a series of factors.
+Firstly, the maximum daily and weekly limits referred to above must not be exceeded, in any 
+event.
+Moreover, a legal framework must lay down rules which serve as the basis for flexibility 
+measures. If measures are introduced through collective agreements, the Committee ascertains at 
+what level these agreements have been signed.
+The Committee requires more safeguards if the flexible working hours have been agreed upon in 
+collective agreements reached at the enterprise level.
+It also takes into account the reference periods for the averaging of working hours: periods that 
+do not exceed four to six months are accepted, and periods of up to a maximum of one year may 
+also be acceptable in exceptional circumstances.
+For the purpose of protecting the private and family life of workers, the Committee attaches 
+importance to the fact that they must be clearly and duly informed about any changes to their 
+working hours.
+The Committee examines the situation of workers "on call" or working discontinuous hours 
+under this provision. It also recalls that adequate protection must be afforded to part-time 
+workers.
+The role played by the Labour Inspection in supervising that regulations and agreements on 
+working hours are observed is a factor taken into account by the Committee in its assessment of 
+whether a given country’s system for flexible working hours is acceptable for the purposes of 
+Article 2 para. 1 of the Charter.
+
+---
+
+[doc_section] Part_II_Art_4_Para_1 — Paragraph 1
+to recognise the right of workers to a remuneration such as will give them and their families a decent standard of living;
+
+---
+
+[doc_section] Part_I_Point_25 — Point 25
+All workers have the right to protection of their claims in the event of the insolvency of their employer.
+
+---
+
+[doc_section] Part_I_Point_3 — Point 3
+All workers have the right to safe and healthy working conditions.
+
+---
+
+[Observation/Statement] I_Ob_-70/Ob — Conclusions I - Statement of interpretation - Article 2 paragraph 5 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 5
+Statement of interpretation on A rticle 2 paragraph 5 
+In addition, the Committee interpreted this paragraph in the same way as Article 2 (3) on the 
+question of foregoing holidays. In view of the need to protect workers, the Committee decided 
+that here too it would be inconsistent with the Charter to allow a worker to forego his weekly rest 
+period, without predjucide to the possibility of allowing for a compensatory period.
+
+---
+
+[doc_section] A_96_21_3 — Appendix to: Article 25
+The workers' claims covered by this provision shall include at least:  a. the workers' claims for wages relating to a prescribed period, which shall not be less than three months under a privilege system and eight weeks under a guarantee system, prior to the insolvency or to the termination of employment;  b. the workers' claims for holiday pay due as a result of work performed during the year in which the insolvency or the termination of employment occurred;  c. the workers' claims for amounts due in respect of other types of paid absence relating to a prescribed period, which shall not be less than three months under a privilege system and eight weeks under a guarantee system, prior to the insolvency or the termination of the employment.
+
+---
+
+[Observation/Statement] I_Ob_-17/Ob — Conclusions I - Statement of interpretation - Article 4 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 2
+Statement of interpretation on Article 4 paragraph 2 
+The principle established in this paragraph is based on the assumption that work performed in 
+special circumstances and outside normal working hours requires increased effort on the part of 
+the worker.
+Not only must the worker receive payment for overtime, therefore, but also the rate of such 
+payment must be higher than the normal wage rate.  The Committee noted that Paragraph 2 
+allows for exceptions and that in some countries overtime may be compensated by the granting 
+of additional leave, in particular for domestic staff.
+The term "overtime" is generally taken to include work thus performed outside or in addition to 
+normal working hours.
+The Committee found that normal night work as well as shift work at night is sometimes 
+regarded as overtime.  Finally, the Committee noted that the precise definition of what is 
+understood by overtime differs slightly from one country to another.
+
+---
+
+[doc_section] Part_I_Point_26 — Point 26
+All workers have the right to dignity at work.
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-2/Ob — Conclusions XIV-2 - Statement of interpretation - Article 2 paragraph 5 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 5
+Observation
+The aim of Article 2 para. 5, which is to protect the health and safety of workers by guaranteeing 
+a weekly rest period which corresponds as far as possible with the day of the week recognised as 
+a rest day by tradition or custom (Sunday in all the Contracting Parties to the Charter). The 
+Committee has also stated that this provision allows for the rest to be taken on a day other than 
+Sunday, where the type of activity so requires or for reasons of an economic nature. The 
+Committee insists on the fact that at all events, another day of rest during the week must be 
+provided for.
+The Committee has made clear that the possibility for those concerned to waive their right to 
+weekly rest periods is not in compliance with the Charter. However, it considered in the latter 
+case, where weekly rest is postponed, that the situation is not in breach of the Charter, as two 
+days’ rest are provided for following twelve consecutive days’ work. The Committee has 
+nevertheless observed that twelve consecutive working days before a rest period is a maximum.
+
+---
+
+[Observation/Statement] 2008_Ob_7/Ob — Conclusions 2008 - Statement of interpretation - Article 25 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 25
+Interpretative Statement on Article 25
+Certain categories of employees may, exceptionally, be excluded from Article 25 protection 
+because of the special nature of their employment relationship. However, it is for the Committee 
+to determine on each occasion whether the nature of the employment relationship warrants such 
+an exclusion. Under no circumstances may this be a reason for the exclusion of part-time 
+employees and employees on fixed-term or other temporary contract.
+
+---
+
+[MERITS] cc-66-2011-dmerits — Decision on the merits: General Federation of employees of the national electric power corporation (GENOP-DEI) / Confederation of Greek Civil Servants Trade Unions (ADEDY) v. Greece, Collective Complaint No. 66/2011
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+8. GENOP-DEI and ADEDY, referring to Act No. 3863 of 15 July 2010,
+contended that:
+- Article 74§9, insofar as it allows fixed-term “special apprenticeship contracts” to be
+concluded between employers and individuals aged 15 to 18, without regard for the
+main safeguards provided for by labour and social security law, in particular as
+regards the employment and training of young people, is in breach of Articles 1§1,
+7§2, 7§7, 7§9, 10§2 and 12§2 of the 1961 Charter;
+- Article 74§8, which allows employers to pay new entrants to the labour market aged
+under 25 a rate of 84% of the minimum wage or daily wage, is in breach of Article
+4§1, taken in conjunction with Article 1§2 of the 1961 Charter, because it takes no
+account of differences between the persons concerned, discriminates on the basis of
+age, and fails to guarantee them a fair wage and a decent standard of living.
+B – The respondent Government
+9. The Government asks the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[Observation/Statement] XII-2_Ob_-2/Ob — Conclusions XII-2 - Statement of interpretation - Article 2 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 3
+Observation
+The Committee recalled the fundamental importance of the right to an annual holiday guaranteed 
+by Article 2 para. 3, which, in accordance with its consistent case-law, cannot be waived.  As a 
+result, Article 2 para. 3 requires that a worker who is incapacitated for work by reason of illness 
+or injury during all or part of his/her annual holiday must be entitled to take at some other time 
+the days thereby lost, at least insofar as is necessary to guarantee the worker the two week annual 
+holiday provided for by the Charter.
+This requirement applies in all cases, whether the incapacity commences before or during the 
+holiday period, as well as in cases of employment in which there is a fixed holiday period for all 
+workers in an enterprise.
+
+---
+
+[Observation/Statement] 2010_163_01/Ob — Conclusions 2010 - Statement of interpretation - Article 2 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 2 paragraph 2
+Statement of interpretation on Article 2 paragraph 2: public holidays with pay
+The Committee considers that work performed on a public holiday requires a constraint on the 
+part of the worker, who should be compensated with a higher remuneration than that usually 
+paid. Accordingly, in addition to the paid public holiday, work carried out on that holiday must 
+be paid at least double the usual wage. The remuneration may also be provided as compensatory 
+time-off, in which case it should be at least double the days worked.
+
+---
+
+[Observation/Statement] XIX-3_035_01/Ob — Conclusions XIX-3 - Statement of interpretation - Article 2 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 2 paragraph 2
+Statement of interpretation on Article 2 paragraph 2: public holidays with pay
+The Committee considers that work performed on a public holiday requires a constraint on the 
+part of the worker, who should be compensated with a higher remuneration than that usually 
+paid. Accordingly, in addition to the paid public holiday, work carried out on that holiday must 
+be paid at least double the usual wage. The remuneration may also be provided as compensatory 
+time-off, in which case it should be at least double the days worked.
+
+---
+
+[Observation/Statement] I_Ob_-16/Ob — Conclusions I - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1 
+As interpreted by the Committee, this provision which obliges Contracting States to take 
+appropriate measures to ensure a decent standard of living for workers and their families, 
+requires those states to make a continuous effort to achieve the objectives set by this provision of 
+the Charter.  This being so, account must be taken of the fact that the socio-economic status of 
+the worker and his family changes and that his basic needs, which at first are centred on the 
+provision of purely material basic necessities such as food and housing, subsequently move 
+towards concerns of a more advanced and complex nature, such as educational facilities and 
+cultural and social benefits.
+One particular point in this first paragraph relates, moreover, to a question of great importance: 
+methods of fixing wages when these are not provided for by collective agreements or legislation.  
+While all workers are free to decide whether or not to join a union, the Committee noted that the 
+first governmental reports quoted high percentages of non-union workers.  For this reason, the 
+Committee wondered whether these workers were not in fact placed at a disadvantage where the 
+fixing of wage rates was concerned.  It took the view, however, that existing wage procedures 
+did have their effect on the determination of wage levels for non-union workers.  The Committee 
+was unable to express a precise opinion on the basis of the reports submitted and hoped that the 
+second two-yearly reports would provide clarification on this point.
+Generally speaking, moreover, in the absence of adequate information, the Committee was 
+unable to judge from the first governmental reports whether or not the Contracting States 
+fulfilled the obligation arising under this paragraph.
+
+---
+
+[doc_section] Part_I_Point_20 — Point 20
+All workers have the right to equal opportunities and equal treatment in matters of employment and occupation without discrimination on the grounds of sex.
+
+---
+
+[MERITS] cc-170-2018-dmerits — Decision on the merits: Unione sindacale di base (USB) v. Italy, Complaint No.170/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. USB alleges that Italian legislation and case law do not adequately protect
+“socially useful workers” in Sicily and Campania who carry out regular work which
+should be assigned to employees under permanent or fixed-term contracts. A
+permanent or fixed-term contract regime would enable stable employment, earn a
+living through work freely undertaken, sufficient remuneration, and career progress. In
+addition, USB alleges that “socially useful workers” do not enjoy a reasonable period
+of notice of dismissal, the right to protection against termination of their employment
+without a valid reason or to appeal against such termination and request
+compensation.
+10. USB further alleges that this category of workers suffers discrimination in
+comparison with staff on permanent or fixed-term contracts as regards alternative
+social security protection and the right to be granted regular employment status with
+the public administration which uses their services.
+11. In view of this, USB asks the Committee to find that the situation in Italy is in
+breach of Articles 1§1, 1§2, 4§1, 4§4, 5, 6§4, 12§1 and 24 read alone as well as of
+Article E read in conjunction with each of the aforementioned provisions of the Charter.
+B – The respondent Government
+12. The Government states that the situation of “socially useful workers” does not
+correspond to a genuine employment relationship as it does not entail removal from
+the employment lists or mobility lists. According to the Government, “socially useful
+work” is a social safety net used to avoid unemployment and continued use of this
+category of workers is not an abuse of contracts, but a driving force for the gradual
+integration of such workers into the regular labour market.
+13. The Government accordingly requests the Committee to find the complaint
+unfounded in all respects.
+
+---
+
+[MERITS] cc-160-2018-dmerits — Decision on the merits: Confédération Générale du Travail Force Ouvrière (CGT-FO) v. France, Complaint No. 160/2018 and Confédération générale du travail (CGT) v. France, Complaint No. 171/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[MERITS] cc-171-2018-dmerits — Decision on the merits: Confédération Générale du Travail Force Ouvrière (CGT-FO) v. France, Complaint No. 160/2018 and Confédération générale du travail (CGT) . France, Complaint No. 171/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[Observation/Statement] I_Ob_-20/Ob — Conclusions I - Statement of interpretation - Article 4 paragraph 5 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 5
+Statement of interpretation on Article 4 paragraph 5 
+The worker’s right to receive his wages in full had been the subject of long battles in the history 
+of the labour movement.  The Social Charter too was bound to establish the principle that 
+deductions from wages can be authorised only "under conditions and to the extent prescribed by 
+national laws or regulations or fixed by collective agreements or arbitration awards". The 
+Committee pointed out that a Contracting State cannot be regarded as meeting its obligation 
+under the terms of Paragraph 5 unless these conditions and limitations are respected.
+
+---
+
+[Observation/Statement] II_Ob_-5/Ob — Conclusions II - Statement of interpretation - Article 4 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 3
+Statement of interpretation on Article 4 paragraph 3 
+The Committee wished to make it clear that if, in a country which has accepted this undertaking, 
+the full exercise of the right to equal remuneration cannot be ensured for all workers simply 
+through the operation of collective agreements, the State is required to intervene by way of 
+statutory wage-fixing machinery or any other appropriate method.  On this point the Committee 
+had already found that the Charter goes further than ILO Convention No. 100, as is evident from 
+a comparison of the two international instruments, since the Charter included an explicit 
+undertaking to recognise this right, whereas under the ILO Convention the States merely 
+undertake to promote the application of the principle of equal pay for work of equal value and to 
+ensure such application insofar as this is consistent with the methods in operation, for 
+determining rates of remuneration. Moreover, the obligation to ensure enjoyment of this right is, 
+in the Charter, absolute.
+However, the Committee recognised that, while it is possible for a State to require by law, in 
+default of collective agreements, compliance with the rule of equal pay for work of equal value 
+involves comparison and assessment of many complicated factors subject to variation in time 
+and space. Accordingly, the undertaking in Article 4, paragraph 3, could be regarded as being 
+met if, on the one hand, the "equal pay for equal work" rule was established de jure and de facto 
+and, on the other hand, the Contracting Party provided evidence that it had taken all steps in its 
+power to achieve equality of remuneration for work of comparable value.
+
+---
+
+[doc_section] Part_III_Art_B_Para_1 — Paragraph 1
+No Contracting Party to the European Social Charter or Party to the Additional Protocol of 5 May 1988 may ratify, accept or approve this Charter without considering itself bound by at least the provisions corresponding to the provisions of the European Social Charter and, where appropriate, of the Additional Protocol, to which it was bound.
+
+---
+
+[doc_section] Part_IV_Art_B_Para_1 — Paragraph 1
+No Contracting Party to the European Social Charter or Party to the Additional Protocol of 5 May 1988 may ratify, accept or approve this Charter without considering itself bound by at least the provisions corresponding to the provisions of the European Social Charter and, where appropriate, of the Additional Protocol, to which it was bound.
+
+---
+
+[MERITS] cc-56-2009-dmerits — Decision on the merits: Confédération française de l'encadrement CFE-CGC v. France,  Collective Complaint No. 56/2009
+SUBMISSIONS OF THE PARTIES
+A – The complainant trade union
+7. The CFE-CGC, referring in particular to Act No. 2008-789 of 20 August 2008
+on the reform of social democracy and working time (Official Gazette of the French
+Republic of 21 August 2008), claims that:
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to work provided by Article 1§1 of the Revised
+Charter in that it induces an increase in employees’ workload which has a
+detrimental effect on job creation;
+3
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to reasonable working hours provided by Article
+2§1 of the Revised Charter;
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to safe and healthy working conditions provided by
+Article 3 of the Revised Charter by reason of its adverse consequences on
+employees’ health;
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to a fair remuneration provided by Article 4§2 of
+the Revised Charter;
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to equal treatment in matters of employment and
+occupation without discrimination on the grounds of sex provided by Article
+20, the right of workers with family responsibilities to equal treatment
+provided by Article 27 and the right not to be discriminated against in the
+enjoyment of the rights protected by the Revised Charter provided by Article
+E, in that the annual working days system applies only to certain employees
+and violates their rights to reasonable working hours and to a fair
+remuneration.
+B – The Government
+8. The Government concludes that the complaints, which derive from a
+misunderstanding of the articles of the Revised Charter referred to by the
+complainant, are unfounded and asks the Committee to reject the complaint.
+
+THE LAW
+INTRODUCTORY OBSERVATION ON THE RELATIONSHIP BETWEEN
+EUROPEAN UNION LAW AND THE EUROPEAN SOCIAL CHARTER
+29. The Government of Finland submitted observations in which it draws the
+attention of the Committee to Directive 2003/88/EC of the European Parliament and
+of the Council of 4 November 2003 concerning certain aspects of the organisation of
+working time. In respect of another complaint examined in parallel by the Committee
+and which also deals with the annual working time system (CGT v. France,
+complaint No. 55/2009), the French Government considers that the national
+situation is in compliance with the aforementioned Directive and, as a result, that it
+is in conformity with the Charter.
+30. In reply to this argument, the Committee reiterates that the fact that the
+provisions at stake are based on a European Union directive does not remove them
+from the ambit of the Charter (CFE-CGC v. France, complaint No. 16/2003, decision
+on the merits of 12 October 2004, §30; see also, mutatis mutandis, Cantoni v.
+France, judgment of the European Court of Human Rights of 15 November 1996,
+§30).
+31. In this regard, the Committee has already stated that it is neither competent
+to assess the conformity of national situations with a directive of the European
+Union nor to assess compliance of a directive with the European Social Charter.
+However, when member states of the European Union agree on binding measures
+in the form of directives which relate to matters within the remit of the European
+Social Charter, they should – both when preparing the text in question and when
+transposing it into national law – take full account of the commitments they have
+taken upon ratifying the European Social Charter. It is ultimately for the Committee
+to assess compliance of a national situation with the Charter, including when a
+European Union directive has been transposed into domestic law.
+12
+32. The Committee notes that the European Court of Human Rights has already
+found that in certain circumstances there may be a presumption of conformity of
+European Union Law with the European Convention on Human Rights (“the
+Convention”) by reason of a certain number of indicators resulting from the place
+given in European Union law to civil and political rights guaranteed by the
+Convention.
+33. The Committee considers that neither the situation of social rights in the
+European Union legal order nor the process of elaboration of secondary legislation
+would justify a similar presumption – even rebuttable – of conformity of legal texts of
+the European Union with the European Social Charter.
+34. Furthermore, the lack of political will of the European Union and its member
+states to consider at this stage acceding to the European Social Charter at the same
+time as to the European Convention on Human Rights reinforces the Committee’s
+assessment.
+35. The Committee will carefully follow developments resulting from the gradual
+implementation of the reform of the functioning of the European Union following the
+entry into force of the Treaty of Lisbon, including the Charter of fundamental rights.
+It will review its assessment on a possible presumption of conformity as soon as it
+considers that factors which the Court has identified when pronouncing on such a
+presumption in respect of the Convention and which are currently missing insofar
+as the European Social Charter is concerned have materialised.
+36. In the meantime, whenever it has to assess situations where states take into
+account or are bound by legal texts of the European Union, the Committee will
+examine on a case-by-case basis whether respect for the rights guaranteed by the
+Charter is ensured in domestic law.
+37. In the instant case, the Committee must first indicate how it will assess
+conformity with the European Social Charter of the situation in states bound by
+Directive 2003/88/EC of the European Parliament and the Council of 4 November
+2003 concerning certain aspects of the organisation of working time.
+38. The Committee notes from the outset that, whilst the European Social
+Charter has been ratified by all member states of the European Union and the
+Treaty on the European Union explicitly refers to it on several occasions, the
+preamble of this Directive does not make any reference to it.
+39. Notwithstanding this oversight, the Committee considers that the concerns
+underlying the text of this Directive undoubtedly show the authors’ intention to
+comply with the rights enshrined in the Charter. It believes that the practical
+arrangements agreed between member states of the European Union, if properly
+applied, do not prevent a concrete and effective exercise of the rights contained in
+particular in Articles 2§1 and 4§2 of the Revised Charter.
+13
+40. However, the Committee notes that the Directive at stake provides for many
+exceptions and exemptions which may adversely affect respect for the Charter by
+States in practice. It thus considers that depending on how Member States of the
+European Union make use of those exemptions and exceptions or combine them,
+the situation may be compatible or incompatible with the Charter.
+I. ALLEGED VIOLATION OF ARTICLE 1§1 OF THE REVISED CHARTER
+Article 1 – The right to work
+Part I: Everyone shall have the opportunity to earn his living in an occupation freely entered upon.
+Part II: With a view to ensuring the effective exercise of the right to work, the Parties undertake:
+1 to accept as one of their primary aims and responsibilities the achievement and maintenance
+of as high and stable a level of employment as possible, with a view to the attainment of full
+employment;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+41. The complainant trade union states that the fulfilment of the objective of full
+employment must be assessed in the light of the impact on employment of the
+measures taken to reach this goal. It alleges in this respect that increasing the
+workload of employees has a negative effect on employment. It criticises the notion,
+which is allegedly embraced by the government, according to which an increase in
+employees’ work time results in increased wages and in turn a higher purchasing
+power, higher consumption and finally overall economic growth. It illustrates its
+allegation by the fact that within the framework of the annual working days system
+overtime work of those employees concerned are not remunerated. Finally it
+provides certain statistics which show a surge in unemployment during the period
+which followed directly the introduction of the Act of 20 August 2008. It thus
+concludes that an increase in the number of hours worked by employees is an
+obstacle to the hiring of new staff and therefore the attainment of the objective of full
+employment.
+2. The respondent Government
+42. The Government first underlines that the annual working days system has
+been devised in order to adapt regulations on the length and organisation of working
+time for certain employees and that such a system is not in contradiction with job
+creation for these categories of employees. Therefore it asks that the complaint
+brought by the CFE-CGC be rejected as ill-founded.
+14
+B – Assessment of the Committee
+43. The Committee considers that the core of the complaint raised by the
+complainant union under Article 1§1 relates to the annual working days system and
+in particular its impact both on working time of the categories of workers concerned
+and the remuneration of overtime work performed by these workers.
+44. Article 1§1 deals with the employment policy pursued by states in order to
+achieve full employment as reflected by evidence of legal or declaratory
+commitment to full employment as well as by figures demonstrating actual state
+effort, such as the scope of the employment measures implemented (e.g. number of
+participants as a proportion of all unemployed, average duration of unemployment
+spent before being offered participation in a measure), the amount of resources
+devoted to the various measures (e.g. total expenditure as a share of GDP, balance
+between active and passive measures). The Committee takes into consideration the
+output side of employment policy, notably the effects of different active measures
+(training, guidance, subsidised jobs, etc.) in terms of creating lasting employment.
+The Committee also takes account of constraints on state policy resulting from
+international economic trends and the complexity of effectively combating
+unemployment.
+45. The Committee takes note of the statistics provided by the complainant union
+which show a certain deterioration of employment during the period that followed the
+entry into force of the Act of 20 August 2008. However, it does not consider that the
+causal link alleged by the CFE-CGC between the deterioration of employment and
+the annual working days system is pertinent and that the annual working days
+system is a decisive factor to explain this deterioration.
+46. The Committee notes that the arguments put forward by the CFE-CGC deal
+with the question of the length of working time and that of remuneration of overtime
+work, both linked to the annual working days system. Therefore, these arguments
+fall essentially within the ambit both of Article 2 on the right to just conditions of
+work, in particular paragraph 1 on reasonable working time, and Article 4 on the
+right to a fair remuneration, in particular paragraph 2 which guarantees increased
+remuneration for overtime work. The Committee thus refers to its examination of the
+specific issues raised under Articles 2§1 and 4§2.
+47. The Committee holds that the claim concerning the impact of the annual
+working days system in terms of length of working time and remuneration of
+overtime work does not come within the scope of Article 1§1 of the Revised Charter.
+II. ALLEGED VIOLATION OF ARTICLE 2§1 OF THE REVISED CHARTER
+Article 2 – The right to just conditions of work
+Part I: All workers have the right to just conditions of work.
+Part II: With a view to ensuring the effective exercise of the right to just conditions of work, the
+Contracting Parties undertake:
+15
+1 to provide for reasonable daily and weekly working hours, the working week to be progressively
+reduced to the extent that the increase of productivity and other relevant factors permit;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+48. The CFE-CGC considers that the annual working days system established by
+the Act of 19 January 2000, and retained by the Acts of 17 January 2003 and 20
+August 2008, is contrary to Article 2§1 of the Revised Charter.
+49. It first contends that the daily and weekly working time remain unreasonable
+under the current legislation in the same way as they were under the Aubry II and
+Fillon II Acts. It argues that, under the annual working days system, employees
+concerned work and are remunerated without any reference to the number of hours
+worked per day or week. The only limits are to be found in Articles L. 3131-1 and L.
+3132-2 of the Labour Code which state that employees are entitled to a daily period
+of rest of 11 hours and a weekly period of rest of 24 consecutive hours. Employees
+concerned can therefore find themselves working up to 13 hours a day and 78 hours
+a week. The CFE-CGC considers that not only a weekly working time of 78 hours is
+unreasonable, but that the same is true of 13 hours of daily worked hours, in the
+absence of conditions that can justify such length of working time and a mechanism
+that ensures compensatory periods of rest.
+50. The CFE-CGC considers secondly that the Act of 20 August 2008 does not
+offer sufficient guarantees, in leaving the organisation of working time essentially to
+enterprises or works agreements without laying down any statutory limits (Articles L.
+3121-39, L. 3121-44, and L. 3121-45 of the Labour Code).
+51. Concerning the existence of reasonable reference period to calculate the
+average length of working time, the complainant trade union refers to the General
+Introduction to Conclusions XIV-2 which specifies that “periods of up to one year
+may also be acceptable in exceptional circumstances”. It considers that the extent of
+the category of staff to whom the annual working days system applies pursuant to
+the Act at issue is not compatible with the exceptional character mentioned by the
+Committee.
+52. Finally, the complainant trade union considers that the annual working days
+system results in an increase in the working time of employees concerned. This is in
+breach of paragraph 1 of Article 2 which provides that a progressive reduction of the
+working week should be achieved to the extent that the increase of productivity and
+other relevant factors allow it.
+16
+2. The respondent Government
+53. The Government underlines that the statutory daily and weekly rest periods
+mean that a reasonable length of working time is ensured and provide a framework
+which sets a limit to the weekly working time. Furthermore, it stresses that while the
+daily working time can reach 13 hours as a result of reducing weekly periods of rest,
+this represents a hypothetical ceiling and does not automatically lead to a week of
+78 hours worked. In this respect it contends that certain collective agreements have
+laid down limits on daily and weekly working time.
+54. As to the existence a legal framework providing sufficient guarantees, the
+Government mentions the statutory obligation to conclude a collective agreement at
+enterprise or branch level. It underlines the benefit of such agreements which
+involve negotiations between social partners and constitute a means of efficiently
+safeguarding the rights of employees. It considers that a second guarantee lies in
+the fact that employers must from now on organise annual interviews with members
+of staff coming under the annual working days system which should deal with the
+burden of work, the organisation of work, the division between professional and
+private life, and remuneration (Article L. 3121-46). Furthermore, the staff committee
+must be consulted every year on the use of conventions on annual working days
+and their follow-up (Article L. 2323-29). As to enterprise agreements, the
+Government indicates that the Act of 20 August 2008 provides for new rules
+concerning trade unions’ representativeness and the validity of collective
+agreements which have strengthened the legitimacy of collective agreements at
+enterprise level. Finally, it mentions the additional guarantee resulting from the Act
+of 20 August 2008 which lays down a ceiling of 235 worked days per year when no
+limit is fixed by the agreement (Article L. 3121-45).
+55. Finally, concerning the argument on the progressive reduction of the working
+week, the Government recognises that the general principle that managers must
+enjoy an effective reduction of their working time has not been retained in the Act of
+20 August 2008. However, it argues that a great number of branch agreements
+which have been concluded since do provide for modalities of follow-up regarding
+the burden of work, limits on the daily working time or specific days of rest which
+lead to a reduction of the working time.
+B – Assessment of the Committee
+56. The Committee refers to its assessment of the annual working days system
+under the previous legislation, which led it to hold that the situation was in breach of
+Article 2§1 (CFE-CGC v. France, complaint No. 9/2000, decision on the merit of 16
+November 2001, §§28 to 38, and CFE-CGC v. France, complaint No. 16/2003,
+decision on the merits of 12 October 2004, §§ 31 to 41). It will thus examine whether
+the changes resulting from the Act of 20 August 2008 lead it to change its
+assessment of the situation.
+17
+57. The Committee has already considered that flexible measures regarding
+working time are not as such in breach of the Revised Charter (see in particular
+General Introduction, Conclusions XIV-2, p. 33). In order to be found in conformity
+with the Revised Charter, national laws or regulations must fulfil three criteria:
+i. they must prevent unreasonable daily and weekly working time
+ii. they must operate within a legal framework providing adequate
+guarantees
+iii. they must provide for reasonable reference periods for the calculation
+of average working time.
+i. Length of daily and weekly working time
+58. The Committee observes that the system of annual working days does not
+set any limit to the daily working time of staff concerned. Consequently, the right to a
+daily rest period of 11 hours provided for by Article L. 3131-1 of the Labour Code
+applies. No derogation is permitted. Therefore, staff concerned cannot work for
+more than 13 hours on any day worked over the year, whatever the circumstances.
+This daily limit is in conformity with Article 2§1 of the Revised Charter.
+59. There is no specific limit to weekly working time either in the annual working
+days system. Here again it is the minimum rest period provided for in Article L.
+3132-2 of the Labour Code which sets a limit to weekly working time. The weekly
+rest period must be for 35 consecutive hours, i.e. 24 hours of weekly rest provided
+for by Article L. 3132-2 and 11 hours of daily rest in accordance with Article L. 3131-
+1. This means that, whatever the circumstances, staff concerned cannot work for
+more than 78 hours per week. The Committee is nevertheless of the view that this
+length of working time is manifestly excessive and therefore cannot be considered
+reasonable within the meaning of Article 2§1 of the Revised Charter.
+60. In view of the above, the Committee does not consider it necessary to
+examine the argument on the progressive reduction of the working week which
+cannot be separated from the argument already examined.
+ii. a legal framework providing adequate guarantees
+61. In order to be in conformity with the Revised Charter, a flexible working time
+system must operate within a precise legal framework which clearly circumscribes
+the discretion left to employers and employees to vary, by means of a collective
+agreement, working time.
+18
+62. In the instant case, the annual working days system can only be adopted on
+the basis of collective agreements. Such agreements are required by law to lay
+down the annual working time and the main characteristics of the annual working
+time system.
+63. However, the Committee observes that the law does not require that
+collective agreements provide for a maximum daily or weekly limit. It notes that,
+while they may in practice do so, such agreements are no longer required by law to
+specify the procedures to monitor the working time of the staff concerned, especially
+their daily working time and their workload. This is now essentially left to annual
+individual interviews with the employer (Article L. 3121-46) and an annual
+consultation of the staff committee (Article L. 2323-29). Therefore, the Committee
+considers that the guarantees afforded by collective bargaining are not sufficient to
+comply with Article 2§1.
+64. The Committee further observes that collective agreements may be
+concluded at enterprise level. It considers that the possibility to do so regarding
+working time is in conformity with Article 2§1 only if specific guarantees are provided
+for. It observes in this respect that the procedure for contesting collective
+agreements under Articles L. 2232-12, L. 2232-13 and L. 2232-27 of the Labour
+Code do not constitute such a guarantee since its use is too hypothetical.
+Consequently, the Committee holds that the situation is not in conformity with Article
+2§1 of the Revised Charter.
+iii. a reasonable period for the calculation of average working time.
+65. In light of the findings above on the first two criteria, the Committee considers
+that it is not necessary in the present case to pronounce on the third criterion.
+66. In conclusion, the Committee holds that the situation of staff who come under
+the annual working days system constitutes a violation of Article 2§1 of the Revised
+Charter given the excessive length of weekly working time permitted and the
+absence of adequate guarantees.
+III. ALLEGED VIOLATION OF ARTICLE 3 OF THE REVISED CHARTER
+Article 3 – The right to safe and healthy working conditions
+Part I: All workers have the right to safe and healthy working conditions.
+Part II: With a view to ensuring the effective exercise of the right to safe and healthy working
+conditions, the Parties undertake, in consultation with employers’ and workers’ organisations:
+1 to formulate, implement and periodically review a coherent national policy on occupational
+safety, occupational health and the working environment. The primary aim of this policy shall be to
+improve occupational safety and health and to prevent accidents and injury to health arising out of,
+linked with or occurring in the course of work, particularly by minimising the causes of hazards
+inherent in the working environment;
+19
+2 to issue safety and health regulations;
+3 to provide for the enforcement of such regulations by measures of supervision;
+4 to promote the progressive development of occupational health services for all workers with
+essentially preventive and advisory functions.
+A – Arguments of the parties
+1. The complainant trade union
+67. The complainant trade union contends that the imbalance in the organisation
+of working time and periods of rest and leisure which is caused by the annual
+working days system as retained by the Act of 20 August 2008, is in breach of
+Article 3 by reason of its detrimental effects on the health of employees concerned.
+It is not clear from the arguments put forward by the CFE-CGC which paragraph of
+Article 3 is allegedly breached.
+2. The respondent Government
+68. The Government contends that the national policy on the prevention of
+occupational risks remains a priority. It notes that the Act of 20 August 2008
+contains more protective provisions according to which a collective agreement can
+set a limit to the length of annual working time (in full compliance with paid leave,
+rest periods as well as non-worked bank holidays) and, if not it fails to do so, an
+absolute limit of 235 days per year has now been laid down in law.
+B – Assessment of the Committee
+69. The Committee stresses that the provisions of the Revised Charter
+concerning working time are intended to protect workers’ safety and health in an
+effective manner. The Committee observes that the arguments put forward by the
+CFE-CGC do not deal with the non-implementation of measures to improve health
+at work or reduce the number of accidents at work, but exclusively with risks related
+to the organisation of work, and more specifically to working time. It is true that no
+worker must be imposed an excessive length of working time and all of them must
+receive rest periods adequate for recovering from the fatigue of work and of
+preventive value in reducing risks of health impairment which could result from the
+accumulation of periods of work without the necessary rest (mutatis mutandis, CGT
+v. France, complaint No. 22/2003, decision on the merits of 7 December 2004, §34).
+However, these aspects come within the scope of Article 2§1, not Article 3, and
+have already been examined.
+71. The Committee holds that the claim concerning risks related to the
+organisation of work, in particular the working time, does not come within the scope
+of Article 3 of the Revised Charter.
+20
+IV. ALLEGED VIOLATION OF ARTICLE 4§2 OF THE REVISED CHARTER
+Article 4 – The right to a fair remuneration
+Part I: All workers have the right to a fair remuneration sufficient for a decent standard of living for
+themselves and their families.
+Part I: With a view to ensuring the effective exercise of the right to a fair remuneration, the Parties
+undertake:
+(…)
+2. to recognise the right of workers to an increased rate of remuneration for overtime work,
+subject to exceptions in particular cases;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+72. The complainant trade union notes that the disputed provisions set at 218 the
+number of days worked beyond which an increase rate must be applied to
+remuneration without however using any time reference in terms of daily, weekly,
+monthly or annual working hours. Consequently it deems that it is not possible to
+take account of overtime carried out by employees coming under the annual
+working days system. It considers that the situation is thus contrary to Article 4
+paragraph 2.
+2. The respondent Government
+73. The Government underlines that, since the Act of 31 March 2005 on the
+organisation of work in enterprises, any employee coming under the annual working
+days system which, by an individual convention, work over 218 days, by
+relinquishing days of leave, receives a remuneration at a higher rate in
+compensation for overtime. The Act of 20 August 2008 provides that the increased
+rate should not be lower than 10%. Furthermore, the possibility of bringing legal
+proceedings under Article L. 3121-47 guarantees respect of the right to fair
+remuneration.
+B – Assessment of the Committee
+74. The Committee notes that, in essence, the legislation in force does not
+modify the situation of employees who come under the annual working days system
+regarding remuneration of overtime work. It thus refers to its findings in previous
+complaints which raised the same issue where it found that the situation was in
+breach of Article 4§2 (CFE-CGC v. France, complaint No. 9/2000, decision on the
+merits of 16 November 2001, §45; CFE-CGC v. France, complaint No. 16/2003,
+decision on the merits of 12 October 2004, §§57-59). It will thus examine whether
+the changes resulting from the Act of 20 August 2008 lead it to change its
+assessments of the situation.
+75. Article 4§2 does authorise exceptions to the right to an increased rate of
+remuneration for overtime work. The Committee has stated that these exceptions
+21
+may apply to certain categories of public officials or managers, who must be few in
+number (Conclusions IX-2 p. 38).
+76. The Committee considers that, in the instant case, the number of employees
+concerned and the nature of their duties clearly excludes them from the scope of the
+exceptions referred to in Article 4§2. They are therefore entitled for the right
+embodied in this Article.
+77. The Committee considers that the number of hours of work performed by
+employees who come under the annual working days system and who, under this
+flexible working time system, do not benefit from a higher rate for overtime is
+abnormally high. The fact that an increased remuneration is now laid down for the
+days worked which correspond to the days of leave which the employee under the
+annual working days system has relinquished cannot be considered sufficient under
+paragraph 2 of Article 4. In such circumstances, a reference period of one year is
+excessive.
+78. Therefore, the Committee holds that the situation is contrary to Article 4§2 of
+the Revised Charter on the ground of the remuneration of overtime work as
+provided for under the annual working days system.
+V. ALLEGED VIOLATION OF ARTICLE E TAKEN IN CONJUNCTION WITH
+ARTICLES 20 AND 27 OF THE REVISED CHARTER
+Article E – Non-discrimination
+The enjoyment of the rights set forth in this Charter shall be secured without discrimination on any
+ground such as race, colour, sex, language, religion, political or other opinion, national extraction or
+social origin, health, association with a national minority, birth or other status.
+Article 20 – The right to equal opportunities and equal treatment in matters of employment
+and occupation without discrimination on the grounds of sex
+Part I: All workers have the right to equal opportunities and equal treatment in matters of employment
+and occupation without discrimination on the grounds of sex.
+Part II: With a view to ensuring the effective exercise of the right to equal opportunities and equal
+treatment in matters of employment and occupation without discrimination on the grounds of sex, the
+Parties undertake to recognise that right and to take appropriate measures to ensure or promote its
+application in the following fields:
+(…)
+c terms of employment and working conditions, including remuneration;
+(…)
+Article 27 – The right of workers with family responsibilities to equal opportunities and equal
+treatment
+Part I: All persons with family responsibilities and who are engaged or wish to engage in employment
+have a right to do so without being subject to discrimination and as far as possible without conflict
+between their employment and family responsibilities.
+22
+Part II: With a view to ensuring the exercise of the right to equality of opportunity and treatment for
+men and women workers with family responsibilities and between such workers and other workers,
+the Parties undertake:
+1 to take appropriate measures:
+a to enable workers with family responsibilities to enter and remain in employment, as
+well as to re-enter employment after an absence due to those responsibilities,
+including measures in the field of vocational guidance and training;
+b to take account of their needs in terms of conditions of employment and social
+security;
+c to develop or promote services, public or private, in particular child day care services
+and other childcare arrangements;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+79. The complainant union’s reasoning is entirely based on a general allegation
+of discrimination against employees coming under the annual working days system
+insofar as both the reasonableness of their working time and their right to a fair
+remuneration in particular for overtime work are at stake.
+2. The respondent Government
+80. The Government considers that the annual working days system does not
+interfere whether directly or indirectly with the exercise of the rights that the state
+has pledge to respect pursuant to Articles 20 and 27 as well as Article E.
+B – Assessment of the Committee
+81. The Committee has already stated that Article E cannot be invoked on its
+own, and has to be combined with one of the rights guaranteed by Charter. This
+means that it does not constitute an autonomous right which can in itself provide
+independent grounds for a complaint (Autisme Europe v. France, complaint
+No. 13/2000, Decision on the merits of 4 November 2003, §51). However, in the
+instant case, the reasoning of the CFE-CGC relies solely on Article E without any
+direct link being established between the alleged discrimination and the
+requirements of Articles 20 and 27, which were raised jointly.
+82. The Committee notes incidentally that the impact of the impugned Act cannot
+be duly assessed without an indepth examination of the situation in the light of the
+aims of Article 20 or Articles 27, i.e. the right to equal opportunities and treatment in
+employment and occupation without discrimination between workers based on
+gender or family responsibilities (see, mutatis mutandis, CFE-CGC v. France,
+complaint No. 9/2000, Decision on the merits of 16 November 2001, §54). The
+complainant union does not put forward any argument that would establish the
+existence of discrimination under Articles 20 and 27.
+23
+83. Subsidiarily, the Committee notes that the complainant union’s arguments
+are based on the alleged discrimination faced by workers under the annual working
+days system in terms of reasonable working time and fair remuneration. Given that
+these issues are dealt with under Articles 2 paragraph 1 and 4 paragraph 2 which
+have been raised separately in this complaint, the Committee therefore decides to
+refer to its findings under both provisions and considers that it is not necessary to
+examine here the arguments put forward by the CFE-CGC.
+84. The Committee therefore holds that the claim under Article E taken in
+conjunction with Articles 20 and 27 regarding the impact of the working time and
+overtime work of employees coming under the annual working days systems is not
+founded.
+V. REQUEST FOR COMPENSATION
+A – Arguments of the parties
+1. The complainant trade union
+85. The CFE-CGC asks the Committee to require France to pay € 7 000 which
+correspond to the costs incurred for bringing this complaint and the bill issued by the
+barrister having represented the union.
+2. The respondent Government
+86. The Government considers that the claim for compensation concerning the
+costs engaged in lodging this complaint is disproportionate and leaves the matter to
+the Committee’s discretion.
+B – Assessment of the Committee
+87. The Committee has already stated that, whilst the Protocol does not regulate
+the issue of compensation for expenses incurred in connection with complaints, it
+considers that as a consequence of the quasi-judicial nature of the proceedings
+under the Protocol in case of a finding of a violation of the Charter, the respondent
+State should meet at least some of the costs incurred. Furthermore, the Committee
+of Ministers accepted the principle of such a form of compensation (CFE-CGC v.
+France, complaint No. 16/2003, decision on the merits of 12 October 2004, §§75-
+76).
+88. Consequently, when such a claim is made, the Committee will examine it and
+submit its opinion regarding it to the Committee of Ministers, leaving it to the latter to
+decide how it might invite the Government to meet all or part of these expenses
+(CFE-CGC v. France, ibid., §77). For costs to be taken into consideration by the
+Committee, it must be established that they were actually and necessarily incurred
+and reasonable as to quantum (see, mutatis mutandis, judgment of the European
+Court of Human Rights, Nikolova v. Bulgaria, 25 March 1999, paragraph 79).
+89. The Committee first notes that in the instant case the complainant union has
+produced their barrister’s bill as supporting document of the costs incurred for
+lodging the complaint which amount € 7 000. However the Committee draws
+24
+attention to a similar complaint where, in the absence of any supporting documents,
+it recommended payment a lump sum of € 2 000 as compensation, without the
+Committee of Ministers giving any follow-up to this recommendation (CFE-CGC v.
+France, ibid., §80). In the light of the case-file, the Committee considers that in the
+instant case the amount claimed by the complainant organisation which
+corresponds to the lawyer’s fees is excessive. Therefore, making its assessment on
+an equitable basis, the Committee considers that it would be fair to award the
+complainant union a lump sum of € 2 000. It thus invites the Committee of Ministers
+to recommend that France pay this sum to the complainant trade union.
+CONCLUSION
+90. For these reasons, the Committee concludes:
+- by 12 votes to 1, that the claim concerning the impact of the annual working
+days system in terms of length of working time and remuneration of overtime work
+does not come within the scope of Article 1§1 of the Revised Charter;
+- unanimously, that there is a violation of Article 2§1 of the Revised Charter on
+the ground of the excessive length of weekly working time permitted and the
+absence of adequate guarantees under the annual working days system;
+- by 12 votes to 1, that the claim concerning risks related to the organisation of
+work, in particular the working time, does not come within the scope of Article 3 of
+the Revised Charter;
+- unanimously, that that there has been a violation of Article 4§2 of the Revised
+Charter on the ground of the remuneration of overtime work as provided for under
+the annual working days system;
+- by 8 votes to 5, that the claim under Article E taken in conjunction with
+Articles 20 and 27 regarding the impact of the working time and overtime work of
+employees coming under the annual working days systems is not founded.
+and invites the Committee of Ministers to recommend that France pay the
+complainant the sum of € 2 000 as compensation for expenses incurred.
+
+---
+
+[ADMISSIBILITY;IMMEDIATE_MEASURE] cc-241-2024-dadmissandimmed — Decision on admissibility and immediate measures: International Movement ATD – Fourth World v. Spain,
+Complaint No. 241/2024
+Having regard to the complaint registered on 4 June 2024 as number 241/2024, lodged  by International Movement ATD – Fourth World (ATD Fourth World) against Spain and  signed by its General Delegate, Bruno Dabout, requesting the Committee to find that  the situation in Spain is not in conformity with Articles 1§2, 7§10, 13§1, 15§3, 16, 17,  19, 20, 23, 27, 30, 31 and E of the Revised European Social Charter (“the Charter”);  Having regard to the documents appended to the complaint; Having regard to the Charter, and in particular to Articles 1§2, 7§10, 13§1, 15§3, 16,  17, 19, 20, 23, 27, 30, 31 and E, which read as follows:  Article 1 – The right to work Part I: “Everyone shall have the opportunity to earn his living in an occupation freely entered  upon.” Part II: “With a view to ensuring the effective exercise of the right to work, the Contracting Parties  undertake: […] 2. to protect effectively the right of the worker to earn his living in an occupation freely entered  upon; […]” Article 7 – The right of children and young persons to protection Part I: “Children and young persons have the right to a special protection against the physical  and moral hazards to which they are exposed.” Part II: “With a view to ensuring the effective exercise of the right of children and young persons  to protection, the Parties undertake: […] 10. to ensure special protection against physical and moral dangers to which children and young  persons are exposed, and particularly against those resulting directly or indirectly from their  work.” Article 13 – The right to social and medical assistance Part I: “Anyone without adequate resources has the right to social and medical assistance.” Part II: “With a view to ensuring the effective exercise of the right to social and medical  assistance, the Parties undertake: 1. to ensure that any person who is without adequate resources and who is unable to secure  such resources either by his own efforts or from other sources, in particular by benefits under a  social security scheme, be granted adequate assistance, and, in case of sickness, the care  necessitated by his condition; […]” Article 15 – The right of persons with disabilities to independence, social integration and  participation in the life of the community - 3 - Part I: “Disabled persons have the right to independence, social integration and participation in  the life of the community.” Part II: “With a view to ensuring to persons with disabilities, irrespective of age and the nature  and origin of their disabilities, the effective exercise of the right to independence, social  integration and participation in the life of the community, the Parties undertake, in particular:  […] 3. to promote their full social integration and participation in the life of the community in particular  through measures, including technical aids, aiming to overcome barriers to communication and  mobility and enabling access to transport, housing, cultural activities and leisure.” Article 16 – The right of the family to social, legal and economic protection Part I: “The family as a fundamental unit of society has the right to appropriate social, legal and  economic protection to ensure its full development.” Part II: “With a view to ensuring the necessary conditions for the full development of the family,  which is a fundamental unit of society, the Parties undertake to promote the economic, legal  and social protection of family life by such means as social and family benefits, fiscal  arrangements, provision of family housing, benefits for the newly married and other appropriate  means.” Article 17 – The right of children and young persons to social, legal and economic  protection Part I: “Children and young persons have the right to appropriate social, legal and economic  protection.” Part II: “With a view to ensuring the effective exercise of the right of children and young persons  to grow up in an environment which encourages the full development of their personality and of  their physical and mental capacities, the Parties undertake, either directly or in co-operation with  public and private organisations, to take all appropriate and necessary measures designed: 1. a) to ensure that children and young persons, taking account of the rights and duties of their parents, have the care, the assistance, the education and the training they need, in particular  by providing for the establishment or maintenance of institutions and services sufficient and  adequate for this purpose; b) to protect children and young persons against negligence, violence or exploitation; c) to provide protection and special aid from the state for children and young persons temporarily  or definitively deprived of their family's support; 2. to provide to children and young persons a free primary and secondary education as well as to encourage regular attendance at schools.” Article 19 – The right of migrant workers and their families to protection and assistance Part I: “Migrant workers who are nationals of a Party and their families have the right to  protection and assistance in the territory of any other Party.” Part II: “With a view to ensuring the effective exercise of the right of migrant workers and their  families to protection and assistance in the territory of any other Party, the Parties undertake: 1. to maintain or to satisfy themselves that there are maintained adequate and free services  to assist such workers, particularly in obtaining accurate information, and to take all appropriate  steps, so far as national laws and regulations permit, against misleading propaganda relating to  emigration and immigration; - 4 - 2. to adopt appropriate measures within their own jurisdiction to facilitate the departure,  journey and reception of such workers and their families, and to provide, within their own  jurisdiction, appropriate services for health, medical attention and good hygienic conditions  during the journey; 3. to promote co-operation, as appropriate, between social services, public and private, in  emigration and immigration countries; 4. to secure for such workers lawfully within their territories, insofar as such matters are  regulated by law or regulations or are subject to the control of administrative authorities,  treatment not less favourable than that of their own nationals in respect of the following matters: a) remuneration and other employment and working conditions; b) membership of trade unions and enjoyment of the benefits of collective bargaining; c) accommodation; 5. to secure for such workers lawfully within their territories treatment not less favourable than  that of their own nationals with regard to employment taxes, dues or contributions payable in  respect of employed persons; 6. to facilitate as far as possible the reunion of the family of a foreign worker permitted to  establish himself in the territory; 7. to secure for such workers lawfully within their territories treatment not less favourable than  that of their own nationals in respect of legal proceedings relating to matters referred to in this  article; 8. to secure that such workers lawfully residing within their territories are not expelled unless  they endanger national security or offend against public interest or morality; 9. to permit, within legal limits, the transfer of such parts of the earnings and savings of such  workers as they may desire; 10. to extend the protection and assistance provided for in this article to self-employed migrants  insofar as such measures apply; 11. to promote and facilitate the teaching of the national language of the receiving state or, if  there are several, one of these languages, to migrant workers and members of their families; to promote and facilitate, as far as practicable, the teaching of the migrant worker's mother  tongue to the children of the migrant worker.” Article 20 – The right to equal opportunities and equal treatment in matters of  employment and occupation without discrimination on the grounds of sex Part I: “All workers have the right to equal opportunities and equal treatment in matters of  employment and occupation without discrimination on the grounds of sex.” Part II: “With a view to ensuring the effective exercise of the right to equal opportunities and  equal treatment in matters of employment and occupation without discrimination on the grounds  of sex, the Parties undertake to recognise that right and to take appropriate measures to ensure  or promote its application in the following fields: a) access to employment, protection against dismissal and occupational reintegration; b) vocational guidance, training, retraining and rehabilitation; c) terms of employment and working conditions, including remuneration; d) career development, including promotion.”  - 5 - Article 23 – The right of elderly persons to social protection Part I: “Every elderly person has the right to social protection.” Part II: “With a view to ensuring the effective exercise of the right of elderly persons to social  protection, the Parties undertake to adopt or encourage, either directly or in co-operation with  public or private organisations, appropriate measures designed in particular: – to enable elderly persons to remain full members of society for as long as possible, by means  of: a) adequate resources enabling them to lead a decent life and play an active part in public,  social and cultural life; b) provision of information about services and facilities available for elderly persons and their  opportunities to make use of them; – to enable elderly persons to choose their life-style freely and to lead independent lives in their  familiar surroundings for as long as they wish and are able, by means of:  a) provision of housing suited to their needs and their state of health or of adequate support for  adapting their housing; b) the health care and the services necessitated by their state; – to guarantee elderly persons living in institutions appropriate support, while respecting their  privacy, and participation in decisions concerning living conditions in the institution.” Article 27 – The right of workers with family responsibilities to equal opportunities and  equal treatment Part I: “All persons with family responsibilities and who are engaged or wish to engage in  employment have a right to do so without being subject to discrimination and as far as possible  without conflict between their employment and family responsibilities.” Part II: “With a view to ensuring the exercise of the right to equality of opportunity and treatment  for men and women workers with family responsibilities and between such workers and other  workers, the Parties undertake: 1. to take appropriate measures: a) to enable workers with family responsibilities to enter and remain in employment, as well as  to reenter employment after an absence due to those responsibilities, including measures in the  field of vocational guidance and training; b) to take account of their needs in terms of conditions of employment and social security; c) to develop or promote services, public or private, in particular child daycare services and  other childcare arrangements; 2. to provide a possibility for either parent to obtain, during a period after maternity leave,  parental leave to take care of a child, the duration and conditions of which should be determined  by national legislation, collective agreements or practice; 3. to ensure that family responsibilities shall not, as such, constitute a valid reason for  termination of employment.” Article 30 – The right to protection against poverty and social exclusion Part I: “Everyone has the right to protection against poverty and social exclusion.” Part II: “With a view to ensuring the effective exercise of the right to protection against poverty  and social exclusion, the Parties undertake: - 6 - a) to take measures within the framework of an overall and co-ordinated approach to promote  the effective access of persons who live or risk living in a situation of social exclusion or poverty,  as well as their families, to, in particular, employment, housing, training, education, culture and  social and medical assistance; b) to review these measures with a view to their adaptation if necessary.” Article 31 – The right to housing Part I: “Everyone has the right to housing.” Part II: “With a view to ensuring the effective exercise of the right to housing, the Parties  undertake to take measures designed: 1. to promote access to housing of an adequate standard; 2. to prevent and reduce homelessness with a view to its gradual elimination; 3. to make the price of housing accessible to those without adequate resources.” Article E – Non-discrimination “The enjoyment of the rights set forth in this Charter shall be secured without discrimination on  any ground such as race, colour, sex, language, religion, political or other opinion, national  extraction or social origin, health, association with a national minority, birth or other status.” Having regard to the Additional Protocol to the European Social Charter providing for  a system of collective complaints (“the Protocol”); Having regard to the Rules of the Committee adopted by the Committee on 29 March  2004 at its 201st session and last revised on 11 September 2024 at its 343rd session  ("the Rules"), and in particular to Rule 36, which reads as follows: Rule 36: Immediate measures “1. At any stage of proceedings, the Committee may, at the request of a party, or on its own  initiative, indicate to the parties any immediate measure, the adoption of which is necessary to  avoid irreparable injury or harm to the persons concerned. 2. In case of a request for immediate measures made by a complainant organisation, the request  shall specify the reasons therefore, the possible consequences if it is not granted, and the  measures requested. A copy of the request shall forthwith be transmitted to the respondent  State. The President shall fix a date for the respondent State to make written submissions on  the request of immediate measures. 3. The Committee’s decision on immediate measures shall be accompanied by reasons and be  signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to the  parties. In the decision, the Committee shall fix a deadline for the respondent State to provide  comprehensive information on the implementation of the immediate measures.” Having deliberated on 15 May 2025; Delivers the following decision, adopted on this date: - 7 - 1. ATD Fourth World alleges that several provisions of the Law No. 19/2021  establishing minimum subsistence income are in violation of the Charter on the  following grounds: -compatibility conditions for accessing both the minimum subsistence income  and income from work or an independent economic activity breach the right of  the worker to earn their living in an occupation freely entered upon, in violation  of Article 1§2 of the Charter; -the national authorities automatically granted the minimum subsistence income  to households previously in receipt of the dependent child allowance under the  transitional regime, on the basis of outdated information, and the benefits  received were withdrawn or modified two years later and the proceedings to  claim undue payments were initiated, leaving minors in a situation of extreme  poverty, in violation of Article 7§10 of the Charter;  -the amount of the minimum subsistence income is inadequate, the conditions  for granting it exclude part of the population in need (residence, age limit  requirements), minimum subsistence income can be suspended or  discontinued, the criteria for access to the minimum subsistence income and  those for other minimum incomes set by the Autonomous Communities are  different, the time limits and the system for recovering undue payments are  inadequate, in violation of Article 13§1 of the Charter; -the refusal to grant, suspension or discontinuation of the minimum subsistence  income and recovery of undue benefits paid particularly affects households with  persons with disabilities, children and adolescents or vulnerable families  (especially single-parent and large families), in violation of Articles 15§3, 16 and  17 of the Charter; -the minimum subsistence income is not compatible with the earned income (i.e.  the compulsory vocational integration scheme encourages the recipients of the  benefit to take the most precarious jobs) and there are no regulations on the  consequences of refusing a job, in violation of Article 20 of the Charter; -the minimum subsistence income can be discontinued on different grounds  under regional and national legislation in terms of benefits for individuals and  families in vulnerable situations, the procedure of granting minimum  subsistence income is lengthy, there is no effective review of whether the  minimum subsistence benefits have been granted correctly and there are  shortcomings in the management of the system, the system for recovering  undue payments is inadequate, in violation of Article 23 of the Charter; -in situations where recipients of the minimum subsistence income and other  members of the household do not satisfy the obligation to participate in  integration programs for benefit recipients, there are no regulations establishing  the consequences of that non-satisfaction and there is no protection against  possible conflicts between participation in inclusion strategies and family  responsibilities, as well as salaried employment, in violation of Article 27 of the  Charter; -there is no coordination between the central Government and the Autonomous  Communities which leads to a reduction in the level of protection of the rights of  minimum subsistence income, and this lack of coordination leads to a reduction  of financial resources as a result of allocating the budget for the fight against  poverty and social exclusion elsewhere, in violation of Article 30 of the Charter; - 8 - -the amount of the minimum subsistence income is not increased to take into  account housing costs, and families that are minimum subsistence income  beneficiaries can be evicted, in violation of Article 31 of the Charter; -the most disadvantaged members of society are discriminated against, in  violation of Article E of the Charter read in conjunction with the Articles 1§2,  7§10, 13§1, 15§3, 16, 17, 19, 23, 27, 30, 31.  2. ATD Fourth World further requests the Committee to indicate immediate  measures to the Government, in accordance with Article 36 of the Rules. The  complainant organisation maintains that, in order to avoid serious and irreparable harm  to the lives of precarious households, the Government should immediately: -suspend any proceedings that have been or may be instituted for the repayment  of amounts unduly received as minimum subsistence income benefits or  supplementary income from the Autonomous Communities in all cases prior to  1 January 2023, until the present complaint is resolved; -suspend the procedures that may be instituted in cases of repayment of  amounts unduly received as minimum subsistence income benefits or  supplementary income from the Autonomous Communities where the persons  concerned are in a situation of poverty and cannot count on any other type of  benefit or income apart from the minimum subsistence income; -suspend the proceedings that may be instituted in cases of repayment of  amounts unduly received as minimum subsistence income benefits or  supplementary income from the Autonomous Communities, where the persons  concerned could find themselves with incomes below the poverty line as a result  of such proceedings. 3. The Government did not submit any observations on the admissibility of the  complaint. THE LAW As to the admissibility conditions set out in the Protocol and the Committee’s Rules 4. The Committee observes that Spain accepted the collective complaints  procedure by a declaration made at the time of ratification of the Revised Charter on  19 May 2021 and that this procedure entered into force in respect of Spain on 1 July  2021. In accordance with Article 4 of the Protocol, the complaint has been submitted  in writing and concerns Articles 1§2, 7§10, 13§1, 15§3, 16, 17, 19, 20, 23, 27, 30, 31  of the Charter, provisions accepted by Spain when it ratified this treaty on 19 May 2021  as well as Article E. Spain has been bound by these provisions since the entry into  force of the treaty in its respect on 1 July 2021.  5. The Committee notes that, in accordance with Articles 1 (b) and 3 of the  Protocol, ATD Fourth World is an international non-governmental organisation holding  participatory status with the Council of Europe. It is included on the list, established by  the Governmental Committee of the European Social Charter and the European Code  of Social Security of international non-governmental organisations entitled to lodge  complaints before the Committee. - 9 - 6. The Committee has already found the particular competence of the complainant  organisation in the context of the collective complaints procedure within the meaning  of Article 3 of the Protocol (see International Movement ATD Fourth World v. France,  Complaint No. 33/2006, decision on admissibility of 12 June 2006, §6; Defence for  Children International (DCI), European Federation of National Organisations working  with the Homeless (FEANTSA), Magistrats Européens pour la Démocratie et les  Libertés (MEDEL), Confederación Sindical de Comisiones Obreras (CCOO) and  International Movement ATD Fourth World v. Spain, Complaint No. 206/2022, decision  on admissibility and on immediate measures of 19 October 2022, §7; International  Federation for Human Rights (FIDH) and International Movement ATD Fourth World  v. Belgium, Complaint No. 233/2023, decision on admissibility of 14 May 2023, §6). In  the present case, the complaint concerns matters of fight against poverty and social  exclusion in which ATD Fourth World has particular competence. 7. The Committee notes that the complaint is signed by Bruno Dabout, General  Delegate of ATD Fourth World, who is entitled to represent the organisation in  accordance with Article 13 of its statutes and Rule 6 (a) of its Rules. The Committee  therefore considers that the complaint complies with Article 23 of its Rules in this  respect. 8. With respect to the grounds of the complaint, as to the alleged violations of  Articles 13§1, 15§3, 16, 17, 30, 31 alone and Article E in conjunction with these  provisions of the Charter, the Committee considers that the matters complained of fall  within the material scope of the Charter provisions invoked and that the complaint  refers with sufficient precision to specific national legal provisions. It therefore  considers that the complaint meets the requirements of Article 4 of the Protocol and is  admissible in this respect.  9. With respect to the alleged violation of Articles 1§2, 7§10, 19, 20, 23, 27 of the  Charter alone and Article E in conjunction with these provisions of the Charter, the  Committee considers that the relationship between the situation complained of and the  material scope of the Charter provisions invoked has not been made sufficiently clear  and therefore has not been substantiated. The Committee considers that it has not  been indicated with sufficient precision in what way Spain has not ensured the  satisfactory application of these provisions, as required by Article 4 of the Protocol. It  therefore considers that the complaint is inadmissible with respect to these provisions. As to the request for immediate measures 10. The Committee underlines the exceptional character of immediate measures.  The adoption of said measures must appear “necessary to avoid irreparable injury or  harm to the persons concerned” (Rule 36§1), insofar as “the aim and purpose of the  Charter, being a human rights protection instrument, is to protect rights not merely  theoretically, but also in fact” (Defence for Children International (DCI) and Others v.  Spain, Complaint No. 206/2022, op. cit., §12).  11. Any request for immediate measures must establish a tangible situation in which  the persons concerned by the complaint find themselves at risk of serious irreparable  injury or harm (Conference of European Churches (CEC) v. the Netherlands,  - 10 - Complaint No. 90/2013, decision on immediate measures of 25 October 2013, §2;  Association for the Protection of all Children (APPROACH) Ltd v. Belgium, Complaint  No. 98/2013, decision on immediate measures of 2 December 2013, §2). 12. The Committee accepts that there might be consequences for beneficiaries of  the minimum subsistence income as a result both of proceedings already initiated and  proceedings that might be initiated in future to recover undue payments.  -With regard to the first requested immediate measure, the Committee notes  that, as of 1 January 2023, Article 19 of the Law No. 19/2021 was amended,  and it was established that in the event of unduly received payments, amounts  not exceeding 65% of the monthly amount of non-contributory pensions shall  not be subject to recovery if the household includes a minor.  -With regard to the proceedings already initiated and potential ones to recover  payments [made prior to 1 January 2023, the Committee notes that no specific  information was provided on the number of existing proceedings that have  resulted in the recovery of undue payments leaving the beneficiaries with only  30% of the benefit amount and no other income.  -Similarly, with regard to the second and third immediate measures requested,  information was not provided on the number of potential proceedings that might  be taken to recover undue payments. The extent of the potential proceedings  to recover unduly received payments is thus not clear.  13. In light of the above, the Committee considers that, as submitted, the request  for immediate measures does not establish a tangible situation in which the persons  concerned by the present complaint face a risk of a serious irreparable injury or harm  as required by the Rule 36§1. 14. The Committee therefore does not indicate any immediate measures to the  Government.    15. For these reasons, the Committee, on the basis of the report presented by Alla  FEDOROVA, and without prejudice to its decision on the merits of the complaint, UNANIMOUSLY DECLARES THE COMPLAINT ADMISSIBLE AS FAR AS IT  CONCERNS ARTICLES 13§1, 15§3, 16, 17, 30 AND 31 READ ALONE AS WELL  AS ARTICLE E READ IN CONJUNCTION WITH THESE PROVISIONS OF THE  CHARTER AND DECLARES THE REMAINDER OF THE COMPLAINT  INADMISSIBLE. Pursuant to Article 7§1 of the Protocol, requests the Executive Secretary to notify the  complainant organisation and the Respondent State of the present decision, to  transmit it to the parties to the Protocol and the States having submitted a declaration  pursuant to Article D§2 of the Charter, and to publish it on the Council of Europe's  Internet site. Invites the Government to make written submissions on the merits of the complaint by  14 August 2025. - 11 - Invites ATD Fourth World to submit a response to the Government's submissions by a  deadline which the Committee shall determine. Invites the Parties to the Protocol and the States having submitted a declaration  pursuant to Article D§2 of the Charter to notify by 14 August 2025 any observations  they may wish to submit.  Pursuant to Article 7§2 of the Protocol, invites the international organisations of  employers or workers mentioned in Article 27§2 of the European Social Charter to  make observations by 14 August 2025. BY 14 VOTES TO 1 DECIDES NOT TO INDICATE ANY IMMEDIATE MEASURES  TO THE GOVERNMENT Alla FEDOROVA  Rapporteur Aoife NOLAN President Henrik KRISTENSEN Executive Secretary In accordance with Rule 30§2 of the Rules of the Committee, a separate dissenting  opinion of Carmen SALCEDO BELTRÁN is appended to this decision.  - 12 - SEPARATE DISSENTING OPINION OF CARMEN SALCEDO BELTRÁN 1. I am unable to agree with the majority decision of the Committee that no immediate  measure shall be indicated to the Government in this case.  2. In support of my dissenting opinion, I will begin by making a crucial point: the  Government has not presented any documents to dispute the complainant  organisation’s requests, whether on the admissibility of the complaint or on the  indication of immediate measures for the preventive suspension of demands for  repayment made or liable to be made. 3. The complainant organisation describes a context which justifies its separate  request for immediate measures. This has never been contested either partly or totally  by the Government. The situation and its circumstances, described in detail on pages  101 to 105 and fleshed out throughout the 110-page long complaint, are supported by  published and available official information and data. They confirm in particular that: a) The persons concerned are the most vulnerable in society. This is confirmed  by the legislation in force, which describes the minimum subsistence income (minimum  living income or IMV) as a non-contributory social security benefit intended to prevent  “poverty and social exclusion for persons in vulnerable situations because they do not  have enough financial resources to meet their basic needs”. b) Thousands of demands for repayment are currently being processed and new  ones are still being issued. c) The amendment made by Royal Decree-Law 20/2022 of 27 December 2022  to Law 19/2021 of 20 December 2021, whereby amounts not exceeding 65% of the  monthly amount of non-contributory benefits shall not be claimable where the  household includes at least one beneficiary who is a minor, only applies from this date,  and has no impact on former claims targeting these groups or on future claims for  persons not meeting these conditions. 4. In this respect, the Committee justifies its decision not to indicate any immediate  measures on the grounds that “there is no specific information on the number of such  proceedings already initiated that have resulted in the recovery of undue payments  leaving the beneficiaries with only 30% of the benefit amount and no other income" or  “there is no information on the number of proceedings which may be initiated for the  recovery of undue payments” (§12). Therefore, the request “does not establish a  tangible situation in which the persons concerned by the present complaint face a risk  of irreparable injury or harm” (§13). 5. On this subject, I would like to point out that it is surprising that the Committee  demands specific information from the complainant organisation, in particular the  number of proceedings already initiated, when it is plainly not in a position to provide  it, especially as this information is still in the sole possession of the Government and it  has not been published. Clearly, it is impossible for International Movement ATD  Fourth World to know exactly how many administrative repayment proceedings have  been initiated automatically by the authorities and hence what serious irreparable injury  - 13 - or harm has been suffered by the persons concerned as – and this is a point worth  repeating – this information is not made public, unlike other data relating to this benefit. 6. It is equally surprising that the ECSR has decided not to lend any credence to the  complainant organisation’s allegation that thousands of cases are being processed, an  allegation which, I would point out once again the Government has not disputed. 7. These two decisions highlight an imbalance between the two parties to the  proceedings, an inequality of arms and a violation of the right to effective procedural  protection, resulting in a situation in which it is impossible for the complainant  organisation to defend itself as it is asked to provide evidence to which it does not have  access, whereas the Government does possess this information. Not only does the  Committee require evidence which it is impossible to produce but it also gives the  benefit of the doubt to the respondent state. In other words, it creates a vicious circle,  in which the NGO, which cannot provide the data required, has this impossibility used  against it to refuse the measure it requests, all of which boils down to conferring an  advantage on the Government for its own inaction (in this connection, it is worth  recalling the legal principle, nemo auditur propriam turpitudinem allegans). 8. The Committee could have found that there was a “risk of irreparable injury or harm  within the meaning of Rule 36§1” and hence dispel any doubt, basing itself objectively  on the first and second instance judgments given in cases involving the beneficiaries  of minimum subsistence income faced with demands for administrative repayment or  review. A large majority of these decisions found in favour of the individuals concerned,  drawing on the case law of the European Court of Human Rights, particularly the  Čakarević v. Croatia judgment (No. 48921/13, 26 April 2018), as an appropriate  reference point in the instant case because of the similarity of the contexts, which I  would like to highlight at this point. It will be recalled that this judgment related to a sum  consumed “for satisfying the applicant’s necessary basic living expenses, that is to say  for her subsistence” (§88). 9. In the decisions of the national courts, it has been repeatedly found that minimum  subsistence income is intended for persons in situations of economic vulnerability, to  meet their essential subsistence needs. There are many of these judgments and they  objectively confirm this fact. 10. It cannot be claimed that the following list is exhaustive, but to show that these are  not isolated cases, I would cite the following judgments, in which it was clear that the  issues to be ruled on related to critical situations: a) High Court of Justice of the Basque Country, judgments of 20 February 2024  (no. 1898/2023) and 17 December 2024 (no. 2489/2024): it was established that the  person concerned was in an “economically vulnerable situation” and that the benefit in  question was one which was intended to “meet basic subsistence needs”. b) High Court of Justice of Madrid, judgments of 2 November 2022 (no.  786/2022), 12 September 2024 (no. 333/2024) and 6 March 2025 (nº 1038/2024):  these judgments talk of the “serious harm” which the repayment demanded would  inflict on the appellant’s “subsistence”, or they state, in a similar vein, that the benefit  is intended to cover “basic survival needs”. - 14 - c) High Court of Justice of La Rioja, judgments of 30 July 2024 (no. 150/2024)  and 17 September 2024 (no. 171/2024): “minimum subsistence income is an  assistance benefit designed to cover situations of economic vulnerability, pursuing the  dual aim of guaranteeing inclusion and avoiding the poverty trap by establishing a  benefit meeting both these needs”; the appellant in this case found herself in such a  situation. d) High Court of Justice of the Canaries, Las Palmas de Gran Canaria, judgment  of 30 January 2025 (no. 1355/2023): the main aim of minimum subsistence income is  to “guarantee, through the satisfaction of minimum material conditions, the full  participation of all citizens in economic and social life, by breaking the link between the  structural absence of resources and poor access to opportunities in the areas of  employment, education or the social sphere”. e) High Court of Justice of the Valencian Community, judgment of 16 July 2024  (no. 3259/2023): “the benefit meets the appellant’s basic subsistence needs”. f) High Court of Justice of Castile y León, Burgos, judgment of 24 July 2023 (no.  281/2023): the appellant is in a situation of “particular economic vulnerability”; “the  authorities’ demand undoubtedly and substantially exacerbated a situation of  economic vulnerability of precisely the sort which the minimum subsistence income is  designed to alleviate”. g) High Court of Justice of Asturias, judgment of 25 February 2025 (no.  2047/2024): “the aim of the non-contributory minimum subsistence income benefit is  to guarantee inclusion and avoid the poverty trap by creating a benefit which covers  these two needs … repayment places an excessive burden on the appellant because  of her economically vulnerable situation”. 11. These decisions show that unless repayment procedures are suspended, the harm  incurred by beneficiaries living in poverty will be irreparable. 12. What all the judgments referred to in this sample have in common is that they  demonstrate objectively that minimum subsistence income meets basic subsistence  needs and that the beneficiaries are persons in economically vulnerable situations. No  great effort of interpretation is needed to understand that if repayment demand  procedures are not suspended, the persons concerned, who live in poverty, will  undergo irreparable harm because they will not be able to cover their essential needs.  The Committee has found that living in a situation of poverty and social exclusion  violates the dignity of human beings (Conclusions 2003, Statement of interpretation on  Article 30, see, for example, Conclusions 2003, France). This is why, bearing in mind  the context of the complaint, immediate measures should have been indicated. This is  a case in which human dignity is at stake. 13. The Committee could also have referred, and hence also have dispelled all doubt  in this respect, to the data published by the Independent Authority for Fiscal  Responsibility (AIReF) in its 2023 and 2024 reports (second and third opinions on  - 15 - minimum subsistence income).1 In these it is found that 83% of beneficiary households  in 2022, and 65% in 2023, were affected by review procedures, which related to an  average amount of €3 000. These figures confirm the complainant organisation’s  allegations that there are thousands of cases. 14. I note moreover that in 2024 the Spanish Ombudsman 2 responded to the large  number of complaints he had received by approaching the Offices of the State  Secretary for Labour and the State Secretary for Social Security and Pensions to obtain  information about matters including the number of repayment procedures initiated, an  assessment of the extent of the periods covered by review or repayment and the  number of days or months concerned, from the identification of the facts giving rise to  the review up to the notification that the administrative procedure had been opened. 15. In his observations on the authorities’ reply, the Ombudsman states that the  authorities “do not even once give the figure for the total number of procedures for  repayment of minimum subsistence income initiated by the National Social Security  Institute”. However, in the light of other information provided, he asserts that “the  number of repayment procedures is not insignificant”. He states that he has been given  the figures for the number of cases relating to final claims established in 2021 and  2022 (37 628) and the number of files relating to the annual review procedure for 2022  and 2023 (204 465). On the basis of these data, when combined with those concerning  direct repayment and compensation procedures, he is able to estimate that “the  number of general or specific repayment procedures, for the years 2022 and 2023  combined, amounts to 92 365”. His findings therefore would seem to bear out the  complainant organisation’s allegations. He concludes that “there is nothing residual  about the repayment mechanism” and that “the current configuration of these  procedures disproportionately harms several vulnerable groups”. This therefore is a  further piece of documentary evidence which should leave the Committee in no doubt. 16. Lastly, the Committee considers that Article 81.1 of Law 20/2022 of 27 December,  on measures to deal with the economic and social consequences of the war in Ukraine  and … other vulnerable situations, adjusted the strength of the former Article 19 of the  Law on minimum subsistence income by introducing an exemption from debt of up to  65% for families with dependent minors in their households. According to the official  data published by the ministry, 182 548 households receive minimum subsistence  income.3 This provision amounts to an acknowledgment on the Government’s part of  the inappropriate nature of repayment claims in this period of crisis, which has been  marked by a significant increase in people’s difficulties in coping with the rising cost of  living as a result of the war in Ukraine and other crises. 17. Yet, this measure does not apply to procedures which have already been initiated.  Nor does it cater for households without children, in other words those made up solely  of adults, which is the case in particular where the beneficiaries are elderly people  1 https://www.airef.es/wp-content/uploads/2023/06/IMV/230615.-Opinio%CC%81n.-Segunda- Opinio%CC%81n-IMV_AIReF.pdf  and https://www.airef.es/wp- content/uploads/2024/07/IMV/20240724_IMV_Opinion3_01Estudio.pdf  2 https://www.defensordelpueblo.es/wp-content/uploads/2025/03/Defensor-del-Pueblo_Informe-anual- 2024.pdf  3 https://www.inclusion.gob.es/w/el-ministerio-de-inclusion-publica-una-nueva-estadistica-del-ingreso- minimo-vital-que-llega-a-cerca-de-1-7-millones-de-personas-en-febrero  - 16 - (10 304 are over 65) and/or have disabilities. This is quite clearly measure which takes  a skewed approach, deeming that only households with children suffer harm because  of repayment demands
+
+---
+
+[Observation/Statement] 2022_163_03 — Conclusions 2022 - Statement of interpretation - Article 26 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 26 paragraph 1, 26 paragraph 2
+• Article 26: Statement of interpretation on online harassment related to work
+The Committee notes that the Charter applies to harassment in all places and circumstances 
+related to work. These include a worker’s usual workplace, as well as in situations in which a 
+worker is working remotely (including at home) or where the worker works at a client’s or 
+contractor’s workplace or home. It also applies where a worker is engaging in work-related 
+activities such as conferences, training, work trips, work-related corporate events or social 
+activities. The Committee considers that the rights and obligations deriving from Article 26 of 
+the Charter apply to incidents of online harassment. Online harassment may occur through a 
+range of different media, including digital technologies/information and communication 
+technologies (“ICT”), such as e-mails, text messages, chats/instant messages as well as video 
+conference and social media platforms and virtual spaces. Online harassment may result in very 
+speedy propagation of information, mass dissemination and the availability of information for a 
+long period of time.
+The Committee recalls that Article 26 of the Charter imposes positive obligations on States 
+Parties to take appropriate preventive measures against online harassment and to take all 
+appropriate measures to protect workers from such conduct. In particular, States Parties should, 
+after consulting employers’ and workers’ organisations, provide information, carry out 
+awareness-raising and training programmes in order to help workers identify, understand and be 
+aware of online work-related harassment and its manifestation and effects, as well as their rights 
+and responsibilities in this regard. Furthermore, information should be provided to workers on 
+how to report and respond to online harassment (such as reporting the harassment to their 
+employer, the online platform, the labour inspection or the police, or blocking/closing accounts). 
+Moreover, workers should be informed about the procedure to follow and the remedies available. 
+There must be protection from retaliation where workers report incidents of online harassment.
+Furthermore, Article 26 of the Charter requires that victims enjoy effective protection in law and 
+in practice against online harassment. This protection shall include the right to challenge the 
+offensive behaviour before an independent body, the right to obtain adequate compensation and 
+the right not to be retaliated against for having pursued the respect of these rights. Victims of 
+online harassment must have effective judicial remedies to seek reparation for pecuniary and 
+non-pecuniary damage. In addition, the right to reinstatement should be guaranteed to workers 
+who have been dismissed or pressured to resign for reasons linked to online harassment.
+Finally, responsible persons should be held accountable with a view to preventing the recurrence 
+of online harassment. It must be possible for employers to be held liable when online harassment 
+occurs in relation to work. States Parties shall ensure that the employer is under a formal 
+obligation to report alleged incidents of online harassment to the competent investigating 
+authorities.
+
+---
+
+[Observation/Statement] XX-1_035_03/Ob — Conclusions XX-1 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Statement of interpretation on Article 1 paragraph 2: requirement to accept the offer of a job or training or otherwise lose unemployment benefit 
+The requirement for persons claiming unemployment benefit to accept the offer of a job or 
+training or otherwise no longer be entitled to unemployment benefit should be dealt with under 
+Article 12 paragraph 1. However, the Committee takes due account of the Guide to the concept of suitable 
+employment in the context of unemployment benefit drawn up by the Committee of Experts on 
+Social Security of the Council of Europe at its 4th meeting, held in Strasbourg from 24 to 26 
+March 2009, and holds that the loss of benefit or assistance when an unemployed person rejects a 
+job offer may constitute a restriction on freedom to work where the person concerned is 
+compelled, on pain of losing benefit, to accept any job, notably a job:
+•which only requires qualifications or skills far below those of the individual concerned;
+•which pays well below the individual’s previous salary;
+•which requires a particular level of physical or mental health or ability, which the person 
+does not possess at the relevant time; 
+•which is not compatible with occupational health and safety legislation or, where these 
+exist, with local agreements or collective employment agreements covering the sector or 
+occupation concerned and therefore may affect the physical and mental integrity of the 
+worker concerned;
+•for which the pay offered is lower than the national or regional minimum wage or, where 
+one exists, the norm or wage scale agreed on for the sector or occupation concerned, or 
+where it is lower, to an unreasonable extent, than all of the unemployment benefits paid 
+to the person concerned at the relevant time and therefore fails to ensure a decent 
+standard of living for the worker and his/her family;
+•which is proposed as the result of a current labour dispute;
+•which is located at a distance from the home of the person concerned which can be 
+deemed unreasonable in view of the necessary travelling time, the transport facilities 
+available, the total time spent away from home, the customary working arrangements in 
+the person’s chosen occupation or the person’s family obligations (and in the latter case, 
+provided that these obligations did not pose any problem in the person’s previous 
+employment); 
+•which requires persons with family responsibilities to change their place of residence, 
+unless it can be proved that these responsibilities can be properly assumed in the new 
+place of residence, that suitable housing is available and that, if the situation of the person 
+so requires, a contribution to the costs of removal is available, either from the 
+employment services or from the new employer, so respecting the worker’s right to 
+family life and housing.
+In all cases in which the relevant authorities decide on the permanent withdrawal or temporary 
+suspension of unemployment benefit because the recipient has rejected a job offer, this decision 
+must be open to review by the courts in accordance with the rules and procedures established 
+under the legislation of the State which took the decision.
+
+---
+
+[Observation/Statement] III_Ob_-3/Ob — Conclusions III - Statement of interpretation - Article 2 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 1
+Statement of Interpretation on Article 2 paragraph 1 
+On considering the reports submitted as part of the third cycle of supervision, the Committee 
+confirmed its earlier decisions on the determination of reasonable daily and weekly working 
+hours.  In addition, it held that it should be informed of the measures taken to alleviate the 
+drawbacks of one worker’s holding two or more different employments, as far as total working 
+hours are concerned.
+
+---
+
+[Observation/Statement] 2012_163_03/Ob — Conclusions 2012 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Article 1 paragraph 2: requirement to accept the offer of a job or training or otherwise lose unemployment benefit 
+The requirement for persons claiming unemployment benefit to accept the offer of a job or 
+training or otherwise no longer be entitled to unemployment benefit should be dealt with under 
+Article 12 paragraph 1. However, the Committee takes due account of the Guide to the concept of suitable 
+employment in the context of unemployment benefit drawn up by the Committee of Experts on 
+Social Security of the Council of Europe at its 4th meeting, held in Strasbourg from 24 to 26 
+March 2009, and holds that the loss of benefit or assistance when an unemployed person rejects a 
+job offer may constitute a restriction on freedom to work where the person concerned is 
+compelled, on pain of losing benefit, to accept any job, notably a job:
+•which only requires qualifications or skills far below those of the individual concerned;
+•which pays well below the individual’s previous salary;
+•which requires a particular level of physical or mental health or ability, which the person 
+does not possess at the relevant time; 
+•which is not compatible with occupational health and safety legislation or, where these 
+exist, with local agreements or collective employment agreements covering the sector or 
+occupation concerned and therefore may affect the physical and mental integrity of the 
+worker concerned;
+•for which the pay offered is lower than the national or regional minimum wage or, where 
+one exists, the norm or wage scale agreed on for the sector or occupation concerned, or 
+where it is lower, to an unreasonable extent, than all of the unemployment benefits paid 
+to the person concerned at the relevant time and therefore fails to ensure a decent 
+standard of living for the worker and his/her family;
+•which is proposed as the result of a current labour dispute;
+•which is located at a distance from the home of the person concerned which can be 
+deemed unreasonable in view of the necessary travelling time, the transport facilities 
+available, the total time spent away from home, the customary working arrangements in 
+the person’s chosen occupation or the person’s family obligations (and in the latter case, 
+provided that these obligations did not pose any problem in the person’s previous 
+employment); 
+•which requires persons with family responsibilities to change their place of residence, 
+unless it can be proved that these responsibilities can be properly assumed in the new 
+place of residence, that suitable housing is available and that, if the situation of the person 
+so requires, a contribution to the costs of removal is available, either from the 
+employment services or from the new employer, so respecting the worker’s right to 
+family life and housing.
+In all cases in which the relevant authorities decide on the permanent withdrawal or temporary 
+suspension of unemployment benefit because the recipient has rejected a job offer, this decision 
+must be open to review by the courts in accordance with the rules and procedures established 
+under the legislation of the State which took the decision.
+
+---
+
+[Observation/Statement] I_Ob_-69/Ob — Conclusions I - Statement of interpretation - Article 2 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 3
+Statement of interpretation on Article 2 paragraph 3 
+When it examined the first Reports submitted by the Governments of the Federal Republic of 
+Germany and of Ireland, the Committee interpreted the provisions of this paragraph as laying 
+down the principle that workers must not be able to waive their right to annual holidays, even in 
+consideration of an extra payment by the employer. The Committee considered that the need to 
+protect the workers as fully as possible made such a waiver incompatible with the Charter, even 
+with the free consent of the workers concerned. The Committee recognised, however, that this 
+principle does not prevent the payment of a lump sum to an employee at the end of his 
+employment in compensation for the paid holiday to which he was entitled but which he had not 
+taken.
+During its examination of these two Reports the Committee also discussed whether Article 2 (3) 
+requires annual holiday to be taken in one uninterrupted period or allows it to be split up. The 
+French text of this paragraph, which talks of "un congé payé annuel de deux semaines", supports 
+the former interpretation, but the English text, which uses the phrase "two weeks annual holiday" 
+is ambiguous on this point. The Committee took note of the problem but decided not to deal with 
+it at this stage but to reserve judgment until its examination of the second biennial Reports.
+
+---
+
+[ADMISSIBILITY;IMMEDIATE_MEASURE] cc-113-2014-dadmissandimmed — Decision on admissibility and on immediate measures: Unione Italiana del Lavoro U.I.L. Scuola – Sicilia v. Italy, Complaint No.113/2014
+Having regard to the complaint dated 13 November 2014, registered on 14  November 2014 as No. 113/2014, lodged by the Unione Italiana del Lavoro U.I.L.  Scuola – Sicilia (“UIL Scuola – Sicilia”) and signed by Prof. Claudio Parasporo,  Secretary General, requesting that the Committee:  - find that the situation in Italy is in violation of Articles 12 and 25 of the Revised  European Social Charter (“the Charter”), as well as both these provisions in  conjunction with Article E; - order immediate measures in accordance with Rule 36 of the Rules of the  Committee adopted on 29 March 2004 at its 201 st session and last revised on  9 September 2014 at its 273rd session (“the Rules”); Having regard to the documents appended to the complaint; Having regard to the observations of the Government of Italy ("the Government") on  admissibility, registered on 27 January 2014;  Having regard to the Charter and, in particular, to Articles 12, 25 and E, which read  as follows: Article 12 – The right to social security Part I: “All workers and their dependents have the right to social security.” Part II: “With a view to ensuring the effective exercise of the right to social security, the Parties  undertake: 1. to establish or maintain a system of social security; 2. to maintain the social security system at a satisfactory level at least equal to that required  for ratification of the European Code of Social Security; 3. to endeavour to raise progressively the system of social security to a higher level; 4. to take steps, by the conclusion of appropriate bilateral and multilateral agreements or by  other means, and subject to the conditions laid down in such agreements, in order to ensure: a. equal treatment with their own nationals of the nationals of other Parties in respect of social  security rights, including the retention of benefits arising out of social security legislation,  whatever movements the persons protected may undertake between the territories of the  Parties; b. the granting, maintenance and resumption of social security rights by such means as the  accumulation of insurance or employment periods completed under the legislation of each of the  Parties.” Article 25 – The right of workers to the protection of their claims in the event of the  insolvency of their employer Part I: “All workers have the right to protection of their claims in the event of the insolvency of their  employer.” Part II: “With a view to ensuring the effective exercise of the right of workers to the protection of  their claims in the event of the insolvency of their employer, the Parties undertake to provide that  workers’ claims arising from contracts of employment or employment relationships be guaranteed  by a guarantee institution or by any other effective form of protection.” - 3 - Article E – Non-discrimination “The enjoyment of the rights set forth in this Charter shall be secured without discrimination on  any ground such as race, colour, sex, language, religion, political or other opinion, national  extraction or social origin, health, association with a national minority, birth or other status.” Having regard to the 1995 Additional Protocol to the 1961 Charter providing for a  system of collective complaints (“the Protocol”); Having regard to the Rules; Having deliberated on 8 and 9 September 2015; Delivers the following decision, adopted on the latter date: 1.UIL Scuola – Sicilia contends that the situation in Italy is in violation of Articles  12 and 25 of the Charter, as well as Article E in conjunction with each of these  provisions, for the following reasons: - under the statutory arrangements relating to “social shock absorbers” and in  particular Article 2, paragraph 3, of Interministerial Decree No. 83473 issued  by the Minister for Labour and Social Policies and the Minister for Economic  Affairs on 1 August 2014, only legal entities that qualify as a company within  the meaning of Article 2082 of the Civil Code are eligible for assistance paid in  respect of unemployed workers by the Redundancy Fund (Cassa integrazione  guadagni);  - the narrow interpretation given to this provision in Circular No. 19 issued by  the Minister for Labour and Social Policies on 11 September 2014, confirmed  by the Minister for Labour and Social Policies’ reply No. 40/0002691 of 23  October 2014 to the Region of Sicily’s request No. 5763 of 10 October 2014,  prevents training bodies established in the form of non-profit-making  associations from claiming  assistance, in a way that is discriminatory in  comparison to providers established in the form of a company. 2. In its observations, the Government states that: “3. […] the quoted Union is not registered in the list of organisations entitled to submit  the collective complaints to the European Committee of Social Rights for the  consideration that the same is a member of the national trade union U.I.L. 4. Therefore, the Government notifies that there will be no objection to the  admissibility of the above mentioned complaint if the Committee is able to verify that  the Union meets the criteria that are required to submit a complaint within the  meaning of Article 1, letter (b) and 3 of the Additional Protocol of 1995.”  - 4 - THE LAW As to the admissibility of the complaint 3. The Committee notes that, in accordance with Article 4 of the Protocol, which  was ratified by Italy on 3 November 1997 and entered into force for this State on 1  July 1998, the complaint has been submitted in writing and concerns Articles 12 and  25 of the Charter. 4. With regard to Article 12 of the Charter, the Committee notes that this  provision was accepted by Italy when it ratified this treaty on 5 July 1999 and that it is  bound by it since the entry into force of this treaty on 1 September 1999.  5. With regard to Article 25 of the Charter, the Committee notes that Italy  declared in a note verbale submitted by the Permanent Representative on 5 July  1999 at the time of the deposition of the instrument of ratification that it did not  consider itself bound by this provision. The Committee, ruling ex officio, the  Government having submitted no argument in this regard, notes that any complaint  must concern a provision accepted by the respondent State (see European  Federation of Public Service Employees (EUROFEDOP) v. Greece, complaint No.  3/1999, decision on admissibility of 13 October 1999) and declares the complaint  inadmissible in respect of Article 25 of the Charter.  6. The complaint is signed by Prof. Claudio Parasporo, Secretary General of  U.I.L. Scuola – Sicilia, who has the power to act as legal representative pursuant to  Article 39, paragraph 3 of its Statutes, therefore the Committee considers that the  complaint satisfies the requirements laid down in Rule 23. 7. Moreover, the grounds for the complaint are indicated. 8. The Committee holds that the Government’s observation according to which  the complaint should meet the conditions laid down in Article 1§b and Article 3 of the  Protocol is irrelevant since UIL Scuola – Sicilia does not constitute an international  non-governmental organisation falling under these provisions. 9. Under Articles 1 to 3 of its Statutes, Unione Italiana del Lavoro (U.I.L.) Scuola,  of which UIL Scuola – Sicilia is a regional branch, is a trade union organisation  representing staff employed in schools, educational institutions, higher and cultural  institutes abroad and vocational training bodies and its purpose is to represent and  defend the individual and collective moral, legal and economic interests of its  members. To this end, Unione Italiana del Lavoro (U.I.L.) Scuola possesses  organisational and administrative autonomy and freedom of expression, as well as  freedom of action in accordance with the policy guidelines determined by the national  trade union confederation Unione Italiana del Lavoro (U.I.L.).  10. The Committee, noting that the activities carried out by UIL Scuola – Sicilia  include trade union prerogatives, holds that the complainant organisation is a trade  union within the jurisdiction of Italy in accordance with Article 1§c of the Protocol. - 5 - 11. As regards its representative nature, the Committee points out that  representativeness within the meaning of Article 1§c of the Protocol is an  autonomous concept, not necessarily identical to the national notion of  representativeness (see Confédération française de l’Encadrement CFE-CGC v.  France, complaint No. 9/2000, decision on admissibility of 6 November 2000, §6). A  trade union may be considered representative for the purposes of the collective  complaints procedure whenever it exercises, in the geographical area in which it is  based, activities in defence of the material and moral interests of personnel in a given  sector, of which it represents a considerable number, and this in total independence  from the employing authorities (see Syndicat occitan de l’Education v. France,  complaint No. 23/2003, decision on admissibility of 13 February 2004, §5). 12. Under Articles 2 and 3 of the Statutes, the objectives and means of UIL  Scuola – Sicilia are determined and implemented at national level by Unione Italiana  del Lavoro (U.I.L.) Scuola. The fact remains that under Articles 36 and 37, UIL  Scuola – Sicilia is responsible for determining trade union policy and for identifying  initiatives designed to develop and consolidate the organisation at regional level, and  Article 39, paragraph 4 gives the regional secretary of UIL Scuola – Sicilia power of  legal representation in his own right to that effect. Therefore, the Committee notes  that the purpose of UIL Scuola – Sicilia is to defend the moral, legal and economic  interests of staff employed in schools, educational institutions, higher and cultural  institutes abroad and vocational training bodies in the Region of Sicily; that it actively  pursues these objectives in various fields and by varied means (see Syndicat des  Agrégés de l’Enseignement supérieur (SAGES) v. France, complaint No. 26/2004,  decision on admissibility of 7 December 2004, §7); and that its independence from  the principal employer is not at issue (see Syndicat occitan de l’Education v. France,  decision cited above, §5; Fellesforbundet for Sjøfolk (FFFS) v. Norway, complaint  No. 74/2011, decision on admissibility of 23 May 2012, §22; Associazione Nazionale  Giudici di Pace v. Italy, complaint No. 102/2013, decision on admissibility of 2  December 2013, §13).  13. The Committee therefore holds that the complainant organisation is a  representative trade union for the purposes of the instant complaint. As to the request of immediate measures 14. The Committee underlines that immediate measures can only be ordered  exceptionally, when they are necessary to avoid the risk of a serious irreparable  injury and to ensure effective respect for the rights recognised in the […] Charter  (Rule 36§1), insofar as the aim and purpose of the Charter, being a human rights  protection instrument, is to protect rights not merely theoretically, but also in fact.  15. It also notes that the Government did not give its views on the request for  immediate measures.  - 6 - 16. The Committee considers that, as it is submitted, the request for immediate  measures does not establish a tangible situation in which the persons represented by  UIL Scuola – Sicilia face a risk of a serious irreparable injury within the meaning of  Rule 36§1. Moreover, the measures requested lack precision with regard to Rule  36§2. It is therefore not necessary to indicate to the Government any immediate  measures which should be adopted.  17. For these reasons, the Committee, on the basis of the report presented by  Petros STANGOS and without prejudice to its decision on the merits of the  complaint, DECLARES, BY 10 VOTES AGAINST 3, THE COMPLAINT ADMISSIBLE AS FAR  AS IT CONCERNS ARTICLE 12 OF THE CHARTER AS WELL AS ARTICLE E  IN  CONJUNCTION WITH THIS PROVISION AND DECLARES THE REMAINDER OF  THE COMPLAINT INADMISSIBLE  Pursuant to Article 7§1 of the Protocol, requests the Executive Secretary to notify the  complainant organisation and the Respondent State of the present decision, to  transmit it to the parties to the Protocol and the States having submitted a declaration  pursuant to Article D paragraph 2 of the Charter, and to publish it on the Council of  Europe's Internet site. Invites the Government to make written submissions on the merits of the complaint  by 17 November 2015. Invites UIL Scuola – Sicilia to submit a response to the Government's submissions by  a deadline which it shall determine. Invites the Parties to the Protocol and the States having submitted a declaration  pursuant to Article D paragraph 2 of the Charter to notify by 17 November 2015 any  observations they may wish to submit.  Pursuant to Article 7§2 of the Protocol, invites the international organisations of  employers or workers mentioned in Article 27§2 of the 1961 Charter to submit  observations by 17 November 2015. DECIDES UNANIMOUSLY THAT IT IS NOT NECESSARY TO INDICATE TO THE  GOVERNMENT ANY IMMEDIATE MEASURES WHICH SHOULD BE ADOPTED        Petros STANGOS Rapporteur Giuseppe PALMISANO President Régis BRILLAT Executive Secretary In accordance with Rule 30§2 of the Rules of the Committee a separate dissenting  opinion of Giuseppe PALMISANO joined by Eliane CHEMLA and Marcin WUJCZYK  is appended to this decision.  - 7 -  SEPARATE DISSENTING OPINION OF GIUSEPPE PALMISANO  JOINED BY ELIANE CHEMLA AND MARCIN WUJCZYK Article 1§c of the Protocol states that the Contracting Parties recognise the right of  “representative national organisations of employers and trade unions” to submit  complaints.  There is no doubt that U.I.L. Scuola is a “representative trade union” within Italy’s  jurisdiction as it is one of Italy’s most representative and important unions. It would  therefore have been admissible for U.I.L. Scuola to submit this complaint. However, U.I.L. Scuola – Sicilia is not a separate trade union from U.I.L. Scuola.  Instead it is a subordinate body (or rather a gathering of several bodies) of the  organisation constituted by U.I.L. Scuola.  U.I.L. Scuola – Sicilia does not form a distinct body, with a separate existence and  raison d’être vis-à-vis U.I.L. Scuola. U.I.L. Scuola – Sicilia exists solely as a gathering  of bodies of U.I.L. Scuola. It does not therefore constitute “the whole” (an  “organisation”) but only “a part of the whole”. Irrespective of any question as to whether U.I.L. Scuola – Sicilia has any legal  personality within the Italian legal system, the foregoing findings follow from the fact  that U.I.L. Scuola – Sicilia does not have (and has never had) any statutes or  founding act. The title U.I.L. Scuola – Sicilia designates only the set of regional  statutory bodies provided for by the Statutes of U.I.L. Scuola (Chapter XIII, Articles  36 to 40) which are present and active in the Region of Sicily. Of these bodies, some (such as the Regional Council or the Regional Secretariat) do  indeed have the power – acknowledged in this decision (§12) – to help to devise and  consolidate trade union policy at regional level. The Statutes of U.I.L. Scuola grant  the Sicilian Regional Secretary a power of legal representation in this respect.  However, even where these bodies exercise their competences or their power of  legal representation, they do so exclusively as bodies of U.I.L. Scuola and not as a  distinct entity or organisation constituted by U.I.L. Scuola – Sicilia. In my view, it follows from the foregoing that the complaint should have been  submitted in the name and on behalf of U.I.L. Scuola, not U.I.L. Scuola – Sicilia. As the complaint was, however, submitted in the name and on behalf of U.I.L. Scuola  – Sicilia, I believe it should have been declared inadmissible on the ground that U.I.L.  Scuola – Sicilia is not a “trade union” within the meaning of Article 1§c of the  Protocol
+
+---
+
+[MERITS] cc-207-2022-dmerits — Decision on the merits:Unión General de Trabajadores (UGT) v. Spain, Complaint No. 207/2022
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+12. UGT alleges that the mechanism for compensation in cases of termination of
+employment without a valid reason provided for in national legislation and as
+interpreted in domestic case law, does not allow victims of dismissal without a valid
+reason to obtain a compensation which is adequate to cover the damage suffered and
+does not have a dissuasive effect for employers, in violation of Article 24 of the Charter.
+In particular, the worker is only entitled to compensation automatically by law that sets
+a maximum ceiling and does not take into account the actual damage suffered.
+B – The respondent Government
+13. The Government rejects the allegations of UGT and asks the Committee to find
+that there is no violation of the Charter provision invoked.
+
+---
+
+[MERITS] cc-01-1998-dmerits — Decision on the merits: International Commission of Jurists v. Portugal, Collective Complaint No.1/1998
+European Committee of Social Rights
+Comité européen des Droits sociaux
+DECISION ON THE MERITS
+Adoption: 09 September 1999
+Notification: 10 September 1999
+Publicity: 11 January 2000
+COMPLAINT NO. 1/1998
+By the International Commission of Jurists
+against Portugal
+The European Committee of Social Rights, committee of independent experts of the
+European Social Charter established under Article 25 of the European Social Charter
+(hereafter referred to as “the Committee”), during its 163rd session attended by:
+Messrs. Matti MIKKOLA, President
+Rolf BIRK, Vice- President
+Stein EVJU, Vice-President
+Ms Suzanne GRÉVISSE, General Rapporteur
+Messrs. Konrad GRILLBERGER
+Tekin AKILLIOGLU
+Nikitas ALIPRANTIS
+Alfredo Bruto DA COSTA
+Ms Micheline JAMOULLE
+Assisted by Mr Régis Brillat, Secretary to the Committee
+In the presence of Mme ANCEL-LENNERS, observer of the International Labour
+Organisation
+After having deliberated on 30 June, 8 and 9 September 1999;
+Delivers the following decision adopted on 9 September 1999:
+PROCEDURE
+1. On 10 March 1999, the Committee declared the complaint admissible by the
+appended decision.
+2. In accordance with Article 7 paras. 1 and 2 of the Protocol providing for a system
+of collective complaints and with the Committee’s decision of 10 March 1999 on the
+admissibility of the complaint, the Secretary to the Committee communicated on 12
+March 1999 the text of its admissibility decision to the Portuguese Government, to the
+International Commission of Jurists (ICJ), to the Contracting Parties to the Protocol as
+well as to the European Trade Union Confederation (ETUC), the Union of the
+Confederations of Industry and Employers of Europe (UNICE) and the International
+Organisation of Employers (IOE), inviting them to submit their observations on the
+merits of the complaint. The Secretary to the Committee also communicated the text of
+the decision to the Contracting Parties to the Charter for their information.
+3. The Portuguese Government submitted its observations on the merits along with
+four appendices on 29 March 1999. The ETUC submitted observations on 28 May
+1999, following an extension of the time limit. The complainant organisation submitted
+its observations along with one appendix on 7 June 1999 following an extension of the
+time limit. The Portuguese Government submitted supplementary observations along
+with an appendix on 29 June 1999, following an extension of the time limit.
+4. In accordance with Article 7 para. 3 of the Protocol, each party received the
+observations of the other, as well as those of the ETUC.
+5. The Portuguese Government and the ETUC suggested in their observations that
+the Committee organise a hearing in accordance with Article 7 para. 4 of the Protocol.
+On the basis of Article 10 of the rules of procedure, the Committee did not consider it
+necessary to organise such a hearing.
+SUBMISSIONS OF THE PARTICIPANTS IN THE PROCEDURE
+a) The complainant organisation
+6. The ICJ requests the Committee to declare that Portugal is in violation of Article
+7 para. 1 of the Charter, which reads as follows:
+“With a view to ensuring the effective exercise of the right of children and young
+persons to protection, the Contracting Parties undertake:
+1. to provide that the minimum age of admission to employment shall be 15 years,
+subject to exceptions for children employed in prescribed light work without harm to
+their health, morals or education;“
+It alleges, as stated in the second paragraph of the admissibility decision, that
+“notwithstanding the statutory provisions adopted and the measures taken by Portugal
+to prohibit child labour and to ensure that this rule is enforced, a large number of
+children under the age of 15 years continue to work illegally in many economic sectors,
+especially in the north of the country. It further maintains that the Labour Inspectorate,
+which is the principal body for supervising compliance with the legislation on child
+labour, is not in a position to perform its functions effectively. It states that the working
+conditions imposed on these children are harmful to their health. It recalls that states
+which are bound by Article 7 para. 1 of the Social Charter are required not just to set
+the minimum age of admission to employment at 15 but also to take the necessary
+measures to ensure satisfactory application of this rule. Moreover, it recalls that the
+prohibition on employing children under the age of 15 also applies to children working
+in family businesses”.
+7. The ICJ relies on various documents, including a report published by a non-
+governmental organisation in 19921, which estimates that, at that time, 200,000
+children under the age of 15 worked in poor conditions which affected their health. It
+adds that the Labour Inspectorate has often been the target of allegations of corruption
+or simply lack of motivation and efficiency.
+b) The Portuguese Government
+8. In its observations on the merits of the complaint, the Government recalls firstly
+that Portugal has ratified many international conventions concerning the prohibition of
+child labour, which demonstrates its firm political intention to implement all of the
+provisions and principles of these conventions. It has ratified all of the provisions of the
+European Social Charter, including Article 7 which guarantees the right of children and
+adolescents to protection. It is one of the first states to have ratified the Protocol
+providing for a system of collective complaints. It has also ratified the International
+Covenant on Civil and Political Rights as well as the International Covenant on
+Economic, Social and Cultural Rights of the United Nations, of which Article 24 and
+Article 10 para. 3 respectively concern the protection of minors. It has in addition
+ratified the United Nations Convention on the Rights of the Child as well as
+International Labour Organisation Convention No. 138 on minimum age, 1973.
+9. The Government considers that this places it in an unfavourable position in
+relation to states that have not ratified the above-mentioned instruments and, in
+particular, to Contracting Parties to the Charter that have not accepted Article 7 in its
+entirety and who are consequently not subject to any international supervision in this
+area.
+1 Suzanne Williams, Child Workers in Portugal, n° 12 in Child Labour Series, London, Anti-Slavery
+International, 1992.
+10. The Government then proceeds to analyse the evidence provided by the
+complainant organisation. It maintains that some of the appendices should not be taken
+into account as they contain evidence relating to the period 1994-95, covered by
+Recommendation R Ch S(98) 5 of the Committee of Ministers. The Committee should
+only consider, according to the Government, those appendices which contain evidence
+dating from after the Recommendation.
+11. It asserts that in any event the statistics on child labour in these documents are
+not reliable. It relies on the results of the statistical survey carried out in October 1998
+(the period of reference being the last week of September) in collaboration between the
+statistics department of the Portuguese Ministry of Labour and the International Labour
+Organisation (statistical service and the International Programme on the Elimination of
+Child Labour (IPEC)). In its view, the Committee should in the present case take
+account of the information and statistics on child labour produced by this survey only.
+12. The Government explains the methodology chosen for the survey. Covering
+26,569 families, the survey recorded the statements of heads of household and of
+children. All minors from the age of 6 up to and including 15 years performing an
+activity which contributed to the national product for more than one hour per week were
+considered by the survey as children performing an economic activity. The survey did
+not distinguish between the “light work” permitted by the Charter under Article 7 para. 1
+and prohibited work.
+13. The Government then presents the results of the survey, which found that:
+- 46.6% of the children who declared that they performed an economic activity
+were 13 or 14 years old;
+- 90.8% of the children aged between 6 and 14 years who declared that they
+performed an economic activity did so as unpaid family members while 9.8%
+were paid workers;
+- Among the unpaid family members, 93.6% attended school and 6.4% had left, of
+which 3.1% had completed compulsory education. 68% of the paid workers
+aged between 6 and 14 years attended school;
+- 66% of the children aged between 6 and 14 years who declared that they
+performed an economic activity worked in the agricultural sector, 9.6% in
+restaurants, 9.2% in retail, 7.1% in manufacturing, 2.7% in construction and
+5.5% in other activities
+- 73.6% of the children aged between 6 and 14 years who declared that they
+performed an economic activity in the agricultural sector worked on average for
+three hours or less daily; 21.9% worked for between four and six hours and
+4.5% of these children worked more than six hours. 58.1% of the children
+engaged in manufacturing worked on average for three hours daily or less;
+22.6% worked for between four and six hours and 19.4 % worked for more than
+six hours. 33.3% of children engaged in construction worked on average for
+three hours or less daily; 33.3% worked for between four and six hours and
+33.3% worked for more than six hours per day. 60% of children engaged in retail
+worked on average for three hours or less daily; 14.3% worked for between four
+and six hours and 10% worked for more than six hours. 69% of children
+engaged in the hotel and restaurant sector worked on average for three hours or
+less daily; 14.3% worked for between four and six hours and 16.7% worked for
+more than six hours. Lastly, 68.4% of these children worked on average for
+three hours or less daily across all sectors.
+14. In the Government’s view, the results of the survey show that the number of
+children aged between 6 and 14 years, who are covered by Article 7 para. 1 of the
+Charter, who performed an economic activity during the reference period of the survey,
+is relatively small and far below that alleged in the complaint. This number is between
+12,000 (according to statements made by parents) and 27,500 (according to
+statements made by children, of whom 25,000 performed unpaid work as part of the
+household economy and 2,500 performed paid work. The Government maintains that
+unpaid activity within the family does not come within the scope of Article 7 para.1. The
+only family work covered by this provision is that performed in family businesses and
+the work of domestic employees, which are different from helping out the family. It
+asserts that the results of the survey prove that child labour in Portugal occurs almost
+completely within the context of helping out the family. It adds that in any event the
+activities performed in this setting are “light work, occasional or for a short duration
+which does not affect the completion of compulsory education”, i.e. this is “light work”
+authorised by Article 7 para. 1. It considers that just the 2,500 children who, according
+to the survey, performed a paid activity worked in conditions which were incompatible
+with the requirements of Article 7 para. 1, as work performed by children as part of
+helping out the family constitutes a different problem which comes under Article 7 para.
+10 of the Charter.
+15. The Government describes the measures to combat child labour taken since
+1995 (the measures adopted beforehand have already been assessed by the
+European Committee of Social Rights as part of its examination of national reports).
+It stresses that combating child labour is considered to be a priority by the Government
+as well as the social partners (Programme of the Thirteenth Government, strategic co-
+operation agreement of December 1996, creation of the Plan to Eliminate the
+Exploitation of Child Labour and the National Council Against the Exploitation of Child
+Labour). It states that a bill to extend to the self-employed sector the prohibition on
+child labour under the age of sixteen and another to increase the sanctions applicable
+in cases of illegal work, non-compliance with compulsory schooling or with the
+legislation and rules concerning light work are currently before the National Assembly.
+It also lists many measures adopted to combat academic failure and “dropping out”, to
+combat poverty and social exclusion (introduction in 1996 of the minimum income
+benefit, the payment of which is linked to attendance at school by the children of the
+families in receipt of benefit) as well as measures in the fields of social security and
+employment (for example, linking the level of family benefit to family income).
+16. The Government further contests the ICJ’s allegation that the Labour
+Inspectorate is incapable of carrying out effective supervision. It points to improvements
+in the staffing levels and training of labour inspectors. It recalls that they make many
+unannounced visits which focus specifically on the detection of illegal child labour, and
+request trade unions, non-governmental organisations and schools to inform it of any
+cases of illegal child labour, failure to attend school or “dropping out” which they may
+be aware of. Labour inspectors have the authority to inspect the home of the employer,
+since the legislation on child labour applies to declared work in the home. The
+Government stresses however that the Labour Inspectorate cannot make inspection
+visits to private dwellings where children work illegally. This is the responsibility of other
+public services such as the educational, health, social security, employment and
+vocational training services.
+17. The Government criticises vigorously the allegations of bribery and corruption
+made against the Labour Inspectorate in the complaint. It observes that no evidence is
+produced in support of these allegations. It states that no complaint or allegation of
+corruption has ever been made against labour inspectors.
+18. In conclusion, the Government affirms that although some instances of child
+labour still exist within the state, it would be unfair to conclude that the situation in
+Portugal fails to comply with Article 7 para. 1 in the light of the measures implemented
+to eradicate this problem.
+c) The European Trade Union Confederation (ETUC)
+19. In its observations, the ETUC recalls that it places great importance on the
+Charter in general and on the new developments in the supervisory system in
+particular. It wishes to contribute to the Charter becoming a living instrument to
+strengthen basic social rights in practice.
+20. It invites the Committee to give a clear interpretation of Article 7 para. 1 which
+covers all areas of activity without exception, including activities carried out within the
+family (apart from domestic chores in the proper sense).
+21. As to the situation in Portugal, the ETUC recalls that in 1974 trade unions
+carried out a review of the social situation, underlining the seriousness of child labour. It
+notes that in recent years legislative and practical measures have improved the
+effectiveness of the struggle against child labour, as demanded by trade union
+organisations.
+22. The ETUC nonetheless takes the view that in spite of the efforts deployed by the
+Portuguese Government, the situation still fails to comply in practice with the
+requirements of Article 7 para. 1.
+ASSESSMENT OF THE COMMITTEE
+23. The Committee acknowledges firstly the legal obligation assumed by the
+Government in accepting all of the European Social Charter and, more particularly, all
+of the paragraphs of Article 7, as well as in ratifying the Protocol providing for a system
+of collective complaints. It observes that to date, few states have accepted as many
+international commitments under the Charter.
+24. It observes however that the examination of the present complaint does not
+entail any comparison between the case of Portugal and that of the other states which
+have ratified the Charter, nor any assessment of the situation in these states in respect
+of Article 7 para. 1.
+25. The Committee recalls the aim and scope of Article 7 para. 1 of the Charter as
+specified in its Conclusions in examining national reports.
+26. This provision prohibits child labour under the age of fifteen, with certain
+exceptions. It aims to ensure the protection of children and adolescents against the
+risks associated in performing work which may have negative repercussions on their
+health, their moral welfare, their development and their education (Conclusions V, p.
+55).
+27. The prohibition relates to:
+- all economic sectors and all types of enterprises, including family businesses, as
+well as all forms of work, whether paid or not (see in particular Conclusions VII,
+p. 41),
+- agricultural and domestic work, which the Committee has declared cannot be
+automatically considered to be light work within the meaning of this paragraph
+(Conclusions I, p. 42),
+- homeworking and sub-contracting.
+28. Work within the family (helping out at home) also comes within the scope of
+Article 7 para. 1 even if such work is not performed for an enterprise in the legal and
+economic sense of the word and the child is not formally a worker. Although the
+performance of such work by children may be considered normal and even forming part
+of their education, it may nevertheless entail, if abused, the risks that Article 7 para. 1 is
+intended to eliminate. The supervision required of states must, in such cases, as the
+Portuguese Government itself observes, concern not just the Labour Inspectorate but
+also the educational and social services.
+29. If Article 7 para. 1 provides for an exception to the prohibition on work under the
+age of fifteen years in respect of “prescribed light work”, this can only mean work which
+does not entail any risk to the health, moral welfare, development or education of
+children. The light nature of the work is assessed on the basis of the circumstances of
+each case.
+30. The nature of the work is a determining factor. Work which is unsuitable because
+of the physical effort involved, working conditions (noise, heat, etc.) or possible
+psychological repercussions may have harmful consequences not only on the child’s
+health and development, but also on its ability to obtain maximum advantage from
+schooling and, more generally, its potential for satisfactory integration in society. In
+order to comply with Article 7 para. 1, states are therefore required, under the
+supervision of the Committee, to define the types of work which may be considered
+light, or at the very least to draw up a list of those which are not.
+31. Work considered to be “light” in nature ceases to be so if it is performed for an
+excessive duration. States are therefore required to set out the conditions for the
+performance of “light work”, especially the maximum permitted duration and the
+prescribed rest periods so as to allow supervision by the competent services. Even
+though it has not set a general limit on the duration of permitted light work, the
+Committee has considered that a situation in which a child under the age of fifteen
+years works for between twenty and twenty-five hours per week during school term
+(Conclusions II, p. 32), or three hours per school day and six to eight hours on week
+days when there is no school is contrary to the Charter (Conclusions IV, p. 54).
+32. Finally, the Committee recalls that the aim and purpose of the Charter, being a
+human rights protection instrument, is to protect rights not merely theoretically, but also
+in fact. In this regard, it considers that the satisfactory application of Article 7 cannot be
+ensured solely by the operation of legislation if this is not effectively applied and
+rigorously supervised (see for example Conclusions XIII-3, pp. 283 and 286). It
+considers that the Labour Inspectorate has a decisive role to play in effectively
+implementing Article 7 of the Charter.
+33. In the light of these principles, the Committee notes first that, according to the
+information provided by the Government and mentioned by the Committee in
+Conclusions XIII-5, in Portugal only young people who are already aged fifteen (as of 1
+January 1997) and who have completed compulsory schooling of nine years may be
+employed in light work. Accordingly, any work, including light work, performed by a
+child under the age of fifteen is illegal. The statutory measures adopted in Portugal to
+implement Article 7 para. 1 are rigorous, which the Committee can only welcome.
+34. However, the Committee observes from the evidence contained in the file that in
+Portugal, children under the age of fifteen actually perform work. It notes that the
+Government does not dispute this. In order to seek to establish the exact dimensions of
+this problem and its characteristics, it may take account of all information submitted by
+the parties, whatever the period it relates to. In the present case, it considers it
+sufficient to rely on the results of the 1998 survey which provides the most recent
+evidence and the validity of which is not disputed by the International Commission of
+Jurists, even if its interpretation of the results differs from that given by the Government.
+35. It emerges from this survey that in September 1998 several thousand children
+under the age of fifteen years performed work in breach of the requirements of Article 7
+para. 1 of the Charter and Portuguese law. The Committee considers in particular that
+the 25,000 children who, out of an estimated total of 27,500, performed unpaid work as
+part of helping out the family must be taken into account under Article 7 para. 1.
+36. The Committee notes further that, according to the survey, a not insignificant
+number of children under the age of fifteen years who declared that they performed an
+economic activity work in the agricultural (66%), manufacturing (7.1%) and construction
+(2.7%) sectors. These sectors may, by their very natures, give rise to certain types of
+work which may have negative consequences on the children’s health as well as on
+their development.
+37. The Committee observes lastly that, taking all sectors together, the duration of
+work declared exceeds that which may be considered compatible with children’s health
+or schooling: 31.6% of the children concerned worked on average for more than 4
+hours per day across all sectors. This percentage is particularly high in the construction
+sector and the manufacturing sector where, respectively, 66.6% and 42% of the
+children concerned worked on average for more than four hours per day. The
+Committee notes that among the children aged between 6 and 14 years who performed
+paid work, just 68% attended school.
+38. With particular regard to child labour as part of helping the family out, which
+occurs mainly in agriculture and the restaurant sector, according to the Government,
+the Committee has no reason to presume that by its nature or the conditions in which it
+is performed (duration, working hours) it can in all cases be considered light work within
+the meaning of Article 7 para. 1.
+39. The Committee then considers whether the measures taken by the Government
+rectify the situation criticised.
+40. It acknowledges that the Government, especially in recent years, has taken
+many legal and practical measures to combat child labour, tackling its many diverse
+and complex causes. These measures have brought about a progressive reduction in
+the number of children working illegally, an improvement which is not in dispute.
+However, it is clear that the problem has not been resolved.
+41. The Committee acknowledges that many measures have been taken by the
+Government to increase the efficiency of the Labour Inspectorate. It observes that in
+1997 labour inspectors carried out 1,462 visits in enterprises and found 167 children
+under the age of 16 years working illegally there. In 1998, they carried out 2,475 visits
+in enterprises and found 191 cases of children under the age of 16 working illegally.
+The Committee considers that, in the light of the results of the 1998 survey and the fact
+that the existing legislation and rules cover family businesses, these figures are
+modest.
+42. As regards the allegation of the ICJ that the Labour Inspectorate is corrupt,
+which is vigorously disputed by the Government, it is not supported by evidence.
+43. Finally, as the Government recognises, efforts must be maintained to increase
+the effectiveness of supervision of children’s work within the family and in private
+dwellings. The Committee is aware of the difficulty of this task, which involves the
+Labour Inspectorate or the educational and social services as appropriate.
+44. The Committee considers that the other arguments advanced by the parties are
+secondary and do not modify its assessment of the situation.
+CONCLUSION
+45. The Committee concludes that the situation in Portugal is not in conformity with
+Article 7 para. 1.
+Suzanne GREVISSE Matti MIKKOLA Régis BRILLAT
+Rapporteur President of the Committee Secretary to the Committee
+In accordance with Rule 30 of the Committee’s Rules of Procedure, a dissenting
+opinion of Mr Alfredo BRUTO DA COSTA is appended to this decision.
+
+---
+
+[MERITS] cc-146-2017-dmerits — Decision on the merits:Associazione Professionale e Sindacale (ANIEF) v. Italy, Complaint No. 146/2017
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. ANIEF alleges that Italian legislation and case law do not adequately protect
+public education staff (teaching and non-teaching staff) from abuses arising from the
+successive renewal of their fixed-term employment contracts, insofar as such contracts
+cannot be converted into indefinite duration contracts upon completion of a certain
+length of service, contrary to what applies in the private sector.
+10. ANIEF further alleges that public education staff employed on fixed-term
+contracts and who are not registered in specific reserve lists which were closed to new
+entries in 2007 (known as “eligibility ranking lists to be drawn upon exhaustion” -
+henceforth “ERE lists”) suffer further discrimination in comparison with staff registered
+in the ERE lists as regards protection from abuses arising from the renewal of fixed-
+term contracts. It stresses that this discrimination affects in particular staff who have
+acquired a teaching qualification through specific training courses (percorsi abilitanti
+speciali “PAS” - Special Qualifying Pathways – and tirocinî formativi attivi “TFA” –
+Active Educational Traineeships).
+11. In view of this, ANIEF asks the Committee to find that the situation in Italy is in
+breach of Articles 1§1, 1§2, 4§1, 4§4, 5, 6§4 and 24 of the Charter, read alone or in
+conjunction with Article E of the Charter.
+B – The respondent Government
+12. The Government states that access to employment in the public sector is
+governed by competitive recruitment procedures and that public education constitutes
+a special sector within public administration. The conditions applicable to education
+staff on fixed-term contracts in the public sector are not comparable to those of other
+fixed-term workers and Italian legislation and case law comply both with EU law and
+with the Charter.
+13. It accordingly requests the Committee to find the complaint unfounded in all
+respects.
+
+Answer:

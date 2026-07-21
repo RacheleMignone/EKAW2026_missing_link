@@ -1,0 +1,372 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"Our car manufacturing plant announced on the news that they are firing 500 workers next week. They did not consult the workers' representatives or offer any retraining measures. Shouldn't they have informed us beforehand to explore alternatives?"
+
+Context:
+[doc_section] Part_I_Point_21 — Point 21
+Workers have the right to be informed and to be consulted within the undertaking.
+
+---
+
+[doc_section] Part_I_Point_22 — Point 22
+Workers have the right to take part in the determination and improvement of the working conditions and working environment in the undertaking.
+
+---
+
+[doc_section] Part_II_Art_21_Para_b — Paragraph b
+to be consulted in good time on proposed decisions which could substantially affect the interests of workers, particularly on those decisions which could have an important impact on the employment situation in the undertaking.
+
+---
+
+[doc_section] Part_II_Art_29 — Article 29
+With a view to ensuring the effective exercise of the right of workers to be informed and consulted in situations of collective redundancies, the Parties undertake to ensure that employers shall inform and consult workers' representatives, in good time prior to such collective redundancies, on ways and means of avoiding collective redundancies or limiting their occurrence and mitigating their consequences, for example by recourse to accompanying social measures aimed, in particular, at aid for the redeployment or retraining of the workers concerned.
+
+---
+
+[doc_section] Part_II_Art_21 — Article 21
+With a view to ensuring the effective exercise of the right of workers to be informed and consulted within the undertaking, the Parties undertake to adopt or encourage measures enabling workers or their representatives, in accordance with national legislation and practice:
+
+---
+
+[doc_section] Part_II_Art_28 — Article 28
+With a view to ensuring the effective exercise of the right of workers' representatives to carry out their functions, the Parties undertake to ensure that in the undertaking:
+
+---
+
+[doc_section] Part_I_Point_28 — Point 28
+Workers' representatives in undertakings have the right to protection against acts prejudicial to them and should be afforded appropriate facilities to carry out their functions.
+
+---
+
+[doc_section] Part_II_Art_6_Para_1 — Paragraph 1
+to promote joint consultation between workers and employers;
+
+---
+
+[doc_section] Part_II_Art_3 — Article 3
+With a view to ensuring the effective exercise of the right to safe and healthy working conditions, the Parties undertake, in consultation with employers' and workers' organisations:
+
+---
+
+[doc_section] Part_II_Art_28_Para_a — Paragraph a
+they enjoy effective protection against acts prejudicial to them, including dismissal, based on their status or activities as workers' representatives within the undertaking;
+
+---
+
+[doc_section] A_96_30 — Appendix to: Article I
+It is understood that workers excluded in accordance with the appendix to Articles 21 and 22 are not taken into account in establishing the number of workers concerned.
+
+---
+
+[doc_section] Part_II_Art_2_Para_6 — Paragraph 6
+to ensure that workers are informed in written form, as soon as possible, and in any event not later than two months after the date of commencing their employment, of the essential aspects of the contract or employment relationship;
+
+---
+
+[doc_section] Part_I_Point_2 — Point 2
+All workers have the right to just conditions of work.
+
+---
+
+[doc_section] Part_II_Art_27_Para_1 — Paragraph 1
+to take appropriate measures:
+
+---
+
+[Observation/Statement] 2014_163_01/Ob — Conclusions 2014 - Statement of interpretation - Article 29 of the European Social Charter
+Références des pays liés : 
+AND, ARM, AUT, AZE, BEL, BIH, BGR, CYP, EST, RUS, FIN, FRA, GEO, HUN, IRL, ITA, 
+LTU, MLT, MDA, MNE, NLD, PRT, SVK, ROU, SRB, SVN, SWE, TUR, UKR, MKD
+Références des articles liés : 29
+  
+“With a view to ensuring the effective exercise of the right of workers to be informed and 
+consulted in situations of collective redundancies, the Parties undertake to ensure that employers 
+shall inform and consult workers’ representatives, in good time prior to such collective 
+redundancies, on ways and means of avoiding collective redundancies or limiting their 
+occurrence and mitigating their consequences, for example accompanying social measures 
+aimed, in particular, at aid for the redeployment or retraining of the workers concerned. 
+Article 29 of the Charter requires that state parties establish an information and consultation 
+procedure which should precede the process of collective redundancies. Its provisions are 
+directed – on the one hand – towards ensuring that workers are made aware of reasons and scale 
+of planned redundancies, and – on the other hand – towards ensuring that the position of workers 
+is taken into account when their employer is planning collective redundancies, in particular as 
+regards the scope, mode and manner of such redundancies and the extent to which their 
+consequences can be avoided, limited and/or mitigated. 
+In order to give effect to the requirements of Article 29, national law must thus provide for the 
+following guarantees. 
+When employers implement information and consultation procedures preceding collective 
+redundancies, employees should be represented by persons acting on behalf of all workers 
+employed in the workplace. Such representatives may be either bodies operating in the 
+employer’s enterprise (for example, trade unions or workers’ councils) or ad hoc representatives 
+appointed to take part in this processes. National law should ensure that employees may appoint 
+representatives even when they are not otherwise represented in the context of a particular 
+workplace by a trade union or other representative body. Such representatives should represent 
+all employees who may be potentially subject to collective redundancies and should not suffer 
+any negative consequences as a consequence of their activities in this regard. 
+Employers should be required to provide employees’ representatives with all the relevant 
+information necessary to ensure the integrity and effectiveness of the information and 
+consultation process. This information should in particular include the reasons for the proposed 
+redundancies, the criteria for determining which employees are to be made redundant, the 
+proposed order and scheduling of such redundancies, the amount of any cash benefits or other 
+forms of compensation and the scope and content of any planned social measures which are 
+designed to mitigate the consequences of this process. 
+In principle, all relevant information should be provided to employees’ representatives prior to 
+the commencement of the consultation process, but national law should also guarantee the right 
+of employees’ representatives to be provided with all relevant information throughout the entire 
+duration of the consultation process. 
+The information and consultation process should be conducted ’in good time prior to collective 
+redundancies’ as required by the text of Article 29. National law should thus ensure that 
+employers are obliged to provide employees with information about planned collective 
+redundancies sufficiently far in advance of the process, so as to enable employees and their 
+representatives to become familiar with the key aspects of the planned redundancies. 
+Consultation should also be conducted within a time period that is sufficient to ensure that 
+employees’ representatives have an opportunity to present suitable proposals with a view to 
+avoiding, limiting or mitigating the effect of the proposed redundancies. 
+The information and consultation process should be directed towards not only the possible 
+avoidance or minimisation of the scope of collective redundancies, but also at mitigating their 
+consequences. It should therefore cover the possibility of undertaking actions aimed at retraining 
+and redeployment of the workers concerned. As part of this process, employers should be 
+required to cooperate with administrative authorities or public agencies which are responsible for 
+the policy counteracting unemployment, by for example notifying them about planned collective 
+redundancies and/or cooperating with them in relation to retraining employees who are made 
+redundant or providing them with other forms of assistance with a view to obtaining a new job.”
+
+---
+
+[doc_section] A_96_20_3 — Appendix to: Article 24
+For the purpose of this article the following, in particular, shall not constitute valid reasons for termination of employment:  a. trade union membership or participation in union activities outside working hours, or, with the consent of the employer, within working hours;  b. seeking office as, acting or having acted in the capacity of a workers' representative;  c. the filing of a complaint or the participation in proceedings against an employer involving alleged violation of laws or regulations or recourse to competent administrative authorities;  d. race, colour, sex, marital status, family responsibilities, pregnancy, religion, political opinion, national extraction or social origin;  e. maternity or parental leave;  f. temporary absence from work due to illness or injury.
+
+---
+
+[doc_section] Part_I_Point_29 — Point 29
+All workers have the right to be informed and consulted in collective redundancy procedures.
+
+---
+
+[doc_section] Part_I_Point_3 — Point 3
+All workers have the right to safe and healthy working conditions.
+
+---
+
+[doc_section] Part_I_Point_24 — Point 24
+All workers have the right to protection in cases of termination of employment.
+
+---
+
+[doc_section] Part_II_Art_22 — Article 22
+With a view to ensuring the effective exercise of the right of workers to take part in the determination and improvement of the working conditions and working environment in the undertaking, the Parties undertake to adopt or encourage measures enabling workers or their representatives, in accordance with national legislation and practice, to contribute:
+
+---
+
+[doc_section] Part_II_Art_10_Para_5_d — Sub-paragraph d
+ensuring, through adequate supervision, in consultation with the employers' and workers' organisations, the efficiency of apprenticeship and other training arrangements for young workers, and the adequate protection of young workers generally.
+
+---
+
+[doc_section] Part_I_Point_26 — Point 26
+All workers have the right to dignity at work.
+
+---
+
+[doc_section] Part_II_Art_26 — Article 26
+With a view to ensuring the effective exercise of the right of all workers to protection of their dignity at work, the Parties undertake, in consultation with employers' and workers' organisations:
+
+---
+
+[doc_section] Part_II_Art_27_Para_1_b — Sub-paragraph b
+to take account of their needs in terms of conditions of employment and social security;
+
+---
+
+[doc_section] Part_II_Art_4_Para_4 — Paragraph 4
+to recognise the right of all workers to a reasonable period of notice for termination of employment;
+
+---
+
+[doc_section] Part_II_Art_1_Para_2 — Paragraph 2
+to protect effectively the right of the worker to earn his living in an occupation freely entered upon;
+
+---
+
+[doc_section] Part_II_Art_1_Para_3 — Paragraph 3
+to establish or maintain free employment services for all workers;
+
+---
+
+[MERITS] cc-161-2018-dmerits — Decision on the merits: Confederazione Generale Sindacale (CGS) and Federazione dei Lavoratori Pubblici e Funzioni pubbliche (FLP) v. Italy, Complaint No. 161/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+11. CGS and FLP allege that they were de facto entirely excluded from
+supplementary bargaining for the three-year period 2016-2018, pursuant to Articles 3
+et seq. of the National Collective Agreement (“NCLA”) of 12 February 2018 for public
+sector workers and public functions of the Central Functions Branch for the three-year
+period 2016-2018. This is because they decided not to sign the NCLA of 12 February
+2018.
+12. CGS and FLP further allege that their right as representatives of workers to
+information and consultation, and their right to take part in the determination and
+improvement of the working conditions and the working environment have been
+violated, insofar as the NCLA only grants these rights to the trade unions that are
+signatories to the NCLA.
+13. In view of this, CGS and FLP ask the Committee to find that the situation in Italy
+is in breach of Articles 5, 6§2, 21 (a) (b), 22 (a) (b) and (c) as well as Articles E and G
+in conjunction with each of the concerned provisions of the Charter.
+B – The respondent Government
+14. The Government points out that on 21 September 2018, CGS and FLP signed
+the NCLA of 12 February 2018 for staff from the Central Functions Branch for the three-
+year period 2016-18. The Government considers therefore that the subject matter of
+the complaint has disappeared and that the procedure has become devoid of purpose.
+15. The Government states that pursuant to Article 42§7 of Legislative Decree No.
+165/2001, as regards supplementary collective bargaining only the intervention of the
+unitary staff representation body is necessary. The Government adds that despite this,
+national collective agreements may also recognise the right to be a part of
+supplementary collective bargaining to the representatives of trade unions that signed
+these agreements.
+16. The Government accordingly requests the Committee to find the complaint
+unfounded in all respects.
+- 4 -
+
+---
+
+[doc_section] Part_II_Art_26_Para_2 — Paragraph 2
+to promote awareness, information and prevention of recurrent reprehensible or distinctly negative and offensive actions directed against individual workers in the workplace or in relation to work and to take all appropriate measures to protect workers from such conduct.
+
+---
+
+[doc_section] Part_I_Point_4 — Point 4
+All workers have the right to a fair remuneration sufficient for a decent standard of living for themselves and their families.
+
+---
+
+[doc_section] Part_II_Art_21_Para_a — Paragraph a
+to be informed regularly or at the appropriate time and in a comprehensible way about the economic and financial situation of the undertaking employing them, on the understanding that the disclosure of certain information which could be prejudicial to the undertaking may be refused or subject to confidentiality;
+
+---
+
+[doc_section] Part_II_Art_22_Para_a — Paragraph a
+to the determination and the improvement of the working conditions, work organisation and working environment;
+
+---
+
+[doc_section] Part_II_Art_4_Para_2 — Paragraph 2
+to recognise the right of workers to an increased rate of remuneration for overtime work, subject to exceptions in particular cases;
+
+---
+
+[doc_section] Part_II_Art_2_Para_4 — Paragraph 4
+to eliminate risks in inherently dangerous or unhealthy occupations, and where it has not yet been possible to eliminate or reduce sufficiently these risks, to provide for either a reduction of working hours or additional paid holidays for workers engaged in such occupations;
+
+---
+
+[doc_section] Part_II_Art_24_Para_a — Paragraph a
+the right of all workers not to have their employment terminated without valid reasons for such termination connected with their capacity or conduct or based on the operational requirements of the undertaking, establishment or service;
+
+---
+
+[doc_section] Part_II_Art_20_Para_c — Paragraph c
+terms of employment and working conditions, including remuneration;
+
+---
+
+[doc_section] Part_II_Art_19_Para_8 — Paragraph 8
+to secure that such workers lawfully residing within their territories are not expelled unless they endanger national security or offend against public interest or morality;
+
+---
+
+[Observation/Statement] III_Ob_-3/Ob — Conclusions III - Statement of interpretation - Article 2 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 1
+Statement of Interpretation on Article 2 paragraph 1 
+On considering the reports submitted as part of the third cycle of supervision, the Committee 
+confirmed its earlier decisions on the determination of reasonable daily and weekly working 
+hours.  In addition, it held that it should be informed of the measures taken to alleviate the 
+drawbacks of one worker’s holding two or more different employments, as far as total working 
+hours are concerned.
+
+---
+
+[doc_section] Part_II_Art_24 — Article 24
+To this end the Parties undertake to ensure that a worker who considers that his employment has been terminated without a valid reason shall have the right to appeal to an impartial body.
+
+---
+
+[doc_section] Part_II_Art_4_Para_1 — Paragraph 1
+to recognise the right of workers to a remuneration such as will give them and their families a decent standard of living;
+
+---
+
+[doc_section] Part_II_Art_2_Para_1 — Paragraph 1
+to provide for reasonable daily and weekly working hours, the working week to be progressively reduced to the extent that the increase of productivity and other relevant factors permit;
+
+---
+
+[doc_section] Part_I_Point_25 — Point 25
+All workers have the right to protection of their claims in the event of the insolvency of their employer.
+
+---
+
+[doc_section] Part_II_Art_19_Para_4_a — Sub-paragraph a
+remuneration and other employment and working conditions;
+
+---
+
+[doc_section] Part_I_Point_20 — Point 20
+All workers have the right to equal opportunities and equal treatment in matters of employment and occupation without discrimination on the grounds of sex.
+
+---
+
+[doc_section] Part_I_Point_6 — Point 6
+All workers and employers have the right to bargain collectively.
+
+---
+
+[doc_section] Part_II_Art_2 — Article 2
+With a view to ensuring the effective exercise of the right to just conditions of work, the Parties undertake:
+
+---
+
+[Observation/Statement] 2010_163_05/Ob — Conclusions 2010 - Statement of interpretation - Article 2 paragraph 2. of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 28
+Statement of interpretation on Article 28
+The Committee recalls that the rights recognised in the Social Charter must take a practical and 
+effective, rather than purely theoretical form (International Movement ATD Fourth World v. 
+France, Complaint No. 33/2006, decision on the merits of 5 December 2007, §59). To this end, 
+the protection afforded to workers shall be extended for a reasonable period after the effective 
+end of period of their office. 
+The Committee considers that protected workers must be granted the following facilities: paid 
+time off to represent employees, financial contributions to work councils, the use of premises and 
+materials for works councils, as well as other facilities mentioned by the R143 Recommendation 
+concerning protection and facilities to be afforded to workers representatives within the 
+undertaking adopted by the ILO General Conference of 23 June 1971 (support in terms of 
+benefits and other welfare benefits because of the time off to perform their functions, access for 
+workers representatives or other elected representatives to all premises, where necessary, the 
+access without any delay to the undertaking’s management board if necessary, the authorisation 
+to regularly collect subscriptions in the undertaking, the authorization to post bills or notices in 
+one or several places to be determined with the management board, the authorization to 
+distribute information sheets, factsheets and other documents on general trade unions’ 
+activities). The Committee also considers that participation in training courses on economic, 
+social and union issues should not result on a loss of pay. Training costs should not be borne by 
+the workers’ representatives.
+
+---
+
+[doc_section] Part_II_Art_6_Para_4 — Paragraph 4
+the right of workers and employers to collective action in cases of conflicts of interest, including the right to strike, subject to obligations that might arise out of collective agreements previously entered into.
+
+---
+
+[doc_section] Part_II_Art_24_Para_b — Paragraph b
+the right of workers whose employment is terminated without a valid reason to adequate compensation or other appropriate relief.
+
+---
+
+[doc_section] Part_II_Art_1 — Article 1
+With a view to ensuring the effective exercise of the right to work, the Parties undertake:
+
+Answer:

@@ -1,0 +1,809 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I live in an impoverished neighborhood where we lack access to proper housing, medical assistance, and employment programs. The local government has no coordinated plan to help lift us out of poverty. Does the Charter mandate action against social exclusion?"
+
+Context:
+[doc_section] Part_II_Art_31_Para_3 — Paragraph 3
+to make the price of housing accessible to those without adequate resources.
+
+---
+
+[Observation/Statement] 2013_163_06/Ob — Conclusions 2013 - Statement of interpretation - Article 30 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 30
+Statement of interpretation on Article 30
+The Committee has reiterated that living in a situation of poverty and social exclusion violates 
+the dignity of human beings and that Article 30 of the Revised Charter requires States Parties to 
+give effect to the right to protection against poverty and social exclusion by adopting measures 
+aimed at preventing and removing obstacles to access to fundamental social rights, in particular 
+employment, housing, training, education, culture and social and medical assistance (Statement 
+of interpretation on Article 30, Conclusions 2003).
+Furthermore, the Committee has emphasised that these measures should not only strengthen 
+entitlement to social rights but also improve “their monitoring and enforcement, improve the 
+procedures and management of benefits and services, improve information about social rights 
+and related benefits and services, combat psychological and socio-cultural obstacles to accessing 
+rights and where necessary specifically target the most vulnerable groups and regions” 
+(Statement of interpretation on Article 30, Conclusions 2003). In this respect, in its decision on 
+the merits of 19 October 2009 in ERRC v. France, Complaint No. 51/2008, the Committee also 
+emphasised the importance of dialogue with representatives of the civil society as well as 
+persons affected by poverty and exclusion (para. 93).
+Based on these premises, the Committee in interpreting Article 30 has taken into account a set of 
+indicators in order to assess in a more precise way the effectiveness of policies, measures and 
+actions undertaken by States Parties within the framework of this overall and co-ordinated 
+approach. One of the key indicators in this respect is the level of resources (including any 
+increase in this level) that have been “allocated to attain the objectives of the strategy” 
+(Statement of interpretation on Article 30, Conclusions 2005), in so far as “adequate resources 
+are an essential element to enable people to become self-sufficient” (Statement of Interpretation 
+of Article 30, Conclusions 2003). In addition, the main indicator used to measure poverty is the 
+relative poverty rate (this corresponds to the percentage of people living under the poverty 
+threshold, which is set at 60% of the equivalised median income). The at-risk-of-poverty rate 
+before and after social transfers (Eurostat) is also used as a comparative value to assess national 
+situations, without prejudice to the use of other suitable parameters that are taken into account by 
+national anti-poverty strategies or plans (e.g. indicators relating to the fight against the 
+‘feminization’ of poverty, the multidimensional phenomena of poverty and social exclusion, the 
+extent of ‘inherited’ poverty, etc.).
+This interpretation plays a very important role in a context of economic crises. From this 
+perspective, the Committee has stated in the General Introduction to Conclusions XIX-2 (2009) 
+on the repercussions of the economic crisis on social rights, that, while the “increasing level of 
+unemployment is presenting a challenge to social security and social assistance systems as the 
+number of beneficiaries increase while tax and social security contribution revenues decline”, by 
+acceding to the Charter, the Parties “have accepted to pursue by all appropriate means, the 
+attainment of conditions in which inter alia the right to health, the right to social security, the 
+right to social and medical assistance and the right to benefit from social welfare services may be 
+effectively realised.” Accordingly, it has concluded that “the economic crisis should not have as 
+a consequence the reduction of the protection of the rights recognised by the Charter. Hence, the 
+governments are bound to take all necessary steps to ensure that the rights of the Charter are 
+effectively guaranteed at a period of time when beneficiaries need the protection most”. 
+Moreover, the Committee has concluded that “what applies to the right to health and social 
+protection should apply equally to labour law and that while it may be reasonable for the crisis to 
+prompt changes in current legislation and practices in one or other of these areas to restrict 
+certain items of public spending or relieve constraints on businesses, these changes should not 
+excessively destabilise the situation of those who enjoy the rights enshrined in the Charter” 
+(GENOP-DEI and ADEDY v. Grèce, Complaint No. 65/2011, decision on the merits of 23 May 
+2012, para. 17).
+The Committee also considers necessary to recall that “the aim and purpose of the Charter, being 
+a human rights protection instrument, is to protect rights not merely theoretically, but also in 
+fact” (International Commission of Jurists v. Portugal, Complaint No. 1/1999, decision on the 
+merits of 9 September 1999, para. 32). In light of this approach, it considers that assessments of 
+the Committee concerning Article 30, like those concerning the other substantial provisions of 
+the Charter, must be based on this human rights approach, which has been recently reaffirmed by 
+the Guiding Principles on extreme poverty and human rights (submitted by the Special 
+Rapporteur on extreme poverty and human rights, Magdalena Sepúlveda Carmona and adopted 
+by the United Nations Human Rights Council on 27 September 2012) and which has consistently 
+been applied by the Committee ( Complaint No. 58/2009, decision on the merits of 25 June 
+2010, para. 107, Defence for Children International v. The Netherlands, Complaint No. 69/2011, 
+decision on the merits of 23 October 2013, para. 81). 
+In particular, the Committee has interpreted the scope of Article 30 as relating both to protection 
+against poverty (understood as involving situations of social precarity) and protection against 
+social exclusion (understood as involving obstacles to inclusion and citizen participation), in an 
+autonomous manner or in combination with other connecting provisions of the Charter:
+- Concerning the first dimension, the Committee has focused on poverty as involving 
+“deprivation due to a lack of resources” (Statement of interpretation on Article 30, Conclusions 
+2005), which can arise inter alia from the failure of States Parties to fulfil the obligation “to 
+ensure that all individuals have the right of access to health care and that the health system must 
+be accessible to the entire population” (DCI v. Belgium, Complaint No. 69/2011, decision on the 
+merits of 23 October 2012, par. 100; violation of Article 11); to provide a minimum income to 
+persons in need (ERRC v. Bulgaria, Complaint No. 48/2008, decision on the merits of 18 
+February 2009; violation of Article 13), or to adopt a co-ordinated approach to promoting 
+effective access to housing for persons who live or risk living in a situation of social exclusion 
+(International Movement ATD Fourth World v. France, Complaint No. 33/2006, decision on the 
+merits of 5 December 2007, paras. 169-170; violation of Articles 30 and 31).
+- Concerning the second dimension, the Committee has held that “Under Article 30, States have 
+the positive obligation to encourage citizen participation in order to overcome obstacles deriving 
+from the lack of representation of Roma and Sinti in the general culture, media or the different 
+levels of government, so that these groups perceive that there are real incentives or opportunities 
+for engagement to counter the lack of representation” (COHRE v. Italy, Complaint No. 58/2009, 
+decision on the merits of 25 June 2010, para. 107; violation of Article E in conjunction with 
+Article 30). The Committee had also already considered that “the reference to the social rights 
+enshrined in Article 30 should not be understood too narrowly. In fact, the fight against 
+social exclusion is one area where the notion of the indivisibility of fundamental rights takes on 
+a special importance. In this regard, the right to vote, as with other rights relating to civic and 
+citizen participation, constitutes a necessary dimension in social integration and inclusion and is 
+thus covered by article 30” (ERRC v. France, Complaint No. 51/2008, decision on the merits of 
+19 October 2009, para. 99).
+These two dimensions of Article 30, poverty and social exclusion, constitute an expression of the 
+principle of indivisibility which is also contained in other provisions of the Charter (for example, 
+enjoyment of social assistance without suffering from a diminution of “political or social rights”, 
+Article 13).
+In this context, by reaffirming this human rights approach, the Committee emphasizes the very 
+close link between the effectiveness of the right recognized by Article 30 of the Charter and the 
+enjoyment of the rights recognized by other provisions, such as the right to work (Article 1), 
+access to health care (Article 11), social security allowances (Article 12), social and medical 
+assistance (Article 13), the benefit from social welfare services (Article 14), the rights of persons 
+with disabilities (Article 15), the social, legal and economic protection of the family (Article 16) 
+as well as of children and young persons (Article 17), right to equal opportunities and equal 
+treatment in employment and occupation without sex discrimination (Article 20), the rights of 
+the elderly (Article 23) or the right to housing (Article 31), without forgetting the important 
+impact of the non-discrimination clause (Article E), which obviously includes non-
+discrimination on grounds of poverty.
+Consequently, together with the indicators mentioned above, when assessing the respect of 
+Article 30, the Committee also takes into consideration the national measures or practices which 
+fall within the scope of other substantive provisions of the Charter in the framework of both 
+monitoring systems (the reporting procedure and the collective complaint procedure). This 
+approach does not mean that a conclusion of non-conformity or a decision of violation of one or 
+several of these provisions automatically or necessarily lead to a violation of Article 30 
+(EUROCEF v. France, Complaint No. 82/2012, decision on the merits of 19 March 2013, para. 
+59); but such a conclusion or decision may, depending on the circumstances, be relevant in 
+assessing conformity with Article 30. 
+Indeed, the conclusion reached by the Committee on the existence of one or several violations of 
+these provisions should not be conceived as an exception which confirms the existence of a 
+generally satisfactory overall and co-ordinated approach, but rather as a substantial weakness 
+affecting an essential pillar (or several) of the fundamental obligations of States Parties contained 
+in Article 30 in relation to protection against poverty and social exclusion.
+
+---
+
+[doc_section] Part_II_Art_27_Para_1_b — Sub-paragraph b
+to take account of their needs in terms of conditions of employment and social security;
+
+---
+
+[doc_section] Part_II_Art_30 — Article 30
+With a view to ensuring the effective exercise of the right to protection against poverty and social exclusion, the Parties undertake:
+
+---
+
+[doc_section] Part_II_Art_13 — Article 13
+With a view to ensuring the effective exercise of the right to social and medical assistance, the Parties undertake:
+
+---
+
+[doc_section] Part_II_Art_23_Para_2_b — Sub-paragraph b
+the health care and the services necessitated by their state;
+
+---
+
+[doc_section] Part_II_Art_30_Para_a — Paragraph a
+to take measures within the framework of an overall and co-ordinated approach to promote the effective access of persons who live or risk living in a situation of social exclusion or poverty, as well as their families, to, in particular, employment, housing, training, education, culture and social and medical assistance;
+
+---
+
+[doc_section] Part_I_Point_15 — Point 15
+Disabled persons have the right to independence, social integration and participation in the life of the community.
+
+---
+
+[doc_section] Part_V_Art_H — Article H
+The provisions of this Charter shall not prejudice the provisions of domestic law or of any bilateral or multilateral treaties, conventions or agreements which are already in force, or may come into force, under which more favourable treatment would be accorded to the persons protected.
+
+---
+
+[doc_section] Part_II_Art_13_Para_2 — Paragraph 2
+to ensure that persons receiving such assistance shall not, for that reason, suffer from a diminution of their political or social rights;
+
+---
+
+[doc_section] Part_I_Point_13 — Point 13
+Anyone without adequate resources has the right to social and medical assistance.
+
+---
+
+[doc_section] Part_II_Art_31_Para_1 — Paragraph 1
+to promote access to housing of an adequate standard;
+
+---
+
+[doc_section] Part_V_Art_E — Article E
+The enjoyment of the rights set forth in this Charter shall be secured without discrimination on any ground such as race, colour, sex, language, religion, political or other opinion, national extraction or social origin, health, association with a national minority, birth or other status.
+
+---
+
+[doc_section] Part_II_Art_12 — Article 12
+With a view to ensuring the effective exercise of the right to social security, the Parties undertake:
+
+---
+
+[doc_section] Part_II_Art_23_Para_2_a — Sub-paragraph a
+provision of housing suited to their needs and their state of health or of adequate support for adapting their housing;
+
+---
+
+[doc_section] Part_II_Art_31 — Article 31
+With a view to ensuring the effective exercise of the right to housing, the Parties undertake to take measures designed:
+
+---
+
+[doc_section] Part_II_Art_20_Para_a — Paragraph a
+access to employment, protection against dismissal and occupational reintegration;
+
+---
+
+[doc_section] Part_V_Art_I_Para_1 — Paragraph 1
+Without prejudice to the methods of implementation foreseen in these articles the relevant provisions of Articles 1 to 31 of Part II of this Charter shall be implemented by:
+
+---
+
+[Observation/Statement] I_Ob_-47/Ob — Conclusions I - Statement of interpretation - Article 13 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 13
+Statement of interpretation on Article 13 
+The four paragraphs of this article ensure for persons without adequate resources the right to 
+social and medical assistance.
+An attempt was made, when the Charter was drafted, to break away from the old idea of 
+assistance, which was bound up with the dispensing of charity.  The expressions in the Charter 
+reflect a new concept of assistance – the use of the words "person without adequate resources", 
+for instance, instead of "the poor" and "want" instead of "poverty".  The scope of the various 
+provisions in Article 13, however, is even more significant in this respect.  First, under Paragraph 
+1 it is compulsory for those states accepting the article to accord assistance to necessitous 
+persons as of right; the Contracting Parties are no longer merely empowered to grant assistance 
+as they think fit; they are under an obligation, which they may be called on in court to honour.
+Even greater advances seem to have been made when it comes to Paragraph 2 of Article 13, 
+which makes it compulsory for those states accepting it to eradicate from their legislation any 
+remnants of social and political discrimination against persons receiving assistance.  The 
+compilers of the Charter were anxious that necessitous persons should not be prevented from 
+exercising their civil and political rights in full or from taking up certain kinds of employment 
+and office.  Persons receiving assistance were not to be regarded as second-class citizens, merely 
+because they were unable to support themselves.
+This refusal to exclude from society persons receiving assistance is to be related to the purely 
+provisional nature of such assistance, as reflected in the terms of the Charter.
+The Contracting Parties must do all they can, in fact, to remove or alleviate want once it has 
+arisen, as they must try to prevent want from arising (Paragraph 3).  Like several other provisions 
+in the Charter, Article 13 is thus progressive in that it binds the states accepting it to set up an 
+effective system of assistance, but also to ensure that such assistance gradually becomes 
+unnecessary, until it completely disappears – the ultimate aim.
+The Committee had to deal with a delicate problem of interpretation in connection with this 
+paragraph.  The field of application of Paragraph 3 of Article 13 appeared at one stage in the 
+elaboration of the Charter to overlap with that of Article 14.  At first sight, the two provisions 
+might seem to duplicate each other, since the measures referred to in Paragraph 3 of Article 13 
+generally come within the sphere of the social welfare services which are the subject of Article 
+14.  This possibility is not to be ruled out a priori, in fact, since the Contracting Parties only have 
+to accept a certain proportion of the Charter provisions.  The Committee took the view, in the 
+case in point, in the light of the travaux préparatoires, the wording of Paragraph 3 of Article 13 
+and its context, that this provision concerned only advisory services for persons without or liable 
+to be without adequate resources, Article 14 being concerned with social welfare services in 
+general.  The Committee felt that the obligation stated in Paragraph 3 of Article 13 was much 
+more precise and more restricted than that in Article 14.
+The gist of the matter is that, although both texts are concerned with the way in which social 
+services are organised, Article 14 is a general provision while Paragraph 3 of Article 13 is 
+special.  The Committee came to the conclusion that the manner in which the Contracting Parties 
+implemented the two provisions needed to be assessed separately.  On the basis of this 
+assessment, a Contracting Party could be deemed to be complying with the requirements of 
+Article 14, even if its social services did not meet all the requirements of Article 13, Paragraph 
+3.  Again, the fact of complying with Paragraph 3 of Article 13 did not necessarily mean that the 
+requirements of Article 14 were being fulfilled.
+These are the main features of the concept of assistance as set out in the first three paragraphs of 
+Article 13.  The fourth paragraph is not an autonomous provision, in so far as it merely indicates 
+which persons are to receive protection under the previous three paragraphs.  The Contracting 
+Parties are bound, by this paragraph, to guarantee that nationals and aliens receive equal 
+treatment when it comes to social and medical assistance, in accordance with the obligations 
+incumbent upon them under the European Convention on Social and Medical Assistance, signed 
+in Paris on 11 December 1953.
+It should be pointed out that the extent and range of the requirements in Article 13 did not 
+prevent the five states whose reports were before the Committee of Independent Experts on the 
+European Social Charter from accepting all the provisions therein.
+The Committee did, however, find that the level of assistance which persons without resources 
+were guaranteed was still unequal in the different states and that not all the undertakings entered 
+into by virtue of Article 13 were being carried out satisfactorily.  It had not infrequently 
+happened that the Committee was without the information it needed in order to form a view on 
+the way in which assistance services were arranged and operated in the countries having 
+accepted the provision in Paragraph 1 of Article 13.
+It was gratified to note, however, that none of the five states in question practised discriminations 
+between persons receiving assistance and others, so that all were complying with the requirement 
+stated in Paragraph 2 of Article 13.
+There was less cause for gratification, however, when it came to the organisation and operation 
+of the advisory services responsible for measures against "want", referred to in Paragraph 3 of 
+Article 13.  Two of the states which had accepted this provision had failed to provide the 
+Committee with the information it needed in order to be able to assess how much was being 
+done.  Two other states had, on the other hand, provided the Committee with the necessary 
+information.
+When it came to the question of equal treatment, the Committee noted that the five states whose 
+reports were before it had ratified the European Convention on Social and Medical Assistance, 
+but felt that it needed clearer information about the way in which the municipal law of four of the 
+five states concerned had been adjusted to the requirements laid down by the Convention.
+
+---
+
+[doc_section] Part_III_Art_A_Para_1_a — Sub-paragraph a
+to consider Part I of this Charter as a declaration of the aims which it will pursue by all appropriate means, as stated in the introductory paragraph of that part;
+
+---
+
+[doc_section] Part_III_Art_A_Para_1_b — Sub-paragraph b
+to consider itself bound by at least six of the following nine articles of Part II of this Charter: Articles 1, 5, 6, 7, 12, 13, 16, 19 and 20;
+
+---
+
+[doc_section] Part_I_Point_30 — Point 30
+Everyone has the right to protection against poverty and social exclusion.
+
+---
+
+[doc_section] A_96_16_1 — Appendix to: Article 20
+It is understood that social security matters, as well as other provisions relating to unemployment benefit, old age benefit and survivor's benefit, may be excluded from the scope of this article.
+
+---
+
+[doc_section] Part_IV_Art_C — Article C
+The implementation of the legal obligations contained in this Charter shall be submitted to the same supervision as the European Social Charter.
+
+---
+
+[doc_section] A_96_12 — Appendix to: Article 13, paragraph 4
+Governments not Parties to the European Convention on Social and Medical Assistance may ratify the Charter in respect of this paragraph provided that they grant to nationals of other Parties a treatment which is in conformity with the provisions of the said convention.
+
+---
+
+[doc_section] Part_II_Art_13_Para_1 — Paragraph 1
+to ensure that any person who is without adequate resources and who is unable to secure such resources either by his own efforts or from other sources, in particular by benefits under a social security scheme, be granted adequate assistance, and, in case of sickness, the care necessitated by his condition;
+
+---
+
+[doc_section] Part_II_Art_15_Para_3 — Paragraph 3
+to promote their full social integration and participation in the life of the community in particular through measures, including technical aids, aiming to overcome barriers to communication and mobility and enabling access to transport, housing, cultural activities and leisure.
+
+---
+
+[MERITS] cc-203-2021-dmerits — Decision on the merits: European Federation of National Organisations working with
+the Homeless (FEANTSA) v. Belgium, Complaint No. 203/2021
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+13. FEANTSA requests the Committee to find that the situation in Belgium is in
+violation of Articles 11, 16, 17, 19§4.c and 30 read alone and in conjunction with Article
+E of the Charter on the ground that the measures taken to the realise the right to
+housing of vulnerable groups in the Flemish Region are insufficient. More specifically,
+- 4 -
+FEANTSA alleges that there is a shortage of social housing and that other housing
+support measures for vulnerable households are insufficient, that certain eligibility
+conditions for social housing are discriminatory, that vulnerable households are forced
+to live in inadequate rental dwellings, that the practical implementation of the
+prohibition of discrimination as regards access to rental dwellings is deficient, and that
+the measures taken to prevent and reduce homelessness are insufficient.
+B – The respondent Government
+14. The Government invites the Committee to find the complaint unfounded, as it
+has taken sufficient measures to ensure the progressive realisation of the right to
+housing for vulnerable groups. The Government also considers that the eligibility
+requirements for social housing are based on objective and reasonable grounds and
+that it has ensured the practical implementation of the prohibition of discrimination
+through awareness raising measures and by encouraging self-regulation in the real
+estate sector.
+
+---
+
+[Observation/Statement] I_Ob_-52/Ob — Conclusions I - Statement of interpretation - Article 14 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 14
+Statement of interpretation on Article 14 
+The two paragraphs of this article guarantee the right to benefit from social welfare services.  
+Within the meaning of the Charter, these are services which use "methods of social work" and 
+"contribute to the welfare and development of both individuals and groups in the community and 
+to their adjustment to the social environment".
+As a consequence of this definition, the scope of Article 14 is extremely general, in contrast to 
+that of the various articles of the Charter which require states to provide social welfare services 
+with a narrowly specialised objective.  The Committee had therefore to resolve the problem of 
+the relationship between Article 14 and Article 13 paragraph 3 of the Charter, a problem already considered 
+in connection with the latter provision.  It was the Committee’s view that a state could not be 
+considered as satisfying the undertaking under Article 14 simply because it was fulfilling the 
+obligations deriving from Article 13 paragraph 3.
+As regards the scope of application ratione personae of these two articles, the Committee noted 
+that, unlike Article 13 paragraph 3, which covers only persons who do not have adequate resources of their 
+own, Article 14 applies to a much larger number of beneficiaries.  As regards the object of these 
+two provisions, that of Article 13 paragraph 3 is limited to assistance, whereas Article 14 is wider in scope 
+and includes any action taken to facilitate the development of individuals and their adjustment to 
+society.
+This implies moreover that, beyond a certain level of social development, what the state must not 
+do, in order to conform to the provisions of Article 14, is to promote the establishment of 
+services providing advice and individual help rather than to encourage the granting of material 
+assistance.  Article 14 may therefore be considered as dynamic in its implications, since the 
+social welfare services for which it provides are designed to keep on increasing and broadening 
+their action.
+The Committee found that this article, both paragraphs of which have been accepted by all the 
+states whose reports were examined, was being implemented in a generally satisfactory manner.
+The Committee found, however, that three of the five reports did not contain sufficient 
+information to enable it to assess the situation in the states in question with regard to the 
+promotion of the social welfare services envisaged by the paragraph.  Similarly, with regard to 
+the public participation provided for in Paragraph 2, the Committee found that three governments 
+had not furnished adequate information, whereas the other two had given a sufficiently detailed 
+description of measures taken to this end in their countries.
+The Committee has the following observations to make concerning the two paragraphs of Article 
+14:
+
+---
+
+[doc_section] Part_II_Art_14 — Article 14
+With a view to ensuring the effective exercise of the right to benefit from social welfare services, the Parties undertake:
+
+---
+
+[Observation/Statement] XIX-3_035_02/Ob — Conclusions XIX-3 - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1
+The Committee holds that a ’decent standard of living’ which is at heart of this provision of the 
+Charter, goes beyond merely material basic necessities such as food, clothing and housing, and 
+includes resources necessary to participate in cultural, educational and social activities. It follows 
+that guaranteeing a decent standard of living means ensuring a minimum wage (and 
+supplemented by any additional benefits where applicable) the level of which should be 
+sufficient to meet these needs.
+
+---
+
+[Observation/Statement] 2010_163_02/Ob — Conclusions 2010 - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1
+The Committee holds that a ’decent standard of living’ which is at heart of this provision of the 
+Charter, goes beyond merely material basic necessities such as food, clothing and housing, and 
+includes resources necessary to participate in cultural, educational and social activities. It follows 
+that guaranteeing a decent standard of living means ensuring a minimum wage (and 
+supplemented by any additional benefits where applicable) the level of which should be 
+sufficient to meet these needs.
+
+---
+
+[doc_section] Part_II_Art_23_Para_1_a — Sub-paragraph a
+adequate resources enabling them to lead a decent life and play an active part in public, social and cultural life;
+
+---
+
+[MERITS] cc-168-2018-dmerits — Decision on the merits: European Disability Forum (EDF) and Inclusion Europe v. France, Complaint No. 168/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+15. EDF and Inclusion Europe allege that by failing to implement measures to
+guarantee sufficient and effective access for persons with disabilities to personal
+assistance, services and facilities, including those necessary for the inclusion of
+children with disabilities into mainstream education, France does not respect the right
+of persons with disabilities to live an independent life within the community, social
+integration and full participation in the life of the community in violation of Article 15§3
+of the Charter. According to the complainant organisations, this situation also prevents
+the effective enjoyment by persons with disabilities of the right to benefit from social
+welfare services (Article 14§1), the right to protection from poverty and social exclusion
+(Article 30), the right to housing (Article 31§1 and 3) and the right to protection of health
+(Article 11§1).
+16. Moreover, EDF and Inclusion Europe allege that, in the absence of effective
+access for persons with disabilities to an independent life within the community, many
+families are placed in a vulnerable situation in violation of both their right to social,
+legal and economic protection (Article 16) and the right of workers with family
+responsibilities (namely those who support their disabled family member(s)) to equal
+opportunities and equal treatment (Article 27§1). Finally, the complainant
+organisations also allege that the lack of effective access for persons with disabilities
+to an independent life within the community constitutes discrimination in violation of
+Article E of the Charter, in conjunction with each of the substantive articles that they
+invoke except Article 30.
+17. EDF and Inclusion Europe therefore ask the Committee to find a violation of
+Articles 15§3, 14§1, 11§1, 31§1 and 3, 16 and 27§1, taken alone or in conjunction
+with Article E as well as of Article 30 of the Charter.
+B – The respondent Government
+18. The Government argues that measures in the framework of the Government’s
+overall disability policy outlined in particular at the 2020 National Disability Conference,
+have been put in place in a coordinated manner to ensure that persons with disabilities
+enjoy their rights guaranteed under the Charter. In particular, the Government points
+to different measures taken or envisaged to allow persons with disabilities to have the
+opportunity to choose their place of residence, to ensure the accessibility of public
+transport and public buildings and to overcome barriers to communication and
+mobility. In addition, the Government underlines the measures taken to guarantee
+effective access for persons with disabilities to healthcare and medico-social services,
+in particular through the deployment of appropriate facilities across all regions, and
+- 5 -
+through the measures envisaged to make the financial support for persons with
+disabilities more effective.
+19. As to the allegation that the lack of effective access for persons with disabilities
+to an independent life within the community has a negative impact on their families in
+violation of Articles 16 and 27 of the Charter, the Government refers to several
+initiatives and measures taken or envisaged in order to improve the working conditions
+of caregivers for older persons and persons with disabilities.
+20. On this basis, the Government asks the Committee to reject the complaint as
+unfounded in all respects.
+
+---
+
+[doc_section] Part_II_Art_13_Para_3 — Paragraph 3
+to provide that everyone may receive by appropriate public or private services such advice and personal help as may be required to prevent, to remove, or to alleviate personal or family want;
+
+---
+
+[Observation/Statement] I_Ob_-1/Ob — Conclusions I - Statement of interpretation - Article 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1
+Statement of interpretation on Article 1 
+This Article aims to ensure the effective exercise of the right to work; its four paragraphs deal 
+with various aspects of employment policy.  (In the Committees’s opinion, it is of fundamental 
+importance, in the general context of the Charter, for the effective exercise of several essential 
+rights set forth in the Charter is inconceivable unless the right to work is guaranteed first.)  
+Moreover, Article 1 of the Charter does not merely state a principle; it also specifies the means 
+whereby the Contracting States must apply it:
+-  full employment;
+-  free choice of occupation;
+-  free employment services;
+-  vocational guidance, training and rehabilitation.
+Furthermore, the scope of certain of its provisions is very wide, since they contain dynamic 
+elements implying continuous action on the part of the States which have accepted them.
+From a study of the first governmental reports submitted in accordance with Article 21 of the 
+Charter, the Committee noted that the right to work is very widely recognised in the countries 
+concerned.  This conclusion needs qualifying in respect of two points only:
+The first point relates to the attainment of full employment.  The Committee observed that in two 
+of the countries whose first biennial reports were considered a certain degree of regional 
+imbalance appeared to persist and that, in one of the two, unemployment had even risen rather 
+considerably.
+The second point concerns one of the fundamental aspects of the free choice of occupation – the 
+prohibition of all forms of discrimination in the matter of employment.  The Committee found 
+that at least one country had still some way to go in eradicating discrimination against women.
+
+---
+
+[Observation/Statement] I_Ob_-16/Ob — Conclusions I - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1 
+As interpreted by the Committee, this provision which obliges Contracting States to take 
+appropriate measures to ensure a decent standard of living for workers and their families, 
+requires those states to make a continuous effort to achieve the objectives set by this provision of 
+the Charter.  This being so, account must be taken of the fact that the socio-economic status of 
+the worker and his family changes and that his basic needs, which at first are centred on the 
+provision of purely material basic necessities such as food and housing, subsequently move 
+towards concerns of a more advanced and complex nature, such as educational facilities and 
+cultural and social benefits.
+One particular point in this first paragraph relates, moreover, to a question of great importance: 
+methods of fixing wages when these are not provided for by collective agreements or legislation.  
+While all workers are free to decide whether or not to join a union, the Committee noted that the 
+first governmental reports quoted high percentages of non-union workers.  For this reason, the 
+Committee wondered whether these workers were not in fact placed at a disadvantage where the 
+fixing of wage rates was concerned.  It took the view, however, that existing wage procedures 
+did have their effect on the determination of wage levels for non-union workers.  The Committee 
+was unable to express a precise opinion on the basis of the reports submitted and hoped that the 
+second two-yearly reports would provide clarification on this point.
+Generally speaking, moreover, in the absence of adequate information, the Committee was 
+unable to judge from the first governmental reports whether or not the Contracting States 
+fulfilled the obligation arising under this paragraph.
+
+---
+
+[doc_section] Part_I_Point_14 — Point 14
+Everyone has the right to benefit from social welfare services.
+
+---
+
+[MERITS] cc-51-2008-dmerits — Decision on the merits: European Roma Rights Centre (ERRC) v. France, Collective Complaint No. 51/2008
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+7. The ERRC alleges that the housing situation of Travellers in France
+amounts to a violation of Articles 16, 30 and 31, taken alone or in conjunction
+with Article E of the Revised Charter. In particular, it maintains that Travellers
+are denied an effective right to housing, leading to social exclusion and racial
+discrimination, because of the shortage of halting sites, substandard living
+conditions, lack of access to permanent housing and lack of security of tenure. It
+further considers that France has failed to take measures to address the
+deplorable living conditions of Romani migrants from other States Parties, in
+breach of Article 19§4c taken alone or in conjunction with Article E of the Revised
+Charter.
+B- The Government
+8. The Government considers that the French authorities are doing
+everything possible to ensure that the legislation intended to guarantee access to
+adequate housing for Travellers grants them effective rights. The Government
+accordingly concludes that there has been no violation of Articles 16, 19§4c, 30
+and 31 of the Revised Social Charter, read in conjunction with Article E, and asks
+the Committee to dismiss the collective complaint submitted by the ERRC as
+being unfounded.
+
+---
+
+[Observation/Statement] 2009_163_02/Ob — Conclusions 2009 - Statement of interpretation - Article 14 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 14 paragraph 1
+Interpretative Statement on Article 14 paragraph 1
+Article 14 paragraph 1 guarantees the right to general social welfare services. The right to benefit from 
+social welfare services must potentially apply to the whole population, which distinguishes the 
+right guaranteed by Article 14 from “the various articles of the Charter which require States to 
+provide social welfare services with a narrowly specialised objective”.
+The provision of social welfare services concerns everybody who find themselves in a situation 
+of dependency, in particular the vulnerable groups and individuals who have a social problem. 
+The Committee therefore verifies that social services are available to all categories of the 
+population who are likely to need them. It has identified the following groups: children, the 
+elderly, people with disabilities, young people in difficulty and young offenders, minorities 
+(migrants, Roma, refugees, etc.), the homeless, alcoholics and drug addicts, battered women and 
+former detainees.
+The list is not exhaustive as the right to social welfare services must be open to all individuals 
+and groups in the community. It does, however, give an idea of the groups in which the 
+Committee systematically takes an interest because of their more vulnerable situation in society.
+Under Article 14 paragraph 1 the Committee reviews rules governing the eligibility conditions to benefit 
+from the right to social welfare services (effective and equal access) and the quality and 
+supervision of the social services as well as issues of rights of beneficiaries and their 
+participation in the establishment and maintenance of social welfare services (Article 14 paragraph 2). 
+Persons applying for social welfare services should receive any necessary advice and counselling 
+enabling them to benefit from the available services in accordance with their needs. 
+The other provisions of the Charter dealing with social services for specific target groups, 
+including those falling within the scope of Article 13 paragraph 3, concern – as noted above – services 
+“with a narrowly specialised objective”. When these various provisions have not been accepted 
+by a State Party the Committee proceeds to a summary and less exacting examination of the 
+situation with regard to social services for the specific target groups concerned under Article 14 
+(in so far as this article has been accepted).
+What distinguishes Article 14 from the other relevant provisions of the European Social Charter 
+such as Article 13 paragraph 3 and others which deals with social protection issues are the general scope of 
+coverage and specific methods of social work used by the social welfare services.
+
+---
+
+[Observation/Statement] XIX-2_035_02/Ob — Conclusions XIX-2 - Statement of interpretation - Article 14 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 14 paragraph 1
+Statement of interpretation on Article 14 paragraph 1
+Article 14 paragraph 1 guarantees the right to general social welfare services. The right to benefit from 
+social welfare services must potentially apply to the whole population, which distinguishes the 
+right guaranteed by Article 14 from “the various articles of the Charter which require States to 
+provide social welfare services with a narrowly specialised objective”.
+The provision of social welfare services concerns everybody who find themselves in a situation 
+of dependency, in particular the vulnerable groups and individuals who have a social problem. 
+The Committee therefore verifies that social services are available to all categories of the 
+population who are likely to need them. It has identified the following groups: children, the 
+elderly, people with disabilities, young people in difficulty and young offenders, minorities 
+(migrants, Roma, refugees, etc.), the homeless, alcoholics and drug addicts, battered women and 
+former detainees.
+The list is not exhaustive as the right to social welfare services must be open to all individuals 
+and groups in the community. It does, however, give an idea of the groups in which the 
+Committee systematically takes an interest because of their more vulnerable situation in society.
+Under Article 14 paragraph 1 the Committee reviews rules governing the eligibility conditions to benefit 
+from the right to social welfare services (effective and equal access) and the quality and 
+supervision of the social services as well as issues of rights of beneficiaries and their 
+participation in the establishment and maintenance of social welfare services (Article 14 paragraph 2). 
+Persons applying for social welfare services should receive any necessary advice and counselling 
+enabling them to benefit from the available services in accordance with their needs. 
+The other provisions of the Charter dealing with social services for specific target groups, 
+including those falling within the scope of Article 13 paragraph 3, concern – as noted above – services 
+“with a narrowly specialised objective”. When these various provisions have not been accepted 
+by a State Party the Committee proceeds to a summary and less exacting examination of the 
+situation with regard to social services for the specific target groups concerned under Article 14 
+(in so far as this article has been accepted).
+What distinguishes Article 14 from the other relevant provisions of the European Social Charter 
+such as Article 13 paragraph 3 and others which deals with social protection issues are the general scope of 
+coverage and specific methods of social work used by the social welfare services.
+
+---
+
+[Observation/Statement] XII-1_Ob_-1/Ob — Conclusions XII-1 - Statement of interpretation - Article 1 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 4
+Observation
+The purpose of Article 1 of the Charter being to ensure the effective exercise of the right to 
+work, the Committee specified that in order to satisfy the requirements of Article 1 para. 4, a 
+State must not only have institutions providing vocational guidance, training and rehabilitation, 
+but must also ensure access to the institutions for all those interested, including foreigners, 
+nationals of the States parties to the Charter, and the disabled.
+
+---
+
+[MERITS] cc-178-2019-dmerits — Decision on the merits: Amnesty International v. Italy, Complaint No. 178/2019
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. Amnesty International alleges that the housing situation of Roma in Italy
+constitutes a violation of Articles 31§1, 31§2 and 31§3 of the Charter, read alone or
+Article E taken in conjunction with these provisions of the Charter, in particular because
+of:
+- the persistence of forced evictions, which particularly affect the Roma
+community;
+- residential segregation and the allocation of housing which is sub-standard;
+- inequality of access to social housing, particularly in view of the discriminatory
+nature of the allocation criteria.
+B – The respondent Government
+12. The Government states that, despite the difficult situation that exists in terms of
+guaranteeing access to social housing for Roma in large cities, a variety of measures
+and projects have been put in place at national level to protect the rights of Roma, Sinti
+and Caminanti and to facilitate their access to social housing. Roma, Sinti and
+Caminanti families are helped to find work through vocational guidance, the activation
+of job fairs and internships by municipal services and employment centres. Assistance
+and support for families is then guaranteed through financial education measures that
+enable camp residents and assistance structures to cope with the complexities of life
+outside the camp and to manage an economic budget. On this basis, the Government
+asks the Committee to declare the complaint unfounded.
+
+---
+
+[IMMEDIATE_MEASURE] cc-90-2013-dimmed — Decision on immediate measures:  Conference of European Churches (CEC) v. the Netherlands, Complaint No. 90/2013
+Having regard to the request for immediate measures registered on 20 June 2013  and submitted by the Conference of European Churches (“the CEC”), asking the  Committee, primarily “to invite the Dutch authorities to suspend the operation of the  Linkage Act with regard to shelter, food and clothing for all persons currently  excluded through the Linkage Act, so as to prevent further harm and safeguard  health and life”, and alternatively to suspend the operation of several provisions of  domestic law (in particular, Article 16.2 of the Employment and Social Assistance Act  as well as Article 8.1 of the Social Support Act) “to such an extent that  undocumented migrants have access to shelter, food and clothing in order to  safeguard their human dignity and prevent further harm”; Having regard to the response of the Government of the Netherlands (“the  Government”), dated 2 September 2013, where the Government objects to this  request, firstly, on grounds of the “potentially far-reaching consequences” of adopting  general measures connected with the “nature of the collective right of complaint”;  secondly, the constitutional impact deriving from a suspension of an Act of  Parliament; thirdly, the fact that the existence of a possible irreparable harm is what  the parties disagree on and, therefore, immediate measures could not be adopted  before considering the merits of the complaint; as well as, finally, since the request  goes beyond the boundaries of the Charter, as it seeks a measure on behalf of  persons not covered by the provisions of the Charter;  - 2 - Having regard to the decision on the admissibility of the complaint adopted by the  Committee on 1 July 2013;  Having regard to the Charter and to the Rules of the Committee (“the Rules”), in  particular to Rule 36, which reads as follows: Rule 36 – Immediate measures 1. Since the adoption of the decision on the admissibility of a collective complaint or at any  subsequent time during the proceedings before or after the adoption of the decision on the  merits the Committee may, at the request of a party, or on its own initiative, indicate to the  parties any immediate measure the adoption of which seems necessary with a view to  avoiding the risk of a serious irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter. 2. In case of a request of immediate measures made by a complainant organisation, the  request shall specify the reasons therefore, the possible consequences if it is not granted, and  the measures requested. A copy of the request shall forthwith be transmitted to the  respondent State. The President shall fix a date for the respondent State to make written  submissions on the request of immediate measures. 3. The Committee’s decision on immediate measures shall be accompanied by reasons and  be signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to  the parties. The Committee may request information from the respondent State on the  implementation of the indicated measures.” Having deliberated on 22, 24 and 25 October 2013; Delivers the following decision, adopted on the latter date: 1. The Committee underlines the exceptional character of immediate  measures, the adoption of which must appear “necessary with a view to avoiding the  risk of a serious and irreparable injury and to ensuring the effective respect for the  rights recognized in the European Social Charter” (Rule 36§1), insofar as “the aim  and purpose of the Charter, being a human rights protection instrument, is to protect  rights not merely theoretically, but also in fact” (International Commission of Jurists v.  Portugal, Complaint No. 1/1999, decision on the merits of 9 September 1999, § 32). 2. In light of Rule 36, it considers that the persons concerned by the  complaint evidently find themselves at risk of serious irreparable harm to their lives  and their integrity when being excluded from access to shelter, food and clothing. 3. Assessing the information at its disposal, the Committee considers that  the requested measure on the suspension of the Linkage Act in toto or of two specific  provisions (of the Employment and Social Assistance Act and the Social Support Act)  must be rejected. It notes that in light of the information provided on the Dutch  situation in connection to the Complaint No. 86/2012, it is possible to find solutions in  order to not exclude irregular migrants from access to facilities relevant to the  fulfillment of their basic needs (shelter, clothing and food). 4. In this context, the Committee considers it necessary to indicate  immediate measures. - 3 - 5. For these reasons, the Committee,  INVITES THE RESPONDENT GOVERNMENT TO TAKE THE IMMEDIATE  MEASURES INDICATED BELOW: - Adopt all possible measures with a view to avoiding serious, irreparable injury to  the integrity of persons at immediate risk of destitution, through the  implementation of a co-ordinated approach at national and municipal levels with a  view to ensuring that their basic needs (shelter, clothes and food) are met; and - Ensure that all the relevant public authorities are made aware of this decision. Requests the Executive Secretary to notify the complainant organisation and the  Respondent State of the present decision and to publish the decision on the Internet  site of the Council of Europe
+
+---
+
+[MERITS] cc-191-2020-dmerits — Decision on the merits: European Federation of National Organisations working with the Homeless (FEANTSA) v. Czech Republic, Complaint No. 191/2020
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. FEANTSA alleges that the legislation, policy and practice in the Czech Republic
+with regard to housing are not compatible with Article 16 of the 1961 Charter read alone
+or in the light of the non-discrimination clause contained in the Preamble of the 1961
+Charter because of:
+- ongoing threats to security of tenure and risk of eviction for poor households
+living in hostels (substandard flats/rooms in private buildings where residents
+do not have standard rental contract) in socially excluded localities, in particular
+affecting the Roma minority;
+- absence of social housing legislation and disproportionate reductions in housing
+supplements (housing allowance and housing benefit) despite the continuing
+need for such supplements;
+- designation of some territorial areas as ineligible for certain forms of housing
+benefit by municipalities;
+- intensification of social and racial discrimination, including racial segregation as
+well as social control measures that have a negative impact on the effective
+exercise of housing rights, in particular the requirements of RPR to which certain
+categories of persons do not have access.
+B – The respondent Government
+10. The Government states that the population’s housing needs are duly examined
+through analyses and surveys which are carried out in order to devise relevant
+strategies to satisfy the needs identified for the most vulnerable groups, including the
+Roma minority. Different measures have been taken in favour of the integration of
+Roma and their access to adequate housing and the efficiency of such measures are
+monitored on a yearly basis. On this basis, the Government considers that the situation
+complies with Article 16 of the 1961 Charter read alone or in the light of the non-
+discrimination clause in the Preamble.
+-- 4 --
+
+---
+
+[MERITS] cc-71-2011-dmerits — Decision on the merits: The Central Association of Carers in Finland v. Finland, Collective Complaint No. 71/2011
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+8. The Association alleges that the situation in Finland is not in conformity with
+Articles 13, 14, 16 and 23 of the Charter on the grounds that the lack of statutory
+pricing for service housing or service housing with 24-hour assistance prevents
+elderly people to reach the inhabitation type that his/her condition would require.
+B – The respondent Government
+9. The Government asks the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[Observation/Statement] I_Ob_-2/Ob — Conclusions I - Statement of interpretation - Article 1 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 1
+Statement of interpretation on Article 1 paragraph 1 
+The Committee interpreted this provision as imposing an obligation as to means rather than an 
+obligation as to results.  It recognised that in order to decide whether a country is really fulfilling 
+this obligation, it is necessary to adopt a dynamic standpoint, to assess the situation existing at a 
+given moment, having regard to the continuous action pursued.
+The Committee found that, generally speaking, the governments whose first reports it had 
+considered had made real efforts over the period under review to approach full employment or to 
+maintain employment at its highest level.  In this connection, the Committee pointed out that if a 
+State at any time abandoned the objective of full employment in favour of an economic system 
+providing for a permanent pool of unemployed, it would be infringing the Social Charter.
+
+---
+
+[doc_section] Part_VI_Art_O_Para_g — Paragraph g
+any other act, notification or communication relating to this Charter.
+
+---
+
+[Observation/Statement] XVII-1_035_01/Ob — Conclusions XVII-1 - Statement of interpretation - Personal scope of the Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Personal Scope of the Charter
+The personal scope of the Charter is defined in the Appendix. It covers: 
+i. nationals of other Parties lawfully resident or working regularly within their territory;
+ii. refugees and stateless persons lawfully staying in their territory.
+The Committee recalls that States Parties to the Charter can extend its scope beyond the 
+minimum laid down in the Appendix.
+The Committee notes that the Parties to the Charter (in its 1961 and revised 1996 versions) have 
+guaranteed to foreigners not covered by the Charter rights identical to or inseparable from those 
+of the Charter by ratifying human rights treaties – in particular the European Convention of 
+Human Rights – or by adopting domestic rules whether constitutional, legislative or otherwise 
+without distinguishing between persons referred to explicitly in the Appendix and other non-
+nationals. In so doing, the Parties have undertaken these obligations.
+Whereas these obligations do not in principle fall within the ambit of its supervisory functions, 
+the Committee does not exclude that the implementation of certain provisions of the Charter 
+could in certain specific situations require complete equality of treatment between nationals and 
+foreigners, whether or not they are nationals of member States, Party to the Charter.
+
+---
+
+[Observation/Statement] 2004_163_01/Ob — Conclusions 2004 - Statement of interpretation - Personal Scope of the Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Personal Scope of the Charter
+The personal scope of the Charter is defined in the Appendix. It covers: 
+i. nationals of other Parties lawfully resident or working regularly within their territory;
+ii. refugees and stateless persons lawfully staying in their territory.
+The Committee recalls that States Parties to the Charter can extend its scope beyond the 
+minimum laid down in the Appendix.
+The Committee notes that the Parties to the Charter (in its 1961 and revised 1996 versions) have 
+guaranteed to foreigners not covered by the Charter rights identical to or inseparable from those 
+of the Charter by ratifying human rights treaties – in particular the European Convention of 
+Human Rights – or by adopting domestic rules whether constitutional, legislative or otherwise 
+without distinguishing between persons referred to explicitly in the Appendix and other non-
+nationals. In so doing, the Parties have undertaken these obligations.
+Whereas these obligations do not in principle fall within the ambit of its supervisory functions, 
+the Committee does not exclude that the implementation of certain provisions of the Charter 
+could in certain specific situations require complete equality of treatment between nationals and 
+foreigners, whether or not they are nationals of member States, Party to the Charter.
+
+Answer:

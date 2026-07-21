@@ -1,0 +1,1928 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"My 80-year-old mother is struggling to live independently in her current apartment because it has too many stairs. She wants to stay in her familiar surroundings but needs support to adapt her home. Does the Charter cover the rights of the elderly in this regard?"
+
+Context:
+[doc_section] Part_II_Art_23_Para_2_a — Sub-paragraph a
+provision of housing suited to their needs and their state of health or of adequate support for adapting their housing;
+
+---
+
+[doc_section] Part_II_Art_23_Para_2 — Paragraph 2
+– to enable elderly persons to choose their life-style freely and to lead independent lives in their familiar surroundings for as long as they wish and are able, by means of:
+
+---
+
+[Observation/Statement] XIII-3_Ob_-4/Ob — Conclusions XIII-3 - Statement of interpretation - Article 4 Additional Protocol of the European Social Charter of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 23
+Observation
+Article 4 of the Protocol establishes a fundamental right: the right of elderly persons to social 
+protection which responds to an increased need on account of the ageing of the population.
+The novelty of this right, not just in relation to the Charter but to other existing international 
+instruments, deserves special mention since it represents the first international norm specifically 
+protecting elderly persons.
+The measures envisaged by this provision, by their objectives as much as by the means of 
+implementing them, point towards a new and progressive notion of what life should be for 
+elderly persons, obliging the Parties to devise and carry out coherent actions in the different 
+areas covered.
+The dynamic character of Article 4 led the Committee to assess the existing situation at a given 
+moment, taking into account the progress achieved and ongoing efforts.
+
+---
+
+[doc_section] A_96_25 — Appendix to: Part III
+It is understood that the Charter contains legal obligations of an international character, the application of which is submitted solely to the supervision provided for in Part IV thereof.
+
+---
+
+[doc_section] Part_I_Point_23 — Point 23
+Every elderly person has the right to social protection.
+
+---
+
+[MERITS] cc-71-2011-dmerits — Decision on the merits: The Central Association of Carers in Finland v. Finland, Collective Complaint No. 71/2011
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+8. The Association alleges that the situation in Finland is not in conformity with
+Articles 13, 14, 16 and 23 of the Charter on the grounds that the lack of statutory
+pricing for service housing or service housing with 24-hour assistance prevents
+elderly people to reach the inhabitation type that his/her condition would require.
+B – The respondent Government
+9. The Government asks the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[doc_section] Part_V_Art_H — Article H
+The provisions of this Charter shall not prejudice the provisions of domestic law or of any bilateral or multilateral treaties, conventions or agreements which are already in force, or may come into force, under which more favourable treatment would be accorded to the persons protected.
+
+---
+
+[doc_section] Part_II_Art_23_Para_1 — Paragraph 1
+– to enable elderly persons to remain full members of society for as long as possible, by means of:
+
+---
+
+[doc_section] A_96_14 — Appendix to: Article 17
+It is understood that this provision covers all persons below the age of 18 years, unless under the law applicable to the child majority is attained earlier, without prejudice to the other specific provisions provided by the Charter, particularly Article 7.  This does not imply an obligation to provide compulsory education up to the above-mentioned age.
+
+---
+
+[doc_section] Part_I_Point_15 — Point 15
+Disabled persons have the right to independence, social integration and participation in the life of the community.
+
+---
+
+[doc_section] Part_V_Art_E — Article E
+The enjoyment of the rights set forth in this Charter shall be secured without discrimination on any ground such as race, colour, sex, language, religion, political or other opinion, national extraction or social origin, health, association with a national minority, birth or other status.
+
+---
+
+[doc_section] A_96_19 — Appendix to: Article 23, paragraph 1
+For the purpose of the application of this paragraph, the term 'for as long as possible' refers to the elderly person's physical, psychological and intellectual capacities.
+
+---
+
+[doc_section] Part_I_Point_31 — Point 31
+Everyone has the right to housing.
+
+---
+
+[doc_section] Part_II_Art_19_Para_4_c — Sub-paragraph c
+accommodation;
+
+---
+
+[doc_section] Part_V_Art_G_Para_2 — Paragraph 2
+The restrictions permitted under this Charter to the rights and obligations set forth herein shall not be applied for any purpose other than that for which they have been prescribed.
+
+---
+
+[Observation/Statement] XVII-1_035_01/Ob — Conclusions XVII-1 - Statement of interpretation - Personal scope of the Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Personal Scope of the Charter
+The personal scope of the Charter is defined in the Appendix. It covers: 
+i. nationals of other Parties lawfully resident or working regularly within their territory;
+ii. refugees and stateless persons lawfully staying in their territory.
+The Committee recalls that States Parties to the Charter can extend its scope beyond the 
+minimum laid down in the Appendix.
+The Committee notes that the Parties to the Charter (in its 1961 and revised 1996 versions) have 
+guaranteed to foreigners not covered by the Charter rights identical to or inseparable from those 
+of the Charter by ratifying human rights treaties – in particular the European Convention of 
+Human Rights – or by adopting domestic rules whether constitutional, legislative or otherwise 
+without distinguishing between persons referred to explicitly in the Appendix and other non-
+nationals. In so doing, the Parties have undertaken these obligations.
+Whereas these obligations do not in principle fall within the ambit of its supervisory functions, 
+the Committee does not exclude that the implementation of certain provisions of the Charter 
+could in certain specific situations require complete equality of treatment between nationals and 
+foreigners, whether or not they are nationals of member States, Party to the Charter.
+
+---
+
+[Observation/Statement] 2004_163_01/Ob — Conclusions 2004 - Statement of interpretation - Personal Scope of the Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Personal Scope of the Charter
+The personal scope of the Charter is defined in the Appendix. It covers: 
+i. nationals of other Parties lawfully resident or working regularly within their territory;
+ii. refugees and stateless persons lawfully staying in their territory.
+The Committee recalls that States Parties to the Charter can extend its scope beyond the 
+minimum laid down in the Appendix.
+The Committee notes that the Parties to the Charter (in its 1961 and revised 1996 versions) have 
+guaranteed to foreigners not covered by the Charter rights identical to or inseparable from those 
+of the Charter by ratifying human rights treaties – in particular the European Convention of 
+Human Rights – or by adopting domestic rules whether constitutional, legislative or otherwise 
+without distinguishing between persons referred to explicitly in the Appendix and other non-
+nationals. In so doing, the Parties have undertaken these obligations.
+Whereas these obligations do not in principle fall within the ambit of its supervisory functions, 
+the Committee does not exclude that the implementation of certain provisions of the Charter 
+could in certain specific situations require complete equality of treatment between nationals and 
+foreigners, whether or not they are nationals of member States, Party to the Charter.
+
+---
+
+[Observation/Statement] XIX-3_035_02/Ob — Conclusions XIX-3 - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1
+The Committee holds that a ’decent standard of living’ which is at heart of this provision of the 
+Charter, goes beyond merely material basic necessities such as food, clothing and housing, and 
+includes resources necessary to participate in cultural, educational and social activities. It follows 
+that guaranteeing a decent standard of living means ensuring a minimum wage (and 
+supplemented by any additional benefits where applicable) the level of which should be 
+sufficient to meet these needs.
+
+---
+
+[Observation/Statement] 2010_163_02/Ob — Conclusions 2010 - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1
+The Committee holds that a ’decent standard of living’ which is at heart of this provision of the 
+Charter, goes beyond merely material basic necessities such as food, clothing and housing, and 
+includes resources necessary to participate in cultural, educational and social activities. It follows 
+that guaranteeing a decent standard of living means ensuring a minimum wage (and 
+supplemented by any additional benefits where applicable) the level of which should be 
+sufficient to meet these needs.
+
+---
+
+[doc_section] Part_II_Art_23_Para_1_b — Sub-paragraph b
+provision of information about services and facilities available for elderly persons and their opportunities to make use of them;
+
+---
+
+[Observation/Statement] XX-4_035_06 — Conclusions XX-4 - Statement of interpretation - Article 19 paragraph 6, and Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6, 19 paragraph 8
+17. Article 19 paragraph 6 and 19 paragraph 8 – the right of families to remain
+The Committee considers that upon a proper construction of the text of the Charter, the 
+possibility of the expulsion of the family members of a migrant worker is more properly dealt 
+with under Article 19 paragraph 6 on the facilitation of family reunion, rather than under Article 19 paragraph 8 
+which concerns only the expulsion of a migrant worker. It therefore decides henceforth to assess 
+whether the expulsion of family members of a migrant worker is in conformity with the Charter 
+under Article 19 paragraph 6.
+
+---
+
+[Observation/Statement] 2015_163_06 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 6, and Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6, 19 paragraph 8
+17. Article 19 paragraph 6 and 19 paragraph 8 – the right of families to remain 
+The Committee considers that upon a proper construction of the text of the Charter, the 
+possibility of the expulsion of the family members of a migrant worker is more properly dealt 
+with under Article 19 paragraph 6 on the facilitation of family reunion, rather than under Article 19 paragraph 8 
+which concerns only the expulsion of a migrant worker. It therefore decides henceforth to assess 
+whether the expulsion of family members of a migrant worker is in conformity with the Charter 
+under Article 19 paragraph 6.
+
+---
+
+[Observation/Statement] XIII-3_Ob_-2/Ob — Conclusions XIII-3 - Statement of interpretation - Article 1 Additional Protocol of the European Social Charter of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 20
+Observation
+Article 1 of the Protocol affirms the right to equality of opportunity and equal treatment in the 
+field of employment and occupation, without discrimination based on sex, which entails greater 
+commitments than those set down under the terms of the Charter, in particular Articles 1 para. 2, 
+4 para. 3 and 8.
+Acceptance of Article 1 of the Protocol entails the following obligations for States:
+—  the obligation to promulgate this right in legislation;
+—  the obligation to take legal measures designed to ensure the effectiveness of this right.  In this 
+regard, the Committee referred its case law according to which such measures must provide for 
+the nullity of clauses in collective agreements and individual contracts which are contrary to the 
+principle, for adequate appeal procedures where the right has been violated and for the effective 
+protection of workers against any retaliatory measures (dismissal or other measures) taken as a 
+result of their demand to benefit from the right.
+—  the obligation to define an active policy and to take practical measures to implement it.
+The Committee took account of all of these elements in order to evaluate the situation in law and 
+in practice in the four areas specified at points a, b, c, and d of paragraph 1 of Article 1 of the 
+Protocol.
+The Committee requested that each state indicate explicitly whether or not it excluded from the 
+scope of Article 1 of the Protocol social security matters as well as provisions concerning 
+unemployment benefit, old age benefit and survivor’s benefit.
+The dynamic nature of this provision led the Committee to assess the situation existing at a given 
+moment, taking into account the progress achieved and ongoing efforts.
+o
+o  o
+The Committee noted that the first three reports submitted to it did not answer the questions on 
+the Form and did not allow it to have an overall view of the situation. It recalled that States 
+should reply to all the questions in the Form for each of the areas listed and insisted that the 
+reports go further than merely describing the applicable texts but explain in detail the practical 
+situation and the case law dealing with the protection of the rights guaranteed by this provision. 
+It also recalled that, taking account of the scope of the Protocol concerning the persons 
+protected, as defined by the appendix to the Protocol, reports should indicate whether and how 
+nationals of other Parties, lawfully residing or working regularly in the territory of the Party 
+concerned, benefited from the rights guaranteed on an equal footing with nationals.
+
+---
+
+[Observation/Statement] I_Ob_-46/Ob — Conclusions I - Statement of interpretation - Article 12 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 12 paragraph 4
+Statement of Interpretation on Article 12 paragraph 4 
+By accepting Article 12 paragraph 4, the Contracting Parties undertook to ensure, by the conclusion of 
+appropriate bi-lateral or multi-lateral agreements, or by other means, and subject to the 
+conditions laid down in these agreements:
+(a)  equality of treatment between their own nationals and those of the other Contracting Parties 
+in respect of social security rights;
+(b)  the granting, maintenance and resumption of social security rights.
+The Appendix, which is an integral part of the Charter, specifies that, within the framework of 
+these agreements, the granting of benefits available independently of any insurance contribution 
+may be conditional on the completion of a prescribed period of residence.
+
+---
+
+[Observation/Statement] XIX-2_035_02/Ob — Conclusions XIX-2 - Statement of interpretation - Article 14 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 14 paragraph 1
+Statement of interpretation on Article 14 paragraph 1
+Article 14 paragraph 1 guarantees the right to general social welfare services. The right to benefit from 
+social welfare services must potentially apply to the whole population, which distinguishes the 
+right guaranteed by Article 14 from “the various articles of the Charter which require States to 
+provide social welfare services with a narrowly specialised objective”.
+The provision of social welfare services concerns everybody who find themselves in a situation 
+of dependency, in particular the vulnerable groups and individuals who have a social problem. 
+The Committee therefore verifies that social services are available to all categories of the 
+population who are likely to need them. It has identified the following groups: children, the 
+elderly, people with disabilities, young people in difficulty and young offenders, minorities 
+(migrants, Roma, refugees, etc.), the homeless, alcoholics and drug addicts, battered women and 
+former detainees.
+The list is not exhaustive as the right to social welfare services must be open to all individuals 
+and groups in the community. It does, however, give an idea of the groups in which the 
+Committee systematically takes an interest because of their more vulnerable situation in society.
+Under Article 14 paragraph 1 the Committee reviews rules governing the eligibility conditions to benefit 
+from the right to social welfare services (effective and equal access) and the quality and 
+supervision of the social services as well as issues of rights of beneficiaries and their 
+participation in the establishment and maintenance of social welfare services (Article 14 paragraph 2). 
+Persons applying for social welfare services should receive any necessary advice and counselling 
+enabling them to benefit from the available services in accordance with their needs. 
+The other provisions of the Charter dealing with social services for specific target groups, 
+including those falling within the scope of Article 13 paragraph 3, concern – as noted above – services 
+“with a narrowly specialised objective”. When these various provisions have not been accepted 
+by a State Party the Committee proceeds to a summary and less exacting examination of the 
+situation with regard to social services for the specific target groups concerned under Article 14 
+(in so far as this article has been accepted).
+What distinguishes Article 14 from the other relevant provisions of the European Social Charter 
+such as Article 13 paragraph 3 and others which deals with social protection issues are the general scope of 
+coverage and specific methods of social work used by the social welfare services.
+
+---
+
+[doc_section] Part_II_Art_23_Para_3 — Paragraph 3
+– to guarantee elderly persons living in institutions appropriate support, while respecting their privacy, and participation in decisions concerning living conditions in the institution.
+
+---
+
+[Observation/Statement] XIII-1_Ob_-2/Ob — Conclusions XIII-1 - Statement of interpretation - Request for additional information of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 
+Observation
+The Committee requested that all States bound by paragraph 1 and/or 2 of this provision of the 
+Charter indicate, in their next reports, the extent to which home workers are covered by the 
+regulations governing health and safety at work and the measures which exist for the supervision 
+of the enforcement of such regulations.
+
+---
+
+[Observation/Statement] XIII-1_Ob_-1/Ob — Conclusions XIII-1 - Statement of interpretation - Request for additional information of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 
+Observation
+The Committee requested that all States bound by paragraph 1 and/or 2 of this provision of the 
+Charter indicate, in their next reports, the extent to which home workers are covered by the 
+regulations governing health and safety at work and the measures which exist for the supervision 
+of the enforcement of such regulations.
+
+---
+
+[Observation/Statement] 2009_163_02/Ob — Conclusions 2009 - Statement of interpretation - Article 14 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 14 paragraph 1
+Interpretative Statement on Article 14 paragraph 1
+Article 14 paragraph 1 guarantees the right to general social welfare services. The right to benefit from 
+social welfare services must potentially apply to the whole population, which distinguishes the 
+right guaranteed by Article 14 from “the various articles of the Charter which require States to 
+provide social welfare services with a narrowly specialised objective”.
+The provision of social welfare services concerns everybody who find themselves in a situation 
+of dependency, in particular the vulnerable groups and individuals who have a social problem. 
+The Committee therefore verifies that social services are available to all categories of the 
+population who are likely to need them. It has identified the following groups: children, the 
+elderly, people with disabilities, young people in difficulty and young offenders, minorities 
+(migrants, Roma, refugees, etc.), the homeless, alcoholics and drug addicts, battered women and 
+former detainees.
+The list is not exhaustive as the right to social welfare services must be open to all individuals 
+and groups in the community. It does, however, give an idea of the groups in which the 
+Committee systematically takes an interest because of their more vulnerable situation in society.
+Under Article 14 paragraph 1 the Committee reviews rules governing the eligibility conditions to benefit 
+from the right to social welfare services (effective and equal access) and the quality and 
+supervision of the social services as well as issues of rights of beneficiaries and their 
+participation in the establishment and maintenance of social welfare services (Article 14 paragraph 2). 
+Persons applying for social welfare services should receive any necessary advice and counselling 
+enabling them to benefit from the available services in accordance with their needs. 
+The other provisions of the Charter dealing with social services for specific target groups, 
+including those falling within the scope of Article 13 paragraph 3, concern – as noted above – services 
+“with a narrowly specialised objective”. When these various provisions have not been accepted 
+by a State Party the Committee proceeds to a summary and less exacting examination of the 
+situation with regard to social services for the specific target groups concerned under Article 14 
+(in so far as this article has been accepted).
+What distinguishes Article 14 from the other relevant provisions of the European Social Charter 
+such as Article 13 paragraph 3 and others which deals with social protection issues are the general scope of 
+coverage and specific methods of social work used by the social welfare services.
+
+---
+
+[Observation/Statement] 2011_163_02/Ob — Conclusions 2011 - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 8 paragraph 1
+8. Statement of interpretation on Article 8 paragraph 1: compulsory post-natal leave
+Article 8 paragraph 1 of the Charter should be examined in the light, in particular, of developments in 
+national legislation and international conventions. This provision was designed both to grant 
+employed women protection in the case of maternity and to reflect a more general interest in 
+public health, i.e. the health of the mother and child. In connection with the first point, the 
+Charter requires a minimum of 14 weeks’ leave entitlement, together with adequate financial 
+safeguards. With regard to the second point, the women concerned enjoy the right to protection 
+against any work which might be harmful to the health of the mother or the child. 
+The aforementioned two requirements are met insofar as national legislation, on the one hand, 
+allows women the right to use all or part of their recognised entitlement to cease work for a 
+period of at least 14 weeks, allowing them freedom of choice by means of a scheme of benefits 
+set at an adequate level, and, on the other hand, obliges the employer to respect the free choice of 
+women.
+The requirement of six weeks postnatal leave is a means of achieving the protection provided for 
+by Article 8 (see for example Conclusions VIII, United Kingdom). Where compulsory leave is 
+less than six weeks, the rights guaranteed under Article 8 may be realised through the existence 
+of adequate legal safeguards that fully protect the right of employed women to choose freely 
+when to return to work after childbirth – in particular, an adequate level of protection for women 
+having recently given birth who wish to take the full maternity leave period (e.g. legislation 
+against discrimination at work based on gender and family responsibilities); an agreement 
+between social partners protecting the freedom of choice of the women concerned; and the 
+general legal framework surrounding maternity (for instance, whether there is a parental leave 
+system whereby either parents can take paid leave at the end of the maternity leave).
+
+---
+
+[doc_section] A_96_12 — Appendix to: Article 13, paragraph 4
+Governments not Parties to the European Convention on Social and Medical Assistance may ratify the Charter in respect of this paragraph provided that they grant to nationals of other Parties a treatment which is in conformity with the provisions of the said convention.
+
+---
+
+[Observation/Statement] I_Ob_-59/Ob — Conclusions I - Statement of interpretation - Article 17 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 17
+Statement of interpretation on Article 17 
+The wording of this article is less precise than that of the principle "Right of mothers and 
+children to social and economic protection".
+In this field, the Charter stipulates only that states shall take all appropriate and necessary 
+measures, including the establishment or maintenance of appropriate institutions or services, 
+which surely goes without saying since it would appear impossible otherwise to ensure the 
+effective exercise of this right.  However, the principle as formulated in Part I of the Charter 
+incorporates an additional concept, for there the right is affirmed "irrespective of marital status 
+and family relations".
+In view of the very general character of Article 17, the Committee wished to make it clear that it 
+expected to find in the government reports adequate information on general arrangements for the 
+social and economic protection of mothers and children, economic assistance available to 
+mothers before and after confinement, procedures for the establishment of paternity or maternity, 
+maintenance arrangements for illegitimate children, guardianship, custody, the legitimation and 
+inheritance rights of illegitimate children, the protection of unmarried mothers, the system of 
+guardianship for orphans, the protection of homeless children, the measures taken in regard to 
+adoption, and the treatment of juvenile delinquents.
+
+---
+
+[Observation/Statement] XII-2_Ob_-1/Ob — Conclusions XII-2 - Statement of interpretation - Article 1 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 4
+Observation
+The Committee recalled its observation of a general character set out in Conclusions XII-1, 
+which stated that "the purpose of Article 1 of the Charter being to ensure the effective exercise of 
+the right to work, the Committee specified that in order to satisfy the requirements of Article 1 
+para. 4, a State must not only have institutions providing vocational guidance, training and 
+rehabilitation, but must also ensure access to the institutions for all those interested, including 
+foreigners, nationals of the States parties to the Charter, and the disabled."
+
+---
+
+[doc_section] Part_I_Point_13 — Point 13
+Anyone without adequate resources has the right to social and medical assistance.
+
+---
+
+[Observation/Statement] XIX-4_035_08/Ob — Conclusions XIX-4 - Statement of interpretation - Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8
+Article 19 paragraph 8 of the Charter prohibits the expulsion of migrant workers lawfully residing within 
+the territory of a State Party, except where they endanger national security or offend against 
+public interest or morality.
+The legislation of a number of countries has already gone beyond this requirement by providing 
+that neither may expulsion be imposed, even where the right to reside is forfeited especially in 
+connection with circumstances of unemployment, upon migrant workers who have previously 
+resided lawfully in their territory for a certain time and/or entered into marriage there or had 
+offspring.
+Both in these countries and in those whose legislation embodies no provision of this kind, several 
+types of problem are posed by the situation of migrant workers who, being without employment, 
+are ineligible for renewal of their residence permits and thereby at risk of removal from the 
+territory:
+1. Firstly, if they have conferred the right of residence on a spouse and/or children, loss of 
+their own right of residence cannot affect their family members’ independent rights of 
+residence, which may have a longer term of validity than their own, a contagious effect, 
+so the Committee has consistently held.
+2. Secondly, for as long as a migrant workers’ family members hold a right of residence it 
+must not be possible to remove even a foreigner, who has personally lost this right except 
+where they endanger national security or offend against public interest or morality; such 
+is the implication of Article 8 of the European Convention for the Protection of Human 
+Rights as often interpreted by the ECtHR, especially by the decisions in the cases of 
+Berrehab v. Netherlands of 21 June 1988 and Mengesha Kimfe and Agrau v. Switzerland 
+of 2010. The Berrehab decision found that the "economic well-being of the country" was 
+not apt to justify the expulsion or removal of a foreigner whose daughter also resided in 
+the territory of the state wishing to take this measure. The Kimfe and Agrau decisions 
+disallow the same ground with regard to a restricted residence measure in two different 
+cantons imposed on two spouses whose removal does not seem feasible at least for some 
+time.
+3. Thirdly, the impossibility of expelling or removing a migrant worker which follows 
+either from a State Party’s undertakings pursuant to the Charter or from choices specific 
+to that state and enshrined in its legislation, presupposes that the migrant worker is not 
+placed in a situation of non-law as regards residence, i.e. holds the necessary documents 
+to travel both in the country and beyond its borders and to obtain the social benefits 
+which can be claimed by migrant workers whose situation is in order.
+4. Lastly, national legislation should reflect the legal implications of Article 18 paragraph 1 of the 
+Charter read in conjunction with Article 19 paragraph 8 as informed by the case-law of the ECtHR, 
+in keeping with the developments which, for several decades now, have transformed 
+migratory trends. Foreign nationals who have been resident for a sufficient length of time 
+in a state, either legally or with the tacit acceptance of their illegal status by the 
+authorities in view of the host country’s needs, should be covered by the rules that 
+already protect other foreign nationals from deportation. In order to assess the current 
+practices of States Parties to the Charter, either in accordance with their legislation or in 
+parallel with it, the Committee therefore invites the States to notify it of their usual 
+practices in this respect.”
+
+---
+
+[Observation/Statement] 2011_163_08/Ob — Conclusions 2011 - Statement of interpretation - Article 19 paragraph 8 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8
+Article 19 paragraph 8 of the Charter prohibits the expulsion of migrant workers lawfully residing within 
+the territory of a State Party, except where they endanger national security or offend against 
+public interest or morality.
+The legislation of a number of countries has already gone beyond this requirement by providing 
+that neither may expulsion be imposed, even where the right to reside is forfeited especially in 
+connection with circumstances of unemployment, upon migrant workers who have previously 
+resided lawfully in their territory for a certain time and/or entered into marriage there or had 
+offspring.
+Both in these countries and in those whose legislation embodies no provision of this kind, several 
+types of problem are posed by the situation of migrant workers who, being without employment, 
+are ineligible for renewal of their residence permits and thereby at risk of removal from the 
+territory:
+1. Firstly, if they have conferred the right of residence on a spouse and/or children, loss of 
+their own right of residence cannot affect their family members’ independent rights of 
+residence, which may have a longer term of validity than their own, a contagious effect, 
+so the Committee has consistently held.
+2. Secondly, for as long as a migrant workers’ family members hold a right of residence it 
+must not be possible to remove even a foreigner, who has personally lost this right except 
+where they endanger national security or offend against public interest or morality; such 
+is the implication of Article 8 of the European Convention for the Protection of Human 
+Rights as often interpreted by the ECtHR, especially by the decisions in the cases of 
+Berrehab v. Netherlands of 21 June 1988 and Mengesha Kimfe and Agrau v. Switzerland 
+of 2010. The Berrehab decision found that the "economic well-being of the country" was 
+not apt to justify the expulsion or removal of a foreigner whose daughter also resided in 
+the territory of the state wishing to take this measure. The Kimfe and Agrau decisions 
+disallow the same ground with regard to a restricted residence measure in two different 
+cantons imposed on two spouses whose removal does not seem feasible at least for some 
+time.
+3. Thirdly, the impossibility of expelling or removing a migrant worker which follows 
+either from a State Party’s undertakings pursuant to the Charter or from choices specific 
+to that state and enshrined in its legislation, presupposes that the  migrant worker is not 
+placed in a situation of non-law as regards residence, i.e. holds the necessary documents 
+to travel both in the country and beyond its borders and to obtain the social benefits 
+which can be claimed by migrant workers whose situation is in order.
+4. Lastly, national legislation should reflect the legal implications of Article 18 paragraph 1 of the 
+Charter read in conjunction with Article 19 paragraph 8 as informed by the case-law of the ECtHR, 
+in keeping with the developments which, for several decades now, have transformed 
+migratory trends. Foreign nationals who have been resident for a sufficient length of time 
+in a state, either legally or with the tacit acceptance of their illegal status by the 
+authorities in view of the host country’s needs, should be covered by the rules that 
+already protect other foreign nationals from deportation. In order to assess the current 
+practices of States Parties to the Charter, either in accordance with their legislation or in 
+parallel with it, the Committee therefore invites the States to notify it of their usual 
+practices in this respect.”
+
+---
+
+[Observation/Statement] XIX-4_035_02/Ob — Conclusions XIX-4 - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 8 paragraph 1
+Statement of interpretation on Article 8 paragraph 1: compulsory post-natal leave
+Article 8 paragraph 1 of the Charter should be examined in the light, in particular, of developments in 
+national legislation and international conventions. This provision was designed both to grant 
+employed women protection in the case of maternity and to reflect a more general interest in 
+public health, i.e. the health of the mother and child. In connection with the first point, the 
+Charter requires a minimum of 14 weeks’ leave entitlement, together with adequate financial 
+safeguards. With regard to the second point, the women concerned enjoy the right to protection 
+against any work which might be harmful to the health of the mother or the child. 
+The aforementioned two requirements are met insofar as national legislation, on the one hand, 
+allows women the right to use all or part of their recognised entitlement to cease work for a 
+period of at least 14 weeks, allowing them freedom of choice by means of a scheme of benefits 
+set at an adequate level, and, on the other hand, obliges the employer to respect the free choice of 
+women.
+The requirement of six weeks postnatal leave is a means of achieving the protection provided for 
+by Article 8 (see for example Conclusions VIII, United Kingdom). Where compulsory leave is 
+less than six weeks, the rights guaranteed under Article 8 may be realised through the existence 
+of adequate legal safeguards that fully protect the right of employed women to choose freely 
+when to return to work after childbirth – in particular, an adequate level of protection for women 
+having recently given birth who wish to take the full maternity leave period (e.g. legislation 
+against discrimination at work based on gender and family responsibilities); an agreement 
+between social partners protecting the freedom of choice of the women concerned; and the 
+general legal framework surrounding maternity (for instance, whether there is a parental leave 
+system whereby either parents can take paid leave at the end of the maternity leave).
+
+---
+
+[Observation/Statement] III_Ob_-10/Ob — Conclusions III - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 8 paragraph 1
+Statement of Interpretation on Article 8 paragraph 1 
+After paying particular attention to the various arguments advanced by certain governments in 
+their third biennial reports on the question of the interpretation of paragraph 1 of Article 8, the 
+Committee reaffirmed its earlier opinion that this provision of the Charter involves two 
+obligations:
+a.  to provide for women to take at least 12 weeks’ maternity leave; and
+b.  to ensure that women are adequately compensated for their loss of earnings during the period 
+of leave.
+The Committee noted that, by custom in certain countries, women workers, in practice, enjoyed 
+maternity leave. It nevertheless held that a right of such capital importance ought to be 
+guaranteed by law. It was hence unable to accept the assertion that legislation is unnecessary 
+when the customary rights in question are solidly based.
+
+---
+
+[Observation/Statement] 2015_163_04 — Conclusions 2015 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+15. Article 19 paragraph 6 – language and integration tests
+The Committee acknowledges that States may take measures to encourage the integration of 
+migrant workers and their family members. It notes the importance of such measures in 
+promoting economic and social cohesion. 
+However, the Committee considers that requirements that family members pass language and/or 
+integration tests or complete compulsory courses, whether imposed prior to or after entry to the 
+State, may impede rather than facilitate family reunion and therefore are contrary to Article 19 paragraph 6 
+of the Charter where they:
+a) have the potential effect of denying entry or the right to remain to family members of a 
+migrant worker, or
+b) otherwise deprive the right guaranteed under Article 19 paragraph 6 of its substance, for example by 
+imposing prohibitive fees, or by failing to consider specific individual circumstances such as age, 
+level of education or family or work commitments.
+
+---
+
+[ADMISSIBILITY;MERITS] cc-108-2014-dadmissandmerits — Decision on admissibiity and the merits: Finnish Society of Social Rights v. Finland, Complaint No. 108/2014
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+7. The Finnish Society for Social Rights invites the Committee to find that Finland
+is in breach of Article 12 of the Charter on the grounds that unemployment benefits
+for elderly persons have been gradually reduced and that the level of basic
+allowance, the labour market subsidy, falls below the requirements of the Charter.
+- 3 -
+B – The respondent Government
+8. The Government considers that the complaint fulfils the requirements in
+relation to the representativity of the association as well as the formal requirements
+laid down by Article 4 of the Additional Protocol (“the Protocol”). However it has
+serious doubts whether the Finnish Society of Social Rights has particular
+competence in relation to the issues raised in the complaint as required by Article 2
+(and Article 3) of the Protocol. However it notes that the Committee has already
+considered the complainant organisation in a previous complaint (Finnish Society of
+Social Rights v. Finland, Complaint No. 88/2012, decision on admissibility of 14 May
+2013) to have competence in matters relating to social security and decides not to
+contest the Committee’s previous decision on admissibility. It asks the Committee to
+declare the complaint unfounded in all respects.
+THIRD PARTY OBSERVATIONS
+Observations by the International Organisation of Employers (IOE)
+9. As regards the allegation by the Finnish Society of Social Rights that Finland
+is in violation of Article 12 of the Charter on the grounds that the levels of social
+security are unsatisfactory for elderly unemployed persons, the IOE states that no
+specific data is provided on the number of elderly unemployed persons currently
+reliant on the labour market subsidy.
+10. The IOE observes that the employment rate of elderly persons in Finland is
+higher than the EU average; in 2013 the employment rate of workers between the
+ages of 60 and 64 was 44% in Finland compared to an EU average of 34.5%. The
+employment rate in Finland for workers aged between 55-64 years increased from
+35%in 1995 to 59% in 2013. The unemployment rate for the 55-64 age group was
+7% in Finland in 2013, compared to 7.7% in the EU-15.
+
+---
+
+[Observation/Statement] VIII_Ob_-5/Ob — Conclusions VIII - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 8 paragraph 10
+Observation
+The provision of Article 8, paragraph 1 of the Charter should be examined in the light, in 
+particular, of developments in national legislation and international conventions. They were 
+designed both to grant working women increased personal protection in the case of maternity and 
+to reflect a more general interest in public health – ie the health of the mother and child.
+In connection with the first point, the Charter prescribes a minimum of 12 weeks’ leave 
+entitlement, matched by adequate financial, safeguards. With regard to the second point, the aim 
+is to prevent any work which might be harmful to the health of the mother or the child.
+It should be pointed out, however, that the justifiable trend in most countries towards extending 
+women’s entitlement to maternity leave does not imply that the period for which they are 
+prohibited from actually working must necessarily be the same as the period of leave to which 
+they are entitled.
+Having carefully studied the relevant national legislation and international conventions in force, 
+the committee considered that the two requirements mentioned above were reconcilable insofar 
+as national legislation on the one hand allowed women the right to use all or part of their 
+recognised entitlement to stop work for a period of at least 12 weeks , allowing them freedom of 
+choice by means of a scheme of benefits set at an adequate level. and, on the other hand, obliged 
+the woman concerned and the employer to observe within this total period, a minimum period of 
+cessation of work, which had to be taken after the birth and which it was reasonable to fix at six 
+weeks. 1
+________________________
+1See, however, the Dissenting Opinion of Professor Fritz Fabricius on page 233
+
+---
+
+[Observation/Statement] XII-1_Ob_-1/Ob — Conclusions XII-1 - Statement of interpretation - Article 1 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 4
+Observation
+The purpose of Article 1 of the Charter being to ensure the effective exercise of the right to 
+work, the Committee specified that in order to satisfy the requirements of Article 1 para. 4, a 
+State must not only have institutions providing vocational guidance, training and rehabilitation, 
+but must also ensure access to the institutions for all those interested, including foreigners, 
+nationals of the States parties to the Charter, and the disabled.
+
+---
+
+[MERITS] cc-139-2016-dmerits — Decision on the merits : Central Union for Child Welfare (CUCW) v. Finland, Complaint No. 139/2016
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. The Central Union for Child Welfare invites the Committee to find a violation of
+Articles 16, 17 and 27§1(c) taken alone and Article E in conjunction with each of
+these provisions of the Charter, on the ground that because of the amendments to its
+Act on Early Childhood Education and Care, which came into force on 1 August
+2016, Finland has:
+- infringed the rights of children of unemployed parents or parents on maternity,
+paternity or parental leave, in breach of Articles 16, 17, 27§1(c) and E of the
+Charter;
+- infringed the rights of the parents referred to above, in breach of Articles 16,
+17, 27§1(c) and E of the Charter;
+- created geographical inequalities between children and between parents
+depending on the municipality where they live, discriminating, in particular,
+against children and their parents in the economically least advantaged
+municipalities in breach of Articles 16, 27§1(c) and E of the Charter.
+B – The respondent Government
+12. The Government rejects the complainant organisation’s allegations and
+requests the Committee to find that the situation in Finland is in conformity with
+Articles 16, 17, 27§1(c) and E of the Charter.
+13. In its letter dated 5 September 2019, the Government informed the Committee
+that the Ministry of Education and Culture was currently preparing a Government Bill
+to Parliament for an act amending the Act on Early Childhood Education and Care
+and the Act on the Child Home Care Allowance and the Private Care Allowance.
+According to the Government, the amendment of the Act on Early Childhood
+Education and Care would restore the earlier subjective right of children to full-time
+early childhood education and care. Consequently, with reference to Rule 39 of the
+Rules the Government requested that the complaint be struck out of the list of
+pending complaints or, alternatively, that the consideration of the present complaint
+be suspended until the said legislative amendments had entered into force.
+- - 4 - -
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-6/Ob — Conclusions XIV-2 - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 1
+Observation
+As early as in its first conclusions, the Committee observed that this provision "which obliges 
+Contracting States to take appropriate measures to ensure a decent standard of living for workers 
+and their families, requires those states to make a continuous effort to achieve the objectives set 
+by this provision of the Charter. This being so, account must be taken of the fact that the socio-
+economic status of the worker and his family changes and that his basic needs, which at first are 
+centred on the provision of purely material basic necessities such as food and housing, 
+subsequently move towards concerns of a more advanced and complex nature, such as 
+educational facilities and cultural and social benefits." (Conclusions I, p. 26).
+The Committee still proceeds from the fundamental assumption that in order for the situation to 
+be in conformity with the Charter, ie. for a wage to be fair, the lowest wage should not fall too 
+far behind the national average wage in a given country. However, the Committee found it 
+appropriate to fix the percentage threshold (lowest net wage as a percentage of net average 
+wage), below which the lowest wage should not fall, at 60% instead of 68%. It emphasises the 
+following reasons for this adjustment:
+—   the developments in the earnings patterns of families since the 68% threshold was 
+introduced make it untenable to maintain a general requirement that a single wage income must 
+give a decent living standard to a whole family. The notion in the wording of Article 4 para. 1 
+that a single wage earner, implicitly male, alone should provide for the family reflects an 
+outdated conception of family structures which is not, in effect, conducive to promoting equal 
+opportunities of women in the labour market. The Committee has noted with interest that the 
+Community Charter of Fundamental Social Rights of Workers from 1989 also states the 
+principle of fair remuneration, but describes it as "a wage sufficient to enable them (ie. the 
+workers) to have a decent standard of living".
+—  the 68% threshold reflected statistical studies made at an early stage of the supervision of the 
+Charter when there were a limited number of Contracting Parties representing a significant 
+economic homogeneity. At present there are twenty-two Contracting Parties with the number 
+being expected to grow rapidly over the next few years. The new percentage threshold must be 
+able to accommodate a situation with less homogeneity, notably in so far as the new democracies 
+of Central and Eastern Europe are concerned, where the wage structure is different and 
+dispersion greater.
+The Committee proceeds from the expectation that a wage amounting to at least 60% of the 
+average wage (calculated net ― see below) will provide the wage earner concerned ― and not 
+the family ― with a decent living standard. It nevertheless underlines that a wage does not meet 
+the requirements of the Charter, irrespective of the percentage, if it does not ensure a decent 
+living standard in real terms for a worker, ie. it must be clearly above the poverty line for a given 
+country.
+The Committee defines remuneration for the purposes of the assessment under Article 4 para. 1 
+as the net value, ie. after deduction of social security contributions and taxes, of the total wages, 
+in principle both monetary and in kind, paid regularly by an employer to a worker for work 
+carried out. Account shall where applicable be taken of bonuses and gratuities not paid regularly 
+with each pay packet. Social security contributions shall be calculated on the basis of employee 
+contribution rates laid down by law or collective agreement. Taxes are all taxes on earned 
+income. Indirect taxes are thus not taken into account.
+Social transfers or welfare benefits which are not directly linked to the wage will not be taken 
+into consideration as Article 4 para. 1 concerns remuneration for work as such.
+The reference wage considered by the Committee is the national net average wage for a full-time 
+wage earner, if possible calculated across all sectors for the whole economy, but otherwise for a 
+representative sector such as manufacturing industry or for several sectors.1 As the lowest wage 
+the Committee will consider the net statutory minimum wage for those countries where such a 
+wage has been established. For countries with no statutory minimum wage it will consider 
+information on the net value of minima agreed upon in collective agreements and/or actually 
+paid in the labour market. Obviously, the Committee will seek to determine the practical 
+relevance of the minima in terms of the number of workers receiving them.
+________________________
+1The Committee notes that the number of workers in the manufacturing industry is declining in 
+many countries, but it is without comparison in the sector which is best described by existing 
+statistics, both nationally and internationally. In addition, it appears that the wage level of this 
+sector in general is a rather close approximation of the overall average wage for the whole 
+economy, although in many cases slightly lower.
+
+---
+
+[Observation/Statement] VII_Ob_-1/Ob — Conclusions VII - Statement of interpretation - Article 13 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 13 paragraph 4
+Statement of Interpretation on Article 13 paragraph 4 
+In response to one government’s observations regarding the category of persons covered by 
+Article 13.4 and regarding the relevance of the principle of reciprocity to certain provisions of 
+the Charter, the committee felt it necessary to state more completely its interpretation of the 
+scope of this paragraph.
+1. The committee noted first that the Charter was designed to be complementary to the European 
+Convention on Human Rights (cf.Preamble). While the Convention covers all persons within the 
+jurisdiction of a Contracting Party, the field of application of the Charter is limited to the 
+nationals of the Contracting Parties: no other restriction is provided by the Charter. Neither 
+instrument has any provisions for reciprocity, either general or specific.
+2. Though the Charter permits that states may not accept all its provisions, it is clear from 
+paragraph 1 of the Appendix, that a state has to apply the provisions it has accepted to nationals 
+of all the other states which have ratified the Charter, independently of the fact that these states 
+have not accepted the same provisions. Nevertheless, paragraph 1 of the Appendix is without 
+prejudice, inter alia, to the provisions of Article 13.4. It seems therefore necessary to clarify its 
+meaning.
+3. In fact, Article 13.4 provides that its paragraphs 1 to 3 should be applied by the states in 
+conformity with the obligations arising under the European Convention on Social and Medical 
+Assistance of 11 December 1953. It is suggested that this provision could give rise to an 
+interpretation according to which the obligations arising under Article 13.4 would apply in 
+regard to the states which have not accepted Article 13.4 only if they are parties to the above 
+Convention. It would follow that the nationals of a state which has not ratified that convention 
+and which has not accepted Article 13.4 would not be able to benefit from the guarantees 
+included in this provision in the States having accepted it.
+4. It is to be observed in this respect that the nature of the reference in this provision of the 
+Charter to the European Convention on Social and Medical Assistance should be considered in 
+the light of the provisions in Part II of the Appendix of the Charter concerning this article. The 
+existence of this provision shows that the ratification of the Charter and the acceptance of Article 
+13.4 impose an obligation on all such states to grant treatment in conformity with the Convention 
+on Social and Medical Assistance even if they have not ratified this Convention. It follows that 
+the obligations arising from Article 13.4 with respect to nationals of another State bound by the 
+Charter are not conditional upon the reciprocal application of the 1953 Convention or the 
+acceptance by this State of Article 13.4
+5. In conclusion, it clearly appears therefore that the reference to this Convention under Article 
+13.4 of the Charter aims solely at determining the obligations ’ratione materiae’ arising under 
+this article. The phrase "without prejudice to...Article 13, paragraph 4" in paragraph 1 of the 
+Appendix (which concerns the scope of the Charter in terms of persons protected) serves solely 
+to indicate that the words "lawfully resident or working regularly within" do not limit the wider 
+scope of application of Article 13.4 which extends to all those "lawfully within".
+
+---
+
+[Observation/Statement] 2013_163_04/Ob — Conclusions 2013 - Statement of interpretation - Article 23 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 23
+Statement of interpretation on Article 23: adequate resources for the elderly
+When assessing adequacy of resources of elderly persons under Article 23, the Committee will 
+take into account all social protection measures guaranteed to elderly persons and aimed at 
+maintaining income level allowing them to lead a decent life and participate actively in public, 
+social and cultural life. The emphasis remains on pensions, contributory or non-contributory, but 
+other complementary cash benefits available to elderly persons will also be considered. These 
+resources will then be compared with the median equivalised income in the country concerned. It 
+is recalled that the Committee’s task is to assess not only the law, but also the compliance of 
+practice with the obligations arising from the Charter. For this purpose, the Committee will also 
+take into consideration relevant indicators relating to at-risk-of-poverty rates for persons aged 65 
+and over.
+
+---
+
+[MERITS] cc-205-2022-dmerits — Decision on the merits: International Federation of Associations of the Elderly (FIAPA) v. France, Complaint No. 205/2022
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. FIAPA alleges that the judicial system in France as it results from the judicial
+reform introduced by Law No. 2019-222 of 23 March 2019 (which entered into force in
+January 2020) does not adequately guarantee the rights of older persons in judicial
+procedures with regard to protection measures. According to FIAPA, the following
+deficiencies arise from inadequate judicial organisation as to assisted decision-making
+for older persons in violation of Article 23 of the Charter read alone as well as of Article
+E read in conjunction with the said provision of the Charter:
+- lack of specialisation of protection litigation judges (“juges des contentieux de
+la protection”) and lack of their independence as they are bound by medical
+reports prepared by medical professionals in the decision-making process;
+- in practice, judges do not consider the effective exercise of fundamental rights
+by older persons and judges’ decisions with regard to the protection measures
+are not sufficiently individualised: judicial hearings are not organised in practice;
+and choices made by older persons with regard to their place of residence are
+not adequately considered by judges;
+- the legislation and practice do not ensure that adequate information is provided
+to vulnerable older persons and their families on the procedure and the
+applicable protection measures;
+- publicity of the protection measures applied to older persons is not ensured in
+practice;
+- older persons do not benefit from sufficient public funding for their legal
+protection;
+- legal representatives (mandataires judiciaires) do not benefit from an
+appropriate legal and financial training concerning their duties; and their
+responsibility is not easily called into question in practice;
+- older persons do not have effective access to the assistance of a lawyer and to
+legal aid in the decision-making process concerning the protection measures.
+B – The respondent Government
+12. The Government states that the French regime for the legal protection of
+vulnerable adults, in particular the procedure before the protection litigation judge with
+regard to protection measures for older persons, and the process of implementation of
+such protection measures, are in conformity with the Charter and that the allegations
+of FIAPA are not substantiated.
+
+THE LAW
+PRELIMINARY CONSIDERATIONS
+57. The Committee notes that this complaint relates to an alleged violation of Article
+23 read alone and of Article E read in conjunction with Article 23 of the Charter on the
+ground of inadequate judicial organisation as to the assisted decision-making process
+for older persons as well as of a number of deficiencies arising from this inadequate
+organisation.
+58. The Committee recalls that one of the objectives of Article 23 is to ensure that
+older persons remain “full members of society”. The Committee interprets this wording
+to mean that older persons shall not face ostracism or discrimination due to their age
+(Fellesforbundet for Sjøfolk (FFFS) v. Norway, Complaint No. 74/2011, decision on the
+merits of 2 July 2013, §116). According to the Committee’s case law, Article 23 requires
+States Parties to combat age discrimination across a broad spectrum of areas,
+including access to facilities and services, healthcare, and autonomous decision-
+making for older persons.
+59. In light of the above, the Committee considers that the right of older persons to
+social protection under Article 23 is intrinsically linked to protection against
+discrimination on the grounds related to age and that Article 23 necessarily
+encompasses a prohibition of discrimination on grounds of age. The Committee further
+recalls that according to its case law, Article 23 requires an adequate legal framework
+as a fundamental measure to combat age discrimination in all the areas covered by
+this provision (see, for instance, Conclusions 2009, Article 23, Andorra).
+60. The Committee consequently considers that the allegations raised in the
+present complaint should be examined under Article 23 read alone and that no
+separate question arises under Article E read in conjunction with Article 23, since
+Article 23 itself is the specific expression of the right not to be discriminated against on
+the grounds of advanced age (FIAPA v. France, Complaint No. 145/2017, decision on
+the merits of 22 May 2019, §§48-49).
+ALLEGED VIOLATION OF ARTICLE 23 OF THE CHARTER
+61. Article 23 of the Charter on right of elderly persons to social protection reads as
+follows:
+Article 23 – The right of elderly persons to social protection
+Part I: “Every elderly person has the right to social protection.”
+Part II: “With a view to ensuring the effective exercise of the right of elderly persons to social
+protection, the Parties undertake to adopt or encourage, either directly or in co-operation with
+public or private organisations, appropriate measures designed in particular:
+- to enable elderly persons to remain full members of society for as long as possible, by
+means of:
+a. adequate resources enabling them to lead a decent life and play an active part in public,
+social and cultural life;
+b. provision of information about services and facilities available for elderly persons and their
+opportunities to make use of them;
+- to enable elderly persons to choose their life-style freely and to lead independent lives in
+their familiar surroundings for as long as they wish and are able, by means of:
+a. provision of housing suited to their needs and their state of health or of adequate support
+for adapting their housing;
+b. the health care and the services necessitated by their state;
+- to guarantee elderly persons living in institutions appropriate support, while respecting their
+privacy, and participation in decisions concerning living conditions in the institution.”
+A – Arguments of the parties
+1. The complainant organisation
+a. Duties, specialisation and independence of protection litigation judges
+(“juges des contentieux de la protection »)
+i. Duties and specialisation of protection litigation judges
+62. FIAPA states that following the reform of the Code of Judicial Organisation in
+January 2020, the courts of instance (tribunaux d’instance) and district courts
+(tribunaux de grande instance) were merged under a single jurisdiction: the judicial
+court (tribunal judiciare). The courts of instance, which, prior to January 2020,
+exercised the functions of guardianship judges (juge des tutelles), were replaced by
+protection litigation judges (within each judicial court). Since the beginning of January
+2020 they have been empowered to adopt protection measures for the older persons.
+63. According to FIAPA, the replacement of courts of instance by protection
+litigation judges in matters concerning the protection measures for older persons is a
+very serious structural flaw in the French organisation of the judiciary and can only
+have deleterious consequences on the judicial treatment of the protection measures
+for these persons.
+64. FIAPA points to the various duties in different areas for which the protection
+litigation judges are responsible under the Code of Judicial Organisation (see §§39-40
+above): apart from issues with regard to legal protection of older persons (Article L213-
+4-2), these judges also deal with issues such as: the eviction of people who occupy
+buildings not built for residential purposes; issues involving rentals contract of buildings
+for residential purposes; and issues of over-indebtedness of individuals and the related
+recovery procedure (Article L213-4-3 to 7). According to FIAPA, these legal disputes
+have no connection with the protection of the older persons and the reform of January
+2020 therefore does not recognise the specificity of the issues with regard to the
+protection of the older persons.
+65. According to FIAPA, the significant powers vested in protection litigation judges
+by the Civil Code must be exercised and monitored with the greatest care by
+experienced, trained and specialised judges. However, according to FIAPA, such
+specialisation, necessary particularly in matters concerning protection of the older
+persons, is not guaranteed by the new judicial system introduced by the reform of
+January 2020.
+66. FIAPA also stresses that according to the Code of Judicial Organisation as
+amended in January 2020, courts of instance (tribunaux d’instance) located in a
+municipality other than that of a district court (tribunal de grande instance) became a
+detached division of the judicial court and are now known as local courts (tribunaux de
+proximité). Therefore, the judicial courts may include local courts who may also deal
+with cases with regard to the protection of the older persons. According to FIAPA,
+“temporary judges”, magistrates from civil society exercising temporarily judicial
+functions, in particular those of protection litigation judge or as an assessor in the
+collegial formations of the judicial courts, may sit in local courts and because of their
+lack of specialisation and temporary character of their functions, those judges cannot
+efficiently examine case files regarding the protection of the older persons.
+67. FIAPA considers that, despite the reform of January 2020, the protection of
+older persons continues to fall under the same jurisdiction, but under a different name,
+and the reform did not improve the allocation of resources to deal with the growing
+number of proceedings.
+ii. Independence of protection litigation judges
+68. FIAPA states that under the law and practice of protection of the older persons,
+the judge is bound by medical reports prepared by medical professionals in the
+decision-making process. They cannot decide on a measure other than that defined
+by the medical professional and the economic and social contexts are not adequately
+evaluated.
+69. FIAPA complains in this respect that the medical reports in practice do not use
+complete and multidisciplinary medical definitions in the assessment of the person’s
+mental state. They are limited to a possible cognitive or psychiatric deficit which is
+assessed on the basis of a “multiple-choice questionnaire”. In addition, the medical
+reports do not include a description of a possible psycho-affective dependence.
+According to FIAPA, the certifying doctor does not know what the person’s needs are
+and cannot assess what degree of protection is necessary. FIAPA states that the
+judges rarely take the time to question the treating doctor and also complains about
+the insufficient number of medical professionals registered with the offices of public
+prosecutors.
+70. FIAPA concludes that the judicial organisation with regard to the protection
+measures for the older persons does not comply with Article 23 of the Charter.
+b. Consideration of fundamental rights of older persons by the protection
+litigation judge and individualisation of protection measures
+i. Judicial hearings
+71. FIAPA states that the judicial protection of the older persons fails to adequately
+consider their fundamental rights, as the judges of judicial courts pay insufficient
+attention to the well-being of persons in their place of residence and do not ensure that
+the legal protection they have ordered provides for their personal, family and social
+safety. According to FIAPA, in practice, judges ensure merely that the protection
+measures are implemented by respecting the procedure in a purely formal way but are
+not concerned about the effective and concrete results of the procedure on the
+protection of the present and future personal and property interests of the protected
+persons.
+72. FIAPA states that although the legislation provides for consent for protection
+measures to be obtained in a hearing, the legal obligation to hear the older persons for
+their own protection is not applied in practice, which leads to their exclusion from the
+decision-making process concerning the protection measures which concern them. As
+a result, the judge determines the will of the older person solely on the account
+provided by the legal representative’s, rather than relying on information obtained
+during a court hearing.
+ii. The choice of the place of residence
+73. FIAPA states that domestic legislation treats the choices of older persons as to
+their place of residence as mere practical arrangements rather than as expressions of
+their personal wishes. FIAPA refers in this respect to Article 459§2 of the Civil Code
+which provides that “the protected person chooses their place of residence”. However,
+according to FIAPA, Article 459§2 is contradicted by Article 426 of the Civil Code,
+which provides that “the accommodation of the protected person and the furniture with
+which it is furnished […] are kept at their disposal for as long as possible”. By failing to
+prioritise Article 459§2 over Article 426, the Civil Code creates several adverse
+outcomes: either the older person is forced to keep their residence which costs
+financially, or they are forced to leave it without their preference being adequately
+considered. According to FIAPA, the judge’s intervention with regard to the place of
+residence of the older persons is limited to cases where there is a conflict in the older
+person’s family concerning their place of residence. In cases where the older person
+is isolated and thus unable to take the dispute as to their residence to court, the rights
+of the person remain unprotected.
+74. In support of their allegations, FIAPA cites the case of M.-J, an older person,
+who was not heard by the judge about their personal preferences for their place of
+residence apart from a hearing at the outset of the procedure. But their wishes were
+never referred to in subsequent decisions. In this case, the consent of the older person
+to live with their son and be cared for by their daughter-in-law were disregarded and
+remained ineffective.
+75. FIAPA refers to Article 458 of the Civil Code, which provides that “the
+performance of acts whose nature implies strictly personal consent can never give rise
+to assistance or representation of the protected person”. According to this provision,
+the following acts are deemed strictly personal: “the declaration of birth of a child, its
+recognition, acts of parental authority relating to the person of a child, declaration of
+the choice or change of the name of a child, and the consent given to their own
+adoption or that of their child.” According to FIAPA, this provision provides for a very
+restrictive notion of “personal acts”. The organisation of daily life, such as the choice
+of place of residence and the maintenance of personal relationships are not considered
+as fundamental enough to require absolute respect for the will and choices of the
+person concerned, in violation of Article 23 of the Charter.
+c. Alleged flaws in the judicial procedure relating to legal protection of older
+persons
+i. Request for protection measures
+76. FIAPA refers to Article 430 of the Civil Code, which states that a request for the
+initiation of the judicial protection measures may be submitted by the person
+concerned, their spouse, partner, parent, or the person responsible for their legal
+protection. Such a requestion can also be made by the public prosecutor, either ex
+officio or at the request of a third party. However, according to FIAPA, in practice,
+because of their excessive workload, public prosecutors either do not follow up on the
+reports they receive from social services or do so within a timeframe that is
+incompatible with the urgency required by the age and state of health of the person to
+be protected. FIAPA considers that the exclusion of social services in Article 430 to
+request a protection measure before the protection litigation judge renders the access
+of the older person to such protection measures ineffective.
+ii. Information of the older person about protection measures
+77. FIAPA complains about the inadequacy of the current legislation and practice in
+providing adequate information to older persons and their families regarding the
+procedure and available protection measures. This shortcoming constitutes, according
+to FIAPA, a violation of Article 23 of the Charter. According to FIAPA, the legislation
+has entrusted the task of informing vulnerable persons and their families about the
+protection measures to the Services of Legal Representatives for the protection of the
+older persons (mandataire judiciaire). However, this information is insufficient and
+remains purely theoretical because the legal representative, as a protection authority,
+is not independent and the information they provide is rarely clear and correct.
+78. Few protection litigation judges comply in practice with their obligation to inform
+older persons about available protection measures. The judicial courts, in collaboration
+with the bar associations, have established “law centres” (maisons de justice et du
+droit) to provide special advice. According to FIAPA, few of these centres specialise in
+the protection of the older persons. FIAPA states that it is not effective to rely on court
+registries, support services for family guardians, or guardianship associations
+responsible for providing this information, as neither judges nor court registries have
+time to respond to distraught guardians who do not know how to cope with the task
+entrusted to them. Older persons, particularly those isolated in institutions or at home,
+lack access to on-site consultations with independent and competent professionals,
+and will have no information on the means available to them to ensure that their rights
+are respected, including the monitoring of the protection measures which are applied
+in their respect. FIAPA concludes that the lack of access of older persons and their
+families to quality legal information and services constitutes a violation of Article 23 of
+the Charter.
+iii. Publicity of protection measures
+79. FIAPA states that the publicity of protection measures is not guaranteed in
+practice in violation of Article 23 of the Charter. They affirm that although
+curatorship/tutorship are mentioned on the birth certificate of the protected person, the
+adopted measures are not publicised in a central national register which would be
+accessible to courts, notaries, and lawyers. This shortcoming, according to FIAPA,
+causes serious harm to protected persons, as, for instance, it would not be possible
+for the protected person to be assisted during a police custody, as it would not be
+possible to consult the civil service in their place of birth or residence after the close of
+business in the evenings and on weekends.
+iv. Funding of protection measures
+80. FIAPA asserts that under the domestic law and practice, older persons do not
+sufficiently benefit from public funding for the protection measures in violation of Article
+23 of the Charter.
+81. FIAPA refers to the judgment of 25 October 2018 (No. 403417) of the Conseil
+d’État which considered that the Préfet can legally base their refusal to cover the
+protection costs of older persons on grounds of the insufficiency of available public
+funds.
+d. Training and supervision of legal representatives
+82. According to FIAPA, although, under the domestic law, the judge and the legal
+representative (mandataire judiciaire) appointed by the judge are the exclusive
+guarantors of the protection of the older person concerned, the law does not organise
+this protection and does not control its effective application, as the legal
+representatives do not benefit from an appropriate training and their supervision is not
+efficient in the practice.
+i. Training of legal representatives
+83. According to FIAPA, legal representatives lack adequate legal and financial
+training in areas such as wealth management or income assessment. As a result, the
+legal representatives may influence judges to make stereotypical decisions without the
+specific circumstances of each case. FIAPA refers to the 2018 report of the General
+Attorney of the Court of Cassation, which proposes the creation of a specific university
+diploma for legal representatives tasked with the protection of older persons which
+would allow proper recognition of the specificity associated with this profession.
+ii. Supervision of legal representatives
+84. According to FIAPA, the procedure for the protection of older persons is, in
+practice, approached primarily from the perspective of protecting the interests of the
+legal representatives, rather than prioritising older persons under protection. FIAPA
+underlines that public authorities fail to impose sanctions on legal representatives for
+failure to comply with their obligations under the Civil Code and Social Action and
+Family Code. In particular, according to FIAPA, the “Charter for the rights of the
+protected person” which, according to Article L471-6 of the Social Action and Family
+Code, is supposed to be presented by the legal representative appointed by the judge
+to the person under protection and/or their family, serves merely an “ethical reference”
+and its violation does not result in any form of sanction.
+85. FIAPA states that under the Civil Code, if the legal representative’s
+responsibility is called into question, they must immediately request the appointment
+of an ad-hoc guardian due to the conflict of interest between themselves and the
+protected person. However, according to FIAPA, when judges refuse to appoint an ad-
+hoc guardian, older persons are in practice denied any legal means of contesting how
+guardianship is exercised. FIAPA refers to the case of M.-J. (see §74), where the
+protected older person sought to bring legal action against the State, as permitted by
+the Civil Code, citing alleged faults and negligence by their legal representative in the
+exercise of their functions. However, the legal representative failed to request the
+appointment of an ad-hoc guardian. As a result, the absence of an ad-hoc guardian
+invalidated any lawsuit filed by the older person, thereby preventing them from
+pursuing action against their legal representative.
+86. FIAPA also refers to the judgment of the Appeal Court of Rennes of 23 October
+2018 (No. 695 – RG 17/07799) concerning H. In this case, the Appeal Court rejected
+the claim that the legal representative was not neutral and that the inventory of property
+(inventaire du patrimoine) prepared by them was not complete. According to FIAPA,
+the court refused to take into consideration the complaints of the protected person,
+preferring to protect the tranquillity of the legal representative and the professionals,
+thus condoning their shortcomings.
+87. Moreover, with regard to “family entitlement” (habilitation familiale) (see §15
+above), FIAPA states that the law does not provide for any formal supervision in order
+to avoid overburdening judges, instead leaving the responsibility for reporting any
+malfunctions to a third party.
+e. Access to justice by older persons
+i. Assistance of a lawyer
+88. FIAPA states that the procedures of the Civil Code concerning divorce, filiation,
+or people hospitalised without consent require the presence of a lawyer. Such a
+requirement does not apply to older persons. According to FIAPA, although the Civil
+Code in Article 432 provides that the person concerned can be represented by a
+lawyer, in most cases, older persons are not able to make such request. In particular,
+under Article 432, which stipulates that judges may decide that there is no reason to
+proceed with the hearing if it is likely to harm the health of older persons, no presence
+of a lawyer at the court hearing is required.
+89. Therefore, FIAPA argues that in such cases, the appointment of a lawyer by the
+bar association should be compulsory, even if the person concerned did not choose
+one, as otherwise older persons lose any possibility to contest the way in which their
+protection is ensured. FIAPA also states that the Code of Civil Procedure must require
+the presence of a “dedicated” lawyer in judicial procedures concerning protection
+measures and that the court decision must mention the presence of this lawyer.
+ii. Legal aid
+90. According to FIAPA, most older persons are excluded from accessing legal aid
+because their income exceeds the eligibility threshold, even though their income is
+often entirely consumed by their living expenses. This leaves older persons without
+sufficient resources to afford legal assistance.
+91. In light of the foregoing, FIAPA concludes that the law and practice in France
+concerning the legal protection of older persons violates Article 23 of the Charter.
+2. The respondent Government
+a. Duties, specialisation and independence of protection litigation judges
+(“juges des contentieux de la protection »)
+i. Duties and specialisation of protection litigation judges
+92. The Government explains that the new judicial organisation established by the
+January 2020 reform (Law No. 2019-222 of 23 March 2019), which merged the courts
+of instance (tribunaux d’instance) and district courts (tribunaux de grande instance)
+into a single jurisdiction, the judicial court (tribunal judiciaire), also required the
+redistribution of duties previously assigned to instant court judges. The legislator thus
+created the role of “protection litigation judges” (juges des contentieux de la protection)
+within the judicial courts, the judges being specialised in issues addressing situations
+of vulnerability in the broad sense, including economic, social, physical or
+psychological vulnerabilities. The protection litigation judges also perform the duties of
+guardianship judge for adults and oversee cases concerning rental disputes, consumer
+credit disputes, and situations concerning individuals’ over-indebtedness.
+93. According to the Government, the specialisation of the protection litigation
+judges is guaranteed by the law on strengthening of the organisation of the courts (Loi
+relative au renforcement de l’organisation des juridictions). The protection litigation
+judges receive specific training to handle situations of vulnerability in general and the
+protection of older persons in particular. The fact that the protection litigation judge has
+jurisdiction over different forms of vulnerability does not compromise their adequate
+specialisation in each area.
+94. Therefore, for the Government, the effective exercise of the rights of older
+persons in procedures concerning protection measures is well safeguarded, as a
+specialised judge is competent for ordering of protection measures and ensuring their
+implementation. As to the “temporary judges” mentioned by FIAPA, the Government
+states that the appointment of a magistrate on a temporary basis to serve as a
+guardianship judge is an uncommon practice.
+ii. Independence of protection litigation judges
+95. The Government states that under Article 431 of the Civil Code, the request for
+protection measures must be accompanied by a detailed certificate written by a doctor
+chosen from a list established by the public prosecutor. The medical certificate, which
+is necessary for the court to decide on protection measures, is not sufficient, and the
+judge must also investigate whether the alteration of the faculties of the person
+concerned prevents them from looking after their own interests, by visiting the person
+concerned (Article 416 of the Civil Code) or by ordering any investigative measures
+under the Code of Civil Procedure.
+96. In addition, according to Article 428 of the Civil Code, protection measures may
+only be ordered by the court in cases of necessity. The Government states that to
+assess the “necessity” of a protection measure, judges take into account the medical
+certificate provided, as well as elements relating to the personal situation of the person
+concerned. If, for instance, an impairment of the faculties is medically certified, but the
+individual’s family circle adequately protects their interests, the judge is not required to
+rule on protection measures as the principles of necessity and subsidiarity prevent the
+judge from intervening in such cases.
+97. The Government also underlines that if judges find the medical certificate not
+satisfactory, they can ex officio appoint a doctor to conduct a new examination. The
+judge may declare a protection request inadmissible if the medical certificate lacks
+sufficient detail (Article 431 of the Civil Code). The Government asserts that the judge
+therefore retains full decision-making power and is not bound by the conclusions of
+medical assessments.
+98. The Government concludes that the independence and specialisation of
+protection litigation judges are fully guaranteed in both law and practice concerning the
+decision-making process and the implementation of protection measures.
+b. Consideration of fundamental rights of older persons by the protection
+litigation judge and individualisation of protection measures
+i. Judicial hearings
+99. The Government states that the legislation relating to legal protection of
+vulnerable older persons is particularly attentive to respecting their fundamental rights.
+The Government states in this respect that under Article 415 of the Civil Code, legal
+protection is provided with due respect for individual freedoms, fundamental rights and
+the dignity of the person concerned and is aimed at protecting their interests and at
+promoting their autonomy.
+100. According to the Government, the protection litigation judge has to respect the
+choices made by the older persons concerned and may only override these choices if
+they result in disproportionate harm to their interests. The Government refers to Article
+432 of the Civil Code, which provides that a judge, specifically trained in listening and
+communication techniques for working with vulnerable people, is required to hear the
+person concerned, unless such a hearing would harm their health or if the person is
+unable to express their wishes. To facilitate these hearings, recent legal reforms have
+expanded the use of videoconference as an option.
+ii. The choice of the place of residence
+101. The Government states that the legislation guarantees the choices of older
+persons with regard to the place of their residence. Article 426 of the Civil Code
+provides that the main or secondary residence of the protected person is to be kept at
+their disposal for as long as possible. Furthermore, Article 459§2 of this Code
+guarantees that the protected person retains the right to choose their place of their
+residence and freely maintain personal relations with third parties.
+102. The Government refers to Article 428 of the Civil Code, which provides that
+judges are required to tailor the protection measure to the degree of impairment of the
+individual’s personal faculties. The Government asserts that, under domestic law and
+practice, judges are obliged to consider the choices and personal circumstances of
+each older person, including their choices of place of residence.
+c. Alleged flaws in the judicial procedure relating to legal protection of older
+persons
+i. Request for protection measures
+103. The Government recalls that the possibility of social workers to directly refer
+cases to the guardianship judge was abolished by Law No. 2007-308 due to abuses
+of this possibility, such as pressure exerted by hospitals and retirement homes on the
+guardianship judges to adopt protection measures without seriously considering
+alternatives.
+104. The Government underlines that, prior to the entry into force of Law No. 2007-
+308, half of all protection measures were adopted following a request from social
+services, and the purpose of the Law is to prevent abusive requests for protection
+measures when alternative solutions are available.
+ii. Information of older persons on protection measures
+105. The Government states that the guardianship judge, as the individual best
+placed to inform the relevant parties about the procedure and applicable measures,
+consistently provides appropriate information to these parties. Moreover, this
+information is also easily accessible on the official websites of the State, the websites
+of relevant courts, “Access Points to the Law” (“points d’accès au droit” which are free
+reception centres where legal professionals inform citizens about their rights,
+obligations and provide legal advice), and with associations supporting family
+guardians.
+iii. Publicity of protection measures
+106. The Government states that the publicity of measures is ensured, by virtue of
+Article 1233 of the Code of Civil Procedure, by the transcription of the decision in the
+birth certificate of the person concerned for all protection measures.
+iv. Funding of protection measures
+107. According to the Government, the financing provisions under the domestic law
+allow the efficient protection of the interests of vulnerable older persons. The
+Government refers to Article 419 of the Civil Code and L.471-5 of the Social Action and
+Family Code, and underlines that the protected person bears the cost of their protection
+in accordance with their financial resources and that, if their resources are insufficient,
+these costs are covered by the public community. In addition, the Préfet can, in
+exceptional cases, decide on the total or partial payment of these costs by the public
+community (in cases of debts contacted before the adoption of protection measures or
+in cases of imperative expenses).
+108. As to the judgment of 25 October 2018 (No. 403417) of the Conseil d’État
+referred to by FIAPA (see §81 above), the Government considers that Article 419 of
+the Civil Code and L.471-5 of the Social Action and Family Code as applied by the
+Conseil d’État, do not constitute an obstacle to the total or partial coverage of the
+protection measure for an older person. While the Préfet has discretionary power to
+refuse such funding based on insufficient public resources, this decision is subject to
+judicial review by the administrative judge who may cancel it in the event of an error of
+fact or law, manifest error of assessment or misuse of power. The decision of the
+Conseil d’État cited by FIAPA, therefore, is not contrary to Article 23 of the Charter.
+d. Training and supervision of legal representatives
+i. Training of legal representatives
+109. According to the Government, legal representatives receive training relevant in
+their area of intervention. Since the entry into force of Law No. 2007-308, which
+reformed the legal protection of adults, the exercise of this role is conditional on
+obtaining the national competence certificate, which includes 300 hours of theoretical
+and ten weeks of practical training. The Government also underlines that to strengthen
+the level of training of legal representatives, work is currently underway to consider the
+possibility of replacing the national certificate with a professional license.
+ii. Supervision of legal representatives
+110. The Government points at the general supervisory powers granted to
+guardianship judges within their jurisdiction under Article 416 of the Civil Code, who
+can ensure that legal obligations for guardians are respected in practice: for instance,
+to report on diligences carried out in the exercise of their protection duties, carry out
+an inventory of the assets of the protected person within three months from the
+beginning of guardianship, and provide an annual check of the management accounts.
+In case of non-compliance with these obligations, judges may issue injunctions against
+persons responsible for protection, impose a civil fine, or, in case of serious failure in
+the exercise of protection duties, relieve the guardian of their duties and request that
+the public prosecutor remove the guardian from the list established under the Code of
+Social Action and Families.
+111. The Government states that the State’s official in the département
+(a département is an administrative division of French territory placed under the
+authority of a Préfet and administered by a general council) oversees the activity of
+legal representatives. Pursuant to Article L. 472-10 of the Social Action and Family
+Code, the State’s official in the département may issue injunctions to the legal
+representative and suspend or revoke their agreement/authorisation in cases of
+violation by the legal representative of legal regulations, or when health, safety or
+physical or moral well-being of older persons is compromised by the implementation
+of protection measures.
+112. The Government further states that the protected person has the right to take
+legal action against their legal representative. Under Article 455 of the Civil Code, the
+protected person may request the judge to appoint an ad-hoc representative to
+represent them, without requiring the legal representative to make this request on their
+behalf.
+113. The Government therefore considers that the current system ensures effective
+supervision of legal representatives meeting the requirements of Article 23 of the
+Charter.
+e. Access to justice by older persons
+i. Assistance of a lawyer
+114. The Government asserts that, like all other citizens, older persons are
+guaranteed access to justice and the assistance of a lawyer under domestic law.
+115. The Government refers to Article 1214 of the Code of Civil Procedure, which
+provides that an adult subject to protection measures has the right to choose their own
+lawyer or request that the competent court appoint a lawyer through the bar
+association. In such cases, the appointment must be made within eight days of the
+request. The Government underlines that this provision is particularly protective of
+vulnerable adults and ensures a rapid process compared to common law.
+ii. Legal aid
+116. The Government also points to the availability of legal aid for older persons,
+which ensures that legal costs are covered by the State when the person’s financial
+resources are not sufficient to fund legal action. The Government refers to Article 6 of
+Law No. 91-647 of 10 July 1991 on legal aid, which provides for exceptional legal aid
+to persons who do not meet the financial criteria but their situation appears particularly
+worthy of interest, either due to the subject matter of the dispute or the foreseeable
+charges of the legal procedure.
+117. The Government also states that courts consider that persons whose resources
+exceed the income threshold for legal aid, but who are required to pay 90% of their
+income for the reimbursement of social assistance for accommodation can
+exceptionally benefit from legal aid. The Government refers to the decision of 8
+September 2021 of the Appeal Court of Aix-en-Provence (no. 21/11814).
+118. According to the Government, these provisions and practice demonstrate that
+access to legal assistance and legal aid for older persons is guaranteed under
+domestic law and practice.
+119. In the light of all of the above, the Government states that the French legal
+protection regime for older persons complies with Article 23 of the Charter.
+B – Assessment of the Committee
+1. General Principles
+120. The Committee recalls that Article 23 of the Charter requires States Parties to
+adopt or encourage, either directly or in co-operation with public or private
+organisations, appropriate measures to enable older persons to remain full members
+of society. The expression “full members of society” used in Article 23 requires that
+older persons must not face ostracism due to their age (Conclusions 2021, Statement
+of interpretation on Article 23 – Ageism)).
+121. In interpreting the provisions of the Charter, the Committee has to consider not
+only current conditions and relevant international instruments, but also emerging
+issues and situations. In the specific context of the right of older persons to social
+protection, the Committee notes the shift in Europe toward a human rights-based
+approach to ageing, which regards older persons as holders of rights, focusing on their
+autonomy, dignity, and participation in the life of the community, rather than viewing
+them as a vulnerable group in need of care (see, for instance, Quinn and Doron,
+Against Ageism and Towards Active Social Citizenship for Older Persons, The Current
+Use and Future Potential of the European Social Charter, Council of Europe, 2021 and
+Report of 18 July 2024 (A/HRC/57/42) on Legal capacity and informed consent of the
+UN Independent Expert on the enjoyment of all human rights by older persons (see,
+§50-51).
+122. The Committee notes the paradigm shift away from medical and societal
+approaches to older persons which focus on their perceived vulnerability and need for
+protection towards a human rights-based approach, centred on their inherent dignity
+and autonomy. This shift is consistent with and reflected in the evolving case-law of
+the Committee in respect of Article 23 of the Charter (see, e.g., Conclusions 2021 on
+Article 23, Sweden).
+123. With its emphasis on the right of older persons to choose their life-style freely
+and to lead independent lives, moving away from a substitute decision making model,
+Article 23 encompasses the right to legal capacity. , Article 23 further requires States
+Parties to establish a national legal framework related to assisted decision-making for
+older persons, guaranteeing their right to make decisions for themselves, i to give
+primacy to the person’s will and preferences and respect their dignity. Older persons
+should not be presumed to be incapable of making their own decision solely because
+of a medical condition, disability, or lack of legal capacity (Conclusions 2013,
+Statement of Interpretation on Article 23). To comply with Article 23 of the Charter,
+States Parties should thus adopt legislation that provides for a procedure of assisted
+decision-making that enables older persons experiencing a particular medical
+condition or disability to continue exercising their legal capacity.
+124. Furthermore, the Committee considers that the shift towards the human rights-
+based model in Europe regarding the legal capacity of older persons, centred on their
+autonomy and dignity, implies the transition from a substitute decision-making model,
+which removes the legal capacity of older persons, to one that is based on assisted
+decision-making which comprises various support options in order to give primacy to
+the older person’s will and preferences.
+2. The present complaint
+125. The Committee notes that the core issue of the present complaint concerns the
+alleged inadequacy of the judicial system in organising assisted decision-making for
+older persons and the alleged inefficient implementation of the guarantees concerning
+their right to make decisions for themselves. According to FIAPA, the inadequate
+judicial organisation gives rise to a certain number of deficiencies in the assisted
+decision-making process for older persons (see §11 above).
+126. The Committee takes note, based on the parties’ submissions and from
+information available on official Government websites (www.justice.gouv.fr) that prior
+to January 2020, the functions of guardianship judge were exercised by a judge of the
+court of instance (“tribunal d’instance”). With the entry into force of Law No. 2019-222
+of 23 March 2019 (hereinafter, “the 2019 Law”) the courts of instance (tribunal
+d’instance) and district courts (tribunal de grande instance) were merged to become a
+single jurisdiction, the “judicial court” (tribunal judiciaire) (1 January 2020). The judicial
+court became therefore the only common law court of first instance in civil, criminal,
+and commercial matters with jurisdiction over disputes that have not been assigned to
+another court having taken over the jurisdiction of instance courts and district courts.
+127. The 2019 Law established the role of the “protection litigation judge” within each
+judicial court to rule on issues including consumer credit, over-indebtedness of
+individuals, rental contracts for buildings for residential use, expulsion of people who
+occupy buildings without rights or titles, and the protection measures with regard to
+older persons.
+As to publicity of protection measures
+128. The Committee considers that the primary function of publicity of protection
+measures is to make the protection measures enforceable erga omnes and to allow
+the protection litigation judges and prosecutors to be aware of existing protection
+measures when they receive requests for protection measures.
+129. The Committee notes that under Article 1233 of the Code of Civil Procedure, an
+extract of any decision with regard to curatorship, tutorship, or family entitlement
+measure is transmitted to the registry of the judicial court in the jurisdiction of which
+the protected person was born, for the purpose of conservation in the civil directory
+and publicity by mention in their birth certificate. The Committee also notes that, in the
+absence of a centralised registry concerning protection measures, different protection
+measures are kept in different registries: for instance, the measure “safeguard of
+justice” is mentioned in a special directory kept by public prosecutors (Article 1251 of
+the Code of Civil Procedure).
+130. The Committee notes that the creation of a single, national, and central civil
+directory ensuring the publicity of all legal protection measures, accessible to courts,
+notaries and lawyers has been recommended by an Inter-ministerial Report of the
+General Attorney of the Court of Cassation in 2018 and also by the Défenseur des
+droits (Avis 19-01, 10 January 2019) to better ensure the publicity of the protection
+measures and for a better coordination between these measures.
+131. The Committee notes that, following these recommendations, Law No. 2024-
+317 of 8 April 2024 relating to Measures to Build a Society of Healthy Ageing and
+Autonomy introduced a new Article 427-1 to the Civil Code, which provides that
+information relating to protection measures are registered in a centralised national
+register under conditions provided for by a decree. The decree in question will come
+into force, according to Article 18 of Law No. 2024-317, no later than 31 December
+2026.
+132. Concerning the measure “future protection mandate”, Article 477-1 of the Civil
+Code (as amended by Law No. 2015-176 of 28 December 2015) requires that such
+measures should be publicised through registration in a “special register” to be
+regulated by a decree. The Conseil d’État, in a decision of 27 September 2023
+(Decision No. 471646) ordered the Prime Minister to issue the decree provided for by
+Article 477-1 of the Civil Code within six months from the notification of the decision.
+The Committee notes that the Decree No. 2024-1032 relating to registration of future
+protection mandates was published in the Official Journal on 16 November 2024 and
+came into force on 18 November 2024. At the same time, under Article 1260-1 of the
+Code of Civil Procedure, the information which will be registered in the special register
+provided by Decree No. 2024-1032, should be specified by an Order of the Ministry of
+Justice allowing the identification of the representative and the beneficiary of the
+mandate in particular. The Order of the Ministry of Justice which is necessary for the
+register in question to be operational was not adopted at the time of adoption of the
+present collective complaint decision. The Committee also notes that the decree does
+not provide for any penalty in the event of non-publication or late publication of the
+Order in question.
+133. The Committee recalls that the measure “future protection mandate” is provided
+for in domestic law to allow older persons to organise their protection in advance in
+case they are no longer able, in the future, to manage their affairs alone (see, §15
+above). The publicity of this specific protection measure aims at allowing legal
+professionals, in particular protection litigation judges, when they deal with a request
+for protection measures, to have knowledge about the existence and content of the
+“future protection mandate” and to respect the wishes expressed by older persons in
+question in this mandate. The publicity of this protection measure is therefore
+necessary to safeguard the autonomy and dignity of older persons under protection.
+134. As mentioned above, the Committee notes the creation of a central national
+register by Article 427-1 of the Civil Code, covering all protection measures, including
+future protection mandates, which will be operational when the implementing decree
+will enter into force in December 2026. However, the Committee also notes that despite
+the clear provision of Article 477-1 of the Civil Code as amended in 2015, providing for
+a special register for future protection mandates, the implementing decree was
+published only in November 2024, nine years after the entry into force of Article 477-1
+of the Civil Code as amended, despite the deadline given by the Conseil d’État in the
+abovementioned decision of September 2023. Moreover, in the absence of the Order
+of the Ministry of Justice provided for in Article 1260-1 of the Code of Civil Procedure,
+specifying the information to be registered in the special register, the register is not
+fully operational.
+135. In the light of the above, the Committee considers that because of their failure
+to adopt the implementing decree in question for more than nine years, and their failure
+to adopt the related Order for the special register for future protection mandates to be
+operational, the authorities cannot be considered as having taken action within a
+reasonable timeframe to ensure the publicity of future protection mandates.
+136. The Committee therefore holds that there is a violation of Article 23 of the
+Charter in this respect.
+As to the other allegations of the complainant organisation
+137. The Committee considers that FIAPA’s other allegations are not substantiated
+by sufficient evidence, whether in terms of data or examples of domestic court
+decisions demonstrating the inadequate organisation of the judicial system concerning
+assisted decision-making for older persons and the insufficiency and ineffective
+implementation of guarantees regarding their right to make decisions for themselves.
+The Committee notes, in particular, the following:
+Specialisation of protection litigation judges
+138. The Committee considers that specialisation of judges, achieved through
+enhanced expertise and training in the field of protecting older persons, contributes to
+improving the courts’ efficiency and serves the purposes of Article 23 of the Charter.
+However, this provision does not impose on States Parties an obligation to establish
+special courts dealing exclusively or mainly with cases regarding the protection of the
+older persons. The Committee considers that FIAPA did not demonstrate that the legal
+framework concerning the training of judges (see §§ 42-45 above) is not effectively
+implemented in practice.
+139. The Committee therefore holds that there is no violation of Article 23 of the
+Charter in this respect.
+Lack of independence of protection litigation judges vis-à-vis medical certificates and
+lack of multidisciplinary approach in medical certificates
+140. As to FIAPA’s allegation that in practice, the independence of protection
+litigation judges is undermined because they are bound by medical reports prepared
+by medical professionals in the decision-making process, the Committee takes note
+that under the provisions of the Code of Civil Procedure, the judge may, either ex officio
+or at the request of the parties or the public prosecutor, order any investigative
+measure (Article 1221 – Chapter X- Legal protection of minors and adults). According
+to Article 232 of this Code (general provisions – instruction measures carried out by a
+technician), the judge can appoint any person of their choice to enlighten them through
+findings, through consultation or through expertise on a question of fact which requires
+the insight of a technician. The judge is not bound by the findings or conclusions of the
+technician (Article 246 of the Code of Civil Procedure).
+141. Considering the above-mentioned legal provisions, the Committee finds that in
+law, the judge is not legally bound by medical certificates and can order a counter-
+expertise in case they consider that the certificate is not sufficient and does not satisfy
+the legal requirements. The Committee finds that FIAPA does not support their
+allegation concerning the lack of independence of judges vis-à-vis medical certificates
+in practice by any information on courts’ practice in this respect.
+142. In addition, the Committee finds that FIAPA does not substantiate their
+allegation concerning the insufficiency of medical certificates in that certificates are not
+based on a multidisciplinary approach and are limited to a psychiatric deficit
+assessment. According to the relevant domestic provisions, the judge’s decision is not
+only based on the medical certificates, but also on the information provided in the
+request as to the family and living conditions of the person concerned (Article 1216-2
+and 1218-1 of the Code of Civil Procedure), as well as the information obtained
+following investigation measures which might be ordered by the judge ex officio (Article
+1221 of the Code of Civil Procedure). The Committee has not been provided with any
+evidence to conclude that judges, in practice, fail to base their decisions on an
+adequate evaluation of the economic and social contexts of the older person in
+question and fail to order sufficient investigation measures in these respects.
+143. The Committee therefore holds that there is no violation of Article 23 of the
+Charter in this respect.
+Judicial hearings
+144. The Committee takes notes of the domestic legal provisions requiring judges to
+hold a hearing in judicial proceedings concerning protection measures for older
+persons (see, §24 and §§29-33). The Committee in particular notes that judges have
+the possibility to travel throughout the jurisdiction of the court of appeal as well as in
+departments bordering the one where they exercise their functions to hear the older
+person in person (Article 1220 of the Code of Civil Procedure). The hearing in these
+cases can take place at the seat of the court where the person’s place of residence is,
+in a place where the older person usually resides, such as an accommodation
+establishment, or any other appropriate location (https://www.service-
+public.fr/particuliers/vosdroits/F23693).
+145. The Committee examined the two examples referred to by FIAPA in support of
+their allegations concerning the lack of organisation of hearings before the protection
+litigation judges: the decision of Appeal Court of Rennes of 23 October 2018 (No. 695
+- RG 17/07799) and of the Appeal Court of Dijon, 20 March 2019. It notes that in the
+first case, the Appeal Court of Rennes considered, based on the evidence produced,
+that organising a hearing would have been likely to harm the health of the older person
+in question, and in the second case, the older person in question was heard, by
+rogatory commission (a procedure in terms of which an investigating judge delegates
+their powers to another magistrate in order to carry out one or more acts of information
+in their place), by the guardianship judge of their place of residence in Paris. In the
+absence of additional information evidencing a systematic failure to organise such
+hearings in practice, these two court decisions are not sufficient for the Committee to
+conclude that the legal provisions with regard to holding a hearing in cases concerning
+the protection measures for older persons are not adequately implemented in practice.
+146. The Committee therefore holds that there is no violation of Article 23 of the
+Charter in this respect.
+The choice of place of residence
+147. Similarly, the Committee finds that FIAPA’s allegation that the wishes of older
+persons regarding their place of residence are not in practice adequately taken into
+account is not substantiated. The single case example (Appeal Court of Dijon, 20
+March 2019) provided by FIAPA does not enable the Committee to establish that the
+implementation of the domestic provisions breaches in general the older person’s right
+to make autonomous decisions as to their place of residence.
+148. As to the allegation that the wording of Article 426 of the Civil Code (the
+accommodation of the protected person (…) is kept at their disposal “for as long as
+possible”) breaches Article 23, the Committee notes that no evidence has been
+provided regarding relevant domestic case law demonstrating that this provision is
+applied by courts in a manner undermining the right of older persons to make
+autonomous decisions as to their place of residence.
+149. The Committee further notes, with regard to the case law of appeal courts, that
+in a leading case (8 February 2013 – No. RG 12/06650), the Appeal Court of Douai
+considered that the choices made by older persons under protection as to their place
+of residence, are not submitted to the prior authorisation of their legal representative,
+even when the choices they made in this respect present a potential (but not concrete)
+risk for their health. It also notes that according to the Court of Cassation (Court of
+Cassation, Civil Chamber 1, 13 July 2022, 21-10.030), the person under protection can
+exercise alone the right to appeal the decision of the guardianship judge with regard
+to their residence, without the authorisation of their legal representative. In the absence
+of any other information submitted by FIAPA in this regard, the mere fact that the
+choice of residence is not mentioned in Article 458 of the Civil Code among the “strictly
+personal acts” which cannot give rise to assistance or representation, does not allow
+the Committee to conclude that the autonomous decision-making of older persons
+concerning their place of residence is undermined.
+150. The Committee therefore holds that there is no violation of Article 23 of the
+Charter in this respect.
+Request for protection measures
+151. As to the allegation that the exclusion of social services from the list of entities
+who can introduce a request to the judge for initiation of protection measures (Article
+430 of the Civil Code), makes the access of older persons to the protection measures
+ineffective, the Committee notes from the Government’s observations that in the past,
+social workers were empowered to introduce requests for protection measures before
+the protection litigation judge on the basis of a simple report. According to the
+Government, these requests from social workers accounted for more than half of the
+cases concerning protection measures and led to numerous abuses in practice. The
+aim of excluding social services, according to the Government, was to prevent these
+abusive referrals. The Committee considers that FIAPA did not provide sufficient
+information to counter the problems associated with the pre-existing situation that were
+outlined by the Government.
+152. The Committee therefore holds that there is no violation of Article 23 of the
+Charter in this respect.
+Information of older persons on protection measures
+153. The Committee considers that although FIAPA alleges (§§74-75) that “law
+centres” (maisons de justice et du droit) where special advice is provided, are not
+specialised in the protection of the older persons, the Committee considers that the
+“Local information and coordination centres”, also known as “Local information points
+dedicated to older persons” (Point d'information local dédié aux personnes âgées),
+regulated under Article L113-2 of the Social Action and Family Code, are one-stop
+local centres specialised in the rights of older persons, where older persons and their
+families can obtain information and advice on issues related to their autonomy and
+inclusion, including on protection measures. According to the information provided on
+official websites (www.pour-les-personnes-agees.gouv.fr) those centres are spread
+throughout the territory with the role of informing, advising and supporting older
+persons, and their number as of January 2025 on the entire territory was 779. The
+information submitted by FIAPA does not allow the Committee to conclude that the
+“Local information points dedicated to older persons” do not function effectively in
+practice and do not provide sufficient and accurate information to older persons and
+their families on protection measures.
+154. The Committee therefore holds that there is no violation of Article 23 of the
+Charter in this respect.
+Funding of protection measures
+155. The Committee examined the judgment of 25 October 2018 of the Conseil d’État
+referred to by FIAPA in support of their allegation that the administration can refuse
+the funding on grounds of insufficiency of available public funds. It notes that the
+judgment of the Conseil d’État concerns merely the additional and exceptional funding
+regulated under Article R471-5-3 of the Code of Social Action and Families, and not
+the general funding regulated under Article 419 of the Civil Code. In its judgment, the
+Conseil d’État distinguished the general funding scheme from the exceptional scheme,
+and considered that the latter scheme, as opposed to the general scheme, does not
+confer a right to public funding and that the Préfet can legally base their refusal to grant
+the benefit of this additional funding measure on grounds of the insufficiency of
+available public funds, under the control of the administrative judge. In the absence of
+any other evidence, the Committee considers that the above-mentioned judgment
+does not in itself substantiate FIAPA’s allegation that the refusal of public funding under
+the general scheme can be grounded by the administration on the insufficiency of
+available funds.
+156. The Committee therefore holds that there is no violation of Article 23 of the
+Charter in this respect.
+Training of legal representatives
+157. The Committee notes that the training provided for legal representatives covers
+areas such as management training, including administrative and budgetary training
+and tax and asset management (Decree of 2 January 2009 relating to training
+preparing for national certificates of competence of legal representatives for the
+protection of adults, see §§ 46-47 above). FIAPA did not provide any evidence nor
+data to demonstrate that the legal framework in force is not effectively implemented in
+practice.
+158. The Committee therefore holds that there is no violation of Article 23 of the
+Charter in this respect.
+Supervision of legal representatives
+159. The Committee notes that FIAPA alleges that in practice the appointment of an
+ad-hoc representative (regulated under Article 455 of the Civil Code – see §26 above)
+is often refused by a judge, and as a result, older persons under protection are deprived
+of any possibility of contesting the way in which the protection measures are
+performed.
+160. The Committee examined the two examples provided by FIAPA. It notes, with
+regard to the first case (M.-J see §85 above), that although FIAPA complains that the
+refusal by the legal representative to request the appointment of an ad-hoc
+representative prevented M.-J from bringing an action against the legal representative,
+Article 455 of the Civil Code gives the possibility to request this appointment to any
+interested party (in addition to the public prosecutor and ex-officio appointment), and
+not only to the legal representative whose interests may be in conflict with the older
+person under protection. The information provided by FIAPA do not make clear
+whether such a request was made by the interested parties in this case. As such, it is
+not established that the ad-hoc representative appointment procedure is not effective
+in practice.
+161. The Committee notes that in the judgment of the Appeal Court of Rennes of 23
+October 2018 (§83 above), the Appeal Court, after examining the allegations made by
+the older person’s daughter that the legal representative did not denounce the claims
+of ill-treatment of the older person in question in an EHPAD (accommodation
+establishments for dependent older people), considered that these allegations were
+not substantiated. The Appeal Court considered that the acts and deficiencies alleged
+against the EHPAD were not based on any objective data and were not brought to the
+attention of the authorities. Furthermore, with regard to the activities of the legal
+representative, no management irregularity was noted during submission of the
+management accounts or execution of acts likely to harm the interest of the older
+person under protection.
+162. The Committee considers that the two only examples provided by FIAPA, do
+not call into question the efficiency of the supervision exercised on legal
+representatives, §§ 17-20 above) and of the procedure with regard to the appointment
+of ad-hoc representative under Article 455 of the Civil Code (§26 above).
+163. As to FIAPA’s allegation that the law does not provide for the supervision of the
+representative by a judge in “family entitlement” (habilitation familiale) procedures
+(Articles 494-1-12 of the Civil Code – see §15 above), the Committee notes that this
+measure is decided on by the judge after hearing the person in need of protection. In
+addition, the judge may intervene at the request of any interested party or the public
+prosecutor and can modify the extent of the measure or terminate it after having heard
+the person under protection (Article 494-10 of the Civil Code). In the absence of any
+data or information provided by FIAPA on the implementation of the “family entitlement”
+measure to demonstrate that the provisions with regard to judicial supervision are not
+implemented effectively, the Committee holds that there is no violation of Article 23 of
+the Charter in this respect.
+Assistance of a lawyer
+164. The Committee notes FIAPA’s allegation that, although Article 432 of the Civil
+Code provides that the older person concerned can be represented by a lawyer in
+proceedings with regard to protection measures, the fact that the appointment of a
+lawyer in these proceedings is not compulsory under the relevant domestic law, in
+particular in cases where the judge decides not to hold a hearing, is in breach of Article
+23 of the Charter.
+165. The Committee notes that the Code of Civil Procedure, in its Article 1214,
+provides for a specific provision with regard to access to the assistance of a lawyer by
+older persons in proceedings relating to the protection measures. According to this
+provision, in any procedure relating to protection measures, the person concerned may
+choose a lawyer or ask the court that the bar association appoints one. In this case,
+under the same provision, the designation must take place within eight days. The
+Committee considers that the fact that Article 1214 of the Code of Civil Procedure does
+not make it compulsory to have a lawyer in the judicial procedure with regard to
+protection measures leaving such presence to the wish of the older person in question,
+does not as such constitute a breach of Article 23 of the Charter.
+166. The Committee therefore holds that there is no violation of Article 23 of the
+Charter in this respect.
+Legal aid
+167. The Committee notes FIAPA’s allegation that in practice most older persons are
+excluded from accessing legal aid because their income exceeds the eligibility
+threshold, even though their income is entirely consumed by their living expenses.
+168. The Committee notes that under Law No. 91-647 relating to legal aid, natural
+persons whose financial resources are insufficient to claim their rights in court may be
+eligible for legal aid (Article 2). The applicant for legal aid must prove that their monthly
+income is less than a certain ceiling to benefit from full or partial legal aid (Article 4).
+According to Article 6 of the Law relating to legal aid, legal aid may, exceptionally, be
+granted to people who do not meet the conditions set out in Article 4 when their
+situation appears particularly worthy of interest in view of the subject matter of the
+dispute or the foreseeable costs of the trial (see §§116 and 117 above). The Committee
+also notes the information provided by the Government that according to domestic
+courts’ practice, older persons whose resources exceed the income threshold for legal
+aid, but who are required to pay 90 per cent of that income to reimburse the
+accommodation and care expenses, can benefit from legal aid (Appeal Court of Aix-
+en-Provence, judgment of 8 September 2021, No. 21/11814). The Committee
+considers that while it is not clear how this system operates in practice, FIAPA has not
+provided evidence/case-law examples to substantiate their allegation that it results in
+older persons being excluded from accessing legal aid, even when their income (higher
+than the threshold) is consumed by their living expenses.
+169. The Committee therefore holds that there is no violation of Article 23 of the
+Charter in this respect.
+CONCLUSION
+For these reasons, the Committee concludes:
+- unanimously that there is a violation of Article 23 of the Charter because of the
+late adoption of the implementing decree concerning the special register for the
+publicity of future protection mandates for nine years and their failure to adopt
+the Order of the Ministry of Justice specifying the information to be included in
+this register;
+- by 14 votes to 1 that there is no violation of Article 23 of the Charter with regard
+to the allegation concerning: the lack of specialisation of protection litigation
+judges;
+- by 14 votes to 1 that there is no violation of Article 23 of the Charter with regard
+to the allegation concerning the lack of independence of judges vis-à-vis
+medical certificates and lack of multidisciplinary approach in medical
+certificates;
+- by 14 votes to 1 that there is no violation of Article 23 of the Charter with regard
+to the allegation that judicial hearings are not effectively organised in practice in
+judicial procedures concerning the protection measures;
+- by 14 votes to 1 that there is no violation of Article 23 of the Charter with regard
+to the allegation that choices made by older persons with regard to their place
+of residence are not adequately considered by judges;
+- by 14 votes to 1 that there is no violation of Article 23 of the Charter with regard
+to the allegation that the exclusion of social services from among those who can
+introduce a request for the initiation of protection measures makes the access
+of older persons to the protection measures ineffective;
+- by 14 votes to 1 that there is no violation of Article 23 of the Charter with regard
+to the allegation that older persons and their families do not have access to legal
+information on the procedure and applicable protection measures;
+- by 13 votes to 2 that there is no violation of Article 23 of the Charter with regard
+to the allegation that older persons under protection without sufficient resources
+do not benefit from an efficient system of funding of protection measures;
+- by 14 votes to 1 that there is no violation of Article 23 of the Charter with regard
+to the allegation that legal representatives do not benefit from an appropriate
+legal and financial training;
+- by 14 votes to 1 that there is no violation of Article 23 of the Charter with regard
+to the allegation that the supervision of legal representatives is not efficient in
+practice;
+- by 10 votes to 5 that there is no violation of Article 23 of the Charter with regard
+to the allegation that older persons do not have access to the assistance of a
+lawyer;
+- by 12 votes to 3 that there is no violation of Article 23 of the Charter with regard
+to the allegation that older persons do not have access to an effective legal aid
+scheme.
+Miriam KULLMANN Aoife NOLAN Henrik KRISTENSEN
+Rapporteur President Executive Secretary
+In accordance with Rule 35§1 of the Rules of the Committee, a separate dissenting
+opinion of Carmen SALCEDO BELTRÁN is appended to this decision.
+
+---
+
+[Observation/Statement] 2005_Ob_1-1/Ob — Conclusions 2005 - Statement of interpretation - Article 11 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 11
+Interpretative Statement on Article 11 of the Charter 
+The Committee made the following observation regarding Article 11 of the Charter:
+The Committee notes that the right to protection of health guaranteed in Article 11 of the Charter 
+complements Articles 2 and 3 of the European Convention on Human Rights – as interpreted by 
+the European Court of Human Rights – by imposing a range of positive obligations designed to 
+secure its effective exercise. This normative partnership between the two instruments is 
+underscored by the Committee’s emphasis on human dignity. In Collective Complaint FIDH v. 
+France (No. 14/2003) it stated that "human dignity is the fundamental value and indeed the core 
+of positive European human rights law – whether under the European Social Charter or under the 
+European Convention of Human Rights and [that] health care is a prerequisite for the 
+preservation of human dignity".
+In assessing whether the right to protection of health can be effectively exercised, the Committee 
+pays particular attention to the situation of disadvantaged and vulnerable groups. Hence, it 
+considers that any restrictions on this right must not be interpreted in such a way as to impede the 
+effective exercise by these groups of the right to protection of health. This interpretation imposes 
+itself because of the non discrimination requirement (Articles E of the Revised Charter and 
+Preamble of the 1961 Charter) in conjunction with the substantive rights of the Charter. The 
+Committee therefore assesses the conditions under which the whole population has access to 
+health care, taking into account also the Council of Europe Parliamentary Assembly 
+Recommendation 1626 (2003) on "reform of health care systems in Europe: reconciling equity, 
+quality and efficiency", which invites member states to take as their main criterion for judging 
+the success of health system reforms effective access to health care for all, without 
+discrimination, as a basic human right. In this respect, the Committee henceforth focuses on 
+issues relating to emergency situations and to disparities between urban and rural areas.
+The Committee notes that this approach calls for an exacting interpretation of the way the 
+personal scope of the Charter is applied in conjunction with Article 11 on the right to protection 
+of health, particularly with its first paragraph on access to health care. In this respect, it recalls 
+that it clarified the application of the Charter’s personal scope in its general introduction to 
+Conclusions XVII-1 and 2004 (pp. 9-10; see also the general introduction to Conclusions XVI-1 
+and 2002).
+Furthermore, the Committee henceforth pays attention to preventive policies regarding mental 
+health taking into account also the recent Declaration of the WHO ministerial conference in 
+Helsinki (12-15 January 2005). It focuses particularly on conditions in psychiatric institutions 
+(including those for young persons) in accordance with the requirements of Articles 14 and 17 of 
+the Charter and also in the light of Articles 3 and 5 of the European Convention on Human 
+Rights as well as the Council of Europe Committee of Ministers Recommendation (2004) 10 
+concerning the protection of the human rights and dignity of persons with mental disorder.
+Finally, the management of waiting lists and waiting times in health care, which the Committee 
+examines by paying particular attention to the issues of discrimination and emergency situations 
+and in the light of the Council of Europe Committee of Ministers Recommendation No. R (99) 
+21 on criteria for the management for waiting lists and waiting times in health care, and health 
+education in schools are crucial for assessing the conformity of national situations with Articles 
+11 paragraph 1 and 11 paragraph 2 respectively.
+
+---
+
+[Observation/Statement] VIII_Ob_-3/Ob — Conclusions VIII - Statement of interpretation - Article 6 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 6 paragraph 4
+Observation
+The committee pointed out in the first place that if, by virtue of Article 6, paragraph 4, the 
+Charter recognises the right of workers and employers to collective action where conflicts of 
+interest arise, it does certainly not raise any obstacle to the existence of legislation regulating 
+the exercise of the right to call a lock-out, as well as of the right to strike, provided that neither 
+legislation nor judicial decisions affect the very existence of the right thus recognised.
+However, subject to the aforesaid the Charter does not necessarily imply that legislation and 
+case-law should establish full legal equality between the right to strike – which the Charter 
+indeed mentions explicitly and which is recognised as a fundamental right by the Constitution of 
+several member States – and the right to call a lock-out. Consequently, the committee thought, in 
+the first place, that a State party to the Charter cannot be found at fault for not having passed 
+legislation regulating the exercise of lock-out and, in the second place, that the competent 
+tribunals were entitled to place certain restrictions on the exercise of lock-out in specific cases 
+where it would in particular constitute an abuse of right or where it would be devoid of 
+justification on the ground of"force majeure" or of the disorganisation of the enterprise caused 
+by the workers’ collective action.
+
+---
+
+[Observation/Statement] 2011_163_06/Ob — Conclusions 2011 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 6
+Statement of interpretation on Article 19 paragraph 6
+The Committee notes that with regard to the implementation of Article 19 paragraph 6, several States have 
+invoked the application of the Directive of the European Union (EU) 2003/86/EC on the right to 
+family reunification. In this regard, the Committee recalls that it rules on the Charter and not on 
+EU law. In any case, it notes that the above directive, expressis verbis, is without prejudice to 
+more favourable provisions of the Charter.
+Referring to its decision of 23 June 2010 on the merits of Complaint No. 55/2009, Confédération 
+générale du Travail (CGT) v. France (§§ 31-42), the Committee concludes that the above-
+mentioned directive contains provisions allowing the member states concerned to adopt and 
+apply rules that infringe Article 19 paragraph 6 of the Charter. 
+These provisions concern in particular:
+a) the length of residence requirement for migrant workers wishing to be joined by members of 
+their family. 
+In this connection, the Committee has always considered (cf. Conclusions I, Germany), taking 
+account of the provisions of the European Convention on the Legal Status of Migrant Workers 
+(ETS No. 93), that a length of more than one year is excessive and, consequently, in breach of 
+the Charter.
+b) the exclusion of social assistance from the calculation of the income of a migrant worker who 
+has applied for family reunion (in connection with the criteria relating to available means). 
+The Committee notes that the Court of Justice of the EU (CJEU) has already limited the 
+possibility provided by the above-mentioned Directive to restrict family reunification on the 
+ground of available income (see CJEU judgment of 4 March 2010, case Chakroun, C-578/ 08, 
+paragraph 48). 
+The Committee recalls in this respect that migrant workers who have sufficient income to 
+provide for the members of their families should not be automatically denied the right to family 
+reunion because of the origin of such income, in so far as they are legally entitled to the benefits 
+they may receive. 
+In view of the above and of the relevant case-law of the European Court of Human Rights 
+(ECtHR) – see judgment of 19 February 1996, Gül v. Switzerland, No. 23218/94 – the 
+Committee considers that the above-mentioned exclusion is such as to prevent family reunion 
+rather than facilitating it. It accordingly constitutes a restriction likely to deprive the obligation 
+laid down in Article 19 paragraph 6 of its substance and is consequently not in conformity with the 
+Charter.
+c) the requirement that members of the migrant worker’s family sit language and/or integration 
+tests to be allowed to enter the country, or pass these tests once they are in the country to be 
+granted leave to remain. 
+In this connection, the Committee considers that, in so far as this requirement, because of its 
+particularly stringent nature, discourages applications for family reunion, it constitutes a 
+condition likely to prevent family reunion rather than facilitating it. It accordingly constitutes a 
+restriction likely to deprive the obligation laid down in Article 19 paragraph 6 of its substance and is 
+consequently not in conformity with the Charter.
+
+Answer:

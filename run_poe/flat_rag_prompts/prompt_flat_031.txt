@@ -1,0 +1,881 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I need to take a few months of parental leave to care for my newly adopted toddler. My company says that if I take this leave, I will be demoted when I return because it shows a 'lack of commitment'. Am I protected against this?"
+
+Context:
+[doc_section] Part_II_Art_27_Para_2 — Paragraph 2
+to provide a possibility for either parent to obtain, during a period after maternity leave, parental leave to take care of a child, the duration and conditions of which should be determined by national legislation, collective agreements or practice;
+
+---
+
+[doc_section] Part_II_Art_8_Para_3 — Paragraph 3
+to provide that mothers who are nursing their infants shall be entitled to sufficient time off for this purpose;
+
+---
+
+[doc_section] Part_II_Art_8_Para_1 — Paragraph 1
+to provide either by paid leave, by adequate social security benefits or by benefits from public funds for employed women to take leave before and after childbirth up to a total of at least fourteen weeks;
+
+---
+
+[doc_section] Part_I_Point_7 — Point 7
+Children and young persons have the right to a special protection against the physical and moral hazards to which they are exposed.
+
+---
+
+[Observation/Statement] XIX-4_035_02/Ob — Conclusions XIX-4 - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 8 paragraph 1
+Statement of interpretation on Article 8 paragraph 1: compulsory post-natal leave
+Article 8 paragraph 1 of the Charter should be examined in the light, in particular, of developments in 
+national legislation and international conventions. This provision was designed both to grant 
+employed women protection in the case of maternity and to reflect a more general interest in 
+public health, i.e. the health of the mother and child. In connection with the first point, the 
+Charter requires a minimum of 14 weeks’ leave entitlement, together with adequate financial 
+safeguards. With regard to the second point, the women concerned enjoy the right to protection 
+against any work which might be harmful to the health of the mother or the child. 
+The aforementioned two requirements are met insofar as national legislation, on the one hand, 
+allows women the right to use all or part of their recognised entitlement to cease work for a 
+period of at least 14 weeks, allowing them freedom of choice by means of a scheme of benefits 
+set at an adequate level, and, on the other hand, obliges the employer to respect the free choice of 
+women.
+The requirement of six weeks postnatal leave is a means of achieving the protection provided for 
+by Article 8 (see for example Conclusions VIII, United Kingdom). Where compulsory leave is 
+less than six weeks, the rights guaranteed under Article 8 may be realised through the existence 
+of adequate legal safeguards that fully protect the right of employed women to choose freely 
+when to return to work after childbirth – in particular, an adequate level of protection for women 
+having recently given birth who wish to take the full maternity leave period (e.g. legislation 
+against discrimination at work based on gender and family responsibilities); an agreement 
+between social partners protecting the freedom of choice of the women concerned; and the 
+general legal framework surrounding maternity (for instance, whether there is a parental leave 
+system whereby either parents can take paid leave at the end of the maternity leave).
+
+---
+
+[doc_section] Part_II_Art_7_Para_10 — Paragraph 10
+to ensure special protection against physical and moral dangers to which children and young persons are exposed, and particularly against those resulting directly or indirectly from their work.
+
+---
+
+[Observation/Statement] 2011_163_02/Ob — Conclusions 2011 - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 8 paragraph 1
+8. Statement of interpretation on Article 8 paragraph 1: compulsory post-natal leave
+Article 8 paragraph 1 of the Charter should be examined in the light, in particular, of developments in 
+national legislation and international conventions. This provision was designed both to grant 
+employed women protection in the case of maternity and to reflect a more general interest in 
+public health, i.e. the health of the mother and child. In connection with the first point, the 
+Charter requires a minimum of 14 weeks’ leave entitlement, together with adequate financial 
+safeguards. With regard to the second point, the women concerned enjoy the right to protection 
+against any work which might be harmful to the health of the mother or the child. 
+The aforementioned two requirements are met insofar as national legislation, on the one hand, 
+allows women the right to use all or part of their recognised entitlement to cease work for a 
+period of at least 14 weeks, allowing them freedom of choice by means of a scheme of benefits 
+set at an adequate level, and, on the other hand, obliges the employer to respect the free choice of 
+women.
+The requirement of six weeks postnatal leave is a means of achieving the protection provided for 
+by Article 8 (see for example Conclusions VIII, United Kingdom). Where compulsory leave is 
+less than six weeks, the rights guaranteed under Article 8 may be realised through the existence 
+of adequate legal safeguards that fully protect the right of employed women to choose freely 
+when to return to work after childbirth – in particular, an adequate level of protection for women 
+having recently given birth who wish to take the full maternity leave period (e.g. legislation 
+against discrimination at work based on gender and family responsibilities); an agreement 
+between social partners protecting the freedom of choice of the women concerned; and the 
+general legal framework surrounding maternity (for instance, whether there is a parental leave 
+system whereby either parents can take paid leave at the end of the maternity leave).
+
+---
+
+[Observation/Statement] 2015_163_08 — Conclusions 2015 - Statement of interpretation - Article 27 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 27 paragraph 2
+19. Article 27 paragraph 2 – compensation during parental leave 
+Under Article 27 paragraph 2 of the Charter the States Parties are under a positive obligation to encourage 
+the use of parental leave by either parent. States shall ensure that an employed parent is 
+adequately compensated for his/her loss of earnings during the period of parental leave. 
+The modalities of compensation is within the margin of appreciation of the States Parties and 
+may be either paid leave (continued payment of wages by the employer), a social security 
+benefit, any alternative benefit from public funds or a combination of such compensations. 
+Regardless of the modalities of payment, the level shall be adequate.
+
+---
+
+[doc_section] A_96_13 — Appendix to: Article 16
+It is understood that the protection afforded in this provision covers single-parent families.
+
+---
+
+[doc_section] A_96_23 — Appendix to: Article 27
+It is understood that this article applies to men and women workers with family responsibilities in relation to their dependent children as well as in relation to other members of their immediate family who clearly need their care or support where such responsibilities restrict their possibilities of preparing for, entering, participating in or advancing in economic activity.  The terms 'dependent children' and 'other members of their immediate family who clearly need their care and support' mean persons defined as such by the national legislation of the Party concerned.
+
+---
+
+[doc_section] Part_II_Art_2_Para_3 — Paragraph 3
+to provide for a minimum of four weeks' annual holiday with pay;
+
+---
+
+[Observation/Statement] VIII_Ob_-5/Ob — Conclusions VIII - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 8 paragraph 10
+Observation
+The provision of Article 8, paragraph 1 of the Charter should be examined in the light, in 
+particular, of developments in national legislation and international conventions. They were 
+designed both to grant working women increased personal protection in the case of maternity and 
+to reflect a more general interest in public health – ie the health of the mother and child.
+In connection with the first point, the Charter prescribes a minimum of 12 weeks’ leave 
+entitlement, matched by adequate financial, safeguards. With regard to the second point, the aim 
+is to prevent any work which might be harmful to the health of the mother or the child.
+It should be pointed out, however, that the justifiable trend in most countries towards extending 
+women’s entitlement to maternity leave does not imply that the period for which they are 
+prohibited from actually working must necessarily be the same as the period of leave to which 
+they are entitled.
+Having carefully studied the relevant national legislation and international conventions in force, 
+the committee considered that the two requirements mentioned above were reconcilable insofar 
+as national legislation on the one hand allowed women the right to use all or part of their 
+recognised entitlement to stop work for a period of at least 12 weeks , allowing them freedom of 
+choice by means of a scheme of benefits set at an adequate level. and, on the other hand, obliged 
+the woman concerned and the employer to observe within this total period, a minimum period of 
+cessation of work, which had to be taken after the birth and which it was reasonable to fix at six 
+weeks. 1
+________________________
+1See, however, the Dissenting Opinion of Professor Fritz Fabricius on page 233
+
+---
+
+[doc_section] Part_II_Art_8_Para_4 — Paragraph 4
+to regulate the employment in night work of pregnant women, women who have recently given birth and women nursing their infants;
+
+---
+
+[doc_section] Part_II_Art_22_Para_b — Paragraph b
+to the protection of health and safety within the undertaking;
+
+---
+
+[doc_section] Part_II_Art_27_Para_3 — Paragraph 3
+to ensure that family responsibilities shall not, as such, constitute a valid reason for termination of employment.
+
+---
+
+[Observation/Statement] 2007_Ob_5/Ob — Conclusions 2007 - Statement of interpretation - Article 26 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 26 paragraph 2
+Interpretative Statement on Article 26 paragraph 2
+The Committee recalls that, irrespective of admitted or perceived grounds, harassment creating a 
+hostile working environment characterized by the adoption towards one or more persons of 
+persistent behaviours which may undermine their dignity or harm their career shall be prohibited 
+and repressed in the same way as acts of discrimination. And this independently from the fact 
+that not all harassment behaviors are acts of discrimination, except when this is presumed by 
+law.
+The Committee considers that there is no requirement for a state’s legislation to make express 
+reference to harassment where that state’s law encompasses measures making it possible to 
+afford employees effective protection against these phenomena. This protection must include the 
+right to appeal to an independent body in the event of harassment, the right to obtain adequate 
+compensation and the right not to be retaliated against for upholding these rights. It further 
+considers that, from the procedural standpoint, effective protection of employees may require a 
+shift in the burden of proof to a certain extent, making it possible for a court to find in favour of 
+the victim on the basis of sufficient prima facie evidence and the conviction of the judge or 
+judges.
+
+---
+
+[Observation/Statement] III_Ob_-10/Ob — Conclusions III - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 8 paragraph 1
+Statement of Interpretation on Article 8 paragraph 1 
+After paying particular attention to the various arguments advanced by certain governments in 
+their third biennial reports on the question of the interpretation of paragraph 1 of Article 8, the 
+Committee reaffirmed its earlier opinion that this provision of the Charter involves two 
+obligations:
+a.  to provide for women to take at least 12 weeks’ maternity leave; and
+b.  to ensure that women are adequately compensated for their loss of earnings during the period 
+of leave.
+The Committee noted that, by custom in certain countries, women workers, in practice, enjoyed 
+maternity leave. It nevertheless held that a right of such capital importance ought to be 
+guaranteed by law. It was hence unable to accept the assertion that legislation is unnecessary 
+when the customary rights in question are solidly based.
+
+---
+
+[Observation/Statement] I_Ob_-35/Ob — Conclusions I - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 8 paragraph 1
+Statement of interpretation on Article 8 paragraph 1 
+The Committee interpreted this provision as meaning that all Contracting Parties having accepted 
+it are bound to ensure a 12 weeks’ maternity leave, not merely allowances over a period of 12 
+weeks, to expectant mothers in paid employment; it agreed, however, that the terms used in the 
+first paragraph of Article 8 were such that it was, nonetheless, possible for such women to elect 
+not to avail themselves of this right over a part of the 12 weeks’ period in question.
+In connection with the amount of allowance, the Committee felt obliged to render an 
+interpretation of the term "adequate benefit".  As in the similar instance of the first paragraph of 
+Article 2 (see above), it was felt inadvisable to make any absolute definition.  The Committee 
+did, however, as will be seen shortly, indicate some cases where benefits could be regarded as 
+adequate and one where benefit appeared inadequate.
+
+---
+
+[Observation/Statement] I_Ob_-76/Ob — Conclusions I - Statement of interpretation - Article 7 paragraph 7 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 7 paragraph 7
+Statement of interpretation on Article 7 paragraph 7 
+The interpretation which the Committee placed on this paragraph was that the states who had 
+accepted it were obliged to guarantee children and young people three weeks’ leave, the number 
+of working days granted depending on the length of the working week.
+
+---
+
+[Observation/Statement] 2015_163_02 — Conclusions 2015 - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 8 paragraph 1
+13. Article 8 paragraph 1 – maternity benefits 
+Under Article 8 paragraph 1 of the Charter the States Parties shall ensure that employed women are 
+adequately compensated for their loss of earnings during the period of maternity leave (which 
+shall be not less than 14 weeks under the Revised Charter and 12 weeks under the 1961 Charter). 
+The modality of compensation is within the margin of appreciation of the States Parties and may 
+be either a paid leave (continued payment of wages by the employer), social security maternity 
+benefit, any alternative benefit from public funds or a combination of such compensations. 
+Regardless of the modality of payment, the level shall be adequate. In case of continued payment 
+of wages or earnings-related benefits, these shall be equal to the previous salary or close to its 
+value, and not be less than 70% of the previous wage. A ceiling on the amount of compensation 
+for high salary earners is not, in itself, contrary to Article 8 paragraph 1. 
+Minimum rate of compensation shall not fall below the poverty threshold defined as 50% of 
+median equivalised income, calculated on the basis of the Eurostat at-risk-of-poverty threshold 
+value. 
+The right to compensation may be subject to entitlement conditions such as a minimum period of 
+employment or contribution. However, such conditions shall not be excessive; in particular, 
+qualifying periods should allow for some interruptions in the employment record.
+
+---
+
+[Observation/Statement] XX-4_035_02 — Conclusions XX-4 - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 8 paragraph 1
+13. Article 8 paragraph 1 – maternity benefits
+Under Article 8 paragraph 1 of the Charter the States Parties shall ensure that employed women are 
+adequately compensated for their loss of earnings during the period of maternity leave (which 
+shall be not less than 14 weeks under the Revised Charter and 12 weeks under the 1961 Charter). 
+The modality of compensation is within the margin of appreciation of the States Parties and may 
+be either a paid leave (continued payment of wages by the employer), social security maternity 
+benefit, any alternative benefit from public funds or a combination of such compensations. 
+Regardless of the modality of payment, the level shall be adequate. In case of continued payment 
+of wages or earnings-related benefits, these shall be equal to the previous salary or close to its 
+value, and not be less than 70% of the previous wage. A ceiling on the amount of compensation 
+for high salary earners is not, in itself, contrary to Article 8 paragraph 1. Minimum rate of compensation 
+shall not fall below the poverty threshold defined as 50% of median equivalised income, 
+calculated on the basis of the Eurostat at-risk-of-poverty threshold value. 
+The right to compensation may be subject to entitlement conditions such as a minimum period of 
+employment or contribution. However, such conditions shall not be excessive; in particular, 
+qualifying periods should allow for some interruptions in the employment record.
+
+---
+
+[doc_section] Part_II_Art_27_Para_1_a — Sub-paragraph a
+to enable workers with family responsibilities to enter and remain in employment, as well as to reenter employment after an absence due to those responsibilities, including measures in the field of vocational guidance and training;
+
+---
+
+[Observation/Statement] I_Ob_-34/Ob — Conclusions I - Statement of interpretation - Article 8 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 8
+Statement of interpretation on Article 8 
+The aim of this article is to ensure the effective exercise of the right of employed women to 
+protection and it, accordingly, established specific provisions concerning:
+-  maternity protection;
+-  general protection of women at work.
+As regards maternity protection, Article 8 is concerned with:
+-  maternity leave (Paragraph 1)
+-  prohibition of dismissal during absence on maternity leave (Paragraph 2)
+-  time off for nursing mothers (Paragraph 3).
+The provisions of Article 8, concerning the general protection of women at work deal with night 
+work in industry and work of a dangerous, unhealthy or arduous nature (Paragraph 4).
+Italy is alone in accepting all the provisions of Article 8.  Norway has accepted none.  The other 
+three states whose first two-yearly reports were before the Committee have accepted sometimes 
+one paragraph, sometimes two paragraphs only.
+When examining the first two-yearly governmental reports, submitted pursuant to Article 21 of 
+the Charter, the Committee was forced to conclude that, on a great many points, the information 
+provided was incomplete, unexplicit or, in several respects, disappointing.
+For instance, none of the four governments bound by the provision in the first paragraph 
+(maternity leave) had provided satisfactory information and, in one case, the Committee had no 
+alternative but to conclude that the undertaking was not being observed.
+The situation is not appreciably better when it comes to Paragraph 2 (prohibition of dismissal 
+during maternity leave), accepted only by Italy.  In connection with Paragraph 3 (time off for 
+nursing mothers), the Committee found that only one governmental report before it provided 
+adequate information from which it could be concluded that the state in question was complying 
+with the undertakings deriving from this provision.  Only in connection with Paragraph 4, 
+dealing with the general protection of women at work, was the Committee able to make a 
+favourable assessment; this paragraph, however, is accepted by only two of the five states with 
+whose reports the present "Conclusions" are concerned.
+Article 8 was interpreted by the Committee as applying solely to women in paid employment and 
+not to self-employed women.  This interpretation is based on the following:
+-  regarding all four paragraphs making up the article, on the expression "employed women" used 
+in the English text of the first sentence of the article;
+-  regarding more especially Paragraphs 2 and 4, on the use in their text of the word "employer" 
+or "employment", which is fairly conclusive.
+The Committee made the following comments on the four paragraphs in Article 8:
+
+---
+
+[Observation/Statement] VIII_Ob_-6/Ob — Conclusions VIII - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Observation
+When examining the application of paragraph 6 of article 19, the committee was let to state more 
+clearly the content of this provision in the light of the problems which its application seems to 
+raise in certain states.
+The aim of paragraph 6 is to oblige states to create the conditions which make family reunion 
+possible. The extent of the effort of each state is made conditional, by this provision, on the 
+objective possibilities which shape its action in this sense.
+Therefore, as paragraph 6 provides for the obligation to “facilitates as far as possible the 
+reunion…”, it should not be interpreted in the sense that it permits the adoption of restrictions 
+likely to deprive this obligation of its content.
+The Appendix to the Charter completes this rule by defining the terms “family of a foreign 
+worker” as meaning “at least his wife and dependent children under the age of 21 years”. In this 
+respect, the committee underlined that given the very terms of this Appendix, it should by no 
+means be interpreted as permitting the establishment, under the form of a general rule, of an age 
+limit lower than 21 years. But since the persons concerned must also be “independent” on the 
+migrant worker, in accordance with the said Appendix, those fulfilling the age condition could be 
+deprived o the right to family reunion in the case where it is established that they are no longer 
+dependent on the migrant worker.
+The concept of “dependent” persons should be understood, under this provision of the Charter, 
+as being that of persons who depend, for their existence, on their family, in particular because of 
+economic reason or, as the case may be, for such reasons as continuation of education without 
+remuneration or of reasons of health.
+Given the above considerations, the committee moreover thought that the principle of family 
+reunion is but an aspect of the recognition in the Charter (Article 16) of the obligation of states 
+to ensure social, legal and economic protection of the family which is regarded as "the 
+fundamental unit of society". Consequently, the application of Article 19, paragraph 6 should in 
+any case take account of the need to fulfil this obligation.
+
+---
+
+[Observation/Statement] XIII-4_Ob_-1/Ob — Conclusions XIII-4 - Statement of interpretation - Article 8 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : Article 8 paragraph 2
+General observation
+The Committee found it necessary to clarify the scope of Article 8 paragraph 2 in respect of the 
+date of notice of dismissal.
+Job security for a worker on maternity leave means that the contract of employment must not be 
+terminated during this period. This is guaranteed by the prohibition on giving notice of dismissal 
+at such a time that the period of notice would expire during the absence on leave. The giving of 
+notice during maternity leave initiates the period of notice and, where appropriate, the interview, 
+consultation or conciliation procedures to be carried out during this period. The Committee felt 
+that, given the purposes of maternity leave and the unlawfulness of dismissal during this period, 
+notice of dismissal as such was not incompatible with the Charter provided that the period of 
+notice and any procedures were suspended until the end of the leave. The same rules governing 
+suspension of the period of notice and procedures during maternity leave must apply in the event 
+of notice of dismissal prior to maternity leave, irrespective of the length of the period of notice.
+
+---
+
+[doc_section] A_96_20_3 — Appendix to: Article 24
+For the purpose of this article the following, in particular, shall not constitute valid reasons for termination of employment:  a. trade union membership or participation in union activities outside working hours, or, with the consent of the employer, within working hours;  b. seeking office as, acting or having acted in the capacity of a workers' representative;  c. the filing of a complaint or the participation in proceedings against an employer involving alleged violation of laws or regulations or recourse to competent administrative authorities;  d. race, colour, sex, marital status, family responsibilities, pregnancy, religion, political opinion, national extraction or social origin;  e. maternity or parental leave;  f. temporary absence from work due to illness or injury.
+
+---
+
+[doc_section] Part_I_Point_8 — Point 8
+Employed women, in case of maternity, have the right to a special protection.
+
+---
+
+[doc_section] Part_I_Point_27 — Point 27
+All persons with family responsibilities and who are engaged or wish to engage in employment have a right to do so without being subject to discrimination and as far as possible without conflict between their employment and family responsibilities.
+
+---
+
+[Observation/Statement] XV-2_Ob_A1-4/Ob — Conclusions XV-2 - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 8 paragraph 1, AModifierOuSupprimer
+Observation
+The Committee takes note of the information in the report of Malta.
+As a preliminary point, it recalls that in Conclusions XIII-4 (p. 73) it raised a general question 
+concerning the proportion of fixed-term contracts outside the specific and traditional instances 
+justifying their use. Since the report says nothing about this, the Committee considers that a clear 
+statement of its position would be in order. It therefore points out that the actual principle of 
+using fixed-term contracts is not contrary to the requirements of Article 8 paras. 1 and 2. 
+Nevertheless, the expiry of a fixed-term contract during the maternity leave may remove the very 
+object of the suspension system applicable in such circumstances. It is then not impossible that 
+maternity benefits be denied by the employer starting from the date of the termination of the 
+contract. The Committee notes a general phenomenon of multiplication of insecure contracts and 
+its effects on the protection of maternity as prescribed by Article 8 para. 1. It wishes to know 
+whether and how the use of insecure contracts is regulated and, in particular, whether the use of 
+successive fixed-term contracts entails a contract of indefinite duration. The Committee also 
+wishes to know what is the total number of workers employed on the basis of insecure contracts, 
+what is the proportion of women concerned and, where the use of such contracts is legal, what is 
+the employers’ policy concerning their extension.
+
+---
+
+[doc_section] Part_II_Art_20_Para_a — Paragraph a
+access to employment, protection against dismissal and occupational reintegration;
+
+---
+
+[Observation/Statement] 2011_163_01/Ob — Conclusions 2011 - Statement of interpretation - Article 7 paragraph 3 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 7 paragraph 3
+Statement of interpretation on Article 7 paragraph 3: mandatory period of rest during school holidays
+The Committee has re-considered its interpretation under Article 7 paragraph 3 with respect to the 
+mandatory period of rest during holidays for children who are still subject to compulsory 
+education. Having regard to the developments in the protection of children in the labour market 
+over the past two decades at national and international level as well as to the fact that a clear and 
+protective standard has been laid down with respect to work during the school term, the 
+Committee considers it necessary to adopt a more concrete approach which will allow it to assess 
+the widely diverging national situations and traditions in a fair and balanced way.
+The Committee considers that in order not to deprive children of the full benefit of their 
+education, States Parties must provide for a mandatory and uninterrupted period of rest during 
+school holidays which shall under no circumstances be less than two weeks during the summer 
+holiday. The adequacy of the length of the mandatory and uninterrupted period free of any work 
+will be assessed by the Committee on a case-by-case basis taking into account a number of 
+factors, in particular the length and distribution of holidays over the school year and the timing 
+of the uninterrupted period of rest.
+In addition, the Committee will also have regard to the definition of the nature of the work (light 
+work) that children subject to compulsory education may perform during school holidays, 
+limitations of daily and weekly hours during which such work may be performed as well as the 
+overall state of the protection in law and in practice against exploitation of children in the labour 
+market, including the efficiency of the labour inspectorate.
+
+---
+
+[Observation/Statement] XIX-4_035_01/Ob — Conclusions XIX-4 - Statement of interpretation - Article 7 paragraph 3 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 7 paragraph 3
+Statement of interpretation on Article 7 paragraph 3: mandatory period of rest during school holidays
+The Committee has re-considered its interpretation under Article 7 paragraph 3 with respect to the 
+mandatory period of rest during holidays for children who are still subject to compulsory 
+education. Having regard to the developments in the protection of children in the labour market 
+over the past two decades at national and international level as well as to the fact that a clear and 
+protective standard has been laid down with respect to work during the school term, the 
+Committee considers it necessary to adopt a more concrete approach which will allow it to assess 
+the widely diverging national situations and traditions in a fair and balanced way.
+The Committee considers that in order not to deprive children of the full benefit of their 
+education, States Parties must provide for a mandatory and uninterrupted period of rest during 
+school holidays which shall under no circumstances be less than two weeks during the summer 
+holiday. The adequacy of the length of the mandatory and uninterrupted period free of any work 
+will be assessed by the Committee on a case-by-case basis taking into account a number of 
+factors, in particular the length and distribution of holidays over the school year and the timing 
+of the uninterrupted period of rest.
+In addition, the Committee will also have regard to the definition of the nature of the work (light 
+work) that children subject to compulsory education may perform during school holidays, 
+limitations of daily and weekly hours during which such work may be performed as well as the 
+overall state of the protection in law and in practice against exploitation of children in the labour 
+market, including the efficiency of the labour inspectorate.
+
+---
+
+[doc_section] Part_II_Art_8_Para_5 — Paragraph 5
+to prohibit the employment of pregnant women, women who have recently given birth or who are nursing their infants in underground mining and all other work which is unsuitable by reason of its dangerous, unhealthy or arduous nature and to take appropriate measures to protect the employment rights of these women.
+
+---
+
+[Observation/Statement] XVIII-1_035_02/Ob — Conclusions XVIII-1 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Interpretative statement on Article 1 paragraph 2 – Right to Private Life
+Individuals must be protected from interference in their private or personal lives associated with 
+or arising from their employment situation. Modern electronic communication and data 
+collection techniques have increased the chances of such interference. 
+Since the term “private life” may be defined with varying degrees of strictness it may be 
+preferable to speak of “infringements of private or personal life”.
+In the first place, employers may place unnecessary restrictions on their employees’ freedom of 
+action. These include interference in their personal, or non-working, lives, even though the 
+activities included in this autonomous sphere may be viewed as “public” because they occur in 
+public. Examples include dismissing employees for attending a political rally or for buying a 
+make of car in competition with that sold by their employer. The Charter’s insistence that anyone 
+is entitled to earn his living in an occupation freely entered upon (revised Social Charter, Part I, 
+26 and Article 1 paragraph 2) means that employees must remain free persons, in the sense that their 
+employment obligations, and hence the powers of management, are limited in scope.
+The principle is indisputable, even though it is sometimes difficult to determine the precise 
+boundary between the occupational and non-occupational spheres, bearing in mind the nature of 
+the work and the purpose of the business.
+Admittedly, Article 1 paragraph 2 only refers explicitly to the time when workers enter into employment. 
+Logically, though, the fundamental principle of freedom which the Charter refers to with respect 
+to this particular occasion must continue to apply thereafter in the non-work sphere. According 
+to the Committee’s case-law, “the discriminatory acts and provisions prohibited by this provision 
+are all those which may occur in connection with recruitment and employment conditions in 
+general (mainly remuneration, training, promotion, transfer, dismissal and other detrimental 
+action)” (Conclusions XVI-1, Vol. 1, p. 313).
+Secondly, employees must be protected against infringements of their dignity, as embodied in 
+the Charter (Part I, Article 26, in which “dignity” appears in the title). What is at issue here is 
+people’s private lives in the strictest sense. For example, certain employers, taking advantage of 
+their dominant position over employees, intercept oral or written conversations of their 
+employees or of job seekers between themselves or with third parties or question them about 
+their sexual relationships or their religious or political beliefs.
+Infringements of the two principles described above take many diverse forms. They may arise 
+from questions to employees or job seekers about their family situation or background, their 
+associates, their opinions, their sexual orientation or behaviour and their health or that of 
+members of their family and about how they spend their time away from work. They may also 
+arise from the storage, temporarily or permanently, and processing of such data by the employer, 
+from their being shared with third parties and from their use for purposes of taking measures 
+regarding the employees.
+In Articles 1 paragraph 2 and 26, as cited above, the principles protecting employees from unnecessary 
+interference in their personal or private lives are worded in the most general terms. However, it 
+should not be overlooked that under various specific circumstances, violations of these principles 
+can also constitute violations of other articles of the revised Social Charter. This applies in 
+particular to Article 3 (one of whose aims is to counter threats to workers’ health, including their 
+mental health), Article 5 (in relation to the right to join organisations and not to disclose that one 
+is a member), Article 6 (in relation to collective bargaining), Article 11 (in relation to mental 
+health), Article 20 (in relation to discrimination on the ground of sex), Article 24 (in relation, in 
+particular, to paragraph a., on reasons for dismissal) and Article 26 (in relation to protection 
+against various forms of harassment).
+Quite apart from the fact that the various types of conduct described above are sometimes 
+aggravated by an intention to discriminate, they may in themselves upset the balance between the 
+needs of the workplace and the individual’s right to protection.
+
+---
+
+[Observation/Statement] 2006_Ob_1-2/Ob — Conclusions 2006 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 2
+Interpretative Statement on Article 1 paragraph 2 – Right to Private Life
+Individuals must be protected from interference in their private or personal lives associated with 
+or arising from their employment situation. Modern electronic communication and data 
+collection techniques have increased the chances of such interference.
+Since the term “private life” may be defined with varying degrees of strictness it may be 
+preferable to speak of “infringements of private or personal life”.
+In the first place, employers may place unnecessary restrictions on their employees’ freedom of 
+action. These include interference in their personal, or non-working, lives, even though the 
+activities included in this autonomous sphere may be viewed as “public” because they occur in 
+public. Examples include dismissing employees for attending a political rally or for buying a 
+make of car in competition with that sold by their employer. The Charter’s insistence that anyone 
+is entitled to earn his living in an occupation freely entered upon (Revised Social Charter, Part I, 
+26 and Article 1 paragraph 2) means that employees must remain free persons, in the sense that their 
+employment obligations, and hence the powers of management, are limited in scope.
+The principle is indisputable, even though it is sometimes difficult to determine the precise 
+boundary between the occupational and non-occupational spheres, bearing in mind the nature of 
+the work and the purpose of the business.
+Admittedly, Article 1 paragraph 2 only refers explicitly to the time when workers enter into employment. 
+Logically, though, the fundamental principle of freedom which the Charter refers to with respect 
+to this particluar occasion must continue to apply thereafter in the non-work sphere. According 
+to the Committee’s case-law, “the discriminatory acts and provisions prohibited by this provision 
+are all those which may occur in connection with recruitment and employment conditions in 
+general (mainly remuneration, training, promotion, transfer, dismissal and other detrimental 
+action)” (Conclusions XVI-1, Vol. 1, p. 313).
+Secondly, employees must be protected against infringements of their dignity, as embodied in 
+the Charter (Part I, Article 26, in which “dignity” appears in the title). What is at issue here is 
+people’s private lives in the strictest sense. For example, certain employers, taking advantage of 
+their dominant position over employees, intercept oral or written conversations of their 
+employees or of job seekers between themselves or with third parties or question them about 
+their sexual relationships or their religious or political beliefs.
+Infringements of the two principles described above take many diverse forms. They may arise 
+from questions to employees or job seekers about their family situation or background, their 
+associates, their opinions, their sexual orientation or behaviour and their health or that of 
+members of their family and about how they spend their time away from work. They may also 
+arise from the storage, temporarily or permanently, and processing of such data by the employer, 
+from their being shared with third parties and from their use for purposes of taking measures 
+regarding the employees.
+In Articles 1 paragraph 2 and 26, as cited above, the principles protecting employees from unnecessary 
+interference in their personal or private lives are worded in the most general terms. However, it 
+should not be overlooked that under various specific circumstances, violations of these principles 
+can also constitute violations of other articles of the Revised Social Charter. This applies in 
+particular to Article 3 (one of whose aims is to counter threats to workers’ health, including their 
+mental health), Article 5 (in relation to the right to join organisations and not to disclose that one 
+is a member), Article 6 (in relation to collective bargaining), Article 11 (in relation to mental 
+health), Article 20 (in relation to discrimination on the ground of sex), Article 24 (in relation, in 
+particular, to paragraph a., on reasons for dismissal) and Article 26 (in relation to protection 
+against various forms of harassment).
+Quite apart from the fact that the various types of conduct described above are sometimes 
+aggravated by an intention to discriminate, they may in themselves upset the balance between the 
+needs of the workplace and the individual’s right to protection.
+
+---
+
+[Observation/Statement] XVI-1_035_05/Ob — Conclusions XVI-1 - Statement of interpretation - Article 16 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 16
+Interpretative Statement on Article 16
+In addition, the Committee considers that with the entry into force of the Revised Charter, under 
+which single-parent families come within the scope of Article 16, the same personal scope 
+should apply to Article 16 of the European Social Charter of 1961. This reflects the reality of 
+family policy in Europe, as the Committee has already noted in its conclusions regarding most 
+Contracting Parties in recent years. Accordingly, the Committee will henceforth consider the 
+legal, economic and social protection of single-parent families under Article 16 only.
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-1/Ob — Conclusions XIV-2 - Statement of interpretation - Article 2 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 1
+Observation
+The Committee recalls that the aim of Article 2 para. 1 is to "protect workers’ health and safety 
+of workers ― hence their lives ― without neglecting more general interests, particularly 
+economic ones" (Third report on certain provisions of the Charter which have not been accepted, 
+p. 11). In order to meet the requirements of Article 2 para. 1, Contracting Parties must set a 
+reasonable length to daily and weekly working time through legislation or regulations, collective 
+agreements or any other obligatory means involving supervision by an appropriate authority. In 
+addition, again in the Third report on certain provisions of the Charter which have not been 
+accepted, the Committee stated that working hours are assessed "by taking into account not only 
+normal working hours but also overtime, which should therefore also be regulated in the sense 
+that it should not be left to the discretion of the employer or the worker; the utilisation and/or the 
+length of overtime should be limited in order to avoid exposing the worker to the risks of 
+accidents at the end of a working day."
+When examining national reports, the Committee cannot give an opinion in the abstract on which 
+daily and weekly working hours are reasonable over a given period in time. It recalls that it has 
+held that what is reasonable under the Charter varied from place to place and from time to time. 
+Moreover, the progressive reduction of working hours depends on "the increase of productivity 
+and other relevant factors". Such other factors are the nature of the work, including the risks to 
+which the workers’ safety and health are exposed. As the Committee has pointed out on many 
+occasions, risks are higher for workers occupied for long hours over a considerable period of 
+time.  (…)
+The Committee considers that the conditions laid down in the relevant legislation are too general 
+and notes that there is no limit as to the sectors in which these measures may be provided. This 
+provision therefore appears to the Committee to be a risk to the health and safety of workers. It 
+also finds that even if a reasonable limit is set to weekly working hours, this cannot compensate 
+the fact that on a given day, hours may be above the authorised maximum.
+In recent years, statutory provisions introducing or authorising the flexibility of working time 
+entailing the averaging of working hours over periods of over a week have been adopted in many 
+Contracting Parties. The Committee considers that these measures are not as such in breach of 
+the Charter.
+Assessment of the conformity of schemes for flexible working hours with Article 2 para. 1 will 
+depend on a series of factors.
+Firstly, the maximum daily and weekly limits referred to above must not be exceeded, in any 
+event.
+Moreover, a legal framework must lay down rules which serve as the basis for flexibility 
+measures. If measures are introduced through collective agreements, the Committee ascertains at 
+what level these agreements have been signed.
+The Committee requires more safeguards if the flexible working hours have been agreed upon in 
+collective agreements reached at the enterprise level.
+It also takes into account the reference periods for the averaging of working hours: periods that 
+do not exceed four to six months are accepted, and periods of up to a maximum of one year may 
+also be acceptable in exceptional circumstances.
+For the purpose of protecting the private and family life of workers, the Committee attaches 
+importance to the fact that they must be clearly and duly informed about any changes to their 
+working hours.
+The Committee examines the situation of workers "on call" or working discontinuous hours 
+under this provision. It also recalls that adequate protection must be afforded to part-time 
+workers.
+The role played by the Labour Inspection in supervising that regulations and agreements on 
+working hours are observed is a factor taken into account by the Committee in its assessment of 
+whether a given country’s system for flexible working hours is acceptable for the purposes of 
+Article 2 para. 1 of the Charter.
+
+---
+
+[Observation/Statement] XV-2_Ob_A1-1/Ob — Conclusions XV-2 - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 8 paragraph 1
+Observation
+The Committee takes note of the information in the Cypriot report.
+As a preliminary point, the Committee recalls that in Conclusions XIII-4 (p. 73) it raised a 
+general question concerning the proportion of fixed-term contracts outside the specific and 
+traditional instances justifying their use. The report merely indicates that the type of employment 
+and the nature of the employment contract have no effect on the protection secured by Article 8 
+paras. 1 and 2. The Committee recalls that the principle of using fixed-term contracts is not 
+contrary to the requirements of Article 8 paras. 1 and 2. Nevertheless, the expiry of a fixed-term 
+contract during the maternity leave may remove the very object of the suspension system 
+applicable in such circumstances. It is then not impossible that maternity benefits be denied by 
+the employer starting from the date of the termination of the contract. The Committee notes a 
+general phenomenon of multiplication of insecure contracts and its effects on the protection of 
+maternity as prescribed by Article 8 para. 1. It wishes to know whether and how the use of 
+insecure contracts is regulated and, in particular, whether the use of successive fixed term 
+contracts entails a contract of indefinite duration. The Committee also wishes to know what is 
+the total number of workers employed on the basis of insecure contracts, what is the proportion 
+of women concerned and, where the use of such contracts is legal, what is the employers’ policy 
+concerning their extension.
+
+---
+
+[doc_section] Part_II_Art_7_Para_7 — Paragraph 7
+to provide that employed persons of under 18 years of age shall be entitled to a minimum of four weeks' annual holiday with pay;
+
+---
+
+[doc_section] Part_II_Art_8 — Article 8
+With a view to ensuring the effective exercise of the right of employed women to the protection of maternity, the Parties undertake:
+
+---
+
+[Observation/Statement] XV-2_Ob_A1-5/Ob — Conclusions XV-2 - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 8 paragraph 1
+Observation
+The Committee notes the information contained in the Slovak report.
+As a preliminary remark, the Committee recalls that, in Conclusions XIII-4 (p. 73), it posed a 
+general question on the number of fixed-term contracts other than in those specific and 
+traditional cases which warrant their use. The Committee notes that the use of this type of 
+contract is not in itself at variance with the provisions of Article 8 paras. 1 and 2. The fact 
+remains that, if the contract expires during maternity leave, the system relating to the suspension 
+of contracts in these circumstances cannot apply and it is not impossible for the employer to 
+refuse to grant maternity benefit after the termination of the contract. The Committee notes the 
+increasing trend towards insecure employment contracts and its effect on the right to maternity 
+protection for women set out in Article 8 para. 1. It wishes to know whether and, if so, in what 
+way the use of insecure contracts is regulated and in particular, whether the use of successive 
+fixed-term contracts entails a contract of indefinite duration. The Committee also asks the total 
+number of workers employed on the basis of insecure contracts and the proportion of women 
+concerned and, where the law authorises the use of these types of contract, what the policy is 
+regarding their renewal by employers.
+
+---
+
+[Observation/Statement] XIV-2_Ob_V1-2/Ob — Conclusions XIV-2 - Statement of interpretation - Article 2 paragraph 5 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 5
+Observation
+The aim of Article 2 para. 5, which is to protect the health and safety of workers by guaranteeing 
+a weekly rest period which corresponds as far as possible with the day of the week recognised as 
+a rest day by tradition or custom (Sunday in all the Contracting Parties to the Charter). The 
+Committee has also stated that this provision allows for the rest to be taken on a day other than 
+Sunday, where the type of activity so requires or for reasons of an economic nature. The 
+Committee insists on the fact that at all events, another day of rest during the week must be 
+provided for.
+The Committee has made clear that the possibility for those concerned to waive their right to 
+weekly rest periods is not in compliance with the Charter. However, it considered in the latter 
+case, where weekly rest is postponed, that the situation is not in breach of the Charter, as two 
+days’ rest are provided for following twelve consecutive days’ work. The Committee has 
+nevertheless observed that twelve consecutive working days before a rest period is a maximum.
+
+---
+
+[doc_section] Part_II_Art_1_Para_2 — Paragraph 2
+to protect effectively the right of the worker to earn his living in an occupation freely entered upon;
+
+---
+
+[Observation/Statement] 2022_163_02 — Conclusions 2022 - Statement of interpretation - Article 4 paragraph 5 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 5
+• Statement of interpretation on Article 4 paragraph 5
+The Committee recalls that the deductions envisaged in Article 4 paragraph 5 can only be authorised in 
+certain circumstances which must be well-defined in a legal instrument (for instance, a law, 
+regulation, collective agreement or arbitration award (Conclusions V (1977), Statement of 
+Interpretation on Article 4 paragraph 5). The Committee further recalls that deductions from wages must 
+be subject to reasonable limits and should not per se result in depriving workers and their 
+dependents of their means of subsistence (Conclusions 2014, Estonia).
+With a view to making an in-depth assessment of national situations the Committee has 
+considered it necessary to change its approach. Therefore, the Committee asks States Parties to 
+provide the following information in their next reports:
+• a description of the legal framework regarding wage deductions, including the information on 
+the amount of protected (unattachable) wage;
+• Information on the national subsistence level, how it is calculated, and how the calculation of 
+that minimum subsistence level ensures that workers can provide for the subsistence needs of 
+themselves and their dependents.
+• Information establishing that the disposable income of a worker earning the minimum wage 
+after all deductions (including for child maintenance) is enough to guarantee their means of 
+subsistence (i.e., to ensure that workers can provide for the subsistence needs of themselves and 
+their dependents).
+• a description of safeguards that prevent workers from waiving their right to the restriction on 
+deductions from wage.
+
+---
+
+[Observation/Statement] XX-1_035_02/Ob — Conclusions XX-1 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Statement of interpretation on Article 1 paragraph 2: workers’ right to privacy
+The Committee notes that the emergence of the new technologies which have revolutionised 
+communications have permitted employers to organise a continuous supervision of employees 
+and in practice enable employees to work for their companies at any time and in any place, 
+including their homes with the result that the frontier between professional and private life has 
+been weakened. The result is an increased risk of work encroaching upon all reaches of private 
+life, even outside working hours and outside the place of work. The Committee considers that the 
+right to undertake work freely includes the right to be protected against interferences with the 
+right to privacy. Therefore it is essential that the fundamental right of workers to privacy should 
+be asserted within the employment relationship so as to ensure that this right is properly 
+protected.
+
+---
+
+[Observation/Statement] 2012_163_02/Ob — Conclusions 2012 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Statement of interpretation on Article 1 paragraph 2: workers’ right to privacy
+The Committee notes that the emergence of the new technologies which have revolutionised 
+communications have permitted employers to organise a continuous supervision of employees 
+and in practice enable employees to work for their companies at any time and in any place, 
+including their homes with the result that the frontier between professional and private life has 
+been weakened. The result is an increased risk of work encroaching upon all reaches of private 
+life, even outside working hours and outside the place of work. The Committee considers that the 
+right to undertake work freely includes the right to be protected against interferences with the 
+right to privacy. Therefore it is essential that the fundamental right of workers to privacy should 
+be asserted within the employment relationship so as to ensure that this right is properly 
+protected.
+
+---
+
+[Observation/Statement] 2010_163_05/Ob — Conclusions 2010 - Statement of interpretation - Article 2 paragraph 2. of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 28
+Statement of interpretation on Article 28
+The Committee recalls that the rights recognised in the Social Charter must take a practical and 
+effective, rather than purely theoretical form (International Movement ATD Fourth World v. 
+France, Complaint No. 33/2006, decision on the merits of 5 December 2007, §59). To this end, 
+the protection afforded to workers shall be extended for a reasonable period after the effective 
+end of period of their office. 
+The Committee considers that protected workers must be granted the following facilities: paid 
+time off to represent employees, financial contributions to work councils, the use of premises and 
+materials for works councils, as well as other facilities mentioned by the R143 Recommendation 
+concerning protection and facilities to be afforded to workers representatives within the 
+undertaking adopted by the ILO General Conference of 23 June 1971 (support in terms of 
+benefits and other welfare benefits because of the time off to perform their functions, access for 
+workers representatives or other elected representatives to all premises, where necessary, the 
+access without any delay to the undertaking’s management board if necessary, the authorisation 
+to regularly collect subscriptions in the undertaking, the authorization to post bills or notices in 
+one or several places to be determined with the management board, the authorization to 
+distribute information sheets, factsheets and other documents on general trade unions’ 
+activities). The Committee also considers that participation in training courses on economic, 
+social and union issues should not result on a loss of pay. Training costs should not be borne by 
+the workers’ representatives.
+
+---
+
+[Observation/Statement] XV-2_Ob_A1-2/Ob — Conclusions XV-2 - Statement of interpretation - Article 8 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 8 paragraph 1
+Observation
+The Committee takes note of the information in Germany’s report.
+Firstly, the Committee notes that the report replies to the general question raised in Conclusions 
+XIII-4 (p. 73) about the number of fixed-term contracts other than in the specific and traditional 
+instances which justify the use of such contracts. The report says that 2.5 million employees in 
+1998, constituting 8.5% of all such workers, were employed on the basis of fixed-term contracts. 
+Proportionately, women were employed on such a basis to a lesser extent than men. The report 
+also mentions studies which had found that women benefiting from specific protection from 
+dismissal during maternity leave were not particularly involved in the use of this kind of 
+contract.
+The Committee considers that the proportion of women employed on the basis of fixed-term 
+contracts is not excessive. Nevertheless, it stresses that fixed-term contracts are not the only kind 
+of contracts to be considered as insecure work agreements. Therefore, it requests that 
+information on the situation of part-time female employees be presented in the next report.
+
+---
+
+[Observation/Statement] I_Ob_-8/Ob — Conclusions I - Statement of interpretation - Article 2 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 2 paragraph 3
+Statement of interpretation on Article 2 paragraph 3 
+The Committee noted that, since Article 33 was applicable to the case in point, the obligation 
+arising under Article 2 paragraph 3 was fulfilled by a Contracting State provided that the great majority of 
+workers in that State enjoyed the advantages stipulated.
+Further, having examined the arrangement under Swedish and Norwegian law whereby annual 
+holiday may not be taken until the twelve working months for which it is due have fully elapsed, 
+the Committee considered that this was not incompatible with the Charter.
+Finally, the Committee recognised that the exercise of the right safeguarded by Article 2 paragraph 3 might 
+sometimes be affected by the procedure whereby sick leave was taken into consideration when a 
+worker fell ill during his annual holiday.  However, the Committee decided to postpone 
+consideration of this question until further governmental reports were examined.
+
+---
+
+[Observation/Statement] I_Ob_-17/Ob — Conclusions I - Statement of interpretation - Article 4 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 2
+Statement of interpretation on Article 4 paragraph 2 
+The principle established in this paragraph is based on the assumption that work performed in 
+special circumstances and outside normal working hours requires increased effort on the part of 
+the worker.
+Not only must the worker receive payment for overtime, therefore, but also the rate of such 
+payment must be higher than the normal wage rate.  The Committee noted that Paragraph 2 
+allows for exceptions and that in some countries overtime may be compensated by the granting 
+of additional leave, in particular for domestic staff.
+The term "overtime" is generally taken to include work thus performed outside or in addition to 
+normal working hours.
+The Committee found that normal night work as well as shift work at night is sometimes 
+regarded as overtime.  Finally, the Committee noted that the precise definition of what is 
+understood by overtime differs slightly from one country to another.
+
+Answer:

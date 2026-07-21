@@ -1,0 +1,2387 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I am a freelance graphic designer in Athens, Greece. During the economic crisis, in 2012 and 2013, the government drastically cut pension fund contributions, reduced sickness benefit rates by 30% and restricted eligibility for unemployment benefit to workers who had accumulated at least 12 months of insurance in the prior two years. Many self-employed people like me fell entirely outside the revised system. Does the European Social Charter set minimum standards for social security systems, and does it allow states to reduce those standards during an economic emergency?"
+
+Context:
+[doc_section] A_96_16_1 — Appendix to: Article 20
+It is understood that social security matters, as well as other provisions relating to unemployment benefit, old age benefit and survivor's benefit, may be excluded from the scope of this article.
+
+---
+
+[doc_section] Part_II_Art_12_Para_1 — Paragraph 1
+to establish or maintain a system of social security;
+
+---
+
+[doc_section] Part_II_Art_27_Para_1_b — Sub-paragraph b
+to take account of their needs in terms of conditions of employment and social security;
+
+---
+
+[doc_section] Part_II_Art_12_Para_2 — Paragraph 2
+to maintain the social security system at a satisfactory level at least equal to that necessary for the ratification of the European Code of Social Security;
+
+---
+
+[doc_section] Part_II_Art_12_Para_3 — Paragraph 3
+to endeavour to raise progressively the system of social security to a higher level;
+
+---
+
+[doc_section] Part_II_Art_13_Para_1 — Paragraph 1
+to ensure that any person who is without adequate resources and who is unable to secure such resources either by his own efforts or from other sources, in particular by benefits under a social security scheme, be granted adequate assistance, and, in case of sickness, the care necessitated by his condition;
+
+---
+
+[MERITS] cc-88-2012-dmerits — Decision on the Merits: Finnish Society of Social Rights v. Finland, Complaint No. 88/2012
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. The Association asks the Committee to find that the minimum level of several
+social security benefits is below the requirements of the European Social Charter and
+that Finland has neither maintained the social security system at a satisfactory level
+nor enhanced the system to a higher level in violation of Article 12§§1 to 3 of the
+Charter.
+B – The respondent Government
+12. The Government rejects the allegations put forward by the Association and
+asks the Committee to find that the situation in Finland is in conformity with Article
+12§§1 to 3 of the Charter.
+
+---
+
+[doc_section] Part_II_Art_19_Para_10 — Paragraph 10
+to extend the protection and assistance provided for in this article to self-employed migrants insofar as such measures apply;
+
+---
+
+[MERITS] cc-165-2018-dmerits — Decision on the merits: Panhellenic Association of Pensioners of the OTE Group Telecommunications (PAP-OTE) v. Greece, Complaint No. 165/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+13. PAP-OTE asks the Committee to rule that the social security reform introduced
+through Laws Nos. 4366/2015, 4387/2016 and 4472/2017 is in breach of Articles
+12§§2 and 3 and 23 of the Revised Social Charter, in particular due to:
+- the failure to provide restitution for earlier pension reductions found to be in
+breach of the Charter;
+- the introduction of further reductions in social security benefits.
+- 4 -
+B – The respondent Government
+14. The Government argues that the impugned regulations served to improve the
+governance of the social security system, to eliminate the inequalities of the past, and
+to ensure long-term financial sustainability. At the same time, the Government rejects
+the allegation that the 2016 reform imposed additional pension cuts. For these
+reasons, the legislative measures in question should be distinguished from previous
+austerity measures found to be in breach of the Charter. The Government accordingly
+requests the Committee to find the complaint unfounded.
+
+---
+
+[doc_section] Part_I_Point_14 — Point 14
+Everyone has the right to benefit from social welfare services.
+
+---
+
+[doc_section] Part_II_Art_12_Para_4_b — Sub-paragraph b
+the granting, maintenance and resumption of social security rights by such means as the accumulation of insurance or employment periods completed under the legislation of each of the Parties.
+
+---
+
+[doc_section] Part_I_Point_12 — Point 12
+All workers and their dependents have the right to social security.
+
+---
+
+[Observation/Statement] 2012_163_03/Ob — Conclusions 2012 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Article 1 paragraph 2: requirement to accept the offer of a job or training or otherwise lose unemployment benefit 
+The requirement for persons claiming unemployment benefit to accept the offer of a job or 
+training or otherwise no longer be entitled to unemployment benefit should be dealt with under 
+Article 12 paragraph 1. However, the Committee takes due account of the Guide to the concept of suitable 
+employment in the context of unemployment benefit drawn up by the Committee of Experts on 
+Social Security of the Council of Europe at its 4th meeting, held in Strasbourg from 24 to 26 
+March 2009, and holds that the loss of benefit or assistance when an unemployed person rejects a 
+job offer may constitute a restriction on freedom to work where the person concerned is 
+compelled, on pain of losing benefit, to accept any job, notably a job:
+•which only requires qualifications or skills far below those of the individual concerned;
+•which pays well below the individual’s previous salary;
+•which requires a particular level of physical or mental health or ability, which the person 
+does not possess at the relevant time; 
+•which is not compatible with occupational health and safety legislation or, where these 
+exist, with local agreements or collective employment agreements covering the sector or 
+occupation concerned and therefore may affect the physical and mental integrity of the 
+worker concerned;
+•for which the pay offered is lower than the national or regional minimum wage or, where 
+one exists, the norm or wage scale agreed on for the sector or occupation concerned, or 
+where it is lower, to an unreasonable extent, than all of the unemployment benefits paid 
+to the person concerned at the relevant time and therefore fails to ensure a decent 
+standard of living for the worker and his/her family;
+•which is proposed as the result of a current labour dispute;
+•which is located at a distance from the home of the person concerned which can be 
+deemed unreasonable in view of the necessary travelling time, the transport facilities 
+available, the total time spent away from home, the customary working arrangements in 
+the person’s chosen occupation or the person’s family obligations (and in the latter case, 
+provided that these obligations did not pose any problem in the person’s previous 
+employment); 
+•which requires persons with family responsibilities to change their place of residence, 
+unless it can be proved that these responsibilities can be properly assumed in the new 
+place of residence, that suitable housing is available and that, if the situation of the person 
+so requires, a contribution to the costs of removal is available, either from the 
+employment services or from the new employer, so respecting the worker’s right to 
+family life and housing.
+In all cases in which the relevant authorities decide on the permanent withdrawal or temporary 
+suspension of unemployment benefit because the recipient has rejected a job offer, this decision 
+must be open to review by the courts in accordance with the rules and procedures established 
+under the legislation of the State which took the decision.
+
+---
+
+[doc_section] A_96_21_4 — Appendix to: Article 25
+National laws or regulations may limit the protection of workers' claims to a prescribed amount, which shall be of a socially acceptable level.
+
+---
+
+[Observation/Statement] XX-1_035_03/Ob — Conclusions XX-1 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Statement of interpretation on Article 1 paragraph 2: requirement to accept the offer of a job or training or otherwise lose unemployment benefit 
+The requirement for persons claiming unemployment benefit to accept the offer of a job or 
+training or otherwise no longer be entitled to unemployment benefit should be dealt with under 
+Article 12 paragraph 1. However, the Committee takes due account of the Guide to the concept of suitable 
+employment in the context of unemployment benefit drawn up by the Committee of Experts on 
+Social Security of the Council of Europe at its 4th meeting, held in Strasbourg from 24 to 26 
+March 2009, and holds that the loss of benefit or assistance when an unemployed person rejects a 
+job offer may constitute a restriction on freedom to work where the person concerned is 
+compelled, on pain of losing benefit, to accept any job, notably a job:
+•which only requires qualifications or skills far below those of the individual concerned;
+•which pays well below the individual’s previous salary;
+•which requires a particular level of physical or mental health or ability, which the person 
+does not possess at the relevant time; 
+•which is not compatible with occupational health and safety legislation or, where these 
+exist, with local agreements or collective employment agreements covering the sector or 
+occupation concerned and therefore may affect the physical and mental integrity of the 
+worker concerned;
+•for which the pay offered is lower than the national or regional minimum wage or, where 
+one exists, the norm or wage scale agreed on for the sector or occupation concerned, or 
+where it is lower, to an unreasonable extent, than all of the unemployment benefits paid 
+to the person concerned at the relevant time and therefore fails to ensure a decent 
+standard of living for the worker and his/her family;
+•which is proposed as the result of a current labour dispute;
+•which is located at a distance from the home of the person concerned which can be 
+deemed unreasonable in view of the necessary travelling time, the transport facilities 
+available, the total time spent away from home, the customary working arrangements in 
+the person’s chosen occupation or the person’s family obligations (and in the latter case, 
+provided that these obligations did not pose any problem in the person’s previous 
+employment); 
+•which requires persons with family responsibilities to change their place of residence, 
+unless it can be proved that these responsibilities can be properly assumed in the new 
+place of residence, that suitable housing is available and that, if the situation of the person 
+so requires, a contribution to the costs of removal is available, either from the 
+employment services or from the new employer, so respecting the worker’s right to 
+family life and housing.
+In all cases in which the relevant authorities decide on the permanent withdrawal or temporary 
+suspension of unemployment benefit because the recipient has rejected a job offer, this decision 
+must be open to review by the courts in accordance with the rules and procedures established 
+under the legislation of the State which took the decision.
+
+---
+
+[Observation/Statement] III_Ob_-14/Ob — Conclusions III - Statement of interpretation - Article 12 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 12 paragraph 3
+Statement of Interpretation on Article 12 paragraph 3 
+The provisions of Article 12, paragraph 3, by requiring Contracting Parties to undertake "to 
+endeavour to raise progressively the system of social security to a higher level" indicate that after 
+each two-year period of the Charter’s application it should be possible to observe improvements 
+on the previous situation, reflecting a gradual raising of the social security system of the country 
+in question above the level required by International Labour Convention No. 102.
+
+---
+
+[MERITS] cc-172-2018-dmerits — Decision on the merits:Finnish Society of Social Rights v. Finland, Complaint No. 172/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. The Finnish Society of Social Rights alleges that the minimum level of several
+social security and social assistance benefits and the labour market subsidy is in
+breach of Article 12§§1 and 3 and Article 13§1 of the Charter.
+B – The respondent Government
+10. The Government asks the Committee to find that there is no violation of the
+Charter provisions invoked.
+
+---
+
+[doc_section] Part_II_Art_12 — Article 12
+With a view to ensuring the effective exercise of the right to social security, the Parties undertake:
+
+---
+
+[Observation/Statement] I_Ob_-44/Ob — Conclusions I - Statement of interpretation - Article 12 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 12
+Statement of interpretation on Article 12 
+This article, necessarily of a very general character because of the complexity of the matters 
+dealt with, guarantees the effective exercise of the right to social security first by establishing the 
+principle of the institution or the maintenance of a social security system (Paragraph 1), then by 
+defining a minimum level for this system (Paragraph 2) and providing that it should be 
+progressively brought up to a higher level (Paragraph 3) and, finally, by encouraging measures to 
+ensure equality of treatment between the nationals of each Contracting Party with the nationals 
+of the other Contracting Parties as well as the granting, maintenance and resumption of social 
+security rights (Paragraph 4).
+The first paragraph of this article has been accepted by the five states whose reports are the 
+subject of these "Conclusions", while Paragraphs 2 and 3 have been accepted by only four of 
+them (Denmark, Italy, Norway, Sweden) and Paragraph 4 by only three (Denmark, Italy, 
+Norway).
+
+---
+
+[doc_section] Part_I_Point_23 — Point 23
+Every elderly person has the right to social protection.
+
+---
+
+[doc_section] Part_II_Art_19_Para_4_a — Sub-paragraph a
+remuneration and other employment and working conditions;
+
+---
+
+[doc_section] Part_I_Point_30 — Point 30
+Everyone has the right to protection against poverty and social exclusion.
+
+---
+
+[Observation/Statement] XIII-4_Ob_-2/Ob — Conclusions XIII-4 - Statement of interpretation - Article 12 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 
+General observation
+According to Article 12 para. 3, with a view to ensuring the effective exercise of the right to 
+social security, the Contracting Parties undertake to: "endeavour to raise progressively the 
+system of social security to a higher level".
+The Committee has emphasised the dynamic nature of this provision since its first conclusions 
+(Conclusions I, p. 62) which requires that states having accepted it make constant efforts to 
+extend the protection provided by their social security systems to the whole population and to 
+strengthen this protection.
+The Committee nevertheless accepted alterations to social security systems in certain cases, so 
+as to take the situation of states into account, in so far as these changes appeared necessary in 
+order to ensure the maintenance of a given system of social security.
+It was concerned to note once more a tendency shown by some of the Charter’s Contracting 
+Parties to bring restrictive changes into legislation or practice for demographic, economic and 
+financial reasons.
+To be able to carry out a full assessment of the conformity of national situations with Article 12 
+para. 3 following these changes, using the previous levels of social protection provided by the 
+states concerned as a point of reference, the Committee requested that the next reports describe 
+any developments of this kind and include the following elements:
+—  the nature of the changes (field of application, conditions for granting allowances, amounts 
+of allowance, lengths etc...);
+—  the reasons given for the changes and the framework of social and economic policy in which 
+they arise;
+—  the extent of the changes introduced (categories and numbers of people concerned, levels of 
+allowances before and after alteration);
+—  the necessity of the reform, and its adequacy in the situation which gave rise to these changes 
+(the aims pursued);
+—  the existence of measures of social assistance for those who find themselves in a situation of 
+need as a result of the changes made (this information can be submitted under Article 13);
+—  the results obtained by such changes.
+
+---
+
+[Observation/Statement] I_Ob_-73/Ob — Conclusions I - Statement of interpretation - Article 12 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 12 paragraph 3
+Statement of interpretation on Article 12 paragraph 3 
+(...) the Committee felt it necessary to re-emphasise the dynamic character of this provision, 
+which requires states which have accepted it to make a continuous effort to bring their social 
+security systems progressively to a higher level and to inform the Council of Europe regularly of 
+any new steps taken. The Committee also emphasised that to evaluate the progress achieved in 
+increasing the rates of certain social security benefits and to decide whether such an increase 
+represented an advance in real terms in relation to previous years, it would be desirable in future 
+for Governments supplying such information to include the relevant evidence on the increase in 
+the cost of living.
+
+---
+
+[doc_section] Part_IV_Art_D_Para_1 — Paragraph 1
+The provisions of the Additional Protocol to the European Social Charter providing for a system of collective complaints shall apply to the undertakings given in this Charter for the States which have ratified the said Protocol.
+
+---
+
+[Observation/Statement] XIX-1_035_03/Ob — Conclusions XIX-1 - Statement of interpretation - Article 12 paragraph 1, and Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 12 paragraph 1, 1 paragraph 2
+Statement of interpretation on loss of unemployment benefits due to refusal of offered job or training (Article 12 paragraph 1 and Article 1 paragraph 2)
+The Committee considers that in general the conditions to which the payment of unemployment 
+benefits is subjected, including any obligations to take up offered employment, should be 
+assessed under Article 12 paragraph 1 of the Charter (or Article 12 paragraph 3 in the case of new developments). 
+However, in certain cases and under certain circumstances the loss of unemployment benefits on 
+grounds of refusal to accept offered employment could amount, indirectly, to a restriction on the 
+freedom to work and as such the situation would be assessed under Article 1 paragraph 2.
+
+---
+
+[Observation/Statement] 2008_Ob_3/Ob — Conclusions 2008 - Statement of interpretation - Article 12 paragraph 1, and Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 12 paragraph 1, 1 paragraph 2
+Statement of interpretation on loss of unemployment benefits due to refusal of offered job 
+or training (Article 12 paragraph 1 and Article 1 paragraph 2)
+The Committee considers that in general the conditions to which the payment of unemployment 
+benefits is subjected, including any obligations to take up offered employment, should be 
+assessed under Article 12 paragraph 1 of the Charter (or Article 12 paragraph 3 in the case of new developments). 
+However, in certain cases and under certain circumstances the loss of unemployment benefits on 
+grounds of refusal to accept offered employment could amount, indirectly, to a restriction on the 
+freedom to work and as such the situation would be assessed under Article 1 paragraph 2.
+
+---
+
+[MERITS] cc-167-2018-dmerits — Decision on the merits: Sindacato autonomo Pensionati Or.S.A. v. Italy, Complaint No. 167/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. S.A.P. Or.S.A requests the Committee to find that the situation in Italy is in
+violation of Article 12§3 of the Charter due to the complete or partial suspension of the
+automatic indexation of a large proportion of pensions initially applied in 2011 and as
+amended in 2015, resulting in a substantial drop in statutory retirement pensions and
+their purchasing power in violation of the principle of progressivity of Article 12§3.
+According to the complainant organisation, the suspension cannot be justified by the
+financial circumstances present in 2015 and by the need to preserve equilibrium in the
+budget, since the macroeconomic and financial framework was stable at that time.
+B – The respondent Government
+10. The Government invites the Committee to find that there is no violation of Article
+12§3 of the Charter. It maintains that the restrictive evolution of the social security
+system is not automatically contrary to the Charter and that the intervention was limited
+in scope and justified for reasons of social and economic policy.
+
+---
+
+[Observation/Statement] I_Ob_-45/Ob — Conclusions I - Statement of interpretation - Article 12 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 12 paragraph 3
+Statement of interpretation on Article 12 paragraph 3 
+The Committee stressed the dynamic character of this provision, which requires states which 
+have accepted it to make a continuous effort to bring their social security systems progressively 
+to a higher level and to inform the Council of Europe regularly of any new steps taken.
+
+---
+
+[MERITS] cc-187-2019-dmerits — Decision on the merits: Sindacato autonomo Pensionati Or.S.A. v. Italy, Complaint No. 187/2019
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+10. S.A.Pens. Or.S.A. requests the Committee to find the situation in Italy in
+violation of Articles 4, 12, 16, 20 and 23 of the Charter in relation to the rights granted
+to survivors of insured workers or pensioners. More specifically, according to the
+complainant organisation, pursuant to Article 1 paragraph 41 of Law No. 335/1995 (as
+amended and supplemented) the pension amount payable to survivors in case of more
+than one beneficiary or where the recipient has income from other sources is
+unreasonably, discriminatorily, and significantly reduced in comparison to the amount
+received or that would have been received before the new legislation entered into
+force.
+B – The respondent Government
+11. The Government invites the Committee to find the collective complaint
+unfounded because it is based on the erroneous statements of the complainant
+organisation according to which the beneficiaries of survivor’s benefit are gradually
+being deprived of the enjoyment of their social security rights, starting with Article 1
+para. 41 of Law No. 335/1995 up to the most recent Law No. 145/2019 concerning the
+state budget.
+12. Contrary to the allegations of S.A.Pens. Or.S.A, the Government recalls that the
+above-mentioned Law No. 335/1995 (on the Reform of the compulsory and
+complementary pension system), aimed at a radical revision of the pension system to
+reduce public expenditure and therefore introduced a partial prohibition of cumulation
+between the survivor’s benefit and the beneficiary’s income.
+
+---
+
+[Observation/Statement] III_Ob_-1/Ob — Conclusions III - Statement of interpretation - Article 1 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 1
+Statement of Interpretation on Article 1 paragraph 1 
+On considering the reports submitted as part of the third cycle of supervision, the Committee 
+reaffirmed its earlier view that the provisions of Article 1, paragraph 1 are, firstly, of a dynamic 
+character and, secondly, carry an obligation as to means rather than as to results.  It also made it 
+clear that the decline of unemployment alone is not a sufficient indication of efforts towards the 
+achievement of full employment when, for example, unemployment still affects 5% of the active 
+population.  On the other hand, a large increase in the rate of unemployment would not prevent 
+the Committee from concluding that the Charter was being satisfied, so long as a substantial 
+effort is made to improve the labour market situation.
+
+---
+
+[MERITS] cc-111-2014-dmerits — Decision on the merits: Greek General Confederation of Labour (GSEE) v. Greece, Complaint No. 111/2014
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+21. The GSEE asks the Committee to rule that the legislation enacted between
+2010 and 2014 in response to the economic and financial crisis is in breach of
+Articles 1, 2, 4, 7, 30 and 31 of the 1961 Charter and Article 3 of the 1988 Additional
+Protocol.
+B – The respondent Government
+22. The Government does not dispute the merits of the complaint.
+23. It asserts its commitment to comply with Greece’s international obligations and
+to respect social rights, particularly through the provision of humanitarian assistance
+to the most vulnerable members of society, by establishing social safety nets,
+regulating employment and re-establishing employees’ rights in collective and
+individual bargaining.
+
+THE LAW
+PRELIMINARY CONSIDERATIONS
+69. In its decision on admissibility (GSEE v. Greece, Complaint No. 111/2014,
+decision on admissibility of 19 May 2015, §§4 and 11), the Committee considered
+that the complaint was confined in substance to allegations of violations of Articles 1,
+2, 4 and 7 of the 1961 Charter, as well as of Article 3 of the 1988 Additional Protocol
+to the 1961 Charter, whose provisions were in force when the facts occurred and
+when the complaint was lodged.
+Subject of the complaint
+70. The Committee notes that the complaint is directed against the legislation
+adopted between 2010 and 2014 in response to the economic and financial crisis on
+account of its:
+- excluding the application of the collective agreements and arbitration awards
+in force, in restricting their duration and scope, and assigning them a
+subsidiary role;
+- dismantling the existing collective bargaining arrangements, favouring
+company agreements to the detriment of collective agreements and
+advocating the representation of workers’ interests by “associations of
+persons”;
+- shifting the regulation of employment, pay and working conditions from branch
+level to company level or even down to the individual worker;
+- favouring in this connection a balance of power that allows employers to
+downgrade recruitment, pay and working conditions.
+- 26 -
+71. The Committee recalls that the exercise of the right to organise and the right to
+collective bargaining involve rights that are paramount to the system of values,
+fundamental principles and rights enshrined in the 1961 Charter to guarantee the
+autonomy of trade unions and protect the employment conditions of workers
+(Swedish Trade Union Confederation (LO) and Swedish Confederation of
+Professional Employees (TCO) v. Sweden, Complaint No. 85/2012, decision on the
+merits of 3 July 2013, §120).
+72. However, it was not until the ratification of the Revised European Social
+Charter on 18 March 2016 that Greece undertook to guarantee protection for
+Articles 5 (the right to organise) and 6§§1 to 4 (the right to bargain collectively).
+Having regard to the principle of non-retroactivity of treaties, the Committee has no
+legal basis for examining the situation prior to the above date with respect to these
+newly accepted provisions and it therefore limits its examination on this point to
+Article 3 of the 1988 Additional Protocol.
+73. The Committee also notes that the complaint does not express any grievances
+or arguments specific to certain aspects of Article 1 (employment services; vocational
+guidance, training and rehabilitation); Article 2 (public holidays with pay, annual
+holiday with pay; compensation for employment in dangerous occupations); Article 4
+(pay for overtime work; equal pay for male and female workers; deductions from
+wages); Article 7 (minimum age of admission to employment; employment of children
+subject to compulsory education; limitation on the working hours of persons under
+the age of 16; fair pay for young workers and apprentices; inclusion of vocational
+training for young persons during normal working hours; ban on workers under the
+age of 18 years being employed in night work; regular medical checks for workers
+under the age of 18; special protection against physical and moral dangers to which
+children and young persons are exposed) of the 1961 Charter, cited on a general
+basis. From among these articles, it is therefore only called upon to examine the
+situation with regard to Articles 1§§1 and 2; 2§§1 and 5; 4§§1 and 4; 7§§5 and 7 of
+the 1961 Charter, and Article 3 of the 1988 Additional Protocol.
+74. The Committee furthermore notes that, with regard to the legislation adopted
+between 2010 and 2014 in response to the economic and financial crisis, the
+arguments developed in the complaint and the reply to the Government’s
+observations are limited to the following statutory acts:
+- Act No. 3863/2010 of 15 July 2010 on a new social security system and
+provisions on industrial relations;
+- Act No. 3899/2010 of 17 December 2010 on emergency measures for the
+implementation of the assistance programme for the Greek economy;
+- Act No. 4024/2011 of 27 October 2011 on pension schemes, workers’
+remuneration and other provisions for the implementation of the medium-term
+fiscal strategic plan 2012-2016 (the Strategic Plan);
+- Council of Ministers Act No. 6/2012 of 28 February 2011 implementing section
+6, paragraph 1 of Act No. 4046/2012;
+- Act No. 4093/2012 of 12 November 2012 ratifying the Medium-term Fiscal
+Strategy 2013-2016 – emergency regulations to implement Act No. 4046/2012
+and the Medium-term Fiscal Strategy 2013-2016;
+- 27 -
+- Act No. 4254/2014 of 7 April 2014 on support and development measures for
+the Greek economy implementing Act No. 4046/2012 and other provisions.
+75. The Committee is therefore not called to rule on other legislative acts. This
+also applies with regard to the reform of the social security system, introduced by Act
+No. 4336/2015 in accordance with Memorandum III, which the complaint mentions
+purely as a means of illustrating current developments.
+Articles 30 and 31 of the 1961 Charter
+76. Articles 30 and 31 of the 1961 Charter read as follows:
+Article 30 –Derogations in time of war or public emergency
+1. In time of war or other public emergency threatening the life of the nation any Contracting
+Party may take measures derogating from its obligations under this Charter to the extent
+strictly required by the exigencies of the situation, provided that such measures are not
+inconsistent with its other obligations under international law.
+2. Any Contracting Party which has availed itself of this right of derogation shall, within a
+reasonable lapse of time, keep the Secretary General of the Council of Europe fully informed
+of the measures taken and of the reasons therefor. It shall likewise inform the Secretary
+General when such measures have ceased to operate and the provisions of the Charter which
+it has accepted are again being fully executed.
+3. The Secretary General shall in turn inform other Contracting Parties and the Director
+General of the International Labour Office of all communications received in accordance with
+paragraph 2 of this article.
+Article 31 –Restrictions
+1. The rights and principles set forth in Part I when effectively realised, and their effective
+exercise as provided for in Part II, shall not be subject to any restrictions or limitations not
+specified in those parts, except such as are prescribed by law and are necessary in a
+democratic society for the protection of the rights and freedoms of others or for the protection
+of public interest, national security, public health, or morals.
+2. The restrictions permitted under this Charter to the rights and obligations set forth
+herein shall not be applied for any purpose other than that for which they have been
+prescribed.
+77. The Committee notes that in its complaint, the GSEE refutes in advance a
+possible defense by the Government, which referring to the invoked legislative
+measures having been adopted in response to the economic and financial crisis and
+at the request of the “Troika”, could avail itself of the possibilities opened up by
+Articles 30 and 31 of the 1961 Charter with respect to restrictions on the rights
+protected by the Charter.
+78. In its decision on admissibility (GSEE v. Greece, Complaint No. 111/2014,
+op.cit, §§9-10), the Committee pointed out that, while it could not examine a situation
+with regard to Articles 30 or 31 of the 1961 Charter as such, these provisions could
+nevertheless be taken into account when assessing the merits of the complaint with
+regard to a substantive article of the 1961 Charter.
+- 28 -
+79. With regard to Article 30 of the 1961 Charter, the complaint was lodged at a
+time when Greece, as it had not availed itself of the right of derogation, was fully
+bound by its obligations under the 1961 Charter, and the Committee is therefore not
+called to rule on derogations permitted under certain conditions in time of war or
+public emergency.
+80. The Government has not referred to Article 31 in its defense, but in their
+observations, the European Commission and the IOE do not dispute that the
+legislation adopted between 2010 and 2014 in response to the economic and
+financial crisis has affected the rights guaranteed by the 1961 Charter, but state that:
+- this legislation reflects the conditions laid down by the “Troika”;
+- this legislation has enabled Greece to remain within the Eurozone;
+- controlling public expenditure is the best and only way to improve the
+competitiveness of businesses and protect social human rights;
+- the level of protection guaranteed by the previous legislation was high and that
+it must be possible to adapt the protection guaranteed by the relevant rights to
+changing economic conditions;
+- the adjustment measures, especially Memorandum III, provide for measures
+promoting social fairness, a fair distribution of the adjustment and protection
+for the most vulnerable.
+81. The Committee observes that the Government without explicitly invoking
+Article 31 accepts that the rights protected by the Charter have been restricted by the
+contested provisions while referring to the constraints to which it was subjected due
+to Memorandums I and II which were signed with the European and international
+creditor institutions (the Troika).
+82. For its part, the IOE in its observations considers that, in view of the
+development of economic conditions which may affect the sustainability of the rights
+protected by the Charter, Article 31 makes it possible to adapt the protection
+guaranteed by these rights to changes in economic conditions (see §25). GSEE
+emphasizes that under Article 31 it is for the Member States to allow restrictions and
+limitations on protected rights only where they are necessary to guarantee the rights
+and freedoms of others or to protect the rights of others, public interest, national
+security, public health or morality. As for the ETUC, it submits that the justifying
+reasons under Article 31 must be examined in detail in the present complaint in
+accordance with the conditions laid down in that provision (see §38).
+83. The Committee recalls that Article 31 indeed opens up a possibility for States
+to restrict rights enshrined in the Charter. Given the severity of the consequences of
+a restriction of these rights, especially for society's most vulnerable members, Article
+31 lays down specific preconditions for applying such restrictions. Furthermore, as an
+exception applicable only under extreme circumstances, restrictions under Article 31
+must be interpreted narrowly. Restrictive measures must have a clear basis in law,
+i.e. they must have been agreed upon by the democratic legislature, and need to
+pursue one of the legitimate aims defined in Article 31§1. Additionally, restrictive
+measures must be "necessary in a democratic society", they must be adopted only in
+response to a "pressing social need" (Conclusions XIII-1, Netherlands, Article 6§4,
+- 29 -
+see also European Confederation of Police (EuroCOP) v. Ireland, Complaint No.
+83/2012, decision on the merits of 2 December 2013, §207 and seq.).
+84. In the current context, all the invoked measures taken by the Government are
+based on legislative acts. The provisions limiting regulations of working time, pay
+levels, dismissal protection, etc., are obviously not concerned with protection of the
+rights and freedoms of others, national security, public health or morals. This is why
+from among the legitimate aims defined by Article 31§1, only the notion of "public
+interest" is pertinent, given the State’s dependency on financial aid provided by
+European and international creditor institutions imposing strict austerity measures.
+85. While, in a democratic society, it is in principle for the legislature to legitimize
+and define the public interest by striking a fair balance between the needs of all
+members of society, and while it from the point of view of the Charter has a margin of
+appreciation in doing so, this does not imply that the legislature is totally free of any
+constraints in its decision-making. Under public international law, States having
+ratified human rights treaties such as the 1961 Charter are bound to respect the
+obligations thereby undertaken including when defining the public interest. More
+particularly, obligations undertaken cannot be abandoned without appropriate
+guarantees of a level of protection which is still adequate to meeting basic social
+needs. It is for the national legislature to balance the concerns for the public purse
+with the imperative of adequately protecting social rights.
+86. In the present case, the Committee notes that the pressure of the creditor
+institutions was considerable by prescribing in such detail measures which affected
+notably the right to work, the minimum wage and working time for both adult and
+young workers, dismissal protection, information and consultation in the workplace
+and collective bargaining and which have resulted in a dismantling of important parts
+of labour law and the employment system in Greece.
+87. Nevertheless, the Committee considers that States cannot divest themselves
+of their obligations by surrendering the power to define what is in the public interest
+to external institutions (see mutatis mutandis IKA-ETAM v. Greece, Complaint No.
+76/2012, op.cit., §§50-52). In transposing restrictive measures into national law, legal
+acts must ensure proportionality between the goals pursued and their negative
+consequences for the enjoyment of social rights. Consequently, even under extreme
+circumstances the restrictive measures put in place must be appropriate for reaching
+the goal pursued, they may not go beyond what is necessary to reach such goal,
+they may only be applied for the purpose for which they were intended, and they
+must maintain a level of protection which is adequate.
+- 30 -
+88. Having regard to the context of economic crisis, the Committee recalls that
+ensuring the effective enjoyment of equal, inalienable and universal human rights
+cannot be subordinated to changes in the political, economic or fiscal environment.
+The Committee has previously stated that "the economic crisis should not have as a
+consequence the reduction of the protection of the rights recognised by the Charter.
+Hence, the governments are bound to take all necessary steps to ensure that the
+rights of the Charter are effectively guaranteed at a period of time when beneficiaries
+need the protection most." (General introduction to Conclusions XIX-2, (2009)). The
+Committee subsequently reiterated this analysis and stated that "doing away with
+such guarantees would not only force employees to shoulder an excessively large
+share of the consequences of the crisis but also accept pro-cyclical effects liable to
+make the crisis worse and to increase the burden on welfare systems […].” (GENOP-
+DEI and ADEDY v. Greece, Complaint No. 65/2011, op.cit., §18).
+89. The Committee considers that, in the light of the objectives of the Charter, the
+protection of public interest as envisaged by Article 31 could justify the taking of
+measures relating to labour law which restrict rights protected by the Charter to the
+extent that, in a context of crisis endangering the exercise of these rights, these
+measures would make it possible to adequately protect all beneficiaries, in particular
+employees and the most socially vulnerable. In other words, the dramatic shrinkage
+of the Greek economy and the very high rate of unemployment represented a
+pressing social need which could have necessitated the adoption of measures
+restricting or limiting the rights guaranteed by the Charter on condition that these
+measures could be regarded as the most suitable for responding to the difficulties
+encountered and as the least restrictive for workers’ rights.
+90. The Committee has found no evidence, especially from the side of the
+Government, that a thorough balancing analysis of the effects of the legislative
+measures has been conducted by the authorities, notably of their possible impact on
+the most vulnerable groups in the labour market nor are there any indications that a
+genuine consultation has been carried out with those most affected by the measures.
+It follows that there has been no real examination or consideration of possible
+alternative and less restrictive measures (see mutatis mutandis IKA-ETAM v. Greece,
+Complaint No. 76/2012, op.cit., §79-80).
+91. In conclusion, while the invoked legislative measures could in principle be
+regarded as pursuing a legitimate public interest, the Committee is unable to
+consider that there are sufficient elements in the material before it to justify
+restrictions to the Charter rights at stake as being proportionate and thus in
+conformity with what is permitted by Article 31 of the Charter.
+92. In addition, even if any given measure cannot be assessed exclusively on the
+basis of the results it produces, the Committee notes that the legislative measures in
+the present case, if construed as aimed at restoring the economic and financial
+situation of Greece and of the labour market, did not achieve any of these objectives.
+The information produced by the Government itself shows that over a period of six
+- 31 -
+years unemployment has increased by 26%, poverty by 27%, while the gross
+domestic product (GDP) has fallen by more than 25% and the measures adopted
+have not made it possible either to restore the labour market or sustainable growth or
+to achieve the main objective of the support programmes since during the same
+period public debt increased from 109% to 175% of GDP.
+93. On this basis, the Committee concludes that the restrictions to social rights
+which it may identify in the present decision cannot be regarded as permitted under
+Article 31 of the 1961 Charter.
+ALLEGED VIOLATION OF ARTICLE 1§§1 AND 2 OF THE 1961 CHARTER
+94. Article 1 of the 1961 Charter reads as follows:
+Article 1 – The right to work
+Part I: “Everyone shall have the opportunity to earn his living in an occupation freely entered
+upon.”
+Part II: “With a view to ensuring the effective exercise of the right to work, the Contracting Parties
+undertake:
+1. to accept as one of their primary aims and responsibilities the achievement and
+maintenance of as high and stable a level of employment as possible, with a view to the
+attainment of full employment;
+2. to protect effectively the right of the worker to earn his living in an occupation freely entered
+upon;
+[…]”
+A – Arguments of the parties
+1. The complainant organisation
+Written observations
+95. The GSEE firstly submits that Section 31 of Act No. 4024/2011 now extends
+the restrictive public sector pay scheme to staff working in public establishments and
+enterprises in the broad sense of the term. Section 37 of that Act allows company
+agreements introduced by Section 13 of Act No. 3899/2010 to be entered into by
+“associations of persons” comprising at least three fifths of a company’s employees,
+without any legal or real independence in relation to the employer. These
+agreements take precedence over the branch collective agreements in force, even
+when they specify less favourable conditions for workers. Section 37 of that Act also
+excludes the compulsory enforcement of universally applicable collective
+agreements.
+96. Furthermore, Section 1 of Council of Ministers Act No. 6/2012 reduces from
+14 February 2012 until the end of the fiscal adjustment programme the minimum
+wages set by the National General Collective Agreement (EGSEE) and applicable
+- 32 -
+since 15 July 2010 by 22% in relation to the level on 1 January 2012 and by 32% in
+relation to that level for persons under the age of 25. Section 5 of that Council of
+Ministers Act turns into open-ended contracts fixed-term contracts expiring on a
+person’s retirement age and annuls legal, regulatory, agreement or arbitration
+clauses which restrict the employer’s right of termination. These provisions apply to
+the private sector and to companies in the public sector in the broad sense of the
+term. Section 2 of that Council of Ministers Act terminates collective agreements and
+arbitration awards in force from 14 February 2013 to 14 February 2015. It also
+repeals Section 9, paragraphs 1, 4 and 5, of Act No. 1876/1990 of 7 March 1990 on
+the right to organise, collective bargaining and employment relations, as well as the
+inclusion in employment contracts, as originally provided for in these provisions, of
+clauses concerning working conditions set out in expired collective agreements and
+arbitration awards. The clauses relating to basic wages and benefits (seniority
+allowance, child benefit, study grant or dangerous work allowance) are, nevertheless,
+exempted here.
+97. Lastly, Section IA, paragraph C1, subparagraph 12 of Act No. 4093/2012
+extends even further the public sector pay scheme, already extended in accordance
+with Section 31 of Act No. 4024/2011. Section IA, paragraph IA, subparagraph 11 of
+that Act introduces, from 1 April 2013 until the end of the fiscal adjustment
+programme set out by Memorandums I and II appended to Act No. 4046/2012, a new
+method of determining the minimum wage by law. The minimum is set at EUR 586.08
+per month for white-collar workers and at a daily rate of €26.18 for blue-collar
+workers. The amount for white-collar and blue-collar workers under the age of 25 is
+set at €510.95 per month and €22.83 per day, respectively. The text provides for a
+10% increase in the wages of white-collar workers every three years, up to a ceiling
+of 30% after nine years (5% every three years for blue-collar workers, up to a ceiling
+of 30% after 18 years). It suspends increases based on years of service acquired
+after 14 February 2012 until the unemployment rate drops below 10%. This text also
+replaces Section 8, paragraph 1 of Act No. 1876/1990 in order to exclude pay from
+the General National Collective Agreements, with any clauses relating to pay only
+applying to workers employed by companies affiliated to a signatory employers’
+organisation. In the GSEE’s view, this mechanism acts as a deterrent, as employers’
+organisations which signed agreements including clauses such as these would be
+likely to lose their members, who are then exempted from complying with them.
+98. The GSEE maintains that the aforementioned provisions dismantle the
+existing employment regulations, that were mainly based on the negotiations
+between the social partners, as governed by Act No. 1876/1990. The abolition of the
+collective agreements and arbitration awards in force has therefore led to employers
+being discharged from their obligations under these instruments. It has also allowed
+them to downgrade recruitment and pay terms, as well as working conditions, while
+leading to employment regulations being shifted from branch level to the level of the
+company or even the individual worker, where the balance of power is weighted
+towards the employer. According to the GSEE, data from the Ministry of Labour show
+a substantial decrease in the number of collective agreements signed since Council
+of Ministers Act No. 6/2012 came into force on 29 February 2012, accompanied by a
+significant rise in the number of company agreements. These agreements are often
+entered into with “associations of persons” whose independence is debatable and
+- 33 -
+whose representatives, in the absence of any trade-union protection, are at the
+mercy of the employer’s wishes.
+99. Furthermore, given that the employment contract is now used as the main
+instrument governing pay, working conditions and the terms of dismissal, the
+aforementioned provisions have reduced the role of workers to that of mere
+spectators in the employment relationship. Referring to an IMF report (July 2014), the
+GSEE states that, instead of boosting business competitiveness, this deregulation of
+employment has had the opposite effect, resulting in competition based on labour
+costs and a rise in unemployment.
+100. In particular, due to the general drop in wages and the widespread practice of
+offering flexible jobs, the 32% cut in the minimum wage for workers under the age of
+25 has resulted neither in a reduction in unemployment nor in an improvement in the
+job situation for young workers. Referring to data from the Hellenic Statistical
+Authority (ELSTAT), according to which the unemployment rate among young
+workers exceeded 57.9% in October 2013, the GSEE considers that employment
+deregulation has had a particular impact on the prospects of young workers finding a
+decent job.
+101. Consequently, the aforementioned provisions are contrary to Article 1 of the
+1961 Charter.
+102. The GSEE secondly submits that Section IA, subparagraph IA.4 of Act
+No. 4254/2014 now makes it easier for employers to resort to temporary
+employment:
+- by reducing from six to three months the period during which employers
+cannot take on temporary staff after dismissing for economic or technical
+reasons employees belonging to the same occupational category or after
+collective dismissals within the same occupation (amendment to Section 116,
+paragraph b) of Act No. 4052/2012);
+- by lifting the ban on taking on temporary staff in the construction sector in the
+case of construction projects whose initial budget is in excess of €10 million
+and which are financed or co-financed with public funds and implemented by
+subcontractors or companies which have obtained public works concessions
+from the State, local authorities or public sector enterprises in the broad sense
+of the term, etc. (amendment to Section 116, paragraph e) of Act
+No. 4052/2012);
+- by repealing Section 122, paragraph 3 of Act No. 4052/2012, which restricted
+the use of “temporary staff [to] certain reasons, justified by temporary,
+seasonal or exceptional needs” and allowing such staff to be used to deal with
+permanent, fixed and long-term needs;
+- by repealing Section 124, paragraph 1 of Act No. 4052/2012, thereby
+removing the obligation to state the reasons for the assignments in the
+employment contracts between temporary work agencies and temporary
+workers and replacing the minimum wages stipulated under the EGSEE by the
+statutory minimum wage.
+- 34 -
+103. The GSEE maintains that insofar as they permit the use of temporary
+employment to meet all kinds of needs, these provisions in Act No. 4254/2012 are
+contrary to Council Directive 1999/70/EC of 28 June 1999 concerning the framework
+agreement on fixed-term work concluded by the ETUC, UNICE and CEEP and are in
+breach of Article 1 of the 1961 Charter.
+104. The GSEE finally submits that, on a general basis, the aforementioned
+measures are not necessary in the meaning of Article 31 of the Charter. Even
+assuming that they were, they are not efficient in as much as the figures provided by
+the Commission (AMECO), EUROSTAT and OECD demonstrate that they do not:
+- foster growth: between 2009 and 2015, GDP diminished by 25%, private
+sector consumption by 20% and private sector investment by 59.7%;
+- improve the competitiveness of enterprises: between 2009 and 2015, Greece
+dropped from 69th to 92nd place on the World Economic Forum
+competitiveness ranking
+- remedy the problems linked to recession and unemployment: between 2009
+and 2015, the employment rate fell from 75% to 60%, in 2013 the youth
+unemployment rate was 65% and the long-term unemployment rate was 70%,
+the massive and recent increase in part-time employment reinforces
+employment insecurity.
+105. The negative effects of the aforementioned measures on employment are also
+disproportionate with regard to the goal pursued. Consequently, the restrictions or
+limitations which these measures impose on the rights guaranteed by the 1961
+Charter do not meet the requirements set out in Article 31 of the 1961 Charter.
+106. The GSEE points out in its response to the Government’s submissions that
+Section E2, paragraph 4 of Act No. 4336/2015 has removed – on the basis of the
+structural changes made in the area of the labour market and human capital to
+enhance competitiveness and growth provided for in Memorandum III of 19 August
+2015 – Section 72, paragraph 1 of Act No. 4331/2015, which extended the validity of
+expired collective agreements or arbitration awards by six months. Moreover,
+Memorandum III provides for consultations aimed at amending certain existing labour
+market frameworks, including employment policy, with the possible return to previous
+conditions having already been declared incompatible with the goals of promoting
+sustainable and inclusive growth. In the GSEE’s view, these changes will exacerbate
+rather than eliminate the violation of the rights guaranteed by the 1961 Charter.
+Oral observations
+107. At the hearing the GSEE pointed out that the fiscal adjustment programme
+defined by Memoranda I and II is based on the hypothesis that reducing public
+spending would lead to an increase in private investment and that reducing the unit
+cost of labour would improve companies’ competitiveness, notably as concerns
+exports. However, this hypothesis disregards the pre-existing economic structure and
+therefore cannot produce the expected results. On the other hand, minimum salaries
+set at below the poverty line, the increase in unemployment and the reduction in the
+unit cost of labour resulted in 22% of the population living below the poverty line in
+- 35 -
+2015. The lack of purchasing power, which has reduced demand in an economy
+structured around the internal market, also explains the high number of bankruptcies.
+108. The GSEE also argued that, even if the measures were temporary according
+to Memoranda I and II, the breach of social rights by the legislation which was
+adopted pursuant to these texts persists. Moreover, the legislation challenged in this
+complaint comes on top of the pre-existing measures, which have already been
+found to breach Articles 4§4, 7§7, 10§2, 12§3 and 4§1 of the 1961 Charter in the
+light of the non-discrimination clause contained in the Preamble (GENOP-DEI and
+ADEDY v. Greece, Complaint No. 65/2011, op. cit. ; GENOP-DEI and ADEDY v.
+Greece, Complaint No. 66/2011, op. cit.; IKA-ETAM v. Greece, Complaint
+No. 76/2012, op. cit.; POPS v. Greece, Complaint No. 77/2012, op. cit.; I.S.A.P. v.
+Greece, Complaint No. 78/2012, op. cit.; POS–DEI v. Greece, Complaint
+No. 79/2012, op. cit.; ATE v. Greece, Complaint No. 80/2012, op. cit.).
+109. The GSEE stressed the fact that there is absolutely no framework for
+protecting employment and lamented the deactivation of the public employment
+administration and of social dialogue. During the renegotiation provided for by
+Memorandum III, it hopes to succeed in smoothing working relations, ruling out the
+regulation of employment solely through the work contract, restoring social dialogue,
+and re-determining, through collective bargaining, wages which ensure a decent
+standard of living.
+Supplementary written information submitted after the hearing
+110. In the supplementary written information, the GSEE reiterates and explicates
+its allegations responding to the written questions sent to the parties prior to the
+hearing and providing additional and up-dated information on the impact of the
+reforms on the economy, on employment and on living conditions of the population,
+including on the basis of statistical information from Eurostat. It also provides a
+compilation of findings of European and international institutions on the state of
+fundamental labour rights implementation in Greece.
+111. As regards labour market developments, the GSEE notes marginal
+improvements with the unemployment rate declining from 24.9% in June 2015 to
+23.4% in June 2016. By age category the 15-24 years age category is the most
+affected with an unemployment rate of 49.1% while the long-term unemployed
+account for 72.2% of all unemployed. According to a study quoted by the GSEE the
+marginal reduction of overall unemployment was achieved through creation of
+temporary or part-time employment, since full-time employment is still declining.
+112. The GSEE provides data on average annual wages which have declined by
+22.7% since 2010, while the minimum wage which was already below the poverty
+threshold in 2004 before the crisis is now significantly below that threshold.
+According to Eurostat Greece has recorded the highest increase among EU member
+states in the at-risk-of-poverty rate during the period 2008-2015 (from 28.1% in 2008
+to 35.7% in 2015). The amount of four-person households facing the risk of poverty
+increased by 31% between 2010 and 2012. The GSEE also states, again quoting
+Eurostat, that income inequality has increased considerably since 2011 with the Gini
+- 36 -
+coefficient of equivalised disposable income before social transfers reaching 0.607 in
+2015.
+113. With respect to the further reduction of the minimum wage for workers under
+the age of 25 years introduced by Council of Ministers Act No. 6/2012, the GSEE
+considers that it entails discrimination in employment contrary to the Charter and
+notably to its Article 1§2.
+114. In conclusion, the GSEE states that the legislative measures taken under the
+Memoranda have resulted in a deterioration of all economic and social indicators,
+including massive shut-downs of enterprises, monstrous unemployment and
+pauperisation of Greek citizens. Moreover, the measures whose nature is permanent
+and irreversible have been adopted without any assessment of their social impact.
+According to the GSEE this constitutes a flagrant breach of the Charter, including its
+Articles 1§1 and 1§2.
+2. The respondent Government
+Written submissions
+115. The Government in its written submissions does not address the allegations
+concerning the specific Charter provisions invoked by the complainant, including
+Articles 1§1 and 1§2. Instead it observes that the Greek economy is still suffering
+from the devastating effects of harsh neoliberal policies, which have created
+immense levels of unemployment and poverty while failing to promote sustainable
+and inclusive growth.
+116. The Government further states that it has made enormous efforts to replace
+the austerity programmes with expansionary economic policies and to distribute fairly
+the financial burden across the social spectrum. It has also endeavoured to halt the
+systematic deregulation of the labour market, including the deterioration of the
+bargaining position of employees at both collective and individual levels and to
+remedy the ongoing humanitarian crisis. Finally, the Government underlines its
+determination to respect its international obligations, such as those arising from the
+European Social Charter.
+Oral observations
+117. At the hearing the Government stressed the fact that the first law which was
+enacted by the current legislature introduced a pre-paid card for access to foodstuffs;
+free basic healthcare; connection to mains electricity for 350 000 households; and
+universal medical coverage for 1,500,000 persons. With regard to Memoranda I and
+II, it is trying to counter the harmful effects by introducing a scheme for a new lump
+sum retirement benefit set at 60% of the median income. This legislation, which was
+preceded by a social impact assessment, should enable a number of unemployed
+persons and workers employed on an atypical basis to receive a pension. However,
+its entry into force requires the agreement of the institutional creditors pursuant to
+Memorandum III.
+- 37 -
+118. The Government also claimed that the material conditions under which
+Memoranda I and II were negotiated with the institutional creditors amount to
+coercion exerted by threats or the use of force within the meaning of Article 52 of the
+Vienna Convention on the Law of Treaties. Despite these constraints, Greece
+accepted Articles 5 and 6 of the Revised European Social Charter on 18 March 2016
+and secured a debate on the disputed legislation at the level of the Council of EU
+Employment Ministers (not just the Council of Finance Ministers of the Eurogroup)
+and the renegotiation of the adjustment measures. Memorandum III provides for a
+renegotiation on the basis of the recommendations made by the Expert Group for the
+Review of Greek Labour Market Institutions, published on 27 September 2016 (see
+also below). To that end, the Government calls for a definition of the lawfulness
+threshold, in the light of the 1961 Charter, beyond which practices are not negotiable.
+119. The Government further indicated that it asked the social partners to draw up
+a single joint declaration, adopted in the summer of 2015, which inter alia
+emphasised the fact that collective bargaining and social dialogue are essential.
+According to the Government, as the current situation is openly in breach of Articles
+5 and 6 of the Charter, abiding by them must be included in the renegotiation, and
+the complaint must also be examined in the light of these provisions.
+120. The Government pointed out that although the EU Court of Justice (CJEU)
+initially considered that Memoranda I and II were public international law instruments,
+it henceforth recognises the applicability of Community law to Memorandum III and to
+the European Stability Mechanism (ESM).
+121. The Government called for an end to the growth in inequalities, to the
+dismantling of the European social model safeguarded by the 1961 Charter and the
+Charter of Fundamental Rights enshrined in Article 151 of the TFEU, as well as the
+principles of the welfare state. Lastly, it pleaded for the defence of a Europe in which
+democracy and social cohesion are not given over to market forces. It expressed its
+conviction that the decision handed down will reflect the face of Europe to come.
+Supplementary written information submitted after the hearing
+122. The Government provided the full text of the intervention made at the hearing
+as well as the report of the Expert Group for the Review of Greek Labour Market
+Institutions. The Expert Group had been set up pursuant to Memorandum III to
+review a number of existing labour market frameworks, including collective dismissal,
+industrial action and collective bargaining, taking into account best practices
+internationally and in Europe. The report contains several recommendations in the
+above-mentioned areas.
+123. In addition, the Government provides information on a joint declaration made
+by GSEE, the Hellenic Federation of Enterprises (SEV), the Hellenic Confederation
+of Professionals, Craftsmen & Merchants (GSEVEE), the Hellenic Confederation of
+Commerce and Entrepreneurship (ESEE) and the Unions of Tourism Enterprises
+(SETE) dated 19 July 2016. The declaration states, inter alia, that there can be no
+- 38 -
+question of reducing the minimum wage or of abolishing the 13th and 14th salaries
+and it stresses the need for social dialogue with the minimum legal wage to be
+agreed under the National General Collective Agreement and with general and
+universal application (erga omnes) to all employees.
+B – Assessment of the Committee
+1. As regards the alleged violation of Article 1§1 of the 1961 Charter
+124. The Committee notes that a violation of Article 1§1 of the 1961 Charter is
+alleged to result from a series of legislative adjustment measures, in particular the
+following laws:
+- Act No. 4024/2011 (Section 31, paragraphs 1 to 9 and Section 37, paragraphs
+1, 5 and 6);
+- Council of Ministers Act No. 6/2012 (Section 1, paragraphs 1 to 3; Section 2,
+paragraphs 2, 3 and 5; Section 5, paragraphs 1 and 2);
+- Act No. 4093/2012 (Section IA, paragraph CI, subparagraph 12; Section IA,
+paragraph IA, subparagraph 11, indents 1 to 4);
+- Act No. 4254/2014 (Section IA, subparagraph IA.4, indents 1 to 4).
+125. The Committee recalls that Article 1§1 is concerned with the achievement and
+maintenance of as high and stable a level of employment as possible, with a view to
+the attainment of full employment. For this purpose States must adopt and follow an
+economic policy which is conducive to creating and preserving jobs and they must
+take adequate measures to assist the unemployed in finding and/or qualifying for a
+job. The efforts made by States to reach the goal of full employment must be
+adequate in the light of the national economic situation and the level of
+unemployment.
+126. On the other hand, Article 1§1 as interpreted by the Committee is not
+concerned with collective bargaining frameworks, arbitration, information and
+consultation in the enterprise, working time regimes, remuneration levels and other
+forms of protection afforded by labour and/or social security law (see, mutatis
+mutandis, GENOP-DEI and ADEDY v. Greece, Complaint No. 66/2011, op. cit., §20).
+Unless they have a direct and demonstrable impact on the attainment of full
+employment such forms of protection are more appropriately examined and
+assessed under other specific provisions of the Charter.
+127. While it is undisputed that high and stable employment has not been achieved
+and maintained in Greece – on the contrary unemployment has reached dramatic
+levels since 2008 significantly impacting the living standard of the population – the
+Committee does not consider it demonstrated that the specific legislative measures
+invoked by the complainant constitute the direct cause of the employment and
+unemployment situation in Greece and that this situation is not the result of other
+factors. In other words, taken by themselves the invoked measures do not
+necessarily rule out the attainment of full employment, although they might violate
+against other provisions of the Charter.
+- 39 -
+128. The Committee recalls that in the context of the reporting procedure in its
+assessment of the application of Article 1§1 by Greece it concluded that the situation
+was not in conformity with Article 1§1 of the 1961 Charter on the ground that the
+employment policy during the reference period (2011-2014) had not been adequate
+in combatting unemployment and promoting job creation (Conclusions XXI-1 (2016),
+Greece, Article 1§1). However, this assessment made in the context of the reporting
+procedure does not suffice to show that the measures invoked before the Committee
+in the present complaint are the cause of the situation.
+129. In view of the above, the Committee holds that the invoked legislative
+measures do not violate Article 1§1 of the 1961 Charter.
+2. As regards the alleged violation of Article 1§2 of the 1961 Charter
+130. The Committee notes that a violation of Article 1§2 of the 1961 Charter is
+alleged to result from a series of legislative adjustment measures, in particular the
+following laws:
+- Act No. 4024/2011 (Section 31, paragraphs 1 to 9 and Section 37, paragraphs
+1, 5 and 6);
+- Council of Ministers Act No. 6/2012 (Section 1, paragraphs 1 to 3; Section 2,
+paragraphs 2, 3 and 5; Section 5, paragraphs 1 and 2);
+- Act No. 4093/2012 (Section IA, paragraph CI, subparagraph 12; Section IA,
+paragraph IA, subparagraph 11, indents 1 to 4);
+- Act No. 4254/2014 (Section IA, subparagraph IA.4, indents 1 to 4);
+131. The Committee recalls that Article 1§2 covers three different issue areas:
+firstly the prohibition of all forms of discrimination in employment, secondly the
+prohibition of forced labour and thirdly the prohibition of any practice that might
+interfere with workers’ right to earn their living in an occupation freely entered upon
+(Conclusions II (1971), Statement of interpretation on Article 1§2 and Conclusions
+XVI-1 (2002), Statement of interpretation on Article 1§2).
+132. Having regard to the arguments adduced by the complainant which pertain to
+matters such as collective bargaining frameworks, arbitration, information and
+consultation in the enterprise, working time regimes, remuneration levels and other
+forms of protection afforded by labour and/or social security law, the Committee
+considers that the only measure which is relevant to Article 1§2 is the reduction of
+the minimum wage of workers under 25 years following from the provisions of the
+Council of Ministers Act No. 6/2012 as this measure gives rise to an issue of
+discrimination on grounds of age.
+133. In this respect the Committee recalls that the discriminatory acts and
+provisions prohibited by Article 1§2 are ones that may occur in connection with
+recruitment or with employment conditions, including remuneration, training,
+promotion, transfer and dismissal or other detrimental action (Conclusions XVI-1,
+Austria). Article 1§2 requires States to prohibit any discrimination in employment,
+inter alia on grounds of sex, race, ethnic origin, religion, disability, age, sexual
+orientation and political opinion.
+- 40 -
+134. The Committee therefore considers that the measure providing for the
+payment of a lower minimum wage to workers below the age of 25 must be
+examined from the perspective of Article 1§2 of the 1961 Charter.
+135. For this purpose, the Committee refers to its decision in GENOP-DEI and
+ADEDY v. Greece, Complaint No. 66/2011, op. cit., where the situation was
+examined only from the angle of Article 4§1 and reiterates that while the less
+favourable treatment of younger workers at issue may be designed to give effect to a
+legitimate aim of employment policy, namely to integrate younger workers into the
+labour market in a time of serious economic crisis, the extent of the reduction in the
+minimum wage, and the manner in which it is applied to all workers under the age of
+25, is disproportionate even when taking into account the particular economic
+circumstances in question (GENOP-DEI and ADEDY v. Greece, Complaint No.
+66/2011, op. cit., §68). For the same reasons, the Committee finds that the invoked
+measure is incompatible with Article 1§2 of the 1961 Charter.
+136. The Committee notes that it examined the follow-up given to the above-
+mentioned decision in Findings 2015 in which it concluded that the situation had not
+yet been brought into conformity (Findings 2015, Greece, published in January
+2016).
+137. It is not disputed by the Government that the situation persists.
+138. For these reasons, the Committee holds that there is a violation of Article 1§2
+of the 1961 Charter.
+ALLEGED VIOLATION OF ARTICLE 2§§1 AND 5 OF THE 1961 CHARTER
+139. Article 2 of the 1961 Charter reads as follows:
+Article 2 – The right to just conditions of work
+Part I: “All workers have the right to just conditions of work.”
+Part II: “With a view to ensuring the effective exercise of the right to just conditions of work, the
+Contracting Parties undertake:
+1. to provide for reasonable daily and weekly working hours, the working week to be
+progressively reduced to the extent that the increase of productivity and other relevant
+factors permit;
+[…]
+5. to ensure a weekly rest period which shall, as far as possible, coincide with the day
+recognised by tradition or custom in the country or region concerned as a day of rest.“
+- 41 -
+A – Arguments of the parties
+1. The complainant organisation
+Written observations
+140. Firstly, the GSEE reiterates that the mechanisms introduced by the
+aforementioned provisions (Sections 31 and 37 of Act No. 4024/2011; Sections 1 to 5
+of Council of Ministers Act No. 6/2012; Section IA, paragraph IA, subparagraph 11 of
+Act No. 4093/2012) have also had the effect of destroying the existing regulations
+concerning working conditions, that was based mainly on the collective agreements
+and arbitration awards in force. The abolition of these instruments, combined with an
+increase in the number of company agreements signed under the conditions
+described above, has therefore resulted in the regulation of working conditions being
+shifted to the level of the company or even the individual worker, where the employer
+enjoys a dominant position. In the GSEE’s view, these mechanisms allow employers
+to downgrade working conditions, yet without boosting companies’ competitiveness.
+They have produced the opposite effect and led to an economic slowdown, thereby
+increasing unemployment, particularly among young workers, and destroying their
+prospects of finding a decent job. Consequently, the aforementioned provisions are
+in breach of Article 2 of the 1961 Charter.
+141. Secondly, the GSEE considers that the same applies to the amendments
+made to Act No. 4052/2012 by Act No. 4254/2014 aimed at facilitating the use of
+temporary employment.
+142. Thirdly, the GSEE states that Section IA, paragraphs 10 and 14 of Act
+No. 4093/2012 makes particularly serious changes to the current arrangements for
+working time:
+- by removing the link between businesses’ opening hours and staff’s working
+hours;
+- by extending to staff in the retail sector the option of moving away from the
+five-day working week by means of weekly working time arrangements
+provided for by the collective agreements;
+- by reducing the minimum daily rest period from 12 to 11 hours;
+- by providing employers with the option, in the case of excessive workloads, to
+make staff take part of their annual leave (10 calendar days for those working
+five days a week and 12 calendar days for those working six days a week) at
+another date.
+143. The GSEE alleges that abolishing the five-day working week is in breach of
+Article 5 of Council Directive 93/104/EC of 23 November 1993 concerning certain
+aspects of the organisation of working time, as amended by Directive 2000/34/EC of
+22 June 2000 of the European Parliament and of the Council. Furthermore, reducing
+the rest period to 11 hours significantly undermines the protection of workers, whose
+health and safety are made vulnerable, and this, combined with the weekly pattern of
+working time arrangements, has resulted in increased work intensity. Consequently,
+the aforementioned provisions are contrary to Article 2 of the 1961 Charter.
+- 42 -
+144. Fourthly, the GSEE reiterates on a general basis that the aforementioned
+measures are neither necessary, nor effective, as well as being disproportionate with
+regard to the goal pursued. Consequently, the restrictions or limitations which these
+measures impose on the rights guaranteed by the 1961 Charter do not meet the
+requirements set out in Article 31 of the 1961 Charter.
+145. The GSEE indicates in its response to the Government’s submissions that,
+under Memorandum III, Section 72, paragraph 1 of Act No. 4331/2015, which
+extended the validity of expired collective agreements or arbitration awards by six
+months, has been repealed by Act No. 4336/2015. In the GSEE’s view, the changes
+planned in application of Memorandum III will exacerbate rather than eliminate the
+violation of the rights guaranteed by the 1961 Charter.
+Oral observations
+146. At the hearing the GSEE listed the reasons why, in its opinion, the fiscal
+adjustment programme, as defined in Memoranda I and II, is doomed to fail. It also
+claimed that even if the measures are taken on a temporary basis according to these
+Memoranda, the violation of social rights by the legislation adopted in accordance
+with these texts subsists and comes on top of the violation of the 1961 Charter
+through the pre-existing measures, which has already been recognised.
+Supplementary written information submitted after the hearing
+147. The GSEE emphasises that the legislative changes brought about by Act
+No. 4093/2012 violate Article 2 of the 1961 Charter both separately and by virtue of
+their cumulative result. The fragmentation and stretching of working hours and the
+possibility of deviating from the five-day working week within a short time-span
+produce knock-on effects on working conditions resulting in displacement, less free
+time and labour intensification with consequences for the health and safety of
+workers. In particular, these working-time related measures should be seen in the
+context of wage reductions, the disintegration of the collective bargaining system, the
+skyrocketing unemployment, precarious employment and resulting poverty.
+2. The respondent Government
+Written submissions
+148. The Government in its written submissions does not address the allegations
+concerning the specific Charter provisions invoked by the complainant, including
+Article 2§§1 and 5. The Government’s arguments are presented above (see §§ 115-
+123).
+Oral observations
+149. During the hearing the Government did not make any specific observations
+relating to Article 2 of the 1961 Charter.
+- 43 -
+Supplementary written information submitted after the hearing
+150. The Government did not provide any supplementary information relating to
+Article 2 of the 1961 Charter.
+B – Assessment of the Committee
+1. As regards the alleged violation of Article 2§1 of the 1961 Charter
+151. The Committee notes that a violation of Article 2§1 of the 1961 Charter is
+alleged to result from a series of legislative adjustment measures, in particular the
+following laws:
+- Act No. 4024/2011 (Section 31, paragraphs 1 to 9 and Section 37, paragraphs
+1, 5 and 6);
+- Council of Ministers Act No. 6/2012 (Section 1, paragraphs 1 to 3; Section 2,
+paragraphs 2, 3 and 5; Section 5, paragraphs 1 and 2);
+- Act No. 4093/2012 (Section IA, paragraph IA, subparagraph 10 a) and b), sub,
+and subparagraph 14, indents 1 to 3);
+152. In order to be deemed to be in conformity with the 1961 Charter, legislation or
+regulations relating to hours of work must satisfy three criteria:
+- prevent daily or weekly working hours from being unreasonable;
+- be established by a legal framework providing for adequate safeguards;
+- provide for reference periods of a reasonable duration for the calculation
+of the average working time.
+153. The Committee observes that Section IA, paragraph 1A, paragraphs 10 and
+14 of Act No. 4093/2012 provides for the right to a daily rest period of 11 hours.
+There are no exceptions to this limit. Therefore, whatever the circumstances, for any
+of the days worked during the year, the employees concerned will not be required to
+work more than 13 hours per day. The daily limit thus laid down is in conformity with
+Article 2§1 of the 1961 Charter.
+154. It observes, moreover, that if the abolition of the rules relating to the 5-day
+week is not in itself contrary to Article 2§1, no rule sets an upper limit on weekly
+hours of work nor is a minimum weekly rest period provided for. The Committee
+acknowledges in this respect that Greece has transposed the EU working time
+directive (Directive 2003/88/EC of the European Parliament and of the Council of 4
+November 2003 concerning certain aspects of the organisation of working time)
+providing for an upper limit of 48 hours per week including overtime on average
+calculated over a four-month reference period. However, this rule does not preclude
+working time longer than 48 hours in individual weeks during the reference period. It
+follows that even assuming that a weekly rest day is systematically granted, the
+employees concerned could be required to work up to 78 hours per week. The
+Committee considers that such a period is clearly too long to qualify as reasonable
+within the meaning of Article 2§1 of the 1961 Charter (see Confédération générale du
+- 44 -
+travail (CGT) v. France, Complaint No. 55/2009, decision on the merits of 23 June
+2010).
+155. The Committee notes that the above finding is supported by data from the
+Organization for Economic Co-operation and Development (OECD) which highlight
+the unsuitability of anti-crisis measures which target only the intensification of work
+without concern for the multitude of other factors that determine labour productivity
+(training of workers, respect for private and family life, the psychological health of the
+persons concerned, wage rewards, etc.), which according to this source remains very
+low.
+156. In effect, according to statistics compiled by the OECD (see
+https://stats.oecd.org/Index.aspx?DataSetCode=ANHRS), in 2015 Greek employees
+were at the top of the list with respect to average hours worked at pan- European
+level (2,042 hours yearly) followed by employees in Russia (1,978 hours yearly),
+Poland (1,963 hours yearly), Latvia (1,893 hours yearly) and Iceland (1,880 hours
+yearly). There was a significant gap between Greek employees and their
+counterparts in the developed countries of the European area, notably German
+employees (1,371 hours yearly) followed by Dutch employees (1,419 hours yearly),
+Norwegian employees (1,424 hours yearly), Danish employees (1,457 hours yearly),
+French employees (1,482 hours yearly) and Belgian employees (1,541 hours yearly).
+There was a considerable gap separating Greek employees from the employees of
+the EU member states which have been hit hard by the effects of the economic and
+financial crisis (Spain: 1,691 hours yearly, Italy: 1,725 hours yearly, Portugal: 1,868
+hours yearly).
+157. In order to be considered to be in conformity with the Charter, the maximum
+duration of work must also operate within a precise legal framework which clearly
+delimits the scope left to employers and employees to modify, by collective
+agreement, working time.
+158. In the present case, the law itself does not define the scope available to the
+negotiating parties. Moreover, the national collective agreements which alone
+determined the arrangements in this field have been terminated in application, inter
+alia, of Council of Ministers Act No. 6/2012. It is not foreseen that the agreements
+that will henceforth be concluded for a company or directly between the employee
+and the employer to determine the working conditions will have to respect a
+maximum weekly working time. In addition, there are no specific guarantees relating
+to the application of these agreements.
+159. The Committee considers that the legal framework does not clearly define the
+scope left to collective and individual negotiations and consequently does not offer
+sufficient guarantees for compliance with Article 2§1.
+160. The Committee accordingly holds that the situation of employees with respect
+to working time is in violation of Article 2§1 of the 1961 Charter on account of the
+excessive length of weekly work authorized and the lack of sufficient collective
+bargaining guarantees.
+- 45 -
+2. As regards the alleged violation of Article 2§5 of the 1961 Charter
+161. The Committee notes that a violation of Article 2§5 of the 1961 Charter is
+alleged to result from a series of legislative adjustment measures, in particular the
+following laws:
+- Act No. 4024/2011 (Section 31, paragraphs 1 to 9 and Section 37, paragraphs
+1, 5 and 6);
+- Council of Ministers Act No. 6/2012 (Section 1, paragraphs 1 to 3; Section 2,
+paragraphs 2, 3 and 5; Section 5, paragraphs 1 and 2);
+- Act No. 4093/2012 (Section IA, paragraph CI, subparagraph 12; Section IA,
+paragraph IA, subparagraph 10 a) and b), subparagraph 11, indents 1 to 4,
+and subparagraph 14, indents 1 to 3);
+- Act No. 4254/2014 (Section IA, subparagraph IA.4, indents 1 to 4).
+162. The Committee notes that the legislation challenged by the GSEE has the
+effect, on the one hand, of authorising derogations from the previous rules providing
+for the 5-day week and, on the other hand, of terminating the general collective
+agreements by which the rules on working conditions were determined in order to
+replace them by company agreements. It recalls that Article 2§5 guarantees
+employees the right to a weekly rest period of at least one day which can be carried
+over to the following week only to the extent that a minimum of two days’ rest is
+granted per period of twelve days of consecutive work.
+163. The Committee observes that the new rules on working time introduced in
+particular by Section 14 of Act No. 4093/2012, while no longer imposing a 5-day
+week, do not provide for exceeding a weekly working time of 6 days. The GSEE in its
+observations and in the supplementary information communicated to the Committee
+limits itself to highlighting the negative effect of these rules for employees, including
+in terms of risks to their health, which the possibility of employers to derogate from
+maximum weekly working time by company agreement, may have. However, it
+provides no evidence to show that the right to weekly rest is effectively violated by
+these new rules.
+164. On the basis of the information at its disposal, the Committee holds that there
+is no violation of Article 2§5.
+ALLEGED VIOLATION OF ARTICLE 4§§1 AND 4 OF THE 1961 CHARTER
+165. Article 4 of the 1961 Charter reads as follows :
+Article 4 – The right to a fair remuneration
+Part I: “All workers have the right to a fair remuneration sufficient for a decent standard of living
+for themselves and their families.”
+Part II: “With a view to ensuring the effective exercise of the right to a fair remuneration, the
+Contracting Parties undertake:
+1. to recognise the right of workers to a remuneration such as will give them and their
+families a decent standard of living;
+- 46 -
+[…]
+4. to recognise the right of all workers to a reasonable period of notice for termination of
+employment;
+[…]
+The exercise of these rights shall be achieved by freely concluded collective agreements, by
+statutory wage-fixing machinery, or by other means appropriate to national conditions.”
+A – Arguments of the parties
+1. The complainant organisation
+Written observations
+166. Firstly, the GSEE reiterates that the mechanisms introduced by the
+aforementioned provisions (Sections 31 and 37 of Act No. 4024/2011; Sections 1 to 5
+of Council of Ministers Act No. 6/2012; Section IA, paragraph IA, subparagraph 11 of
+Act No. 4093/2012) have also had the effect of dismantling the existing regulations
+concerning pay, that was based mainly on the collective agreements and arbitration
+awards in force. In particular, Act No. 4024/2011 extends the public sector pay
+scheme to staff working in public establishments and enterprises in the broad sense
+of the term (Section 31, paragraph 1), and sets a cap on remuneration excluding
+allowances of €1,900 or 65% of the average per capita labour cost on 31 December
+2009 (Section 31, paragraph 4). In the private sector, the abolition of the collective
+agreements and arbitration awards in force, combined with an increase in the
+number of company agreements signed under the conditions described above, has
+therefore resulted in the regulation of pay being shifted to the level of the company or
+even the individual worker, where the employer enjoys a dominant position. In the
+GSEE’s view, these mechanisms have allowed employers to make the terms of pay
+worse, yet without boosting companies’ competitiveness. They have produced the
+opposite effect and led to competition based on labour costs, thereby increasing
+unemployment, particularly among young workers, and destroying their prospects of
+finding a decent job. Consequently, the aforementioned provisions are in breach of
+Article 4 of the 1961 Charter.
+167. The GSEE indicates that, in terms of offering sufficient pay to provide workers
+and their families with a decent standard of living, guaranteed by Article 4§1 of the
+1961 Charter, the wages determined in this way do not meet the accepted limit for a
+decent standard of living:
+- the reduction in the minimum wage set by the National General Collective
+Agreement (EGSEE), amounting to 22% of the level as of 1 January 2012 and
+to 32% of that level for workers under the age of 25 (Section 1 of the
+aforementioned Council of Ministers Act), does not meet the accepted limit for
+a decent standard of living. According to the GSEE, the minimum wages
+determined in this way disregard Decision No. 668/2012 of the Council of
+State, which provided with regard to the measures adopted under
+Memorandum I that Article 2§1 of the Greek Constitution imposes limits in
+terms of respect for and the protection of human dignity, which neither
+Parliament nor regulatory authorities may ignore;
+- 47 -
+- the statutory minimum wage applicable from 1 April 2013 (Section IA,
+paragraph IA, subparagraph 11 of Act No. 4093/2012) is lower than the
+accepted limit for a decent standard of living;
+- increases in the statutory minimum wage based on years of service acquired
+after 14 February 2012 are frozen (Section IA, paragraph IA, subparagraph 11
+of Act No. 4093/2012) until the unemployment rate drops below 10%;
+- with regard to unregulated wages, although the clauses relating to the basic
+wages and allowances (seniority allowance, child benefit, study grant or
+dangerous work allowance) are not affected by the ending of the inclusion in
+employment contracts of the provisions of expired collective agreements and
+arbitration awards (Section 2 of the aforementioned Council of Ministers Act),
+the abolition of the collective agreements and arbitration awards in force and
+the fact that company agreements are taking precedence over new branch
+collective agreements (Section 37 of Act No. 4024/2011), the exclusion of pay
+from the scope of general national collective agreements and the restriction of
+clauses relating to pay to workers employed by companies affiliated to an
+organisation of signatory employers (Section IA, paragraph IA,
+subparagraph 11 of Act No. 4093/2012) all shift the setting of pay to the new
+branch collective agreements and company agreements which, according to
+the GSEE, overwhelmingly provide for wage cuts to levels at least partially
+lower than the accepted limit for a decent standard of living;
+- the consequences of these reductions in pay have a particularly adverse
+impact on workers due to the accompanying rise in social contributions and
+taxes.
+168. In addition, Section IA, subparagraph IA.7 of Act No. 4254/2014 introduces a
+reduced increase (5% every three years, up to a ceiling of 15% after nine years) in
+the minimum wage for employees over the age of 25 who have been long-term
+unemployed. According to the GSEE, this measure reduces the minimum wage for
+this category of workers, causes discrimination against them based on their age and
+triggers competition among employees over the age of 25 based on wage dumping.
+169. Furthermore, the reduction in the minimum wage for workers under the age of
+25, set by the EGSEE, amounting to 32% compared to the level as of 1 January
+2012, comes on top of the 20% or so reduction in the minimum wage for young
+workers brought into force by previous legislation. In the GSEE’s view, this measure
+is contrary to the principle of equal pay, as it could not be justified as being in the
+general interest to impose measures giving rise to unfair treatment in terms of pay,
+with the aim of increasing young workers’ prospects of finding a job. This measure
+may also only be justified objectively if it pursues a legitimate objective of providing
+protection and does not reduce the minimum level of protection guaranteed by law,
+whereas it introduces discrimination based on age without any link to the type of job
+or the quality or quantity of work performed. Finally, due to the general drop in wages
+and the widespread practice of offering flexible jobs, this measure has resulted
+- 48 -
+neither in a reduction in unemployment nor in an improvement in the job situation for
+young workers. Its application to workers aged between 15 and 18 employed on
+apprenticeship contracts defined by Section 74, paragraph 9 of Act No. 3863/2010
+has made this group of young workers particularly vulnerable to economic
+exploitation in the absence of compensatory guarantees and protection measures.
+170. There has also been a failure to remedy the breach of Article 4§1 of the 1961
+Charter found on the ground that Section 1 of the aforementioned Council of
+Ministers Act provides for the payment of a minimum wage to all workers under the
+age of 25 which is below the poverty threshold (GENOP-DEI and ADEDY v. Greece,
+Complaint No. 66/2011, op. cit., §§57-65). In light of the non-discrimination clause
+contained in the Preamble to the 1961 Charter, this measure is also a form of age
+discrimination because the size of the reduction in the minimum wage and the
+manner in which it has been applied to all workers under the age of 25 is
+disproportionate, even with regard to the particular economic circumstances in
+question (ibid, §§66-70).
+171. The GSEE also submits, with regard to the right to a reasonable period of
+notice for termination of employment, guaranteed by Article 4§4 of the 1961 Charter,
+that Section 17, paragraph 5 a) of Act No. 3899/2010 provides for a trial period of
+12 months during which open-ended contracts may be terminated at any time without
+any reasons being given. The GSEE believes that the trial period in this provision is
+excessive and allows employers to bypass the regulations concerning notice of
+dismissal set out in Section IA, paragraph IA, subparagraph 12 of Act No. 4093/2012
+by resorting to a succession of open-ended contracts terminated during the trial
+period.
+172. There has also been a failure to remedy the breach of Article 4§4 of the 1961
+Charter by this provision (GENOP-DEI and ADEDY v. Greece, Complaint
+No. 65/2011, op. cit., §§25-28).
+173. Furthermore, Section IA, paragraph IA, subparagraph 12 of Act No. 4093/2012
+amends the period of notice applicable to the termination of employment in the case
+of employees on open-ended contracts:
+- by restricting the maximum period of notice to four months instead of
+six;
+- by granting a redundancy payment of two to 12 months’ wages for 16
+years’ service;
+- by granting an additional redundancy payment ranging from one to 12
+months’ wages for employees with 17 to 28 years’ service at the time
+when the act came into force, based on the wage paid and up to a
+ceiling of €2,000 during the final month of full-time employment.
+174. Combined with the reduced redundancy payments, the shortened notice
+periods are, in the GSEE’s view, inadequate with regard to Article 4§4 of the 1961
+Charter. Calculating redundancy payments on the basis of the wage paid during the
+final month of full-time employment, combined with a general reduction in wages on
+the job market, has had the effect of dividing the amount of these payments by five in
+relation to what they amounted to under the terms of the previous legislation. As a
+- 49 -
+result of the high rate of unemployment and the decrease in unemployment benefits,
+the risk of termination of employment is, in practical terms, shifted to employees,
+thereby undermining the purpose of the notice period, which is to ensure that they
+have some means of subsistence in case of loss of employment.
+175. The GSEE also believes that introducing an additional allowance creates
+discrimination among employees based on the date of recruitment, to the detriment
+of those with 16 years’ service or less at the time when Act No. 4093/2012 came into
+force.
+176. Secondly, the GSEE reiterates that the aforementioned measures are neither
+necessary on a general basis, nor effective, as well as being disproportionate with
+regard to the goal pursued. Consequently, the restrictions or limitations which these
+measures impose on the rights guaranteed by the 1961 Charter do not meet the
+requirements set out in Article 31 of the 1961 Charter.
+177. The GSEE indicates in its response to the Government’s submissions that,
+under Memorandum III, the changes planned in application of Memorandum III will
+exacerbate rather than eliminate the violation of the rights guaranteed by the 1961
+Charter.
+Oral observations
+178. At the hearing the GSEE listed the reasons why, in its opinion, the fiscal
+adjustment programme, as defined in Memoranda I and II, is doomed to fail. It also
+claimed that even if the measures are taken on a temporary basis according to these
+Memoranda, the violation of social rights by the legislation adopted in accordance
+with these texts subsists and comes on top of the violation of the 1961 Charter
+through the pre-existing measures, which has already been recognised.
+Supplementary written information submitted after the hearing
+179. The GSEE provided information on the annual average wage as well as on the
+monthly minimum wage, both nominally and at constant 2010 prices. The average
+annual wage amounted to € 17,462 in 2015 while the monthly minimum wage
+amounted to € 683.76 in 2015 (a level which includes Christmas, Easter and summer
+vacation bonuses adding up to two months additional wages and which remained
+unchanged in the first two quarters of 2016). According to the Kaitz Index quoted by
+the GSEE the minimum wage falls under the poverty threshold (the index value in
+2014 was 0.46 with the poverty threshold value being set at 0.50).
+180. GSEE states that the statutory gross monthly minimum wage stands at €
+586.08 in 2016 and the minimum wage for workers aged under 25 years at € 510.95.
+The GSEE reiterates that the reduced minimum wage for workers under 25 years in
+addition to being of an unfair level is also discriminatory on grounds of age. The
+GSEE points out that Greece is the only EU country in which the statutory minimum
+wage has been drastically cut during the crisis period and it notes that the minimum
+wage in Greece is now lower than that of Spain, Malta and Slovenia, it is
+approximately equal to that of Poland and the gap to the minimum wages of
+Hungary, Croatia and Slovakia has been bridged significantly.
+- 50 -
+2. The respondent Government
+Written submissions
+181. The Government in its written submissions does not address the allegations
+concerning the specific Charter provisions invoked by the complainant, including
+Article 4§§1 and 4. The Government’s arguments are presented above (see §§ 115-
+123).
+Oral observations
+182. During the hearing the Government did not make any specific observations
+relating to Article 4 of the 1961 Charter.
+Supplementary written information submitted after the hearing
+183. The report of the Expert Group for the Review of Greek Labour Market
+Institutions submitted by the Government as supplementary information in its
+Recommendation 6 recommends that the youth sub-minimum wage be replaced by a
+sub-minimum experience rate of 90% (of the minimum wage) in the first year of work
+and 95% in the second year with apprentices and students in internships of up to
+three months to be exempted. This would entail an increase of the youth minimum
+wage from the current € 510.95 per month to € 527.40 in the first year of work and to
+€ 556.78 in the second year.
+184. The Expert Group refers to the Committee’s decision in GENOP-DEI and
+ADEDY v. Greece, Complaint No. 66/2011, op. cit., regarding Article 4§1 of the 1961
+Charter and states that the social partners will have to bear in mind that Article 4§1 of
+the 1961 Charter has to be respected even in defining the wages of inexperienced
+workers.
+B – Assessment of the Committee
+1. As regards the alleged violation of Article 4§1 of the 1961 Charter
+185. The Committee notes that a violation of Article 4§1 of the 1961 Charter is
+alleged to result from a series of legislative adjustment measures, in particular the
+following laws:
+- Act No. 4024/2011 (Section 31, paragraphs 1 to 9 and Section 37, paragraphs
+1, 5 and 6);
+- Council of Ministers Act No. 6/2012 (Section 1, paragraphs 1 to 3; Section 2,
+paragraphs 2, 3 and 5; Section 5, paragraphs 1 and 2);
+- Act No. 4093/2012 (Section IA, paragraph CI, subparagraph 12; Section IA,
+paragraph IA, subparagraph 10 a) and b), subparagraph 11, indents 1 to 4,
+and subparagraph 14, indents 1 to 3);
+- Act No. 4254/2014 (Section IA, subparagraph IA.7, indent 1).
+186. Having examined the arguments adduced by the parties, the Committee
+considers that two questions are at stake, which it decides to examine separately:
+- 51 -
+firstly the question of fair remuneration and secondly the question of age
+discrimination.
+Fair remuneration
+187. The Committee recalls that to be considered fair within the meaning of Article
+4§1, the minimum or lowest net remuneration or wage paid in the labour market must
+not fall below 60% of the net average wage. The assessment is based on net
+amounts, i.e. after deduction of taxes and social security contributions. Where net
+figures are difficult to establish, it is for the States Parties concerned to conduct the
+needed enquiries or to provide estimates.
+188. The net national average wage of a full-time worker is calculated with
+reference to the labour market as a whole, or, in such cases where this is not
+possible, with reference to a representative sector, such as the manufacturing
+industry. When a statutory national minimum wage exists, its net value is used as a
+basis for comparison with the net average wage. Otherwise regard is had to the
+lowest wage determined by collective agreement or the lowest wage actually paid.
+189. The Committee notes that it examined the follow-up given to the decision in
+GENOP-DEI and ADEDY v. Greece, Complaint No. 66/2011, op. cit., regarding
+Article 4§1 of the 1961 Charter in Findings 2015 in which it concluded that the
+situation had not yet been brought into conformity (Findings 2015, Greece, published
+in January 2016).
+190. While neither the complainant nor the Government have provided information
+on the net value of the average and minimum wages, the gross figures provided are
+sufficiently indicative for the Committee to conclude that the statutory minimum wage
+and a fortiori the reduced minimum wage for workers under 25 years as determined
+by Council of Ministers Act No. 6/2012 and by Act No. 4093/2012 are manifestly
+unfair in the meaning of Article 4§1 of the 1961 Charter.
+191. In this respect the Committee notes that the gross minimum wage including
+bonuses corresponds to approximately 46% of gross average wage and the reduced
+minimum wage of workers under 25 years to only about 41% of gross average wage,
+which is far below the thresholds established by the Committee.
+192. In addition, the Committee notes that the reduced seniority increase of the
+minimum wage for workers over 25 years who have been long-term unemployed
+pursuant to Section IA, sub-paragraph IA.7 of Act No. 4254/2014 contains a
+discriminatory element and further aggravates the situation of this group of workers.
+193. Consequently, the Committee holds that there is a violation of Article 4§1 of
+the 1961 Charter as fair remuneration is not guaranteed.
+- 52 -
+Age discrimination
+194. As in its decision in GENOP-DEI and ADEDY v. Greece, Complaint
+No. 66/2011, op. cit., §66, the Committee considers that the complainant’s
+arguments amount to an allegation of a violation of Article 4§1 read in the light of the
+Preamble to the 1961 Charter, which in respect of discrimination reads as follows:
+“[…] Considering that the enjoyment of social rights should be secured without discrimination on
+grounds of race, color, sex, religion, political opinion, national extraction or social origin; […]”.
+195. The Committee notes that it examined the follow-up given to the decision in
+GENOP-DEI and ADEDY v. Greece, Complaint No. 66/2011, op. cit., regarding
+Article 4§1 of the 1961 Charter in Findings 2015 in which it concluded that the
+situation had not yet been brought into conformity (Findings 2015, Greece, published
+in January 2016).
+196. The Committee notes that the situation in respect of the minimum wage for
+workers aged under 25 years has not changed and it therefore reiterates that the
+extent of the reduction in the minimum wage, and the manner in which it is applied to
+all workers under the age of 25, is disproportionate even when taking into account
+the particular economic circumstances in question.
+197. The Committee holds that there is a violation of Article 4§1 in the light of the
+non-discrimination clause of the Preamble of the 1961 Charter as the reduction of the
+minimum wage for workers under 25 years is excessive and constitutes
+discrimination on grounds of age.
+2. As regards the alleged violation of Article 4§4 of the 1961 Charter
+198. The Committee notes that a violation of Article 4§4 of the 1961 Charter is
+alleged to result from a series of legislative adjustment measures, in particular the
+following laws:
+- Act No. 3899/2010 (Section 17, paragraph 5);
+- Act No. 4024/2011 (Section 31, paragraphs 1 to 9 and Section 37, paragraphs
+1, 5 and 6);
+- Council of Ministers Act No. 6/2012 (Section 1, paragraphs 1 to 3; Section 2,
+paragraphs 2, 3 and 5; Section 5, paragraphs 1 and 2);
+- Act No. 4093/2012 (Section IA, paragraph CI, subparagraph 12; Section IA,
+paragraph IA, subparagraph 11, indents 1 to 4, and subparagraph 12, indents
+1 to 4);
+- Act No. 4254/2014 (Section IA, subparagraph IA.7, indent 1);
+199. The Committee recalls that under Article 4§4 the right to reasonable notice of
+termination of employment applies to all categories of workers independently of their
+status, including those in non–standard employment, such as fixed-term, temporary,
+part-time, intermittent, seasonal or complementary employment. It applies to civil
+servants and contractual staff in the civil service, to manual workers and in all sectors
+of activity. It also applies during the probationary period and upon early termination of
+fixed-term contracts. Domestic law must be broad enough to ensure that no workers
+are left unprotected.
+- 53 -
+200. When a decision to terminate employment on grounds other than disciplinary
+is subject to certain procedures being followed, the period of notice shall start only
+after the decision has been taken. The period of notice for part-time workers is
+calculated on the basis of length of service and not of the effective weekly working
+time. That of workers with consecutive fixed-term contracts is calculated on the basis
+of length of service accrued on all consecutive contracts. Any reduction of the legal
+period of notice by collective agreement is allowed only insofar as a reasonable
+period of notice is maintained. The period of notice applied in the probationary period
+may be shorter provided that it remains reasonable in relation to the authorised
+maximum length of the probationary period (Conclusions 2014, Estonia).
+201. The Committee refers to its decision in GENOP-DEI and ADEDY v. Greece,
+Complaint No. 65/2011, op. cit., in which it noted that Section 17§5 of Act No. 3899
+of 17 December 2010 makes no provision for notice periods or severance pay in
+cases where an employment contract, which qualify as ‘permanent’ under the said
+law, is terminated during the probationary period set at one year by the same law.
+The Committee concluded that the absence of provision of a notice period or
+severance pay during the probationary period of one year constituted a violation of
+Article 4§4 of the 1961 Charter.
+202. The Committee further refers to its examination of the follow-up given to the
+above-mentioned decision regarding Article 4§4 of the 1961 Charter in Findings 2015
+in which it concluded that the situation had not yet been brought into conformity
+(Findings 2015, Greece, published in January 2016).
+203. It follows from the submissions of the complainant that the situation as regards
+Section 17§5 of Act No. 3899 of 17 December 2010 has not changed – and this is
+not disputed by the Government – and the Committee therefore holds that there is a
+violation of Article 4§4 of the 1961 Charter.
+204. With respect to the maximum notice period provided for by Section IA,
+paragraph IA, subparagraph 12 of Act No. 4093/2012 the Committee has previously
+considered that the maximum notice period of four months for employees having
+completed ten or more years of service combined with 50% of ordinary severance
+pay corresponding to a maximum of 6 monthly salaries for employees having
+completed 16 or more years of service is compatible with Article 4§4 of the 1961
+Charter (see Conclusions XX-3 (2014), Greece). On the basis of the information at its
+disposal, it finds no reason to alter this assessment.
+205. The Committee holds that there is a violation of Article 4§4 of the 1961 Charter
+due to the absence of periods of notice or severance pay in case of termination of
+employment during the probationary period.
+- 54 -
+ALLEGED VIOLATION OF ARTICLE 7§§5 AND 7 OF THE 1961 CHARTER
+206. Article 7 of the 1961 Charter reads as follows :
+Article 7 – The right of children and young persons to protection
+Part I: “Children and young persons have the right to a special protection against the physical
+and moral hazards to which they are exposed.”
+Part II: “With a view to ensuring the effective exercise of the right of children and young persons
+to protection, the Contracting Parties undertake:
+[…]
+5. to recognise the right of young workers and apprentices to a fair wage or other appropriate
+allowances;
+[…]
+7. to provide that employed persons of under 18 years of age shall be entitled to not less
+than three weeks' annual holiday with pay;
+[…]”
+A – Arguments of the parties
+1. The complainant organisation
+Written observations
+207. Firstly, the GSEE reiterates that the mechanisms introduced by Sections 31
+and 37 of Act No. 4024/2011, Sections 1 to 5 of Council of Ministers Act No. 6/2012
+and Section IA, paragraph IA, subparagraph 11 of Act No. 4093/2012 have also had
+the effect of removing the existing protection for children and young persons, that
+was based mainly on the collective agreements and arbitration awards in force. The
+abolition of these instruments, followed by the increase in the number of company
+agreements signed under the conditions described above, has therefore resulted in
+the regulation of the protection of children and young persons being shifted to the
+level of the company or even the individual worker, where the employer enjoys a
+dominant position. In the GSEE’s view, these mechanisms allow employers to
+downgrade working conditions, yet without boosting companies’ competitiveness.
+They have produced the opposite effect and led to an economic slowdown, thereby
+increasing unemployment, particularly among young workers, and destroying their
+prospects of working in decent conditions. Deregulation of the protection for young
+workers under the age of 25, especially those aged between 15 and 18 employed on
+apprenticeship contracts governed by Section 74, paragraph 9 of Act No. 3863/2010
+makes the new entrants to the job market particularly vulnerable to economic
+exploitation. Consequently, the aforementioned provisions are in breach of Article 7
+of the 1961 Charter.
+208. There has also been a failure to remedy the breach of Article 7§7 of the 1961
+Charter found on the ground that the provisions of Section 74, paragraph 9 of Act
+No. 3863/2010 exclude the application of labour legislation to workers aged 15 to 18
+- 55 -
+years employed on apprenticeship contracts, yet without granting them the right to
+three weeks’ annual paid leave (GENOP-DEI and ADEDY v. Greece, Complaint
+No. 66/2011, op. cit., §§30-32).
+209. Secondly, the GSEE reiterates that the aforementioned measures are neither
+necessary on a general basis, nor effective, as well as being disproportionate with
+regard to the goal pursued. Consequently, the restrictions or limitations which these
+measures impose on the rights guaranteed by the 1961 Charter do not meet the
+requirements set out in Article 31 of the 1961 Charter.
+210. The GSEE indicates in its response to the Governments’ submissions that the
+changes planned in application of Memorandum III will exacerbate rather than
+eliminate the violation of the rights guaranteed by the 1961 Charter.
+Oral observations
+211. At the hearing the GSEE listed the reasons why, in its opinion, the fiscal
+adjustment programme, as defined in Memoranda I and II, is doomed to fail. It also
+claimed that even if the measures are taken on a temporary basis according to these
+Memoranda, the violation of social rights by the legislation adopted in accordance
+with these texts subsists and comes on top of the violation of the 1961 Charter
+through the pre-existing measures, which has already been recognised.
+Supplementary written information submitted after the hearing
+212. The GSEE provided no specific supplementary information relating to Article 7
+of the 1961 Charter.
+2. The respondent Government
+Written submissions
+213. The Government in its written submissions does not address the allegations
+concerning the specific Charter provisions invoked by the complainant, including
+Article 7§§5 and 7. The Government’s arguments are presented above (see §§ 115-
+123).
+Oral observations
+214. During the hearing the Government did not make any specific observations
+relating to Article 7 of the 1961 Charter.
+Supplementary written information submitted after the hearing
+215. The Government provided no specific supplementary information relating to
+Article 7 of the 1961 Charter.
+- 56 -
+B – Assessment of the Committee
+1. As regards the alleged violation of Article 7§5 of the 1961 Charter
+216. The Committee notes that a violation of Article 7§5 of the 1961 Charter is
+alleged to result from a series of legislative adjustment measures, in particular the
+following laws:
+- Act No. 3863/2010 (Section 74, paragraph 9);
+- Act No. 4024/2011 (Section 31, paragraphs 1 to 9 and Section 37, paragraphs
+1, 5 and 6);
+- Council of Ministers Act No. 6/2012 (Section 1, paragraphs 1 to 3; Section 2,
+paragraphs 2, 3 and 5; Section 5, paragraphs 1 and 2);
+- Act No. 4093/2012 (Section IA, paragraph CI, subparagraph 12; Section IA,
+paragraph IA, subparagraph 11, indents 1 to 4).
+217. In application of Article 7§5 of the 1961 Charter, domestic law must provide for
+the right of young workers to a fair wage and for the right of apprentices to
+appropriate allowances. This right may result from statutory law, collective
+agreements or other means. The “fair” or “appropriate” character of the wage is
+assessed by comparing young workers’ remuneration with the starting wage or
+minimum wage paid to adults (aged eighteen or above).
+218. The young worker’s wage may be less than the adult starting wage, but any
+difference must be reasonable and the gap must close quickly. For fifteen/sixteen
+year-olds, a wage of 30% lower than the adult starting wage is acceptable. For
+sixteen/eighteen year-olds, the difference may not exceed 20%.
+219. The adult reference wage must in all cases be sufficient to comply with Article
+4§1 of the Charter. If the reference wage is too low, even a young worker’s wage
+which respects these percentage differentials is not considered fair.
+220. Apprentices may be paid lower wages, since the value of the on-the-job
+training they receive must be taken into account. However, the apprenticeship
+system must not be deflected from its purpose and be used to underpay young
+workers. Accordingly, the terms of apprenticeships should not last too long and, as
+skills are acquired, the allowance should be gradually increased throughout the
+contract period, starting from at least one-third of the adult starting wage or minimum
+wage at the commencement of the apprenticeship, and arriving at least at two-thirds
+at the end.
+221. Firstly, with respect to young workers aged 15-18 years the Committee
+understands that they are in principle entitled to the minimum wage for workers under
+25 years as provided by Council of Ministers Act No. 6/2012 and by Act
+No. 4093/2012. It refers to its decision above on Article 4§1 of the 1961 Charter and
+in view of the extent to which this minimum wage falls below the established
+threshold for adult workers, the Committee considers that it cannot be deemed to be
+fair in the meaning of Article 7§5 of the 1961 Charter either.
+- 57 -
+222. Secondly, as regards apprentices the Committee notes the complainant’s
+allegation about the deregulation of protection for those aged between 15 and 18
+years employed on apprenticeship contracts governed by Section 74, paragraph 9 of
+Act No. 3863/2010. The complainant provides neither specific figures on the
+allowances of apprentices nor any other arguments relating to the specific situation of
+apprentices, but the Committee has in a previous decision noted that the minimum
+wage for workers under 25 years also apply at a rate of 70% to the apprentices
+referred to in Section 74, paragraph 9 of Act No. 3863/2010 (GENOP-DEI and
+ADEDY v. Greece, Complaint No. 66/2011, op. cit., §39).
+223. Nevertheless, as under Article 7§5 of the 1961 apprentice allowances may at
+the beginning of the apprenticeship be as low as one-third of the adult starting wage
+or minimum wage and as the complainant has provided no specific figures or
+arguments, the Committee considers on the basis of the information at its disposal
+that the situation in this respect is compatible with the 1961 Charter.
+224. The Committee holds that there is a violation of Article 7§5 of the 1961 Charter
+as the minimum wage of young workers aged 15 to18 years is not fair.
+2. As regards the alleged violation of Article 7§7 of the 1961 Charter
+225. The Committee notes that a violation of Article 7§7 of the 1961 Charter is
+alleged to result from a series of legislative adjustment measures, in particular the
+following laws:
+- Act No. 3863/2010 (Section 74, paragraph 9);
+- Act No. 4024/2011 (Section 31, paragraphs 1 to 9 and Section 37, paragraphs
+1, 5 and 6);
+- Council of Ministers Act No. 6/2012 (Section 1, paragraphs 1 to 3; Section 2,
+paragraphs 2, 3 and 5; Section 5, paragraphs 1 and 2);
+- Act No. 4093/2012 (Section IA, paragraph CI, subparagraph 12; Section IA,
+paragraph IA, subparagraph 11, indents 1 to 4).
+226. In application of Article 7§7 of the 1961 Charter, young persons under
+eighteen years of age must be given at least four weeks’ annual holiday with pay.
+227. The Committee refers to its decision in GENOP-DEI and ADEDY v. Greece,
+Complaint No. 65/2011, op.cit., in which it noted that apprentices under the terms of
+Section 74, paragraph 9 of Act No. 3863/2010 are excluded from the scope of the
+labour legislation and are not entitled to three weeks’ annual holiday with pay. On this
+basis the Committee held that there was a violation of Article 7§7 of the 1961
+Charter.
+228. The Committee further refers to its examination of the follow-up given to the
+above-mentioned decision regarding Article 7§7 of the 1961 Charter in Findings 2015
+in which it concluded that the situation had not yet been brought into conformity
+(Findings 2015, Greece, published in January 2016).
+- 58 -
+229. It follows from the submissions of the complainant that the situation as regards
+Section 74, paragraph 9 of Act No. 3863/2010 has not changed. This is not disputed
+by the Government.
+230. The Committee holds that there is a violation of Article 7§7 of the 1961
+Charter.
+ALLEGED VIOLATION OF ARTICLE 3 OF THE 1988 ADDITIONAL PROTOCOL
+231. The first paragraph of Article 3 of the 1988 Additional Protocol to the 1961
+Charter reads as follows:
+Article 3 – Right to take part in the determination and improvement of the working
+conditions and working environment
+Part I: “Workers have the right to take part in the determination and improvement of the working
+conditions and working environment in the undertaking.”
+Part II: “1. With a view to ensuring the effective exercise of the right of workers to take part in the
+determination and improvement of the working conditions and working environment in the
+undertaking, the Parties undertake to adopt or encourage measures enabling workers or their
+representatives, in accordance with national legislation and practice, to contribute:
+a. to the determination and the improvement of the working conditions, work organisation and
+working environment;
+b. to the protection of health and safety within the undertaking;
+c. to the organisation of social and socio-cultural services and facilities within the undertaking;
+d. to the supervision of the observance of regulations on these matters. “
+A – Arguments of the parties
+1. The complainant organisation
+Written observations
+232. Firstly, the GSEE reiterates that the mechanisms introduced by Sections 31
+and 37 of Act No. 4024/2011, Sections 1 to 5 of Council of Ministers Act No. 6/2012
+and Section IA, paragraph IA, subparagraph 11 of Act No. 4093/2012 also hinder
+workers’ participation in determining and improving working conditions and the
+working environment, that was based on the collective agreements and arbitration
+awards in force. The abolition of these instruments, combined with an increase in the
+number of company agreements signed under the conditions described above, has
+therefore resulted in the regulation of working conditions being shifted to the level of
+the company or even the individual worker, where the employer enjoys a dominant
+position. In the GSEE’s view, these mechanisms allow employers to downgrade
+working conditions, yet without boosting companies’ competitiveness. They have
+produced the opposite effect and led to an economic slowdown, thereby increasing
+unemployment, particularly among young workers, and destroying their prospects of
+finding a decent job. Consequently, the aforementioned provisions are in breach of
+Article 3 of the 1988 Additional Protocol to the 1961 Charter.
+- 59 -
+233. In particular, the aforementioned legal provisions and the company
+agreements recently entered into do not make provision for workers being informed,
+consulted or involved regarding changes in the conditions in terms of employment,
+work, pay or protection for children and young persons which they lay down. Given
+that collective agreements fall within the scope of Article 3 of the 1988 Additional
+Protocol, permission to enter into company agreements providing for less favourable
+conditions than the branch collective agreements also contravenes the purpose of
+this provision, which is to improve working conditions and the working environment.
+234. Secondly, the GSEE maintains that the amendments made to Act
+No. 4052/2012 by Act No. 4254/2014 aimed at facilitating the use of temporary
+employment are also in breach of Article 3 of the 1988 Additional Protocol.
+235. Thirdly, the GSEE reiterates that the aforementioned measures are neither
+necessary on a general basis, nor effective, as well as being disproportionate with
+regard to the goal pursued. Consequently, the restrictions or limitations which these
+measures impose on the rights guaranteed by the 1988 Additional Protocol do not
+meet the requirements set out in Article 31 of the 1961 Charter applicable under
+Article 8§2 of the 1988 Additional Protocol.
+236. The GSEE indicates in its response to the Government’s submissions that the
+changes planned in application of Memorandum III will exacerbate rather than
+eliminate the violation of the rights guaranteed by the 1988 Additional Protocol.
+Oral observations
+237. At the hearing the GSEE listed the reasons why, in its opinion, the fiscal
+adjustment programme, as defined in Memoranda I and II, is doomed to fail. It also
+claimed that even if the measures are taken on a temporary basis according to these
+Memoranda, the violation of social rights by the legislation adopted in accordance
+with these texts subsists and comes on top of the violation of the 1961 Charter
+through the pre-existing measures, which has already been recognised.
+Supplementary written information submitted after the hearing
+238. The GSEE states that minimum wage setting has been transferred to the
+authority of the State, thus excluding regulation through the national collective
+agreement and arbitration awards.
+2. The respondent Government
+Written submissions
+239. The Government in its written submissions does not address the allegations
+concerning the specific Charter provisions invoked by the complainant, including
+Article 3 of the 1988 Additional Protocol. The Government’s arguments are presented
+above (see §§ 115-123).
+- 60 -
+Oral observations
+240. During the hearing the Government did not make any specific observations
+relating to Article 3 of the 1988 Additional Protocol.
+Supplementary written information submitted after the hearing
+241. The Government provided no specific supplementary information relating to
+Article 3 of the 1988 Additional Protocol.
+B – Assessment of the Committee
+242. The Committee notes that a violation of Article 3 of the 1988 Additional
+Protocol to the 1961 Charter is alleged to result from a series of legislative
+adjustment measures, in particular the following laws:
+- Act No. 4024/2011 (Section 31, paragraphs 1 to 9 and Section 37, paragraphs
+1, 5 and 6);
+- Council of Ministers Act No. 6/2012 (Section 1, paragraphs 1 to 3; Section 2,
+paragraphs 2, 3 and 5; Section 5, paragraphs 1 and 2);
+- Act No. 4093/2012 (Section IA, paragraph CI, subparagraph 12; Section IA,
+paragraph IA, subparagraph 11, indents 1 to 4);
+- Act No. 4254/2014 (Section IA, subparagraph IA.4, indents 1 to 4)
+243. Under Article 3 of the 1988 Additional Protocol workers and/or their
+representatives (trade unions, worker’s delegates, health and safety representatives,
+works councils) must be granted an effective right to participate in the decision-
+making process and the supervision of the observance of regulations in all matters
+referred to in this provision. The Committee has consistently held that Article 3 of the
+1988 Additional Protocol does not apply to collective bargaining (see inter alia
+GENOP-DEI and ADEDY v. Greece, Complaint No. 65/2011, op.cit., §39). The
+Committee notes that even if, as a result of the reforms carried out, there is no longer
+any general legislative framework or branch-level collective bargaining in Greece
+which could be deemed to provide a general framework for labour relations, it is not
+possible to examine the GSEE's allegations relating to collective bargaining in
+general and, in particular, the way in which such bargaining can deal with specific
+matters (wage fixing, arbitration, extension of collective agreements), since these
+matters fall within the scope of Articles 5 and 6 of the 1961 Charter which Greece
+had not accepted at the time of registration of this complaint.
+244. The provisions of Article 3 of the 1988 Additional Protocol nevertheless oblige
+a State to ensure that procedures other than those referred to in Articles 5 and 6 are
+implemented with a view to ensuring the effective exercise of the right of workers to
+participate in the determination and improvement of working conditions. However, the
+texts invoked by the complainant organization which abolish the previously applicable
+collective bargaining system do not substitute for it any measures to ensure that this
+obligation is fulfilled.
+- 61 -
+245. The Committee holds that there is a violation of Article 3 of the 1988 Additional
+Protocol to the 1961 Charter.
+FINAL OBSERVATIONS
+246. Following the examination of the allegations of the complainant organisation
+and in the light of its findings of violation, the Committee draws attention to the
+exceptional features of the situation giving rise to this complaint.
+247. While taking due account of the scale and severity of the economic and
+financial crisis of which the population of Greece, especially workers, are victims, the
+Committee considers that the violations of the 1961 Charter revealed by the
+examination of the current complaint are particularly serious due to:
+a) the large number of provisions concerned and the effects for persons
+protected by the rights violated;
+b) the number of victims of these violations, affecting a significant part of the
+population;
+c) the persistent nature of some of these violations, already identified in the
+examination of previous complaints.
+248. The Committee recalls that the aim of the Charter, and its own role under the
+terms of the Protocol on the collective complaints system, are not to defend abstract
+values, but to protect practical and effective rights.
+249. It underlines that the legislature’s inaction, under strong pressure from the
+creditor institutions, with respect to amending the laws for a period from April 2012
+until September 2015 despite the violations of the Charter to which they gave rise,
+has led to a worsening of the situation over the years, contrary to the obligation for
+States Parties to undertake both legal and practical measures that will allow the full
+exercise of the rights recognised by the Charter.
+250. The Committee insists that these violations do not simply concern the persons
+protected by the rights which have been infringed or their relationship with the
+respondent state. They also pose a challenge to the interests of the wider community
+and to the shared fundamental standards of all the Council of Europe's member
+states, namely those of human rights, democracy and the rule of law.
+251. In view of the situation described and considering that it requires urgent
+attention from all the Council of Europe member states, the Committee invites the
+Committee of Ministers to publish the present decision on the merits as soon as it
+has been notified.
+- 62 -
+CONCLUSION
+For these reasons, the Committee concludes:
+- by 9 votes to 3 that there is no violation of Article 1§1 of the 1961 Charter;
+- unanimously that there is a violation of Article 1§2 of the 1961 Charter;
+- unanimously that there is a violation of Article 2§1 of the 1961 Charter;
+- unanimously that there is no violation of Article 2§5 of the 1961 Charter;
+- unanimously that there is a violation of Article 4§1 of the 1961 Charter on the
+grounds that
+a) fair remuneration is not guaranteed;
+b) the reduction of the minimum wage for workers under 25 years is
+excessive and constitutes discrimination on grounds of age;
+- unanimously that there is a violation of Article 4§4 of the 1961 Charter;
+- unanimously that there is a violation of Article 7§5 of the 1961 Charter on the
+grounds that the minimum wage of young workers aged 15 to 18 years is not
+fair;
+- unanimously that there is a violation of Article 7§7 of the 1961 Charter;
+- by 9 votes to 3 that there is a violation of Article 3 of the 1988 Additional
+Protocol.
+Eliane CHEMLA Giuseppe PALMISANO Régis BRILLAT
+Rapporteur President Executive Secretary
+In accordance with Rule 35§1 of the Rules a separate dissenting opinion by Petros
+STANGOS is appended to this decision.
+- 63 -
+
+---
+
+[doc_section] Part_II_Art_20_Para_a — Paragraph a
+access to employment, protection against dismissal and occupational reintegration;
+
+---
+
+[Observation/Statement] I_Ob_-1/Ob — Conclusions I - Statement of interpretation - Article 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1
+Statement of interpretation on Article 1 
+This Article aims to ensure the effective exercise of the right to work; its four paragraphs deal 
+with various aspects of employment policy.  (In the Committees’s opinion, it is of fundamental 
+importance, in the general context of the Charter, for the effective exercise of several essential 
+rights set forth in the Charter is inconceivable unless the right to work is guaranteed first.)  
+Moreover, Article 1 of the Charter does not merely state a principle; it also specifies the means 
+whereby the Contracting States must apply it:
+-  full employment;
+-  free choice of occupation;
+-  free employment services;
+-  vocational guidance, training and rehabilitation.
+Furthermore, the scope of certain of its provisions is very wide, since they contain dynamic 
+elements implying continuous action on the part of the States which have accepted them.
+From a study of the first governmental reports submitted in accordance with Article 21 of the 
+Charter, the Committee noted that the right to work is very widely recognised in the countries 
+concerned.  This conclusion needs qualifying in respect of two points only:
+The first point relates to the attainment of full employment.  The Committee observed that in two 
+of the countries whose first biennial reports were considered a certain degree of regional 
+imbalance appeared to persist and that, in one of the two, unemployment had even risen rather 
+considerably.
+The second point concerns one of the fundamental aspects of the free choice of occupation – the 
+prohibition of all forms of discrimination in the matter of employment.  The Committee found 
+that at least one country had still some way to go in eradicating discrimination against women.
+
+---
+
+[Observation/Statement] XII-1_Ob_-1/Ob — Conclusions XII-1 - Statement of interpretation - Article 1 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 4
+Observation
+The purpose of Article 1 of the Charter being to ensure the effective exercise of the right to 
+work, the Committee specified that in order to satisfy the requirements of Article 1 para. 4, a 
+State must not only have institutions providing vocational guidance, training and rehabilitation, 
+but must also ensure access to the institutions for all those interested, including foreigners, 
+nationals of the States parties to the Charter, and the disabled.
+
+---
+
+[Observation/Statement] 2013_163_04/Ob — Conclusions 2013 - Statement of interpretation - Article 23 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 23
+Statement of interpretation on Article 23: adequate resources for the elderly
+When assessing adequacy of resources of elderly persons under Article 23, the Committee will 
+take into account all social protection measures guaranteed to elderly persons and aimed at 
+maintaining income level allowing them to lead a decent life and participate actively in public, 
+social and cultural life. The emphasis remains on pensions, contributory or non-contributory, but 
+other complementary cash benefits available to elderly persons will also be considered. These 
+resources will then be compared with the median equivalised income in the country concerned. It 
+is recalled that the Committee’s task is to assess not only the law, but also the compliance of 
+practice with the obligations arising from the Charter. For this purpose, the Committee will also 
+take into consideration relevant indicators relating to at-risk-of-poverty rates for persons aged 65 
+and over.
+
+---
+
+[MERITS] cc-48-2008-dmerits — Decision on the merits: European Roma Rights Centre (ERRC) v. Bulgaria, Collective Complaint No. 48/2008
+THE PARTIES’ SUBMISSIONS
+A – The complainant organisation
+5. The complaint brought by the ERRC concerns the 20061 and 20082
+amendments to the Social Assistance Act, which have lowered the maximum
+time periods for which most unemployed persons of working age can obtain
+monthly social assistance benefits to initially 18, then 12 and now 6 months..
+Those who lose their entitlement to monthly social assistance can have this
+entitlement restored, but this is only possible when 12 months have passed
+since the expiration of the initial 18, 12 or 6 month period. Prior to these
+amendments, entitlement to social assistance benefits was unlimited in time
+and only made conditional on the needs of beneficiaries. The ERRC claims
+that the introduction of such maximum time limits deprives vulnerable
+1 Amendments to the Social Assistance Act were published in the Official Gazette on 28
+February 2006.
+2 Additional amendments to the Social Assistance Act were voted by Parliament on 19 June
+2008 and 5 November 2008.
+3
+individuals of access to important forms of social welfare support. The ERRC
+also claims that this reduction will have a disparate and unjustified effect on
+Roma, who are substantially overrepresented among the beneficiaries of
+social assistance. It also considers that it will have a negative effect on
+women, who the ERRC suggest will face pressure to leave their jobs and
+raise their children as a result of the imposition of these maximum time limits,
+since the impugned social assistance cuts do not apply to women who are
+raising a child up to 3 years of age. In addition, the ERRC states that no other
+existing forms of social welfare provision at present available in Bulgaria can
+compensate for or alleviate the impact of the social assistance cuts on
+affected individuals and groups. The ERRC considers that this situation
+constitutes a violation of Article 13§1 of the Revised Charter, taken alone or in
+conjunction with Article E.
+B- The respondent Government
+6. The Government states that the amendments to the Social Assistance
+Act, whereby it has progressively lowered the time during which social
+assistance can be received, only apply to unemployed persons who are fit to
+work. The aim of such amendments is to overcome the long-term dependency
+of unemployed persons on social assistance and to encourage their personal
+initiative and reintegration into the labour market. During the period that social
+assistance is interrupted, unemployed persons can make use of the
+opportunities provided by the Employment Bureau Directorates for education,
+training and employment. The Government also states that the impugned
+amendments are in no way discriminatory towards Roma, and, moreover, that
+it has taken a number of positive measures to improve the disadvantaged
+situation of Roma. It therefore considers that the statutory amendments which
+have introducing a temporal limitation on the receipt of social assistance
+payments do not violate Article 13§1 of the Revised Charter, whether alone or
+in conjunction with Article E.
+
+---
+
+[MERITS] cc-80-2012-dmerits — Decision on the merits: Pensioners' Union of the Agricultural Bank of Greece (ATE) v. Greece, Collective Complaint No. 80/2012
+SUBMISSIONS OF THE PARTIES
+1. The complainant trade union
+9. The complainant trade union asks the Committee to find that the situation in
+Greece is not in conformity with Article 12§3 of the 1961 Charter due to a number of
+modifications to both public and private pension schemes made by means of
+legislation introduced by the Government, namely the following Acts: Act No. 3845 of
+6 May 2010, Act No. 3847 of 11 May 2010, Act No. 3863 of 15 July 2010, Act
+No. 3865 of 21 July 2010, Act No. 3896 of 1 July 2011 and Act No. 4024 of 27
+October 2011. In its reply to the Government’s submissions, the complainant trade
+union refers also to Act No. 3833 of 15 March 2010, Act No. 3866 of 26 May 2010,
+Act No. 3986 of 1 July 2011, Act No. 4002 of 22 August 2011, Act No. 4051 of 28
+February 2012 and Act No. 4093/2012 of 12 November 2012.
+2. The Government
+10. The Government argues that the modifications of the pensioners’ social
+protection have been approved by the national parliament, are necessary for the
+protection of public interests, having resulted from Greece’s grave financial situation,
+and, in addition, result from the Government’s other international obligations, namely
+those deriving from a financial support mechanism agreed upon by the Government
+together with the European Commission, the European Central Bank and the
+International Monetary Fund (“the Troika”) in 2010.
+11. The Government further argues that the regulations include exemptions for the
+most vulnerable social groups, which are intended to ensure the adequacy of social
+protection throughout the population. As a consequence, it invites the Committee to
+reject the complaint as a whole.
+
+---
+
+[MERITS] cc-76-2012-dmerits — Decision on the merits: Federation of employed pensioners of Greece (IKA-ETAM) v. Greece, Collective Complaint No. 76/2012
+SUBMISSIONS OF THE PARTIES
+1. The complainant trade union
+9. The complainant trade union asks the Committee to find that the situation in
+Greece is not in conformity with Article 12§3 of the 1961 Charter due to a number of
+modifications to both public and private pension schemes made by means of
+legislation introduced by the Government, namely the following Acts: Act No. 3845 of
+6 May 2010, Act No. 3847 of 11 May 2010, Act No. 3863 of 15 July 2010, Act No.
+3865 of 21 July 2010, Act No. 3896 of 1 July 2011 and Act No. 4024 of 27 October
+2011. In its reply to the Government’s submissions, the complainant trade union
+refers also to Act No. 3833 of 15 March 2010, Act No. 3866 of 26 May 2010, Act No.
+3986 of 1 July 2011, Act No. 4002 of 22 August 2011, Act No. 4051 of 28 February
+2012 and Act No. 4093/2012 of 12 November 2012.
+2. The Government
+10. The Government argues that the modifications of the pensioners’ social
+protection have been approved by the national parliament, are necessary for the
+protection of public interests, having resulted from Greece’s grave financial situation,
+and, in addition, result from the Government’s other international obligations, namely
+those deriving from a financial support mechanism agreed upon by the Government
+together with the European Commission, the European Central Bank and the
+International Monetary Fund (“the Troika”) in 2010.
+11. The Government further argues that the regulations include exemptions for the
+most vulnerable social groups, which are intended to ensure the adequacy of social
+protection throughout the population. As a consequence, it invites the Committee to
+reject the complaint as a whole.
+
+---
+
+[MERITS] cc-79-2012-dmerits — Decision on the merits: Panhellenic Federation of pensioners of the public electricity corporation (POS-DEI) v. Greece, Collective Complaint No. 79/2012
+SUBMISSIONS OF THE PARTIES
+1. The complainant trade union
+9. The complainant trade union asks the Committee to find that the situation in
+Greece is not in conformity with Article 12§3 of the 1961 Charter due to a number of
+modifications to both public and private pension schemes made by means of
+legislation introduced by the Government, namely the following Acts: Act No. 3845 of
+6 May 2010, Act No. 3847 of 11 May 2010, Act No. 3863 of 15 July 2010, Act
+No. 3865 of 21 July 2010, Act No. 3896 of 1 July 2011 and Act No. 4024 of 27
+October 2011. In its reply to the Government’s submissions, the complainant trade
+union refers also to Act No. 3833 of 15 March 2010, Act No. 3866 of 26 May 2010,
+Act No. 3986 of 1 July 2011, Act No. 4002 of 22 August 2011, Act No. 4051 of 28
+February 2012 and Act No. 4093/2012 of 12 November 2012.
+2. The Government
+10. The Government argues that the modifications of the pensioners’ social
+protection have been approved by the national parliament, are necessary for the
+protection of public interests, having resulted from Greece’s grave financial situation,
+and, in addition, result from the Government’s other international obligations, namely
+those deriving from a financial support mechanism agreed upon by the Government
+together with the European Commission, the European Central Bank and the
+International Monetary Fund (“the Troika”) in 2010.
+11. The Government further argues that the regulations include exemptions for the
+most vulnerable social groups, which are intended to ensure the adequacy of social
+protection throughout the population. As a consequence, it invites the Committee to
+reject the complaint as a whole.
+
+---
+
+[MERITS] cc-77-2012-dmerits — Decision on the merits: Panhellenic Federation of Public Service Pensioners (POPS) v. Greece, Collective Complaint No. 77/2012
+SUBMISSIONS OF THE PARTIES
+1. The complainant trade union
+9. The complainant trade union asks the Committee to find that the situation in
+Greece is not in conformity with Article 12§3 of the 1961 Charter due to a number of
+modifications to both public and private pension schemes made by means of
+legislation introduced by the Government, namely the following Acts: Act No. 3845 of
+6 May 2010, Act No. 3847 of 11 May 2010, Act No. 3863 of 15 July 2010, Act
+No. 3865 of 21 July 2010, Act No. 3896 of 1 July 2011 and Act No. 4024 of 27
+October 2011. In its reply to the Government’s submissions, the complainant trade
+union refers also to Act No. 3833 of 15 March 2010, Act No. 3866 of 26 May 2010,
+Act No. 3986 of 1 July 2011, Act No. 4002 of 22 August 2011, Act No. 4051 of 28
+February 2012 and Act No. 4093/2012 of 12 November 2012.
+2. The Government
+10. The Government argues that the modifications of the pensioners’ social
+protection have been approved by the national parliament, are necessary for the
+protection of public interests, having resulted from Greece’s grave financial situation,
+and, in addition, result from the Government’s other international obligations, namely
+those deriving from a financial support mechanism agreed upon by the Government
+together with the European Commission, the European Central Bank and the
+International Monetary Fund (“the Troika”) in 2010.
+11. The Government further argues that the regulations include exemptions for the
+most vulnerable social groups, which are intended to ensure the adequacy of social
+protection throughout the population. As a consequence, it invites the Committee to
+reject the complaint as a whole.
+
+---
+
+[MERITS] cc-78-2012-dmerits — Decision on the merits: Pensioners' Union of the Athens-Piraeus Electric Railways (I.S.A.P.) v. Greece, Collective Complaint No. 78/2012
+SUBMISSIONS OF THE PARTIES
+1. The complainant trade union
+9. The complainant trade union asks the Committee to find that the situation in
+Greece is not in conformity with Article 12§3 of the 1961 Charter due to a number of
+modifications to both public and private pension schemes made by means of
+legislation introduced by the Government, namely the following Acts: Act No. 3845 of
+6 May 2010, Act No. 3847 of 11 May 2010, Act No. 3863 of 15 July 2010, Act
+No. 3865 of 21 July 2010, Act No. 3896 of 1 July 2011 and Act No. 4024 of 27
+October 2011. In its reply to the Government’s submissions, the complainant trade
+union refers also to Act No. 3833 of 15 March 2010, Act No. 3866 of 26 May 2010,
+Act No. 3986 of 1 July 2011, Act No. 4002 of 22 August 2011, Act No. 4051 of 28
+February 2012 and Act No. 4093/2012 of 12 November 2012.
+2. The Government
+10. The Government argues that the modifications of the pensioners’ social
+protection have been approved by the national parliament, are necessary for the
+protection of public interests, having resulted from Greece’s grave financial situation,
+and, in addition, result from the Government’s other international obligations, namely
+those deriving from a financial support mechanism agreed upon by the Government
+together with the European Commission, the European Central Bank and the
+International Monetary Fund (“the Troika”) in 2010.
+11. The Government further argues that the regulations include exemptions for the
+most vulnerable social groups, which are intended to ensure the adequacy of social
+protection throughout the population. As a consequence, it invites the Committee to
+reject the complaint as a whole.
+
+---
+
+[Observation/Statement] III_Ob_-4/Ob — Conclusions III - Statement of interpretation - Article 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 3
+Statement of Interpretation on Article 3 
+When examining the biennial reports submitted as part of the third cycle of supervision, the 
+Committee reconsidered the question of whether Article 3 should be regarded as applicable to 
+self-employed workers as well as wage and salary earners.  This re-examination led it to confirm, 
+without hesitation, the interpretation giving an affirmative answer to this question for the reasons 
+already put forward (see especially Conclusions II (1971), Statement of Interpretation on Article 
+3).  This interpretation is all the more inescapable because discrimination between employed and 
+self-employed workers as regards safety and health at work would hardly be compatible with 
+current concern to ensure a satisfactory working environment for all workers, especially where 
+employed and self-employed workers were employed on the same work.  However, the 
+Committee emphasised that the fact that this article applies to all workers, employed or 
+otherwise, does not mean that the same regulations, supervision machinery, etc should be applied 
+in all cases.
+
+---
+
+[MERITS] cc-66-2011-dmerits — Decision on the merits: General Federation of employees of the national electric power corporation (GENOP-DEI) / Confederation of Greek Civil Servants Trade Unions (ADEDY) v. Greece, Collective Complaint No. 66/2011
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+8. GENOP-DEI and ADEDY, referring to Act No. 3863 of 15 July 2010,
+contended that:
+- Article 74§9, insofar as it allows fixed-term “special apprenticeship contracts” to be
+concluded between employers and individuals aged 15 to 18, without regard for the
+main safeguards provided for by labour and social security law, in particular as
+regards the employment and training of young people, is in breach of Articles 1§1,
+7§2, 7§7, 7§9, 10§2 and 12§2 of the 1961 Charter;
+- Article 74§8, which allows employers to pay new entrants to the labour market aged
+under 25 a rate of 84% of the minimum wage or daily wage, is in breach of Article
+4§1, taken in conjunction with Article 1§2 of the 1961 Charter, because it takes no
+account of differences between the persons concerned, discriminates on the basis of
+age, and fails to guarantee them a fair wage and a decent standard of living.
+B – The respondent Government
+9. The Government asks the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[Observation/Statement] 2002_163_01/Ob — Conclusions 2002 - Statement of interpretation - General matters of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : AModifierOuSupprimer
+Interpretative Statement on general matters
+The Committee has proceeded for the first time to decide on the application of the Revised 
+European Social Charter by the states that have ratified it. It has decided to apply the following 
+principles to each state that has ratified the Revised Charter:
+a)  The interpretation given under the European Social Charter of 1961 remains valid for those 
+provisions that were not amended by the Revised Social Charter of 1996. Any changes in case 
+law relating to provisions that have not been amended naturally apply to both treaties.
+b)  The Committee will progressively determine its interpretation of the amended provisions and 
+the new provisions.
+c)  Regarding the personal scope of the Revised Social Charter, the Parties are required to apply 
+the provisions to their nationals and to the nationals of all other Parties as well as to the nationals 
+of the Contracting Parties to the European Social Charter of 1961. This scope extends in 
+principle to persons lawfully resident on the territory of the state concerned, but certain 
+provisions expressly provide rights for persons residing abroad (Article 12 paragraph 4: export of social 
+security benefits; or Article 19 paragraph 6 right to family reunion) or for persons lawfully present on the 
+territory of a Party (Article 13 paragraph 4).
+d)  Article E of the Revised Charter requires states to respect the rights contained in this treaty 
+without discrimination. It is therefore for the Committee to examine whether, for each provision 
+of the Revised Charter, this is the case in law and in practice.
+
+---
+
+[Observation/Statement] XVIII-2_035_02/Ob — Conclusions XVIII-2 - Statement of interpretation - Article 2 paragraph 4 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 2 paragraph 4
+Interpretative Statement on Article 2 paragraph 4
+The Committee refers to the case of Marangopoulos Foundation for Human Rights (MFRH) v. 
+Greece, Complaint No. 30/2005, decision on the merits of 6 December 2006 where the 
+Committee set out its current interpretation of Article 2 paragraph 4 of the 1961 Charter:
+“The Committee points out that Article 2 paragraph 4 of the Charter requires states to grant workers 
+exposed to occupational health risks compensatory measures.
+•The Committee notes that for a number of years Greece, like the other states party to the 
+Charter, has been pursuing a policy of occupational risk prevention and elimination 
+rather than one of compensation. It considers that this development needs to be taken 
+into account in interpreting Article 2 paragraph 4 of the Charter, to ensure consistency with 
+Articles 3 (right to safe and healthy working conditions) and 11 (right to protection of 
+health). A literal reading of Article 2 paragraph 4, without taking other factors into consideration, 
+would point to the conclusion that there had been a violation of the Charter.
+•It follows from the newer interpretation that states’ obligation under Article 2 paragraph 4 of the 
+Charter consists in measures to compensate for residual risks. By this, the Committee 
+means situations in which workers are exposed to risks that it is not possible or has not 
+yet been possible to eliminate or sufficiently reduce despite the application of the 
+preventive and protective measures referred to in Articles 3 and 11 or in the absence of 
+their application. 
+(…)
+•Article 2 paragraph 4 mentions two forms of compensation, namely reduced daily working hours 
+and additional paid holidays. In its examination of reports under the revised Charter, the 
+Committee has stated that other means of reducing the length of exposure to risks may be 
+considered acceptable (Conclusions 2003, Bulgaria, Article 2 paragraph 4 of the revised Charter, 
+pp. 24-27). It states that under no circumstances can financial compensation be 
+considered an appropriate response under Article 2 paragraph 4. Apart from this particular 
+situation, the Committee will rule on the suitability of other approaches not in the 
+abstract but case by case. For example, in a situation where a measure of this type was 
+contemplated as a general solution, making no distinction according to the type and 
+nature of the risk involved, it ruled that a reduction in the number of years of exposure 
+was not an appropriate measure in all cases (ibid).”
+The Committee points out that this interpretation of Article 2 paragraph 4 of the 1961 Charter applies 
+thereon to all states bound by the 1961 Charter as reflected in the current volume of Conclusions 
+XVIII-2.
+
+---
+
+[Observation/Statement] I_Ob_-16/Ob — Conclusions I - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1 
+As interpreted by the Committee, this provision which obliges Contracting States to take 
+appropriate measures to ensure a decent standard of living for workers and their families, 
+requires those states to make a continuous effort to achieve the objectives set by this provision of 
+the Charter.  This being so, account must be taken of the fact that the socio-economic status of 
+the worker and his family changes and that his basic needs, which at first are centred on the 
+provision of purely material basic necessities such as food and housing, subsequently move 
+towards concerns of a more advanced and complex nature, such as educational facilities and 
+cultural and social benefits.
+One particular point in this first paragraph relates, moreover, to a question of great importance: 
+methods of fixing wages when these are not provided for by collective agreements or legislation.  
+While all workers are free to decide whether or not to join a union, the Committee noted that the 
+first governmental reports quoted high percentages of non-union workers.  For this reason, the 
+Committee wondered whether these workers were not in fact placed at a disadvantage where the 
+fixing of wage rates was concerned.  It took the view, however, that existing wage procedures 
+did have their effect on the determination of wage levels for non-union workers.  The Committee 
+was unable to express a precise opinion on the basis of the reports submitted and hoped that the 
+second two-yearly reports would provide clarification on this point.
+Generally speaking, moreover, in the absence of adequate information, the Committee was 
+unable to judge from the first governmental reports whether or not the Contracting States 
+fulfilled the obligation arising under this paragraph.
+
+---
+
+[MERITS] cc-160-2018-dmerits — Decision on the merits: Confédération Générale du Travail Force Ouvrière (CGT-FO) v. France, Complaint No. 160/2018 and Confédération générale du travail (CGT) v. France, Complaint No. 171/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[MERITS] cc-171-2018-dmerits — Decision on the merits: Confédération Générale du Travail Force Ouvrière (CGT-FO) v. France, Complaint No. 160/2018 and Confédération générale du travail (CGT) . France, Complaint No. 171/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[Observation/Statement] XIX-3_035_03/Ob — Conclusions XIX-3 - Statement of interpretation - Article 5 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 5
+Statement of interpretation on Article 5
+Unemployed and retired workers may join and remain in trade unions. However, States are not 
+required to allow them to form trade unions, as long as they are entitled to form organisations 
+which can take part in consultation processes that may impact on their rights and interests.
+
+Answer:

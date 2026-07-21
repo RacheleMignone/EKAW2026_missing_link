@@ -1,0 +1,1195 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources: 
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I was the HR manager at a medium-sized manufacturing company in Thessaloniki, Greece that entered insolvency proceedings in 2014. In the weeks before filing, the owners dismissed 80 workers without valid reason, without any disciplinary procedure and without paying the statutory compensation. They then used the insolvency process to argue that all pre-insolvency compensation claims were subordinated debts unlikely ever to be paid. I want to understand whether Article 24 and Article 25 of the European Social Charter can work together to give workers dual protection in this kind of scenario — both a right to challenge the dismissal and a right to collect the compensation through a state guarantee mechanism — and whether the pre-insolvency timing was designed to circumvent both protections."
+
+Context:
+[Charter Section] Part_II_Art_25 — Article 25
+With a view to ensuring the effective exercise of the right of workers to the protection of their claims in the event of the insolvency of their employer, the Parties undertake to provide that workers' claims arising from contracts of employment or employment relationships be guaranteed by a guarantee institution or by any other effective form of protection.
+
+---
+
+[Charter Section] Part_II_Art_24 — Article 24
+To this end the Parties undertake to ensure that a worker who considers that his employment has been terminated without a valid reason shall have the right to appeal to an impartial body.
+
+---
+
+[Charter Section] Part_II_Art_24_Para_a — Paragraph a
+the right of all workers not to have their employment terminated without valid reasons for such termination connected with their capacity or conduct or based on the operational requirements of the undertaking, establishment or service;
+
+---
+
+[MERITS] cc-207-2022-dmerits — cc-207-2022-dmerits
+State Party: ESP
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+12. UGT alleges that the mechanism for compensation in cases of termination of
+employment without a valid reason provided for in national legislation and as
+interpreted in domestic case law, does not allow victims of dismissal without a valid
+reason to obtain a compensation which is adequate to cover the damage suffered and
+does not have a dissuasive effect for employers, in violation of Article 24 of the Charter.
+In particular, the worker is only entitled to compensation automatically by law that sets
+a maximum ceiling and does not take into account the actual damage suffered.
+B – The respondent Government
+13. The Government rejects the allegations of UGT and asks the Committee to find
+that there is no violation of the Charter provision invoked.
+
+---
+
+[MERITS] cc-160-2018-dmerits — cc-160-2018-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[MERITS] cc-171-2018-dmerits — cc-171-2018-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[Charter Section] Part_II_Art_24_Para_b — Paragraph b
+the right of workers whose employment is terminated without a valid reason to adequate compensation or other appropriate relief.
+
+---
+
+[Observation/Statement] 2012_163_11/Ob — 2012_163_11/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 25
+Statement of interpretation on Article 25
+The Committee recalls that, in the event of the insolvency of their employer, workers’ claims 
+must be guaranteed by a guarantee institution or by any other effective form of protection. The 
+appendix to the Charter stipulates, inter alia, the minimum amounts of wages and paid absence 
+that must be covered depending on whether recourse is had to a "privilege system" (three months 
+prior to the insolvency) or a "guarantee system" (eight weeks).
+The Committee has consistently held that the term "insolvency" includes both situations in which 
+formal insolvency proceedings have been opened relating to an employer’s assets with a view to 
+the collective reimbursement of his creditors and situations in which the employer’s assets are 
+insufficient to justify the opening of formal proceedings (see for example Conclusions 2003, p. 
+199).
+In this respect, the Committee wishes to make it clear that a privilege system, on its own, cannot 
+be regarded as an effective form of protection in the meaning of Article 25. While a privilege 
+system may amount to effective protection in cases where formal insolvency proceedings are 
+opened, this is not so in situations where the employer no longer has any assets. It serves no 
+purpose to have a privilege when there are no assets to divide among creditors and consequently 
+States Parties must provide for an alternative mechanism to effectively guarantee workers’ 
+claims in those situations.
+
+---
+
+[MERITS] cc-158-2017-dmerits — cc-158-2017-dmerits
+State Party: ITA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+10. The CGIL asks the Committee to rule that the provisions contained in Articles
+3, 4, 9 and 10 of Legislative Decree No. 23 of 4 March 2015 violate Article 24 (the right
+to protection in cases of termination of employment) of the Charter as, in cases of
+unlawful dismissal in the private sector, they provide for compensation that has a
+ceiling, which precludes any ability of the courts to assess and acknowledge any
+additional losses suffered by the worker as a result of the dismissal.
+B – The respondent government
+11. The Government invites the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[Observation/Statement] 2012_163_10/Ob — 2012_163_10/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 24
+Statement of interpretation on Article 24: on age and termination of employment
+The Committee recalls that according to the Appendix to the Charter, for the purposes of Article 
+24 the term ‘termination of employment’ means termination of employment at the initiative of 
+the employer. Therefore, situations where a mandatory retirement age is set by statute, as a 
+consequence of which the employment relationship automatically ceases by operation of law, do 
+not fall within the scope of this provision. 
+The Committee further recalls that Article 24 establishes in an exhaustive manner the valid 
+grounds on which an employer can terminate an employment relationship. Two types of grounds 
+are considered valid, namely on the one hand those connected with the capacity or conduct of the 
+employee and on the other hand those based on the operational requirements of the enterprise 
+(economic reasons). 
+The Committee holds that under Article 24 dismissal of the employee at the initiative of the 
+employer on the ground that the former has reached the normal pensionable age (age when an 
+individual becomes entitled to a pension) will be contrary to the Charter, unless the termination 
+is properly justified with reference to one of the valid grounds expressly established by this 
+provision of the Charter.
+
+---
+
+[MERITS] cc-144-2017-dmerits — cc-144-2017-dmerits
+State Party: ITA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+12. CGS complains that the Italian legislation and case law do not adequately
+protect public sector staff, in particular those in public education (teaching and non-
+teaching staff in nursery, primary and secondary schools) from abuses arising from the
+successive renewal of their fixed-term employment contracts, insofar as such contracts
+cannot be converted into indefinite duration contracts upon completion of a certain
+length of service, contrary to what applies in the private sector.
+13. CGS further alleges that public education staff employed on fixed-term contracts
+and who are not registered in specific reserve lists which were closed to new entries
+in 2007 (known as “eligibility ranking lists to be drawn upon exhaustion” - henceforth
+“ERE lists”) suffer further discrimination in comparison with staff registered in the ERE
+lists as regards protection from abuses arising from the renewal of fixed-term contracts.
+It stresses that this discrimination affects in particular staff who have acquired a
+teaching qualification through specific training courses (percorsi abilitanti speciali
+“PAS” - Special Qualifying Pathways – and tirocinî formativi attivi “TFA” – Active
+Educational Traineeships).
+14. In view of this, CGS asks the Committee to find that the situation in Italy is in
+breach of Articles 1§1, 1§2, 4§1, 4§4, 5, 6§4 and 24, read alone and E read in
+conjunction with each of the provisions concerned of the Charter.
+- 4 -
+B – The respondent Government
+15. The Government states that access to employment in the public sector is
+governed by competitive recruitment procedures and that public education constitutes
+a special sector within public administration. The conditions applicable to education
+staff on fixed-term contracts in the public sector are not comparable to those of other
+fixed-term workers and Italian legislation and case law comply both with EU law and
+with the Charter.
+16. It accordingly requests the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[Observation/Statement] 2007_Ob_4/Ob — 2007_Ob_4/Ob
+Références des pays liés : 
+Références des articles liés : 24
+Interpretative Statement on Article 24
+Dismissal on grounds of age will not constitute a valid reason for termination of employment 
+except in accordance with a valid retirement age justified by the operational requirements of the 
+undertaking, establishment or service.
+States should take adequate measures to ensure protection for all workers against dismissal on 
+grounds of age.
+
+---
+
+[Observation/Statement] 2008_Ob_7/Ob — 2008_Ob_7/Ob
+Références des pays liés : 
+Références des articles liés : 25
+Interpretative Statement on Article 25
+Certain categories of employees may, exceptionally, be excluded from Article 25 protection 
+because of the special nature of their employment relationship. However, it is for the Committee 
+to determine on each occasion whether the nature of the employment relationship warrants such 
+an exclusion. Under no circumstances may this be a reason for the exclusion of part-time 
+employees and employees on fixed-term or other temporary contract.
+
+---
+
+[ADMISSIBILITY;IMMEDIATE_MEASURE] cc-163-2018-dadmissandimmed — cc-163-2018-dadmissandimmed
+State Party: FIN
+Having regard to the complaint dated 17 April 2018, registered on 18 April 2018 as  No. 163/2018, lodged by ATTAC ry, Globaali sosialiittyö ry and Maan ystävät ry  against Finland and signed by Omar El-Begawy, Chairperson of the working  committee of the board of ATTAC Finland, Minna Kaartinen, Chairperson of Global  Social Work Finland and Liisa Uimonen, Chairperson of Friends of the Earth Finland  and Jarrah Kollei, Vicechair of Friends of the Earth Finland, requesting that the  Committee:  - find that the proceedings by which Finland has negotiated the Comprehensive  Economic and Trade Agreement (“CETA”) have endangered the respect for  rights enacted by the European Social Charter and the state’s ability to duly  fulfil them thus violating or exposing to violations the rights set out in Articles  1, 2, 3§1, 4§§2, 3 and 5, 5, 6, 7§§1 and 3, 11, 12, 13, 20, 21, 22, 23, 24, 26,  27, 28, 29, 30 and 31 as well as Article E of the Revised European Social  Charter (“the Charter”); - grant immediate measures in accordance with Rule 36 of the Rules of the  Committee (“the Rules”) requiring Finland to a) suspend the process of CETA  approval and b) to assess CETA’s human rights impacts. Having regard to the documents appended to the complaint; Having regard to the observations of the Government of Finland ("the Government")  on the admissibility of the complaint and on the request for immediate measures,  registered on 21 June 2018;  Having regard to the response from ATTAC ry, Globaali sosialiittyö ry and Maan  ystävät ry (“the complainants”) to the Government’s observations, registered on 8  August 2018; Having regard to the Government's further observations on the admissibility of the  complaint and on the request for immediate measures, registered on 16 October  2018; Having regard to the Charter and, in particular, to Articles 1, 2, 3§1, 4§§2, 3 and 5, 5,  6, 7§§1 and 3, 11, 12, 13, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30 and 31 as well as  Article E; Having regard to the 1995 Additional Protocol to the 1961 Charter providing for a  system of collective complaints (“the Protocol”); Having regard to the Rules adopted by the Committee on 29 March 2004 at its 201st  session and last revised on 26 January 2018 at its 297th session; Having deliberated on 4 December 2018 and 22 January 2019; Delivers the following decision, adopted on the latter date: 1. The complainants contend that Finland is in violation of Articles 1, 2, 3§1,  4§§2, 3 and 5, 5, 6, 7§§1 and 3, 11, 12, 13, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30 and  31 as well as Article E of the Charter, for the following reasons: - 3 - -During the negotiations and EU approval and national CETA ratification  processes Finland has not required CETA to be made compatible with the  state's human rights obligations. -Finland has not ensured that, as a condition of the formulation and approval of  the provisions of CETA, they should not be allowed to weaken the efficient use  and protection of the rights enacted in the European Social Charter. -Finland has not conducted human rights impact assessments on CETA's  impacts as required by its obligations on the state's ability to maintain the  conditions for protecting human rights in respect to labour, social, health or  other laws. -Finland has neglected its sovereign competence to participate in formulating  the provisions of the CETA 'investment court' as required by its human rights  obligations. -The Government of Finland has given to the parliament and to the public an  untrue and inadequate picture of CETA's provisions, of the 'investment court's'  jurisdiction and about the ways how these affect and endanger human rights -Finland has not clarified what judicial consequences for the state's laws, its  property and for the use of these follows from the 'investment court's' power to  judge the laws or legal use of public property as "breaches" of investors'  rights. -The Government has not demonstrated how it can ensure that CETA's  'investment court' would determine the 'legitimate' objectives of regulation to  be what the European Social Charter obliges Finland to ensure them to be. -Finland has not verified how it can ensure CETA's awards on compensation of  'indirect expropriation' to comply with the way how the European Convention  on Human Rights and Finland's constitution oblige property to be protected. -Finland has not shown how it could, with respect to CETA compensation  awards threats and impacts in a sovereign way comply with its obligations to  respect and enforce the whole of international legal order, the constitutional  purpose of the state's international cooperation and people's right to self- determination of its own means of subsistence. - 4 - 2. In addition, the complainants request the granting of immediate measures  requiring Finland a) to suspend the process of CETA approval as long as its impacts  have not been reviewed and assessed, in particular as regards its investment court  system and b) to proceed to review and assess CETA’s human rights impacts,  including its cumulative impacts when combined with legislative changes foreseen,  such as new laws on social and health services and new provisions on the EU- Canada strategic partnership.  3. In its observations, the Government contends that the complainants being  national non-governmental organisations are not representative in the meaning of  Article 2 of the Protocol nor do they have competence in the meaning of Article 3 of  said Protocol. 4. Moreover, the Government contends that the complainants have failed to  substantiate how the complaint relates to the invoked provisions of the Charter as  well as to indicate in what respect Finland has not ensured the satisfactory  application of these provisions. It concludes that the complainants have thus failed to  meet the criteria laid down by Article 4 of the Protocol. 5. With respect to the request for immediate measures the Government is of the  view that the complainants have not established a tangible situation in which any  person would face a risk of serious irreparable harm and that it would therefore not  be appropriate to grant immediate measures in this case. THE LAW As to the admissibility of the complaint 6. The Committee notes that, in accordance with Article 4 of the Protocol, which  was ratified by Finland on 17 July 1998 and entered into force for this State on  1 September 1998, the complaint has been submitted in writing and concerns  Articles 1, 2, 3§1, 4§§2, 3 and 5, 5, 6, 7§§1 and 3, 11, 12, 13, 20, 21, 22, 23, 24, 26,  27, 28, 29, 30 and 31 of the Charter, provisions accepted by Finland when it ratified  this treaty on 21 June 2002, as well as Article E, and by which it has been bound  since the entry into force of the treaty in its respect on 1 September 2002. 7. The complaint is signed by Omar El-Begawy, Chairperson of the working  committee of the board of ATTAC ry, Minna Kaartinen, Chairperson of Globaali  Sosiaalityö ry, Liisa Uimonen, Chairperson of Maan ystävät ry and Jarrah Kollei,  Vicechairperson of Maan ystävät ry, all mandated to sign in accordance with the  organisations’ respective rules. Therefore the Committee considers that the  complaint satisfies the requirements laid down in Rule 23. 8. The Committee notes that the complainants are national non-governmental  organisations, all registered in the Register of Associations in Finland. It recalls in this  respect that, in a declaration dated 21 August 1998 and entered into force on 1  September 1998 for an indefinite period, Finland recognised the right of any  representative national non-governmental organisation within its jurisdiction which  - 5 - has particular competence in the matters governed by the Charter to lodge  complaints against it.   9. As regards the requirement that national non-governmental organisations  must be “representative” laid down by Article 2§1 of the Protocol, the Committee  refers, mutatis mutandis, to its interpretation of the same word in the context of  Article 1 c) of the Protocol. It recalls that, for the purposes of the collective complaints  procedure, representativity of trade unions is an autonomous concept, which does  not have the same significance as the notion of representativity at national level.  Therefore, the Committee considers that the representativity of a national non- governmental organisation is also an autonomous concept (Finnish Society of Social  Rights v. Finland, Complaint No. 88/2012, decision on admissibility of 14 May 2014,  §6).   10. However, the Committee considers that the concept of representativity of a  national non-governmental organisation is different from that of the representativity of  trade unions in the sense that quantitative criteria such as membership, organisation  and financial capacity are not necessarily relevant to determine the representativity of  the former within the context of the collective complaints procedure. In order to  assess whether a national non-governmental organisation is representative, the  Committee takes into consideration a wide range of criteria such as its social  purpose, competence, scope of activities, as well as the actual activities performed  (Finnish Society of Social Rights v. Finland, Complaint No. 88/2012, op.cit., §7).    11. In this respect, the Committee notes that ATTAC ry aims to promote critical  discussion on globalisation, social justice, citizen-oriented democracy, transparency  and sustainable development, that Globaali Sosiaalityö ry works to promote global  solidarity and social justice organising inter alia activities for social workers, and that  Maan ystävät ry has as its mission the creation of an ecologically sustainable, just  and equal world and to this end works on issues related inter alia to environmental  protection, human rights and social justice.   12. The Committee considers that at a general level all three organisations have  missions and aims, and engage in activities, that are in certain respects relevant to  values and rights protected by the Charter and its scope of application. Issues such  as social justice and equality, protection and creation of a healthy environment, fair  labour standards in the context of trade liberalization, are at the heart of the Charter’s  system of guarantees and may be relevant to the application of a variety of Charter  provisions more specifically. In this respect, the Committee finds that the  complainants can be considered as representative organisations within the meaning  of Article 2 of the Protocol.   13. With respect to the particular competence of the complainants in the matter of  the complaint pursuant to Article 3 of the Protocol, the Committee notes, referring to  the above, that their spheres of activity, including their campaign activity, have a  - 6 - direct bearing on the protection of social rights and more particularly that they have  knowledge and expertise with respect to how, for example, the global economy,  environmental issues and international trade agreements may affect the  implementation of specific social rights. Consequently, the Committee finds that the  complainants have particular competence within the meaning of Article 3 of the  Protocol, for the purpose of the instant complaint.    14. Turning to the grounds for the complaint, the Committee notes that several are  indicated (see §1 above). However, it considers that these grounds – which primarily  refer to procedures, proceedings and processes followed by the Finnish Government  in the course negotiating an international agreement (namely CETA) and to the  jurisdiction of the ‘investment court’ as envisaged in such agreement – do not specify  how they relate to the various Charter provisions invoked (namely, Articles 1, 2, 3§1,  4§§2, 3 and 5, 5, 6, 7§§1 and 3, 11, 12, 13, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30 and  31 of the Charter, as well as Article E) and in what respect Finland has not ensured  the satisfactory application of these different provisions, as required by Article 4 of  the Protocol.  15. In this respect, the Committee recalls that, according to the Protocol,  complainant organisations are entitled “to submit complaints alleging unsatisfactory  application of the Charter” (Article 1), and the Committee is called upon to assess  “whether or not the Contracting Party concerned has ensured the satisfactory  application of the provision of the Charter referred to in the complaint” (Article 8§1),  and not to assess the compatibility per se with the Charter of any international treaty  ratified by the State Party concerned, or which the State Party intends to conclude.  Nor is the Committee called upon to assess the procedures and processes followed  by States Parties in the course of negotiating international agreements. 16. Of course, the Committee recognises that an international trade agreement  such as CETA may potentially have far-reaching consequences for the  implementation of the social rights guaranteed by the Charter. However the legal  assessment of whether these consequences entail an infringement of obligations  flowing from substantive Charter provisions can only be appropriately made by the  Committee in the context of the national law and practice that may result from the  operation and implementation of an international trade agreement such as CETA. It  is not for the Committee to speculate on the conformity of law and practice which is  “foreseen” or which may be “expected” under the terms of an agreement not yet  entered into force. 17. The Committee therefore holds that the complaint, as submitted, does not  meet the requirements of Article 4 of the Protocol. As to the request for immediate measures 18. As the complaint does not meet the requirements for admissibility, and having  regard to Rule 36§1 of the Rules, which provides that immediate measures may be  indicated as from the adoption of the decision on admissibility or at any subsequent  time during the proceedings, it is not necessary for the Committee to rule on the  request for immediate measures. - 7 - 19. Nevertheless, the Committee wishes to point out that the request for  immediate measures suspending the CETA ratification process is no longer pertinent  since CETA was approved by the Finnish Parliament on 16 May 2018. CETA has  been provisionally in force since 21 September 2017 following its approval by EU  Member States, expressed in the Council, and by the European Parliament. It will  only enter into force fully and definitively, however, when all EU Member States have  ratified the agreement. 20. For these reasons, the Committee, on the basis of the report presented by  Giuseppe PALMISANO, WITH 8 VOTES AGAINST 3 DECLARES THE COMPLAINT INADMISSIBLE  Pursuant to Article 7§1 of the Protocol, requests the Executive Secretary to notify the  complainant organisations and the Respondent State of the present decision and to  publish it on the Council of Europe's Internet site
+
+---
+
+[MERITS] cc-147-2017-dmerits — cc-147-2017-dmerits
+State Party: ITA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+12. UNADIS alleges that some 800 public employees of tax agencies, appointed
+during the period from 2001 and until Judgment No. 37/2015 of the Italian
+Constitutional Court to managerial functions through fixed-term contracts, do not enjoy
+the same protection as workers in the private sector in that their fixed-term contracts
+cannot be converted into permanent contracts after 36 months of service.
+13. UNADIS further alleges that, as a result of Council of State judgment
+No. 4641/2015, the experience of this staff in managerial posts cannot be taken into
+account in future competitive selection procedures for vacant managerial posts, which
+deprived the appointees of any opportunity to be able to compete effectively in the
+competitive selection procedure for managers that was being prepared by the Agency.
+14. In addition, UNADIS alleges that staff appointed to managerial functions under
+fixed-term contracts is discriminated in comparison to tenured staff in managerial
+- 4 -
+position regularly recruited through competitive selection, in that they perceive different
+end-of-service payments as well as pension entitlement and illness related absences
+compensation.
+15. In view of the above, UNADIS asks the Committee to find that the situation in
+Italy is in breach of Articles 1, 4, 5, 6 and 24 as well as Article E in conjunction with
+each of the provisions concerned of the Charter.
+B – The respondent Government
+16. The Government claims that the Tax Agency officials at issue have never been
+subject to insecure employment conditions, as their original conditions of employment
+were not affected while they were temporarily appointed to higher functions and they
+returned to their original conditions of employment when these temporary
+appointments came to an end.
+17. The Government states that the particular features of fixed-term employment
+contracts for managerial positions, such as the nature of the job and their temporary
+duration, are duly addressed under Italian Law and case law with due regard to the
+rights and principles enshrined in the Charter and its case law, precluding both
+precarious employment relationships and the possibility of the staff concerned being
+made permanent directors.
+18. The Government accordingly requests the Committee to find the complaint
+unfounded in all respects.
+
+---
+
+[MERITS] cc-198-2021-dmerits — cc-198-2021-dmerits
+State Party: NOR
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+22. The complainant organisations, SMB Norge and FFFS, allege that the current
+system of selecting lay judges to sit in Norwegian courts in termination and dismissal
+cases violates Article 24 of the Charter in that the parties themselves nominate and
+decide on the lay judges who are to sit in these cases. They allege that while this
+system is beneficial for some groups, it is disadvantageous to others, such as members
+of SMB Norge and FFFS as well as to non-unionised workers.
+B – The respondent Government
+23. The Government rejects the allegations of the complainant organisations and
+asks the Committee to find that there is no violation of the Charter provision invoked.
+THIRD PARTIES OBSERVATIONS
+A – European Trade Union Confederation (ETUC) (submitted in respect of SMB
+Norge v. Norway, Complaint No. 198/2021)
+24. ETUC submits that the key purpose of using lay judges is their knowledge about
+relevant aspects of the labour market. ETUC also submits that the fact that two of the
+lay judges are selected by the parties does not mean that they are not impartial. Should
+doubts regarding their impartiality arise, the courts can find that the lay judge is not
+impartial and accordingly dismiss that lay judge in a given case. ETUC provides an
+example of such situation. ETUC also highlights that there is a legal possibility of not
+following a recommendation for the appointment of a lay judge.
+25. ETUC further states that all organisations may propose members to be included
+in the special list of lay judges but that SMB Norge has never done so. Moreover, SMB
+Norge has not demonstrated any specific cases in which the use of a lay judge
+- 5 -
+recommended by the largest workers’ organisation in Norway (LO) and accepted by
+the professional judge led to any form of impartiality or had any negative consequences
+on the outcome of a case.
+26. ETUC finally submits that the Norwegian system of lay judges is in line with
+international requirements, in particular Article 8 paragraph 1 of ILO Convention No.
+158. By putting employers’ and workers’ representation on an equal footing, this
+contributes to guaranteeing impartiality at a systemic level in the sense that by coming
+from the opposite sides from the employment relation, the lay judges “neutralise” each
+other.
+B – European Entrepreneurs CEA-PME (submitted in respect of SMB Norge v.
+Norway, Complaint No. 198/2021)
+27. European Entrepreneurs CEA-PME submits that the Norwegian system of
+selection of lay judges in its view does not fully comply with Article 24 of the Charter
+because it is detrimental to small and medium-sized companies.
+28. European Entrepreneurs CEA-PME further states that there are several
+problematic issues with the Norwegian system of lay judges: the manner of
+appointment, since the parties nominate them; the limited term of office, since lay
+judges are selected to sit for one case at at time; insufficient guarantees against
+outside pressure when the lawyers representing workers are from the same
+organisation as the lay judges.
+
+---
+
+[MERITS] cc-209-2022-dmerits — cc-209-2022-dmerits
+State Party: NOR
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+22. The complainant organisations, SMB Norge and FFFS, allege that the current
+system of selecting lay judges to sit in Norwegian courts in termination and dismissal
+cases violates Article 24 of the Charter in that the parties themselves nominate and
+decide on the lay judges who are to sit in these cases. They allege that while this
+system is beneficial for some groups, it is disadvantageous to others, such as members
+of SMB Norge and FFFS as well as to non-unionised workers.
+B – The respondent Government
+23. The Government rejects the allegations of the complainant organisations and
+asks the Committee to find that there is no violation of the Charter provision invoked.
+THIRD PARTIES OBSERVATIONS
+A – European Trade Union Confederation (ETUC) (submitted in respect of SMB
+Norge v. Norway, Complaint No. 198/2021)
+24. ETUC submits that the key purpose of using lay judges is their knowledge about
+relevant aspects of the labour market. ETUC also submits that the fact that two of the
+lay judges are selected by the parties does not mean that they are not impartial. Should
+doubts regarding their impartiality arise, the courts can find that the lay judge is not
+impartial and accordingly dismiss that lay judge in a given case. ETUC provides an
+example of such situation. ETUC also highlights that there is a legal possibility of not
+following a recommendation for the appointment of a lay judge.
+25. ETUC further states that all organisations may propose members to be included
+in the special list of lay judges but that SMB Norge has never done so. Moreover, SMB
+Norge has not demonstrated any specific cases in which the use of a lay judge
+- 5 -
+recommended by the largest workers’ organisation in Norway (LO) and accepted by
+the professional judge led to any form of impartiality or had any negative consequences
+on the outcome of a case.
+26. ETUC finally submits that the Norwegian system of lay judges is in line with
+international requirements, in particular Article 8 paragraph 1 of ILO Convention No.
+158. By putting employers’ and workers’ representation on an equal footing, this
+contributes to guaranteeing impartiality at a systemic level in the sense that by coming
+from the opposite sides from the employment relation, the lay judges “neutralise” each
+other.
+B – European Entrepreneurs CEA-PME (submitted in respect of SMB Norge v.
+Norway, Complaint No. 198/2021)
+27. European Entrepreneurs CEA-PME submits that the Norwegian system of
+selection of lay judges in its view does not fully comply with Article 24 of the Charter
+because it is detrimental to small and medium-sized companies.
+28. European Entrepreneurs CEA-PME further states that there are several
+problematic issues with the Norwegian system of lay judges: the manner of
+appointment, since the parties nominate them; the limited term of office, since lay
+judges are selected to sit for one case at at time; insufficient guarantees against
+outside pressure when the lawyers representing workers are from the same
+organisation as the lay judges.
+
+---
+
+[MERITS] cc-175-2019-dmerits — cc-175-2019-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. CFDT Meuse Metallurgy requests that the Committee hold that the provisions
+of Order No. 2017-1387 of 22 September 2017 incorporated into paragraphs 1 and 2
+of Article L.1235-3 of the Labour Code are in breach of Article 24 of the Charter, with
+regard both to appropriate compensation in the event of unfair dismissal and to the
+right to reinstatement.
+B – The respondent Government
+12. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaint is unfounded in all its
+aspects.
+
+---
+
+[MERITS] cc-182-2019-dmerits — cc-182-2019-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+15. The complainant organisations ask the Committee to rule that France is in
+breach of Articles 2, 24, 25 and 29 of the Charter, in particular by introducing new
+provisions in the Labour Code as modified by the Order of 22 September 2017 (Articles
+L 1233-2, L 1233-4, L 3133-1, L 3133-3, L 3133-4, L 3133-5, L 3253-8, L 3253-9, L
+3253-10, L 3253-14, L 3253-17 and D 3253-5 of the Labour Code).
+B – The respondent Government
+16. The Government asks the Committee to reject the complaints in their entirety
+and consider that the situation in France is in conformity with Articles 2§2, 24, 25 and
+29 of the Charter.
+THIRD PARTY OBSERVATIONS
+A – European Trade Union Confederation (ETUC) (submitted in respect of both
+Complaints No. 181/2018 and 182/2019)
+17. ETUC states that whereas both complaints concern Articles 2 (the right to just
+conditions of work), 24 (the right to protection in case of dismissal), 25 (the right of
+workers to the protection of their claims in the event of the insolvency of their employer)
+and 29 (the right to information and consultation in collective redundancy procedures)
+of the Charter, the observations of ETUC focus primarily on the alleged violations of
+Articles 25 and 29 of the Charter and these observations aim mainly to clarify the
+international and European legal framework applicable to the issues at stake.
+18. ETUC refers to international and European standards regarding the protection
+of workers and their claims in case of insolvency of the employer as well as in case of
+collective redundances. It notes that these rights are explicitly and/or implicitly
+recognised as fundamental rights under international and European human rights law
+and its related case law. These rights have furthermore a direct relationship to the
+basic principle and foundation of all human rights which is human dignity and the
+respect of principles and rights at work are critical for ensuring human dignity.
+19. The protection applies in principle to all workers and eventual
+limitations/exclusions in relation to certain categories of workers are restrictively listed
+(often so-called atypical workers (fixed-term, part-time, domestic, etc.) and these
+limitations/exclusions are not unconditional as for instance they can only be
+established “where/when necessary”, “in consultation/ agreement with the social
+partners”, and/or “when equivalent protection is provided”.
+20. ETUC considers that as for the right to protection of workers’ claims in case of
+insolvency of their employer, the complainant organisations highlight that the Macron
+Order of 22 September 2017 has led to a considerably reduced and partial protection
+for workers. However, according to the international and European standards eventual
+limitations of the amount of workers’ claims to a prescribed amount is possible but
+again is in no way unconditional and that in any case the amount should be of a socially
+acceptable level. As for the protection of workers in cases of collective redundancies,
+the complainant organisations highlight that the Order of 22 September 2017 has led
+to a reduced protection, in particular by limiting the existing geographical possibilities
+within the company group for redeployment.
+21. Special procedures of information and consultation with workers’ organisations
+have to be respected, in particular with a view to reaching an agreement to mitigate
+the negative/adverse (social) consequences of such dismissals. In fact, dismissal is to
+be considered the last resort and all other alternative solutions/possibilities have to be
+considered first. Most relevant alternative solutions/possibilities listed by international
+and European (case) law are in first instance redeployment, internal transfers, priority
+of rehiring, etc. None of the above described international and European norms limit
+these possibilities in a geographical way, on the contrary employers should assist in
+every possible way the concerned workers in finding (alternative) employment even if
+this would require a change of residence.
+22. ETUC states that even if the measures introduced by France would or could
+from a prima facie point of view look in conformity with international and European
+norms, consideration has to be given to the underlying fundamental nature of those
+measures. The Macron Order of 22 September 2017 has clearly been taken (and even
+been stimulated by certain EU institutions) in the context of mitigating the negative
+effects of the 2008 economic crisis on businesses, and with a view to ensure in first
+instance a “business friendly regulatory framework/environment” by providing more
+flexibility and ensuring less “red tape” and costs for those businesses. And this with no
+or hardly any consideration of the protection of the workers’ concerned.
+23. ETUC considers that all the above mentioned international and European
+standards and related case law, including of the Revised European Social Charter and
+the ECSR, is explicitly clear on the fact that in particular in times of crisis, including the
+current Covid-19 crisis which is leading already to a devasting wave of insolvencies
+and collective redundancies, (deliberate) retrogressive measures leading to reduced
+protection of fundamental social and workers’ rights are in violation of these standards.
+24. On the contrary, all those standards prescribe and promote a more
+favourable/greater protection and (progressive) improvement of their underlying social
+objectives, principles, and rights. Hence, in the ETUC view, the contested Macron
+Order of 22 September 2017 cannot be reconciled with both the letter, the spirit and
+the progressive attainment of the objectives and rights enshrined in those international
+and European human rights standards.
+25. In conclusion, the ETUC considers that the measures criticised by the
+complainant organisations in Complaints No. 181/2019 and 182/2019 are indeed not
+in conformity with, in particular, Article 25 and 29 of the Charter on which these ETUC
+observations focus.
+B – Observations by the Government of Finland (submitted in respect of both
+Complaints No. 181/2019 and 182/2019)
+26. The Government of Finland states that in the complaints from Syndicat CFDT
+des Transports de l'Aube v. France, Complaint No. 181/2019, and Syndicat CFDT de
+la Métallurgie de la Meuse v. France, Complaint No. 182/2019, the complainant
+organisations consider, inter alia, that French legislation does not satisfy the
+requirements of the following provisions of the Charter:
+- it does not guarantee several public holidays with pay, but only one (Article
+2§2);
+- workers' claims are only partially protected in the event of the employer's
+insolvency, and the amount secured by law has been halved (Article 25);
+- the legislation requires a real and serious cause for dismissal, instead of a valid
+reason in accordance with the wording of Article 24 of the Charter (Article 24);
+- the employer's redeployment or reinstatement obligation does not apply to
+redeployment or reinstatement to the employer’s branches outside France
+(Article 29).
+27. As regards Article 2§2, the Government of Finland is of the view that this
+provision of the Charter cannot be considered to require several public holidays with
+pay. According to the case law of the Committee, the Charter does not specify the
+number of public holidays, which varies from State to State. No violations of the Charter
+have been found on the grounds that there are too few paid public holidays under
+national practice.
+28. As regards Article 25, the Government of Finland notes that the case law of the
+Committee on Article 25 does not require the protection of all claims of workers in the
+event of the employer's insolvency. According to the specific case law of the
+Committee, the protection of workers' claims in the event of insolvency may be limited
+nationally to a prescribed amount, which must nevertheless be socially acceptable.
+29. As regards Article 24, the Government of Finland holds that Article 24 of the
+Charter cannot be considered to require a verbatim wording as regards the reason for
+terminating employment.
+30. As regards Article 29, according to the case law of the Committee, Article 29
+concerns the employer's obligation to consult workers' representatives, and the
+purpose of the consultation. As far as is known, the Committee, in its case law, has not
+taken a stand on the redeployment or reinstatement of workers to be dismissed or its
+extent. Therefore, the Government of Finland is of the view that Article 29 of the
+Charter cannot be considered to require that the extent of redeployment or
+reinstatement be regulated by legislation in the manner suggested in the complaints.
+
+---
+
+[MERITS] cc-146-2017-dmerits — cc-146-2017-dmerits
+State Party: ITA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. ANIEF alleges that Italian legislation and case law do not adequately protect
+public education staff (teaching and non-teaching staff) from abuses arising from the
+successive renewal of their fixed-term employment contracts, insofar as such contracts
+cannot be converted into indefinite duration contracts upon completion of a certain
+length of service, contrary to what applies in the private sector.
+10. ANIEF further alleges that public education staff employed on fixed-term
+contracts and who are not registered in specific reserve lists which were closed to new
+entries in 2007 (known as “eligibility ranking lists to be drawn upon exhaustion” -
+henceforth “ERE lists”) suffer further discrimination in comparison with staff registered
+in the ERE lists as regards protection from abuses arising from the renewal of fixed-
+term contracts. It stresses that this discrimination affects in particular staff who have
+acquired a teaching qualification through specific training courses (percorsi abilitanti
+speciali “PAS” - Special Qualifying Pathways – and tirocinî formativi attivi “TFA” –
+Active Educational Traineeships).
+11. In view of this, ANIEF asks the Committee to find that the situation in Italy is in
+breach of Articles 1§1, 1§2, 4§1, 4§4, 5, 6§4 and 24 of the Charter, read alone or in
+conjunction with Article E of the Charter.
+B – The respondent Government
+12. The Government states that access to employment in the public sector is
+governed by competitive recruitment procedures and that public education constitutes
+a special sector within public administration. The conditions applicable to education
+staff on fixed-term contracts in the public sector are not comparable to those of other
+fixed-term workers and Italian legislation and case law comply both with EU law and
+with the Charter.
+13. It accordingly requests the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[MERITS] cc-218-2022-dmerits — cc-218-2022-dmerits
+State Party: ESP
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+12. CCOO alleges that the situation in Spain is in violation of Article 24 of the
+Charter on the following grounds:
+- the courts are not allowed to order reinstatement as an appropriate remedy for
+unfair dismissal, regardless of the circumstances and conduct of the parties;
+- the courts are not allowed to order reinstatement as an appropriate remedy for
+unfair dismissal in situations in which it is established that the dismissal is a
+fraudulent act aimed at removing workers from their employment as a means of
+preventing the exercise of the rights to which they may be entitled under the
+Charter or its Protocols;
+- the mechanism for compensation in cases of unfair dismissal does not allow
+victims to claim additional compensation linked to the actual damage suffered;
+- the mechanism for compensation in cases of unfair dismissal does not allow
+victims to obtain a minimum, accessible and effective compensation that would
+have a dissuasive effect for employers;
+- the compensation is insufficient for the damage suffered as a result of
+successive temporary contracts concluded in fraud of law, especially in respect
+of workers under temporary contracts in public administrations, as they receive
+lower compensation than that provided for in cases of unfair dismissal.
+B – The respondent Government
+13. The Government rejects the allegations of the complainant organisation and
+asks the Committee to find that there is no violation of the Charter provision invoked.
+- 4 -
+
+---
+
+[MERITS] cc-170-2018-dmerits — cc-170-2018-dmerits
+State Party: ITA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. USB alleges that Italian legislation and case law do not adequately protect
+“socially useful workers” in Sicily and Campania who carry out regular work which
+should be assigned to employees under permanent or fixed-term contracts. A
+permanent or fixed-term contract regime would enable stable employment, earn a
+living through work freely undertaken, sufficient remuneration, and career progress. In
+addition, USB alleges that “socially useful workers” do not enjoy a reasonable period
+of notice of dismissal, the right to protection against termination of their employment
+without a valid reason or to appeal against such termination and request
+compensation.
+10. USB further alleges that this category of workers suffers discrimination in
+comparison with staff on permanent or fixed-term contracts as regards alternative
+social security protection and the right to be granted regular employment status with
+the public administration which uses their services.
+11. In view of this, USB asks the Committee to find that the situation in Italy is in
+breach of Articles 1§1, 1§2, 4§1, 4§4, 5, 6§4, 12§1 and 24 read alone as well as of
+Article E read in conjunction with each of the aforementioned provisions of the Charter.
+B – The respondent Government
+12. The Government states that the situation of “socially useful workers” does not
+correspond to a genuine employment relationship as it does not entail removal from
+the employment lists or mobility lists. According to the Government, “socially useful
+work” is a social safety net used to avoid unemployment and continued use of this
+category of workers is not an abuse of contracts, but a driving force for the gradual
+integration of such workers into the regular labour market.
+13. The Government accordingly requests the Committee to find the complaint
+unfounded in all respects.
+
+---
+
+[ADMISSIBILITY;MERITS] cc-106-2014-dadmissandmerits — cc-106-2014-dadmissandmerits
+State Party: FIN
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+8. The Finnish Society for Social Rights invites the Committee to find that Finland
+is in breach of Article 24 of the Charter on the grounds that Finnish legislation makes
+no provision for reinstatement in the event of unlawful dismissal and that the
+Employment Contracts Act provides for a ceiling on the amount of compensation that
+may be awarded in the event of unlawful dismissal.
+B – The respondent Government
+9. The Government considers that the complaint fulfils the requirements in
+relation to the representativity of the association as well as the formal requirements
+laid down by Article 4 of the Additional Protocol (“the Protocol”). However, it has
+serious doubts whether the Finnish Society of Social Rights has particular
+competence in relation to the protection in cases of termination of employment as
+required by Article 2 of the Protocol. It further asks the Committee to declare the
+complaint unfounded in all respects.
+THIRD PARTY OBSERVATIONS
+A – Observations by the European Trade Union Confederation
+10. The ETUC firstly considers that reinstatement should be the primary remedy in
+cases of unlawful dismissal and would be the logical consequence (restitutio ad
+integrum), which is not the case in Finnish law.
+11. According to the ETUC, the combination of no reinstatement along with the
+general ceiling on compensation makes the protection for workers against unlawful
+dismissal weak and not sufficiently dissuasive for employers.
+12. The ETUC further maintains under the Employment Contracts Act,
+compensation for unlawful dismissal cannot be also awarded on the basis of the Tort
+Liability Act, because the Employment Contracts Act applies as the lex specialis.
+B – Observations by the International Organisation of Employers
+13. The IOE recalls that Finnish labour legislation is adopted only after extensive
+tripartite consultation.
+- 4 -
+14. As regards the ceiling on compensation in unfair dismissal cases the IOE
+states that a dismissed employee may seek redress and further compensation
+through the Tort Liability Act (No. 412/1974); the Non-Discrimination Act
+(No. 21/2004), the Act on Equality between Women and Men (No. 609/1996) and the
+Act on Cooperation within Undertakings (No. 334/2007). Compensation may be
+awarded under these different pieces of legislation simultaneously; it is ultimately for
+the Court, to determine the amount of compensation.
+15. Moreover, these Acts do not establish an upper limit to the amount of
+compensation that may be awarded (except for the Act on Cooperation within
+Undertakings – No. 334/2007). The complainant’s information is technically incorrect,
+there is no ceiling for compensation the dismissal is discriminatory (see the Non-
+discrimination Act (1325/2014) paragraph 23§ and 24§, and the Act on Equality
+between Women and Men (609/1986), paragraph 11§).The ceiling to which the
+Finnish Society for Social Rights refers in the Act on Equality between Women and
+Men only concerns discrimination when hiring people.
+16. The IOE maintains that the ILO has been more flexible on adequate
+compensation compared with the European Committee of Social Rights. It states that
+if law and practice allow very high levels of compensation this may pose a significant
+risk for enterprises.
+17. As regards reinstatement, the IOE states that Article 24 makes no mention of
+reinstatement and that reinstatement is not the best solution in practical terms.
+
+---
+
+[Observation/Statement] 2008_Ob_6/Ob — 2008_Ob_6/Ob
+Références des pays liés : 
+Références des articles liés : 24
+Interpretative Statement on Article 24
+The Committee applies its general stance on the burden of proof (see above) also in relation to 
+cases of termination of employment other than those based on discrimination while examining 
+Article 24 of the Revised Charter.
+
+---
+
+[ADMISSIBILITY;MERITS] cc-107-2014-dadmissandmerits — cc-107-2014-dadmissandmerits
+State Party: FIN
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+8. The Finnish Society for Social Rights invites the Committee to find that Finland
+is in breach of Article 24 of the Charter on the ground that employees may be
+dismissed in circumstances which go beyond those permitted by Article 24 of the
+Charter.
+- 3 -
+B – The respondent Government
+9. The Government considers that the complaint fulfils the requirements in
+relation to the representativity of the association as well as the formal requirements
+laid down by Article 4 of the Additional Protocol (“the Protocol”). However, it has
+serious doubts whether the Finnish Society of Social Rights has particular
+competence in relation to the protection in cases of termination of employment as
+required by Article 2 of the Protocol. It further asks the Committee to declare the
+complaint unfounded in all respects.
+THIRD PARTY OBSERVATIONS
+A – Observations by the European Trade Union Confederation
+10. The ETUC firstly refers to international instruments concerning unlawful
+dismissals, in particular those of the ILO.
+11. It states that protection from dismissal is a cornerstone of worker’s protection
+and there should be a high threshold for allowing termination of an indefinite
+employment relationship.
+12. It highlights that the Finnish Constitution protects the right not to be unlawfully
+dismissed.
+13. The ETUC maintains that Finnish law permits dismissals for financial reasons
+only – i.e. to increase profit. It argues that neither Article 24 of the Charter nor ILO
+Convention No. 158 permit dismissal for purely financial reasons. Allowing
+termination for such reasons would deprive the concept of valid reasons of all
+content.
+14. Finnish law does not include the principle of ultima ratio as a precondition for
+dismissals.
+15. As regards outsourcing the ETUC states that outsourcing should not be used
+to circumvent protection against dismissal. Finnish law does not provide adequate
+protection against dismissals due to outsourcing of tasks. In this respect, the ETUC
+points out that several collective agreements in Finland provide better protection than
+the legislation by stipulating that dismissals due to out sourcing can only be
+exceptional. However, collective agreements do not cover all workers.
+16. Likewise, the ETUC maintains that having recourse to agency workers (“hiring
+in manpower”) following dismissals is contrary to the Charter requirement that there
+must be a valid reason for the termination of employment. Collective agreements in
+Finland have laid down strict rules on the use of agency workers. Previously in
+Finland it was not permitted to dismiss permanent employees and replace them with
+agency workers. However today it is.
+- 4 -
+B – Observations by the International Organisation of Employers
+17. The IOE submits that the allegations made by the Finnish Society of Social
+Rights are very general and unsubstantiated by data or empirical evidence.
+18. Further it submits that it should not be ignored that Finnish labour legislation is
+adopted only after extensive tripartite consultation.
+19. Chapter 7 of the Employment Contracts Act stipulates the grounds upon which
+employees may be dismissed. Labour Courts may review whether dismissals were
+made in accordance with the requirements laid down by law.
+20. According to the IOE there is no evidence to support the Finnish Society of
+Social Right’s allegations that collective dismissals without valid reason take place
+with some frequency in Finland. In cases of collective dismissals employees are
+involved in the procedure as provided for by the Act on Cooperation within
+Undertakings No. 334/2007.
+21. The IOE also refers to the role of the Cooperation Ombudsman, who is tasked
+with supervising compliance with the Act on Cooperation within Undertakings and
+other legislation.
+
+---
+
+[MERITS] cc-74-2011-dmerits — cc-74-2011-dmerits
+State Party: NOR
+SUBMISSIONS OF THE PARTIES
+A – The complainant trade union
+8. The complainant trade union asks the Committee to find that the situation in
+Norway is not in conformity with Article 1§2 and 24 of the Charter read alone or in
+conjunction with Article E due to Section 19§1, subsection 7 of the Seamen’s Act,
+stipulating that seamen may be given notice of termination of employment solely on
+the basis of them having reached the age of 62 years.
+9. The FFFS claims that this age-limit set out in domestic legislation amounts to
+an unjustified prohibition of the seamen’s right to work and disproportionately restricts
+their protection in case of termination of employment.
+B – The respondent Government
+10. The Government asks the Committee to declare the complaint unfounded in
+all respects.
+11. The Government submits that the contested provision of the Seamen’s Act is
+in compliance with the relevant international legal instruments, the Charter included,
+and therefore asks the Committee to rule that there is no violation of the said Articles.
+
+---
+
+[MERITS] cc-153-2017-dmerits — cc-153-2017-dmerits
+State Party: ITA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. USB alleges that regional and national legislation and case law do not
+adequately protect public sector workers employed by the municipalities in Sicily from
+abuses arising from the successive renewal of their fixed-term employment contracts
+in violation of the applicable legislation regarding such renewals, insofar as such
+contracts cannot be converted into indefinite duration contracts upon completion of a
+certain length of service, contrary to what applies in the private sector.
+12. In view of this, USB asks the Committee to find that the situation in Sicily is in
+breach of Articles 1§1, 1§2, 4§1, 4§4, 5, 6§4 and 24, read alone and Article E read in
+conjunction with each of the provisions concerned of the Charter.
+B – The respondent Government
+13. The Government states that access to employment in the public sector is
+governed by competitive recruitment procedures based on the Constitution, and the
+legislation provides for a prohibition of conversion of fixed-term contracts into
+indefinitive contracts in the absence of a competition. It further states that the working
+conditions applicable to workers on fixed-term contracts in the public sector are not
+comparable to those of fixed-term workers in the private sector.
+14. The Government accordingly requests the Committee to find the complaint
+unfounded in all respects.
+
+---
+
+[MERITS] cc-159-2018-dmerits — cc-159-2018-dmerits
+State Party: ITA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+13. The complaint concerns the situation of some 50,000 teachers who hold primary
+school teaching certificates received during or before the 2001-2002 academic year
+and have been regularly working as supply teachers in public preschool and primary
+school under fixed-term contracts.
+14. ANIEF alleges that Article 1§131 of Law No. 107/2015 as of 1 September 2016
+prohibits the future appointment of the abovementioned teachers in schools
+administered by the State once said teachers have completed 36 months’ service.
+15. ANIEF further alleges that holders of primary school teaching certificates
+received during or before the 2001-2002 academic year were not granted any
+opportunity to achieve stable tenured status under Law No. 107/2015, as no
+exceptional recruitment plan had been provided for in respect of such teachers.
+16. Finally, ANIEF alleges that by not considering the primary school teaching
+certificates received during or before the 2001-2002 academic year as sufficient for the
+inclusion in the ERE lists, Judgment No. 11/2017 of the Council of State gave rise to
+discrimination between, on the one hand, more than 2,600 holders of primary school
+teaching certificates who have benefited from a definitive judgment acknowledging the
+right to inclusion on the ERE lists and the resulting right to the granting of tenured
+status, and, on the other hand, 50,203 holders of primary school teaching certificates
+who only obtained an interim order from the Council of State or the Regional
+Administrative Court accepting the request for inclusion on the ERE lists. These 50,203
+holders of primary school teaching certificates were dismissed by the Ministry of
+Education, Universities and Research (“MEUR”) from their permanent (6,669 teachers)
+- 4 -
+or fixed-term (43,534 teachers) employment because of Judgment No. 11/2017 of the
+Council of State.
+17. In view of this, ANIEF asks the Committee to find that the situation in Italy is in
+breach of Articles 1§1, 1§2, 4§1, 4§4, 5, 6§4, and 24, as well as Article E in conjunction
+with each of the provisions concerned of the Charter.
+B – The respondent Government
+18. The Government states that by Judgment No. 11/2017 the Council of State held
+that in the light of the legislation enacted over time, in order to regard the mere
+possession of primary school teaching certificates received during or before school
+year 2001-2002 as a sufficient basis for inclusion in the ERE lists, it would have been
+necessary for the holders of these teaching certificates: (i) to have obtained a further
+qualification establishing accreditation, and (ii) to have challenged in good time the
+administrative measures precluding their inclusion in the ERE lists.
+19. Furthermore, it states that Decree-Law No. 87/2018 (“Urgent provisions on the
+dignity of workers and undertakings”), converted with amendments into Law
+No. 96/2018, made provision for specific measures with the aim of resolving the issue
+affecting teachers holding primary school teaching certificates received during or
+before the 2001-2002 academic year that had arisen following Judgment No. 11/2017
+of the Council of State.
+20. The Government accordingly requests the Committee to find the complaint
+unfounded in all respects.
+
+---
+
+[MERITS] cc-192-2020-dmerits — cc-192-2020-dmerits
+State Party: ITA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+11. Firstly, CGS, FGU and SNADIR allege that Catholic religious education
+teachers are discriminated in comparison with teachers of other subjects in public
+schools, insofar as the former are excluded from the extraordinary recruitment
+procedures.
+12. Secondly, CGS, FGU and SNADIR allege that the limit of 70% of functioning
+positions (total teaching positions) applied in determining the number of positions to
+be covered by indefinite contracts in respect of Catholic religious education teachers
+amounts to a serious discrimination against them.
+13. Thirdly, CGS, FGU and SNADIR allege that the Catholic religious education
+teachers in public schools are further discriminated against due to the impossibility of
+obtaining the automatic conversion of fixed-term contracts into contracts of indefinite
+duration once the maximum limit of renewal has been exceeded, as it occurs in the
+private sector.
+14. In view of this, CGS, FGU and SNADIR ask the Committee to find that the
+situation in Italy is in breach of Articles 1§§1 and 2, 4§§1 and 4, 5, 6§4, 24, read alone
+and of Article E read in conjunction with each of the provisions invoked of the Charter.
+B – The respondent Government
+15. The Government submits that, in view of the legislation applicable to this
+complaint, there is no general obligation for the public administration to hold an open
+competition.
+16. The Government argues that the area of religious teaching is a special area in
+relation to other school subjects and that the limit of 70%, applied to determine the
+number of positions to be covered by indefinite contracts, meets teaching needs, and
+thus does not amount to discrimination against teachers of Catholic religion.
+- 4 -
+17. The Government emphasises that since Catholic religious education is not
+compulsory in schools, the State must take into account the unpredictable choices of
+students and their families when determining the needs of school personnel. It
+therefore argues that there is an objective reason to justify the difference in treatment
+between teachers of Catholic religious education and teachers of other subjects.
+18. On this basis, the Government asks the Committee to find that there is no
+violation of the Charter provisions invoked and to declare the complaint unfounded.
+
+THE LAW
+PRELIMINARY CONSIDERATIONS
+As to the personal scope of the complaint
+40. CGS, FGU and SNADIR allege that Catholic religion teachers are
+disadvantaged compared to the rest of public teaching personnel, since they are the
+only category for which there are no extraordinary competitions and because of the
+limit of 70% of the functioning positions used in determining the number of posts that
+can be filled by indefinite contracts.
+41. CGS, FGU and SNADIR also allege that the rights of teachers and other school
+personnel under fixed-term contracts in the public sector are violated because the rule
+of conversion of fixed-term contracts into indefinite contracts in case of a breach of
+mandatory provisions concerning the recruitment or employment of workers, which
+applies in the private sector in order to prevent abuse, is not applied in the public sector
+(this concerns all teaching staff and not the target of the complaint).
+As to the alleged violation of European Union law
+42. The Committee notes that the complaint lodged by CGS, FGU and SNADIR is
+also based on alleged violations of EU law and decisions of the Court of Justice of the
+European Union.
+43. In this respect, the Committee points out that the law of the Charter and EU law
+are two different legal systems.
+44. In particular, the Committee has already considered that it is competent neither
+to assess the conformity of national situations with a directive of the European Union
+- 11 -
+nor to assess compliance of a directive with the European Social Charter (see,
+Confédération Générale du Travail (CGT) v. France, Complaint No. 55/2009, decision
+on the merits of 23 June 2010, §§32 and 33; Swedish Trade Union Confederation (LO)
+and Swedish Confederation of Professional Employees (TCO) v. Sweden, Complaint
+No. 85/2012, decision on admissibility and the merits of 3 July 2013, §§ 72 to 74; Irish
+Congress of Trade Unions v. Ireland, Complaint No. 123/2016, decision on the merits
+of 12 September 2018, §114).
+As to the relevant domestic legislation and practice
+45. The Committee takes note of certain relevant developments in the domestic
+legal order, which occurred after the date of submission of this complaint, and which
+are reflected above (see “Relevant domestic law and practice”).
+46. The Committee notes, in particular, that after the lodging of the complaint:
+- Article 19 of Legislative Decree No. 81/2015, as amended by Decree Law No.
+48/2023 converted by Law No. 85/2023, has set a maximum term for fixed-term
+contracts of 12 months, which can be increased to 24 months in exceptional
+cases;
+- Article 1 bis of Decree Law No. 126/2019, as last amended by Decree Law No.
+132/2023 converted by Law No. 170/2023, now provides for the holding of both
+a public (ordinary) competition and an extraordinary procedure (see para. 30
+above);
+- National Collective Labour Agreement of personnel in the Education and
+Research sector, Period 2019-2021 was signed on 18 January 2024. The
+present Collective Agreement replaces the previous one covering the period
+2016-2018.
+47. The Committee recalls that it rules on the legal situation prevailing at the time
+of its decision on the merits (European Council of Police Trade Unions (CESP) v.
+France, Complaint No. 57/2009, decision on the merits of 1 December 2010, §52). It
+accordingly takes note of the abovementioned developments and of their implications
+for the complaint at hand.
+As to the provisions of the Charter at stake
+48. The Committee notes that the present complaint focuses on the situation of
+Catholic religion teachers and the alleged discrimination against them in comparison
+with teachers of other subjects in the public-school sector or even in the private sector.
+49. The complainant organisations argue that the situation in Italy results in multiple
+violations of the Charter (namely, Articles 1§1, 1§2, 4§1, 4§4, 5, 6§4 and 24 read alone
+and E read in conjunction with each of the provisions concerned of the Charter). The
+Committee notes that the grievances expressed by CGS, FGU and SNADIR in respect
+- 12 -
+of the different provisions of the Charter invoked are not sufficiently substantiated to
+allow a distinct assessment of the merits under all of these provisions.
+50. More specifically, considering all of the information at its disposal, the
+Committee decides to assess this complaint solely under Article 1§2 of the Charter and
+rejects the allegations raised under the other provisions as unsubstantiated. The
+Committee notes the allegations of the complainant organisations in respect of Article
+E of the Charter. However, it recalls that Article 1§2 of the Charter requires inter alia
+the elimination of all forms of discrimination (direct or indirect) in employment, whatever
+the legal nature of the professional relationship. It therefore considers that it is not
+necessary to examine the complaint from the perspective of Article E of the Charter.
+ALLEGED VIOLATION OF ARTICLE 1§2 OF THE CHARTER
+51. Article 1§2 of the Charter reads as follows:
+Article 1 – The right to work
+Part I: “Everyone shall have the opportunity to earn his living in an occupation freely entered
+upon.”
+Part II: “With a view to ensuring the effective exercise of the right to work, the Contracting Parties
+undertake: (…)
+2. to protect effectively the right of the worker to earn his living in an occupation freely entered
+upon; (…)”
+A – Arguments of the parties
+1. The complainant organisations
+52. CGS, FGU and SNADIR allege that Catholic religious education teachers are
+discriminated in comparison with teachers of other subjects in public and private
+schools.
+53. CGS, FGU and SNADIR state that the teaching of the Catholic religion has the
+same formative and cultural dignity as the other teaching subjects. They also state that
+Catholic religion teachers have the same legal status, rights and duties as the rest of
+the teaching personnel, and are also entitled to the same economic treatment
+(according to Article 9 of Villa Madama Accords, Point 4.1 Decree of the President of
+the Republic No. 751/1985, Point 2 of Decree of the President of the Republic
+No. 175/2012, Article 1 of Law No. 186/2003 and Article 309 of Legislative Decree
+No. 297/1994). On this basis, the complainant organisations submit that the situations
+of Catholic religion teachers and other public-school teachers are comparable.
+- 13 -
+54. First, CGS, FGU and SNADIR assert that no extraordinary competitions have
+been held for the stabilisation of Catholic religion teachers.
+55. The complainant organisations submit that through Law No. 107/2015,
+Legislative Decree No. 59/2017, Legislative Decree No. 75/2017 and Decree Law
+No. 126/2019, Italy has implemented several stabilisation programs to overcome
+precariousness in public schools.
+56. However, CGS, FGU and SNADIR claim that Catholic religion teachers remain
+excluded from these procedures, since they are not placed on the ranking lists covered
+by the stabilisation processes and, according to Article 1 bis of Decree Law
+No. 126/2019, they are only allowed access to the positions under the ordinary
+competition system.
+57. Second, CGS, FGU and SNADIR allege that, according to Article 2 of Law No.
+186/2003, the portion of teaching positions of teachers of Catholic religion that is
+eligible for indefinite contracts is set at the 70% of the total number of teaching
+positions in operation. They claim that 30% of Catholic religion teachers will remain in
+a precarious position permanently.
+58. CGS, FGU and SNADIR note that Article 400§01 of Legislative Decree
+No. 165/2001 states that competitions based on qualification and examinations shall
+be called for all vacant and available positions, thereby turning the 70% limit
+illegitimate.
+59. Third, CGS, FGU and SNADIR further stress that while for private sector
+workers the exceeding of the maximum renewal period allows the automatic
+conversion of the fixed-term contract to an indefinite contract, Article 36 of Legislative
+Decree No. 165/2001 sets out the impossibility to convert fixed-term contracts into
+indefinite contracts in case of infringement of mandatory provisions concerning the
+recruitment or employment of workers.
+60. The complainant organisations acknowledge that the prohibition of automatic
+conversion of fixed-term contracts in the public sector, as laid down by Article 36§5 of
+Legislative Decree No. 165/2001, was found to be legitimate by the Constitutional
+Court (see, Judgment No. 89/2003; Judgment No. 248/2018). They also point out that
+the same Article was initially found to be compatible with EU law in the judgment of the
+Court of Justice of the European Union (CJEU) in Marrosu-Sardino (see Marrosu-
+Sardino v. Azienda Ospedaliera S.Martino di Genova, Case C-53/04).
+61. However, CGS, FGU and SNADIR stress that several decisions of the CJEU
+have noted that to combat the abuse of fixed-term contracts, member states must take
+energetic and effective measures to contrast and sanction the phenomenon (see,
+Mascolo and Others v. Ministero dell’Istruzione, dell’ Università e della Ricerca, C-
+63/13; Santoro and Others v. Comune di Valderice and Presidenza del Consiglio dei
+Ministri, Case C-494/16). The complainant organisations also point out that CJEU has
+- 14 -
+qualified the stabilisation of contracts as a proper measure against abuses to
+precarisation (see Ministero dell’Istruzione, dell’ Università e della Ricerca v. Rossato
+and Conservatorio di Musica F.A. Bonporti, Case C-494/17).
+2. The respondent Government
+62. The Government firstly submits that the legislation applicable in this complaint
+does not provide for an unconditional and general obligation for the public
+administration to hold an open competition.
+63. The Government points out that according to Law No. 186/2003 the size of the
+staff of religious education teachers, which is accessed with a contract of indefinite
+duration through competition, is determined to the extent of 70% of the total teaching
+posts in operation. It states that the remaining 30% of positions will be distributed
+through annual substitutions without any limits of time or repeatability of contracts.
+64. The Government asserts that the area of Catholic religion education is a special
+area in comparison with other school sectors given that Catholic religious education is
+not compulsory in schools as it is taught on a voluntary basis.
+65. The Government submits that in this particular area of teaching, the State needs
+to ensure a constant adjustment between the number of teachers and the number of
+pupils. The Government explains that this implies that when determining the needs of
+school personnel the State must take into account, besides the demographic trends
+and mobility of the population like for other school sectors, of unpredictable elements
+such as the individual choices of students and families.
+66. The Government stresses that this difference constitutes an “objective reason”,
+within the meaning of the clause 5 of the framework agreement, as interpreted by the
+CJEU (see Mascolo and Others v. Ministero dell’Istruzione, dell’ Università e della
+Ricerca, Cases C-22/13, from C-61/13 to C-63/13 and C-418/13) for recourse to a
+succession of fixed-term contracts without a time limit, in order to respond adequately,
+with the necessary flexibility to the demand for Catholic religious education teachers
+and thus to prevent the State (the employer) from recruiting on open-ended contracts
+significantly more teachers than are actually needed.
+67. The Government thus argues that there is an objective reason to justify the
+difference in treatment and that there is no discrimination between teachers of Catholic
+religion education and teachers of other subjects.
+B – Assessment of the Committee
+68. The Committee notes that the complaint relates in substance to the employment
+situation of teachers of Catholic religion education, alleging discrimination against them
+in relation to teachers of other subjects in public schools and in private schools.
+- 15 -
+69. As explained in the preliminary considerations, the Committee considers that
+the assessment of this situation falls within the scope of Article 1§2 of the Charter,
+which provides for the elimination of all forms of discrimination in employment and the
+prohibition of any other practice that might interfere with workers’ right to earn their
+living in an occupation freely entered upon.
+70. The Committee recalls that discrimination in employment is defined as a
+difference in treatment between persons in comparable situations, where it does not
+pursue a legitimate aim, is not based on objective and reasonable grounds or is not
+proportionate to the aim pursued (see, Syndicat national des Professions du Tourisme
+v. France, Complaint No. 6/1999, decision on the merits of 10 October 2000, §§24-25).
+71. The Committee notes that according to CGS, FGU and SNADIR, teachers of
+Catholic religious education are discriminated against in comparison with teachers of
+other subjects in public schools, in so far as this category of teachers is not allowed to
+participate in extraordinary recruitment procedures and because of the failure to take
+into account 30% of the total teaching posts for the purposes of determining the
+number of posts for which recruitment can take place on indefinite contracts.
+Furthermore, the complainant organisations also claim that the situation of teachers of
+Catholic religion is rendered precarious by the impossibility of obtaining the automatic
+conversion of fixed-term contracts into contracts of indefinite duration, as it occurs in
+the private sector.
+72. The Committee decides therefore to examine the complaint in relation to:
+(a) The alleged discrimination against teachers of Catholic religious
+education in relation to teachers of other subjects in the public-school sector
+due to the failure to hold extraordinary competitions or extraordinary recruitment
+procedures in respect of the former and due to the limit of 70% of the total
+teaching posts in operation used for determining the number of posts for which
+recruitment can take place on indefinite contracts;
+(b) The alleged discrimination against public school teachers, including
+Catholic religion teachers, in comparison with teachers working in the private
+sector due to the impossibility of converting fixed-term contracts into indefinite
+contracts in case of a breach of mandatory provisions concerning the
+recruitment or employment of workers as set out by Article 36 of Legislative
+Decree No. 165/2001.
+a) The situation of teachers of Catholic religion in comparison with teachers of other
+subjects in public schools
+73. The Committee notes that the present comparison concerns the situation of
+teachers of Catholic religion and teachers of other subjects in public schools.
+74. The Committee notes that the alleged discrimination is based on the following
+reasons:
+- 16 -
+(i) Teachers of Catholic religion, unlike teachers of other subjects, are only
+allowed to access posts through the ordinary competition system according to
+Article 1 bis of Law Decree No. 126/2019 and they remain excluded from
+extraordinary procedures since they are not placed on the ranking lists covered
+by the stabilisation processes;
+(ii) The limit of 70% of the total teaching posts for Catholic religion teachers
+in operation used for determining the number of posts for which recruitment can
+take place on indefinite contracts according to Article 2 of Law No. 186/2003.
+75. With regard to the first point (i), the Committee takes note of the legislative
+changes introduced following the lodging of the present complaint. In this regard, it
+notes that Article 1 bis of Law Decree No. 126/2019 now provides for the holding of a
+competition for the filling of 30% of positions for the teaching of Catholic religion that
+are expected to be vacant and available, and an extraordinary procedure for the
+remaining 70% of these positions.
+76. The Committee therefore notes that according to the current formulation of
+Article 1 bis Law Decree No. 126/2019, both ordinary and extraordinary procedures
+are foreseen for Catholic religious education teachers. It notes the assertion of the
+complainant organisations that no extraordinary competitions have been held for the
+stabilisation of Catholic religion teachers. In this regard, the Committee notes that in
+2024 two competitions for the selection of Catholic Religion teachers in nursery and
+primary schools, as well as in secondary schools, were announced. The
+announcements refer to 6,428 positions, divided as follows: 1,928 positions through
+ordinary competition and 4,500 positions through extraordinary procedure (Decrees
+Nos. 1327/2024 and 1328/2024).
+77. With regard to the second point (ii), the Committee notes that a discrimination
+is claimed, due to the fact that only 70% of the of the total teaching posts in operation
+for Catholic religion teachers are made available for recruitment on indefinite contracts,
+compared to 100% of the vacant and available positions for the other teachers.
+78. The Committee observes that the parties do not agree as to the reasons
+justifying the difference in treatment between the categories referred to above. The
+Government argues a degree of specificity for teachers of Catholic religious education
+linked to the merely optional and facultative nature of this teaching subject. It also
+submits that the 70% limit fully comply with clause 5 of the framework agreement
+annexed to Directive 1999/70/EC. On the contrary, CGS, FGU and SNADIR argue that
+the “specificity” exception cannot constitute an objective reason justifying unequal
+treatment.
+79. The Committee notes that according to the applicable legal framework in this
+case, teachers of Catholic religion are members of the teaching staff in schools with
+the same rights and duties as other teachers (see §§20-23 above). The two categories
+are therefore in comparable situations. However, the Committee takes note of the
+- 17 -
+element of specificity involved in the teaching of the Catholic religion and arising from
+its voluntary and optional nature since the teaching of the Catholic religion in public
+schools is merely optional and depends on the choice of students and their families.
+80. As to whether the difference in treatment pursues a legitimate aim and is based
+on objective and reasonable grounds, the Committee considers that the impossibility
+of being able to know and predict the precise number of students who will enrol in
+religious education as it is not mandatory, can be regarded as justifying different
+treatment as regards the number of posts to be opened up for recruitment.
+81. The Committee recalls that the difference in treatment must be proportionate to
+the aim pursued. The Committee takes note of the fact that the Italian legislation sets
+the number of Catholic religion teachers at 70% of the total number of functioning and
+available positions and that the remaining 30% is assigned on a temporary basis for
+fixed-term contracts of annual substitution.
+82. The Committee recalls that States Parties enjoy a certain margin of appreciation
+in assessing whether, and to what extent, differences in otherwise similar situations
+justify a different treatment in law (see Confédération française démocratique du travail
+(CFDT) v. France, Complaint No. 50/2008, decision on the merits of 9 September
+2009, §39). However, the Committee examines whether the difference in treatment is
+proportionate to the aims pursued.
+83. The Committee considers that reserving 30% of the functioning positions for
+annual substitutions may be regarded as a proportionate measure given the need of
+flexibility inherent in the specificity and optional character of Catholic religion
+education.
+84. On this basis, the Committee considers that setting out differentiated
+procedures and (different) quantitative limits for the recruitment of Catholic religion
+teachers compared to teachers of other subjects, as currently provided for in Italian
+legislation, does not amount to discrimination against said religion teachers.
+85. The Committee holds that there is no violation of Article 1§2 of the Charter in
+this respect.
+b) The situation of teachers in public schools, including teachers of Catholic religion
+education, in relation to teachers in private schools in case of a breach of mandatory
+provisions concerning the recruitment or employment of workers
+86. The Committee notes that the comparison under consideration concerns
+teaching staff. The Committee also notes that private school teaching staff are subject
+to the same regulations as other private employees, and public-school staff are subject
+to the same regulations as all public administration employees.
+- 18 -
+87. The Committee also observes that this allegation concerns in particular the
+different response offered by the Italian legal system to the case of exceeding the
+maximum renewal period of fixed-term contracts with regard to the aforementioned
+categories of workers.
+88. The Committee notes that the matter under examination has already been
+addressed in its previous case law (see Confederazione Generale Sindacale (CGS) v.
+Italy, Complaint No. 144/2017, decision on the merits of 9 September 2020, §§104-
+107).
+89. On this basis, it recalls that Article 1§2 of the Charter does not imply, as such,
+that private and public sectors should apply the same rules as regards access to
+indefinite duration employment.
+90. The Committee therefore considers that the fact that fixed-term contracts in the
+public sector cannot be automatically converted into contracts of indefinite duration
+cannot in itself be regarded as contrary to the Charter, provided that effective measures
+exist to prevent abuses arising from the recourse to fixed-term contracts and to provide
+effective remedies in case of such abuse (see CGS v. Italy, Complaint No.
+144/2017,op. cit., §102).
+91. The Committee notes that for public workers, although automatic transformation
+of the contract is not provided for, Italian law still guarantees protection in so far as the
+worker can claim a compensation which ranges between 2.5- and 12-months’ salary
+and an alleviated burden of proof will apply in the worker’s favour.
+92. Thus, the Committee considers that there are measures in place aimed at
+preventing undue recourse to fixed-term contracts in public education and at providing
+a remedy to those who have suffered abuse because of it (see CGS v. Italy, Complaint
+No. 144/2017, op. cit., §105).
+93. In view of the above, the Committee considers that the treatment of teachers in
+public schools does not constitute discrimination in comparison with teachers in private
+schools in case of a breach of mandatory provisions concerning the recruitment or
+employment of workers as set out by Article 36 of Legislative Decree No. 165/2001.
+94. It accordingly holds that there is no violation of Article 1§2 of the Charter in this
+respect.
+- 19 -
+CONCLUSION
+For these reasons, the Committee concludes:
+- by 13 votes to 2 that there is no violation of Article 1§2 of the Charter in respect
+of teachers of Catholic religious education compared to teachers of other
+subjects in the public-school sector;
+- by 13 votes to 2 that there is no violation of Article 1§2 of the Charter in respect
+of teachers in public schools, including Catholic religion teachers, in relation to
+teachers in private schools in case of a breach of mandatory provisions
+concerning the recruitment or employment of workers.
+Eliane CHEMLA Aoife NOLAN Henrik KRISTENSEN
+Rapporteur President Deputy Executive Secretary
+In accordance with Rule 35§1 of the Rules of the Committee, a separate dissenting
+opinion of Mario VINKOVIĆ and a separate dissenting opinion of Carmen SALCEDO
+BELTRÁN are appended to this decision.
+- 20 -
+
+Answer:

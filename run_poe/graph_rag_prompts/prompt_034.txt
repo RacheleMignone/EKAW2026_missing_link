@@ -1,0 +1,1898 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources: 
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I was granted asylum in Bergen, Norway in 2016. I immediately began the process of family reunification for my wife and two children, who were in Jordan. The Norwegian immigration authorities requested multiple rounds of additional documentation, scheduled and then cancelled three interviews, and did not reach a decision for over three years. Does the European Social Charter say anything about the right of migrant workers and refugees to be reunited with their families in the host country, and about the timeliness of such procedures?"
+
+Context:
+[Charter Section] A_96_15 — Appendix to: Article 19, paragraph 6
+For the purpose of applying this provision, the term 'family of a foreign worker' is understood to mean at least the worker's spouse and unmarried children, as long as the latter are considered to be minors by the receiving State and are dependent on the migrant worker.
+
+---
+
+[Charter Section] Part_II_Art_19_Para_6 — Paragraph 6
+to facilitate as far as possible the reunion of the family of a foreign worker permitted to establish himself in the territory;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_7 — Paragraph 7
+to secure for such workers lawfully within their territories treatment not less favourable than that of their own nationals in respect of legal proceedings relating to matters referred to in this article;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_11 — Paragraph 11
+to promote and facilitate the teaching of the national language of the receiving state or, if there are several, one of these languages, to migrant workers and members of their families;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_10 — Paragraph 10
+to extend the protection and assistance provided for in this article to self-employed migrants insofar as such measures apply;
+
+---
+
+[Charter Section] Part_II_Art_27 — Article 27
+With a view to ensuring the exercise of the right to equality of opportunity and treatment for men and women workers with family responsibilities and between such workers and other workers, the Parties undertake:
+
+---
+
+[Observation/Statement] XX-4_035_06 — XX-4_035_06
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6, 19 paragraph 8
+17. Article 19 paragraph 6 and 19 paragraph 8 – the right of families to remain
+The Committee considers that upon a proper construction of the text of the Charter, the 
+possibility of the expulsion of the family members of a migrant worker is more properly dealt 
+with under Article 19 paragraph 6 on the facilitation of family reunion, rather than under Article 19 paragraph 8 
+which concerns only the expulsion of a migrant worker. It therefore decides henceforth to assess 
+whether the expulsion of family members of a migrant worker is in conformity with the Charter 
+under Article 19 paragraph 6.
+
+---
+
+[Observation/Statement] 2015_163_06 — 2015_163_06
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6, 19 paragraph 8
+17. Article 19 paragraph 6 and 19 paragraph 8 – the right of families to remain 
+The Committee considers that upon a proper construction of the text of the Charter, the 
+possibility of the expulsion of the family members of a migrant worker is more properly dealt 
+with under Article 19 paragraph 6 on the facilitation of family reunion, rather than under Article 19 paragraph 8 
+which concerns only the expulsion of a migrant worker. It therefore decides henceforth to assess 
+whether the expulsion of family members of a migrant worker is in conformity with the Charter 
+under Article 19 paragraph 6.
+
+---
+
+[Charter Section] Part_II_Art_19_Para_3 — Paragraph 3
+to promote co-operation, as appropriate, between social services, public and private, in emigration and immigration countries;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_8 — Paragraph 8
+to secure that such workers lawfully residing within their territories are not expelled unless they endanger national security or offend against public interest or morality;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_4 — Paragraph 4
+to secure for such workers lawfully within their territories, insofar as such matters are regulated by law or regulations or are subject to the control of administrative authorities, treatment not less favourable than that of their own nationals in respect of the following matters:
+
+---
+
+[Charter Section] Part_II_Art_27_Para_1_b — Sub-paragraph b
+to take account of their needs in terms of conditions of employment and social security;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_5 — Paragraph 5
+to secure for such workers lawfully within their territories treatment not less favourable than that of their own nationals with regard to employment taxes, dues or contributions payable in respect of employed persons;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_2 — Paragraph 2
+to adopt appropriate measures within their own jurisdiction to facilitate the departure, journey and reception of such workers and their families, and to provide, within their own jurisdiction, appropriate services for health, medical attention and good hygienic conditions during the journey;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_1 — Paragraph 1
+to maintain or to satisfy themselves that there are maintained adequate and free services to assist such workers, particularly in obtaining accurate information, and to take all appropriate steps, so far as national laws and regulations permit, against misleading propaganda relating to emigration and immigration;
+
+---
+
+[Observation/Statement] 2015_163_04 — 2015_163_04
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+15. Article 19 paragraph 6 – language and integration tests
+The Committee acknowledges that States may take measures to encourage the integration of 
+migrant workers and their family members. It notes the importance of such measures in 
+promoting economic and social cohesion. 
+However, the Committee considers that requirements that family members pass language and/or 
+integration tests or complete compulsory courses, whether imposed prior to or after entry to the 
+State, may impede rather than facilitate family reunion and therefore are contrary to Article 19 paragraph 6 
+of the Charter where they:
+a) have the potential effect of denying entry or the right to remain to family members of a 
+migrant worker, or
+b) otherwise deprive the right guaranteed under Article 19 paragraph 6 of its substance, for example by 
+imposing prohibitive fees, or by failing to consider specific individual circumstances such as age, 
+level of education or family or work commitments.
+
+---
+
+[Charter Section] Part_II_Art_27_Para_1_a — Sub-paragraph a
+to enable workers with family responsibilities to enter and remain in employment, as well as to reenter employment after an absence due to those responsibilities, including measures in the field of vocational guidance and training;
+
+---
+
+[Observation/Statement] XX-4_035_04 — XX-4_035_04
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+15. Article 19 paragraph 6 – language and integration tests
+The Committee acknowledges that States may take measures to encourage the integration of 
+migrant workers and their family members. It notes the importance of such measures in 
+promoting economic and social cohesion. However, the Committee considers that requirements 
+that family members pass language and/or integration tests or complete compulsory courses, 
+whether imposed prior to or after entry to the State, may impede rather than facilitate family 
+reunion and therefore are contrary to Article 19 paragraph 6 of the Charter where they:
+a) have the potential effect of denying entry or the right to remain to family members of a 
+migrant worker, or
+b) otherwise deprive the right guaranteed under Article 19 paragraph 6 of its substance, for example by 
+imposing prohibitive fees, or by failing to consider specific individual circumstances such as age, 
+level of education or family or work commitments.
+
+---
+
+[Charter Section] Part_II_Art_19_Para_12 — Paragraph 12
+to promote and facilitate, as far as practicable, the teaching of the migrant worker's mother tongue to the children of the migrant worker.
+
+---
+
+[Observation/Statement] 2011_163_06/Ob — 2011_163_06/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 6
+Statement of interpretation on Article 19 paragraph 6
+The Committee notes that with regard to the implementation of Article 19 paragraph 6, several States have 
+invoked the application of the Directive of the European Union (EU) 2003/86/EC on the right to 
+family reunification. In this regard, the Committee recalls that it rules on the Charter and not on 
+EU law. In any case, it notes that the above directive, expressis verbis, is without prejudice to 
+more favourable provisions of the Charter.
+Referring to its decision of 23 June 2010 on the merits of Complaint No. 55/2009, Confédération 
+générale du Travail (CGT) v. France (§§ 31-42), the Committee concludes that the above-
+mentioned directive contains provisions allowing the member states concerned to adopt and 
+apply rules that infringe Article 19 paragraph 6 of the Charter. 
+These provisions concern in particular:
+a) the length of residence requirement for migrant workers wishing to be joined by members of 
+their family. 
+In this connection, the Committee has always considered (cf. Conclusions I, Germany), taking 
+account of the provisions of the European Convention on the Legal Status of Migrant Workers 
+(ETS No. 93), that a length of more than one year is excessive and, consequently, in breach of 
+the Charter.
+b) the exclusion of social assistance from the calculation of the income of a migrant worker who 
+has applied for family reunion (in connection with the criteria relating to available means). 
+The Committee notes that the Court of Justice of the EU (CJEU) has already limited the 
+possibility provided by the above-mentioned Directive to restrict family reunification on the 
+ground of available income (see CJEU judgment of 4 March 2010, case Chakroun, C-578/ 08, 
+paragraph 48). 
+The Committee recalls in this respect that migrant workers who have sufficient income to 
+provide for the members of their families should not be automatically denied the right to family 
+reunion because of the origin of such income, in so far as they are legally entitled to the benefits 
+they may receive. 
+In view of the above and of the relevant case-law of the European Court of Human Rights 
+(ECtHR) – see judgment of 19 February 1996, Gül v. Switzerland, No. 23218/94 – the 
+Committee considers that the above-mentioned exclusion is such as to prevent family reunion 
+rather than facilitating it. It accordingly constitutes a restriction likely to deprive the obligation 
+laid down in Article 19 paragraph 6 of its substance and is consequently not in conformity with the 
+Charter.
+c) the requirement that members of the migrant worker’s family sit language and/or integration 
+tests to be allowed to enter the country, or pass these tests once they are in the country to be 
+granted leave to remain. 
+In this connection, the Committee considers that, in so far as this requirement, because of its 
+particularly stringent nature, discourages applications for family reunion, it constitutes a 
+condition likely to prevent family reunion rather than facilitating it. It accordingly constitutes a 
+restriction likely to deprive the obligation laid down in Article 19 paragraph 6 of its substance and is 
+consequently not in conformity with the Charter.
+
+---
+
+[Charter Section] Part_II_Art_12_Para_4_b — Sub-paragraph b
+the granting, maintenance and resumption of social security rights by such means as the accumulation of insurance or employment periods completed under the legislation of each of the Parties.
+
+---
+
+[Charter Section] Part_II_Art_19 — Article 19
+With a view to ensuring the effective exercise of the right of migrant workers and their families to protection and assistance in the territory of any other Party, the Parties undertake:
+
+---
+
+[Observation/Statement] XIX-4_035_06/Ob — XIX-4_035_06/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 6
+Statement of interpretation on Article 19 paragraph 6
+The Committee notes that with regard to the implementation of Article 19 paragraph 6, several States have 
+invoked the application of the Directive of the European Union (EU) 2003/86/EC on the right to 
+family reunification. In this regard, the Committee recalls that it rules on the Charter and not on 
+EU law. In any case, it notes that the above directive, expressis verbis, is without prejudice to 
+more favourable provisions of the 1961 Charter.
+Referring to its decision of 23 June 2010 on the merits of Collective Complaint No. 55 
+Confédération générale du Travail (CGT) v. France (§§ 31-42), the Committee concludes that 
+the above-mentioned directive contains provisions allowing the member states concerned to 
+adopt and apply rules that infringe Article 19 paragraph 6 of the 1961 Charter. 
+These provisions concern in particular:
+a) the length of residence requirement for migrant workers wishing to be joined by members of 
+their family. 
+In this connection, the Committee has always considered (cf. Conclusions I, Germany), taking 
+account of the provisions of the European Convention on the Legal Status of Migrant Workers 
+(ETS No. 93), that a length of more than one year is excessive and, consequently, in breach of 
+the 1961 Charter.
+b) the exclusion of social assistance from the calculation of the income of a migrant worker who 
+has applied for family reunion (in connection with the criteria relating to available means). 
+The Committee notes that the Court of Justice of the EU (CJEU) has already limited the 
+possibility provided by the above-mentioned Directive to restrict family reunification on the 
+ground of available income (see CJEU judgment of 4 March 2010, case Chakroun, C-578/ 08, 
+paragraph 48). 
+The Committee recalls in this respect that migrant workers who have sufficient income to 
+provide for the members of their families should not be automatically denied the right to family 
+reunion because of the origin of such income, in so far as they are legally entitled to the benefits 
+they may receive. 
+In view of the above and of the relevant case-law of the European Court of Human Rights 
+(ECtHR) – see judgment of 19 February 1996, Gül v. Switzerland, No. 23218/94 – the 
+Committee considers that the above-mentioned exclusion is such as to prevent family reunion 
+rather than facilitating it. It accordingly constitutes a restriction likely to deprive the obligation 
+laid down in Article 19 paragraph 6 of its substance and is consequently not in conformity with the 1961 
+Charter.
+c) the requirement that members of the migrant worker’s family sit language and/or integration 
+tests to be allowed to enter the country, or pass these tests once they are in the country to be 
+granted leave to remain. 
+In this connection, the Committee considers that, in so far as this requirement, because of its 
+particularly stringent nature, discourages applications for family reunion, it constitutes a 
+condition likely to prevent family reunion rather than facilitating it. It accordingly constitutes a 
+restriction likely to deprive the obligation laid down in Article 19 paragraph 6 of its substance and is 
+consequently not in conformity with the 1961 Charter.
+d) the fact that family reunion is ruled out for children between the ages of 18 and 21 in member 
+states of the European Union where the statutory age of majority is eighteen. 
+In this connection, in view of the appendix to the 1961 Charter on its scope as regards protected 
+persons and the statements of interpretation previously issued on the subject (cf. Conclusions V, 
+1977 and Conclusions VII, 1984), the Committee recalls that the rejection of applications for 
+family reunion in respect of children between the ages of 18 and 21 – for economic or for health 
+reasons – is not compatible with the 1961 Charter.
+
+---
+
+[Charter Section] Part_II_Art_27_Para_3 — Paragraph 3
+to ensure that family responsibilities shall not, as such, constitute a valid reason for termination of employment.
+
+---
+
+[Observation/Statement] 2015_163_05 — 2015_163_05
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+16. Article 19 paragraph 6 – housing requirements 
+The Committee recalls that restrictions on family reunion which take the form of requirements 
+for sufficient or suitable accommodation to house family members should not be so restrictive as 
+to prevent any family reunion (Conclusions IV (1975), Norway). The Committee considers that 
+states are entitled to impose such accommodation requirements in a proportionate manner so as 
+to protect the interests of the family. Nevertheless, taking into account the obligation to facilitate 
+family reunion as far as possible under Article 19 paragraph 6, States Parties should not apply such 
+requirements in a blanket manner which precludes the possibility for exemptions to be made in 
+respect of particular categories of cases, or for consideration of individual circumstances. 
+The Committee considers that restrictions on the exercise of the right to family reunion should be 
+subject to an effective mechanism of appeal or review, which provides an opportunity for 
+consideration of the individual merits of the case consistent with the principles of proportionality 
+and reasonableness.
+
+---
+
+[Observation/Statement] XX-4_035_05 — XX-4_035_05
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+16. Article 19 paragraph 6 – housing requirements 
+The Committee recalls that restrictions on family reunion which take the form of requirements 
+for sufficient or suitable accommodation to house family members should not be so restrictive as 
+to prevent any family reunion (Conclusions IV (1975), Norway). The Committee considers that 
+states are entitled to impose such accommodation requirements in a proportionate manner so as 
+to protect the interests of the family. Nevertheless, taking into account the obligation to facilitate 
+family reunion as far as possible under Article 19 paragraph 6, States Parties should not apply such 
+requirements in a blanket manner which precludes the possibility for exemptions to be made in 
+respect of particular categories of cases, or for consideration of individual circumstances. 
+The Committee considers that restrictions on the exercise of the right to family reunion should be 
+subject to an effective mechanism of appeal or review, which provides an opportunity for 
+consideration of the individual merits of the case consistent with the principles of proportionality 
+and reasonableness.
+
+---
+
+[IMMEDIATE_MEASURE] cc-86-2012-dimmed — cc-86-2012-dimmed
+State Party: NLD
+Having regard to the request for immediate measures registered on 1 July 2013 and  submitted by the European Federation of National Organisations working with the  Homeless (“FEANTSA”) “to invite the Netherlands authorities to suspend the  operation of provisions in law and policy, such as residency, local connection and  other criteria, that render the housing first principle ineffective”, in particular, since  according to the complainant organisation, “there is a discrepancy between policy  and practice, that limits access to shelter to those in need”, and since in the opinion  of FEANTSA, “given the often local nature of the policies concerned, and the  divergence between them, this invitation should be extended to all relevant  authorities, including the municipalities responsible and their mandate holders”; Having regard to the response of the Government of the Netherlands (“the  Government”) registered on 9 September 2013, in which the Government argues  that, in acknowledging that the situation addressed by the complaint is not  satisfactory, it is taking measures to improve the situation and, in light of these  developments, “invites the Committee to strike the complaint off the list of pending  complaints, as provided for in Rule 39 of the Committee’s Rules” since  “the  conditions for upholding the complaint are no longer met”, and alternatively, “ invites  the Committee to postpone its consideration of the merits of the complaint at least  until after a follow-up review has been carried out”;   - 2 - Having regard to the decision on admissibility of the complaint adopted by the  Committee on 1 July 2013;  Having regard to the Charter and to the Rules of the Committee (“the Rules”), in  particular to Rule 36, which reads as follows: Rule 36 – Immediate measures 1. Since the adoption of the decision on the admissibility of a collective complaint or at any  subsequent time during the proceedings before or after the adoption of the decision on the  merits the Committee may, at the request of a party, or on its own initiative, indicate to the  parties any immediate measure the adoption of which seems necessary with a view to  avoiding the risk of a serious irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter. 2. In case of a request of immediate measures made by a complainant organisation, the  request shall specify the reasons therefore, the possible consequences if it is not granted, and  the measures requested. A copy of the request shall forthwith be transmitted to the  respondent State. The President shall fix a date for the respondent State to make written  submissions on the request of immediate measures. 3. The Committee’s decision on immediate measures shall be accompanied by reasons and  be signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to  the parties. The Committee may request information from the respondent State on the  implementation of the indicated measures.” Having deliberated on 22, 24 and 25 October 2013; Delivers the following decision, adopted on the latter date: 1. The Committee underlines the exceptional character of immediate  measures, the adoption of which must appear “necessary with a view to avoiding the  risk of a serious and irreparable injury and to ensuring the effective respect for the  rights recognised in the European Social Charter” (Rule 36§1), insofar as “the aim  and purpose of the Charter, being a human rights protection instrument, is to protect  rights not merely theoretically, but also in fact” (International Commission of Jurists v.  Portugal, complaint No. 1/1999, decision on the merits of 9 September 1999, § 32). 2. In light of Rule 36, it considers that the persons concerned by the  complaint evidently find themselves at risk of serious irreparable harm to their lives  and their integrity when excluded from the access to shelter. The Government  acknowledges this risk by referring to a report by the Trimbos Institute (The  Netherlands Institute of Mental Health and Addiction) under the title “Is shelter  accessible nationwide? Study of the local connection and nationwide access to  community shelter services” (report carried out at the request of the State Secretary  for Health, Welfare and Sport). It acknowledges that this report shows “that under the  current system, nationwide accessibility of shelter cannot be adequately guaranteed”. 3. Assessing the information at its disposal, the Committee considers that  the requested measure of suspension of the operation of provision in law and policy  must be rejected. Nevertheless, in the Committee’s view, the Government is also  aware of the problematic situation at stake, as illustrated by different parts of its  submissions made in response to the request for immediate measures, in which it  - 3 - states: “there is room for improvement at various levels, (…) making explicit  agreements between municipalities and institutions providing shelter, and providing  better instructions for staff”; “According to the State Secretary, municipalities are  apparently failing in practice to fulfill their statutory obligation to make community  shelter accessible nationwide to anyone who needs it. […M]unicipalities should be  ensuring that those entitled to shelter have access to it, even if they have no ties to a  given region”; “if necessary, the State Secretary will also facilitate guidelines for  institutions that provide shelters, and he will encourage these institutions and  municipalities to clarify the agreements in place with regard to the local connection”;  “in the present case, the Government acknowledges that the situation addressed by  the complaint is less than satisfactory and, in addition, is taking measures to improve  the situation”. The Committee notes this to mean that, under the margin of  appreciation concerning immigration policy, as well as under the domestic legal  standards, it is possible to find solutions in order to ensure access to shelter. 4. Under these conditions, even when taking into account the  developments highlighted by the Government, the Committee cannot accept the  invitation to strike the complaint off the list of pending complaints (Rule 39 of the  Committee’s Rules) nor “to postpone its consideration of the merits of the complaint  at least until after a follow-up review has been carried out”. In this context, the  Committee considers necessary to indicate immediate measures. 5. For these reasons, the Committee,  INVITES THE RESPONDENT GOVERNMENT TO TAKE THE IMMEDIATE  MEASURES INDICATED BELOW: - Adopt all possible measures with a view to avoiding serious, irreparable injury to  the integrity of persons at immediate risk of destitution, through the  implementation of a co-ordinated approach at national and municipal levels with a  view to ensuring that their basic needs (shelter) are met; and - Ensure that all the relevant public authorities are made aware of this decision. Requests the Executive Secretary to notify the complainant organisation and the  Respondent State of the present decision, and to publish the decision on the Internet  site of the Council of Europe
+
+---
+
+[Observation/Statement] IV_Ob_-18/Ob — IV_Ob_-18/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+The Committee considered that the term "worker" as used in the Charter applied equally to 
+female workers except in cases where the context demands a different interpretation. 
+Consequently the definition of the family of a migrant worker appearing in the Appendix of the 
+Charter includes the children (but not the husband) of a female worker.
+
+---
+
+[Observation/Statement] XIX-4_035_09/Ob — XIX-4_035_09/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 9
+Statement of interpretation on Article 19 paragraph 9
+The right of migrant workers to transfer their earnings and savings includes the right to transfer 
+movable property in their possession.
+
+---
+
+[Observation/Statement] 2011_163_09/Ob — 2011_163_09/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 9
+Statement of interpretation on Article 19 paragraph 9
+The right of migrant workers to transfer their earnings and savings includes the right to transfer 
+movable property in their possession.
+
+---
+
+[Observation/Statement] III_Ob_-19/Ob — III_Ob_-19/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+In response to a request made by the government of one of the Contracting Parties in the course 
+of the third cycle of supervision, the Committee confirmed its previous ruling that the wording of 
+paragraph 6 of Article 19 ("to facilitate ... the reunion of the family of a foreign worker") indeed 
+appears to oblige a State which accepts it to take special steps to aid foreign workers to find 
+accommodation, unless conditions on the housing market are such that no steps are necessary.
+
+---
+
+[Observation/Statement] VIII_Ob_-6/Ob — VIII_Ob_-6/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Observation
+When examining the application of paragraph 6 of article 19, the committee was let to state more 
+clearly the content of this provision in the light of the problems which its application seems to 
+raise in certain states.
+The aim of paragraph 6 is to oblige states to create the conditions which make family reunion 
+possible. The extent of the effort of each state is made conditional, by this provision, on the 
+objective possibilities which shape its action in this sense.
+Therefore, as paragraph 6 provides for the obligation to “facilitates as far as possible the 
+reunion…”, it should not be interpreted in the sense that it permits the adoption of restrictions 
+likely to deprive this obligation of its content.
+The Appendix to the Charter completes this rule by defining the terms “family of a foreign 
+worker” as meaning “at least his wife and dependent children under the age of 21 years”. In this 
+respect, the committee underlined that given the very terms of this Appendix, it should by no 
+means be interpreted as permitting the establishment, under the form of a general rule, of an age 
+limit lower than 21 years. But since the persons concerned must also be “independent” on the 
+migrant worker, in accordance with the said Appendix, those fulfilling the age condition could be 
+deprived o the right to family reunion in the case where it is established that they are no longer 
+dependent on the migrant worker.
+The concept of “dependent” persons should be understood, under this provision of the Charter, 
+as being that of persons who depend, for their existence, on their family, in particular because of 
+economic reason or, as the case may be, for such reasons as continuation of education without 
+remuneration or of reasons of health.
+Given the above considerations, the committee moreover thought that the principle of family 
+reunion is but an aspect of the recognition in the Charter (Article 16) of the obligation of states 
+to ensure social, legal and economic protection of the family which is regarded as "the 
+fundamental unit of society". Consequently, the application of Article 19, paragraph 6 should in 
+any case take account of the need to fulfil this obligation.
+
+---
+
+[Charter Section] Part_II_Art_19_Para_4_c — Sub-paragraph c
+accommodation;
+
+---
+
+[Observation/Statement] II_Ob_-16/Ob — II_Ob_-16/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8 
+The first Cyprus report gave the Committee an opportunity to interpret the terms "workers 
+lawfully residing within their territories" appearing in paragraph 8 of Article 19 of the Charter; 
+the Committee specified in this connection that in order to benefit from the protection here 
+provided for, a migrant worker must be in possession of all papers legally required by the 
+country of residence for regular residence, including if need be, a residence permit and a work 
+permit.
+
+---
+
+[Charter Section] Part_II_Art_27_Para_2 — Paragraph 2
+to provide a possibility for either parent to obtain, during a period after maternity leave, parental leave to take care of a child, the duration and conditions of which should be determined by national legislation, collective agreements or practice;
+
+---
+
+[MERITS] cc-09-2000-dmerits — cc-09-2000-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTICIPANTS IN THE PROCEDURE
+a) The Complainant Organisation
+9. The CFE-CGC asks the Committee:
+– to state that the provisions of the Aubry II Act of 19 January 2000
+infringe the provisions of Articles 2 para. 1, 4 para. 2, 6 para. 4 and Article 27
+of the revised European Social Charter and therefore give rise to a
+discrimination contrary to the revised European Social Charter, to the
+detriment of the entire managerial profession.
+– to order France to pay to the CFE-CGC damages of 78 billion French
+francs for damage suffered by the whole profession.
+b) The French Government
+10. The Government asks the Committee to reject the complaint as
+unfounded in each respect and to reject the claim for damages also, as under
+the Protocol the Committee is not competent to examine such a request, which
+in any event appears to be unfounded.
+c) The European Trade Union Confederation
+11. The ETUC considers that the situation does not infringe any of the
+provisions relied on by the CFE-CGC.
+
+---
+
+[Observation/Statement] I_Ob_-61/Ob — I_Ob_-61/Ob
+Références des pays liés : 
+Références des articles liés : 19
+Statement of interpretation on Article 19 
+This article embodies a series of provisions intended to assist and improve the legal, social and 
+material position of migrant workers and their families.
+Its peculiarity consists in its containing certain specific elements which distinguish it from most 
+of the other provisions in Part II of the Charter.  In fact, it goes beyond merely guaranteeing 
+equality of treatment as between foreign and national workers in the sense that, recognising that 
+migrants are, in fact, handicapped, it provides for the institution by the Contracting States of 
+measures which are more favourable and more positive in regard to this category of persons than 
+in regard to the states’ own nationals.
+Such being the case, the Contracting Parties should not limit the fulfilment of their obligations 
+under this article to ensuring non-discrimination between their own nationals and foreigners but 
+should pursue a positive and continuous course of action.  It is in this sense that Paragraph 6 
+stipulates that the Contracting Parties are to "facilitate as far as possible the reunion of the family 
+of a foreign worker ...".
+The application of most of the provisions contained in this article can be extended also to self-
+employed workers (cf. para. 10 of Article 19), which, incidentally, is something new by 
+comparison with earlier international instruments in this field.
+Furthermore, each Contracting Party that has accepted the provisions of Paragraphs 1, 2, 3, 9 and 
+10 of this article stands committed to various obligations, both towards nationals of other 
+Contracting Parties who are within its territories or wish to come there to work or who may wish 
+to be accompanied or joined by members of their families and towards its own nationals wishing 
+to proceed abroad for similar reasons.
+As to the Committee’s interpretation on the field of application ratione personae of this article, 
+reference should be made to the comments on Article 18.
+It should also be noted that Article 19 has not been accepted by Denmark.
+Generally speaking, the Committee found, to its regret, that the attitude adopted by states which 
+have accepted the obligations deriving from this article, as represented in the first of the reports 
+submitted by their governments, remains far from satisfactory as regards the protection and 
+assistance given to migrant workers and their families.  The situation varies, of course, from 
+country to country and varies as regards the way in which the obligations implicit in the several 
+paragraphs of Article 19 are applied, but the overall impression gained from the reports is that 
+the states concerned are not always making a big enough effort on behalf of the migrants and 
+their families.  This applies mainly as follows:
+1.  To the reception of immigrants (Para. 2), regarding which the reports mention almost nothing 
+beyond purely administrative measures and mostly disregard the social and human aspect of the 
+problem.
+2.  To co-operation between the social services of the emigration and the immigration countries 
+(Para. 3), which seems to be totally disregarded.
+3.  To the provision of accommodation (Para. 4c), regarding which it is impossible to feel 
+satisfied by a mere affirmation of legal equality between immigrants and the local nationals 
+when no indication is given of measures taken to ensure that immigrants are not, in fact, at a 
+disadvantage, as is all too apt to happen when low-cost housing is being allocated.  The 
+inadequacy of the solutions to this problem has repercussions on re-uniting the families of 
+migrant workers (Para. 6), which depends not only on administrative and legal measures but also 
+on how easy or how difficult it is to find accommodation for the family.
+
+---
+
+[Observation/Statement] IV_Ob_-16/Ob — IV_Ob_-16/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 2
+Statement of Interpretation on Article 19 paragraph 2 
+The Committee, reviewing its interpretation of this paragraph, concluded that the obligation to 
+"provide, within their own jurisdiction, appropriate services for health, medical attention and 
+good hygienic conditions during the journey" related to migrant workers and their families 
+travelling either collectively or under the public or private arrangements for collective 
+recruitment and that the Contracting Parties could obviously not provide such services for 
+migrant workers and their families making their own travel arrangements; however, in that case, 
+the need for reception facilities would be all the greater. It would also like to make it clear that 
+"reception" must be provided at the time of arrival and the period immediately following, that is 
+to say during the weeks in which immigrant workers and their families find themselves in a 
+particularly difficult position.
+
+---
+
+[Observation/Statement] 2011_163_07/Ob — 2011_163_07/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7
+The Committee considers that migrant workers residing or working lawfully in the territory of 
+the states parties must benefit from both a treatment not less favourable than that of nationals, 
+and a treatment which takes account of their specific conditions. To this end, the Committee 
+considers that any migrant worker residing or working lawfully within the territory of a state 
+party who is involved in legal or administrative proceedings and does not have counsel of his or 
+her own choosing should be advised that he/she may appoint counsel and, whenever the interests 
+of justice so require, be provided with counsel, free of charge if he or she does not have 
+sufficient means to pay the latter, as is the case for nationals or should be by virtue of the 
+European Social Charter. Under the same conditions (involvement of a migrant worker in legal 
+or administrative proceedings), whenever the interests of justice so require, a migrant worker 
+must have the free assistance of an interpreter if he or she cannot properly understand or speak 
+the national language used in the proceedings and have any necessary documents translated. 
+Such legal assistance should be extended to obligatory pre-trial proceedings.
+
+---
+
+[Observation/Statement] XIX-4_035_07/Ob — XIX-4_035_07/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7
+The Committee considers that migrant workers residing or working lawfully in the territory of 
+the states parties must benefit from both a treatment not less favourable than that of nationals, 
+and a treatment which takes account of their specific conditions. To this end, the Committee 
+considers that any migrant worker residing or working lawfully within the territory of a State 
+Party who is involved in legal or administrative proceedings and does not have counsel of his or 
+her own choosing should be advised that he/she may appoint counsel and, whenever the interests 
+of justice so require, be provided with counsel, free of charge if he or she does not have 
+sufficient means to pay the latter, as is the case for nationals or should be by virtue of the 
+European Social Charter. Under the same conditions (involvement of a migrant worker in legal 
+or administrative proceedings), whenever the interests of justice so require, a migrant worker 
+must have the free assistance of an interpreter if he or she cannot properly understand or speak 
+the national language used in the proceedings and have any necessary documents translated. 
+Such legal assistance should be extended to obligatory pre-trial hearings.
+
+---
+
+[MERITS] cc-67-2011-dmerits — cc-67-2011-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+6. The Complaint concerns migrant Roma, mostly from Romania and Bulgaria, living
+in France in great poverty. In Médecins du Monde’s view, their rights to housing,
+education for their children, social protection and health are not respected by France. In
+addition, following the announcement of the President of France in July 2010 of a more
+repressive policy towards the Roma, their situation has deteriorated further. There has
+been a major increase in forced evictions from their camps and mass expulsions.
+- 3 -
+7. Médecins du Monde requests the Committee to find that there has been a
+violation of several provisions of the Charter (read alone or in conjunction with Article E)
+with regards to the following rights: right to housing (Articles 16, 30 and 31), right of
+migrant workers and their families to protection and assistance (Article 19§8), rights of
+the child (Article 17), right to social protection and health (Articles 11 and 13).
+B – The Government
+8. The Government accepts that the migrant Roma live in difficult conditions.
+According to it, the French authorities are taking major steps to ensure that the Roma
+have proper access to their rights under the Charter and, in so doing, have shown a
+constant desire for improvement, which the Committee must acknowledge. It points out
+that the difficulties faced by the Roma are accounted for primarily by their extremely
+vulnerable position and on no account by discrimination against them in the sphere of
+public policy.
+9. The Government therefore asks the Committee to find that there has been no
+violation of the Articles invoked.
+
+---
+
+[MERITS] cc-168-2018-dmerits — cc-168-2018-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+15. EDF and Inclusion Europe allege that by failing to implement measures to
+guarantee sufficient and effective access for persons with disabilities to personal
+assistance, services and facilities, including those necessary for the inclusion of
+children with disabilities into mainstream education, France does not respect the right
+of persons with disabilities to live an independent life within the community, social
+integration and full participation in the life of the community in violation of Article 15§3
+of the Charter. According to the complainant organisations, this situation also prevents
+the effective enjoyment by persons with disabilities of the right to benefit from social
+welfare services (Article 14§1), the right to protection from poverty and social exclusion
+(Article 30), the right to housing (Article 31§1 and 3) and the right to protection of health
+(Article 11§1).
+16. Moreover, EDF and Inclusion Europe allege that, in the absence of effective
+access for persons with disabilities to an independent life within the community, many
+families are placed in a vulnerable situation in violation of both their right to social,
+legal and economic protection (Article 16) and the right of workers with family
+responsibilities (namely those who support their disabled family member(s)) to equal
+opportunities and equal treatment (Article 27§1). Finally, the complainant
+organisations also allege that the lack of effective access for persons with disabilities
+to an independent life within the community constitutes discrimination in violation of
+Article E of the Charter, in conjunction with each of the substantive articles that they
+invoke except Article 30.
+17. EDF and Inclusion Europe therefore ask the Committee to find a violation of
+Articles 15§3, 14§1, 11§1, 31§1 and 3, 16 and 27§1, taken alone or in conjunction
+with Article E as well as of Article 30 of the Charter.
+B – The respondent Government
+18. The Government argues that measures in the framework of the Government’s
+overall disability policy outlined in particular at the 2020 National Disability Conference,
+have been put in place in a coordinated manner to ensure that persons with disabilities
+enjoy their rights guaranteed under the Charter. In particular, the Government points
+to different measures taken or envisaged to allow persons with disabilities to have the
+opportunity to choose their place of residence, to ensure the accessibility of public
+transport and public buildings and to overcome barriers to communication and
+mobility. In addition, the Government underlines the measures taken to guarantee
+effective access for persons with disabilities to healthcare and medico-social services,
+in particular through the deployment of appropriate facilities across all regions, and
+- 5 -
+through the measures envisaged to make the financial support for persons with
+disabilities more effective.
+19. As to the allegation that the lack of effective access for persons with disabilities
+to an independent life within the community has a negative impact on their families in
+violation of Articles 16 and 27 of the Charter, the Government refers to several
+initiatives and measures taken or envisaged in order to improve the working conditions
+of caregivers for older persons and persons with disabilities.
+20. On this basis, the Government asks the Committee to reject the complaint as
+unfounded in all respects.
+
+---
+
+[MERITS] cc-86-2012-dmerits — cc-86-2012-dmerits
+State Party: NLD
+THE PARTIES’ SUBMISSIONS
+A - The complainant organisation
+18. The complainant organisation asks the Committee to find that the legislation
+and practice in the Netherlands are not in conformity with Article 13, 16, 17, 19, 30
+and 31 of the Charter, as access to emergency shelter is made subject to what is
+known as the local connection criteria, as well as to other criteria. These limitations
+affect the rights of various groups in need of shelter, namely homeless persons who
+are nationals of the respondent state, as well as migrant workers and other migrants
+residing in the Netherlands either regularly or irregularly. It invokes the said Articles
+either separately or taken together with Article E.
+19. FEANTSA further alleges a violation of the said Articles on grounds that the
+availability and quality of emergency shelters are insufficient, compromising the
+rights of women, children and young persons in need of shelter services.
+- 4 -
+2 – The respondent Government
+20. In its first submissions, the Government rejects the complainant organisation's
+assertions in their entirety and asks the Committee to declare the complaint
+unfounded in all respects.
+21. In its letter of 9 September 2013, the Government however refers to a recent
+national survey on the nationwide accessibility to emergency shelters (see
+paragraph 92). Pursuant to the information contained therein, the Government
+admits that nationwide access to emergency shelters cannot be guaranteed at all
+times but measures are being taken to remedy the situation.
+
+---
+
+[Observation/Statement] V_Ob_-15/Ob — V_Ob_-15/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Statement of Interpretation on Article 19 paragraph 6 
+In drawing up its conclusions as regards the application of this provision by the states concerned, 
+the committee, having noted that, in some European States Parties to the Charter, the age of 
+majority had been lowered to an age below 21, wished to point out that this does not affect the 
+definition of the term "family of a foreign worker" as laid down in the Appendix to Article 19, 
+paragraph 6. Therefore, for the purposes of the application of this provision, whatever the age of 
+majority in the various Contracting States, a dependent child of a foreign worker is considered to 
+be a member of his family if under the age of 21.
+
+---
+
+[Charter Section] Part_II_Art_19_Para_9 — Paragraph 9
+to permit, within legal limits, the transfer of such parts of the earnings and savings of such workers as they may desire;
+
+---
+
+[Observation/Statement] 2015_163_07 — 2015_163_07
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+18. Article 19 paragraph 8 – expulsions in case of threat to national security, or offence against public interest or morality
+The Committee has previously interpreted Article 19 paragraph 8 as obliging ‘States to prohibit by law the 
+expulsion of migrants lawfully residing in their territory, except where they are a threat to 
+national security, or offend against public interest or morality’ (Conclusions VI, Cyprus, p. 126.)
+Such expulsions can only be in conformity with the Charter if they are ordered by a court or a 
+judicial authority, or an administrative body whose decisions are subject to judicial review. Any 
+such expulsion should only be ordered in situations where the individual concerned has been 
+convicted of a serious criminal offence, or has been involved in activities which constitute a 
+substantive threat to national security, the public interest or public morality. Expulsion orders 
+must be proportionate, taking into account all aspects of the non-nationals’ behaviour as well as 
+the circumstances and the length of time of his/her presence in the territory of the State. The 
+individual’s connection or ties with both the host state and the state of origin, as well as the 
+strength of any family relationships that he/she may have formed during this period, must also be 
+considered to determine whether expulsion is proportionate.
+All foreign migrants served with expulsion orders must have also a right of appeal to a court or 
+other independent body.
+
+---
+
+[Observation/Statement] XX-4_035_07 — XX-4_035_07
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+18. Article 19 paragraph 8 – expulsions in case of threat to national security, or offence against public interest or morality
+The Committee has previously interpreted Article 19 paragraph 8 as obliging ‘States to prohibit by law the 
+expulsion of migrants lawfully residing in their territory, except where they are a threat to 
+national security, or offend against public interest or morality’ (Conclusions VI, Cyprus, p. 126.)
+Such expulsions can only be in conformity with the Charter if they are ordered by a court or a 
+judicial authority, or an administrative body whose decisions are subject to judicial review. Any 
+such expulsion should only be ordered in situations where the individual concerned has been 
+convicted of a serious criminal offence, or has been involved in activities which constitute a 
+substantive threat to national security, the public interest or public morality. Expulsion orders 
+must be proportionate, taking into account all aspects of the non-nationals’ behaviour as well as 
+the circumstances and the length of time of his/her presence in the territory of the State. The 
+individual’s connection or ties with both the host state and the state of origin, as well as the 
+strength of any family relationships that he/she may have formed during this period, must also be 
+considered to determine whether expulsion is proportionate.
+All foreign migrants served with expulsion orders must have also a right of appeal to a court or 
+other independent body.
+
+---
+
+[Observation/Statement] I_Ob_-64/Ob — I_Ob_-64/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7 
+On examining the governmental reports submitted to it, the Committee felt it necessary to state 
+that it could not judge whether a Contracting State that has accepted this provision satisfied its 
+requirements or not, unless that state gave adequate information in its two-yearly reports as to 
+whether the forms of legal assistance available to necessitous nationals (exemption from costs or 
+their payment or part-payment from public funds) were also available to migrant workers and 
+their families.
+
+---
+
+[Observation/Statement] IV_Ob_-17/Ob — IV_Ob_-17/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+Statement of Interpretation on Article 19 paragraph 4 
+When examining the parts of the biennial reports on this provision of the Charter, the Committee 
+thought appropriate to state down that the obligation deriving from this paragraph to grant the 
+migrant worker equality of treatment in respect of employment is increasing in importance and 
+poses particular problems in a period when most Contracting Parties are suffering from 
+economic recession. The countries concerned should take specific action to avoid discrimination 
+to the extent that an increase of the level of unemployment is likely to have a particular impact 
+on this category of workers.
+
+---
+
+[Observation/Statement] I_Ob_-63/Ob — I_Ob_-63/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 2
+Statement of interpretation on Article 19 paragraph 2 
+In its interpretation of this paragraph, the Committee considered that its requirements concerning 
+health services, medical attention and hygienic conditions devolving upon the Contracting States 
+relate only to journeys by migrant workers and/or their families, between the country of origin 
+and that of destination; this paragraph therefore does not oblige the Contracting States that have 
+accepted it to take any such measures either before or after such journeys.
+As regards, more particularly, actions taken to facilitate the reception of immigrants, the 
+Committee found that the first reports submitted by the governments concerned related almost 
+exclusively to purely administrative measures and, as often as not, made no reference to the 
+social and human aspect of the problem, which, in the Committee’s view, is of capital 
+importance.
+
+---
+
+[Observation/Statement] 2011_163_10/Ob — 2011_163_10/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 12
+Statement of interpretation on Article 19 paragraph 12
+In respect of Article 19 paragraph 12 the Committee considers that the teaching of a migrant worker’s 
+mother tongue to his or her children contributes to the preservation of the cultural identity of all 
+the migrants concerned while promoting a psychological and mental balance. The Committee 
+considers that the more that is done to preserve cultural identity as a reference point in the daily 
+lives of migrants and in particular their children, without prejudice to the customs, lifestyle and 
+traditions of the host societies, the more migrants assert themselves firstly as persons having and 
+owing rights and obligations and secondly as active members of society rather than bystanders at 
+odds with their cultural identities. For this reason the Committee is of the view that the States 
+should undertake to promote and facilitate the teaching of the languages most represented among 
+the migrants present on their territories within their school systems or in other contexts such as 
+voluntary associations or non-governmental organisations.
+
+---
+
+[Observation/Statement] V_Ob_-14/Ob — V_Ob_-14/Ob
+Références des pays liés : 
+Références des articles liés : 19
+Interpretative Statement on Article 19
+In drawing up its conclusions as regards the application of this provision by the states concerned, 
+the committee found that efforts had been made in several states with a view to ensuring, 
+amongst other things, equality of treatment between nationals and foreign workers in various 
+fields. If, on the one hand, it was pleased to note this development, which had brought about a 
+higher degree of social justice, on the other, it expressed some concern over possible adverse 
+effects resulting from a strict application of the principle of equality of treatment in certain areas.
+In effect, equality in law does not always and necessarily ensure equality in practice. Hence, 
+additional action becomes necessary owing to the different situation of migrant workers as 
+compared with nationals. This is the case, for example, with measures taken in certain states in 
+connection with allocation of government financed housing for which a period of residence is 
+required, or as regards restrictions which might be imposed on the transfer abroad of the earnings 
+of migrant workers when all residents are subject to restrictions on the export of currencies.
+The committee wished to draw the Contracting Parties’ attention to the fact that any measures of 
+this kind, although not specifically intended to limit migrant workers’ rights, would in practice 
+operate in this sense and thus constitute a violation of one or more of the provisions of Article 19 
+of the Charter.
+The committee intended therefore to examined very carefully whether any situations of this kind 
+affecting foreign workers exist in the various Contracting States bound by this provision of the 
+Charter.
+
+---
+
+[Observation/Statement] XIX-4_035_08/Ob — XIX-4_035_08/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8
+Article 19 paragraph 8 of the Charter prohibits the expulsion of migrant workers lawfully residing within 
+the territory of a State Party, except where they endanger national security or offend against 
+public interest or morality.
+The legislation of a number of countries has already gone beyond this requirement by providing 
+that neither may expulsion be imposed, even where the right to reside is forfeited especially in 
+connection with circumstances of unemployment, upon migrant workers who have previously 
+resided lawfully in their territory for a certain time and/or entered into marriage there or had 
+offspring.
+Both in these countries and in those whose legislation embodies no provision of this kind, several 
+types of problem are posed by the situation of migrant workers who, being without employment, 
+are ineligible for renewal of their residence permits and thereby at risk of removal from the 
+territory:
+1. Firstly, if they have conferred the right of residence on a spouse and/or children, loss of 
+their own right of residence cannot affect their family members’ independent rights of 
+residence, which may have a longer term of validity than their own, a contagious effect, 
+so the Committee has consistently held.
+2. Secondly, for as long as a migrant workers’ family members hold a right of residence it 
+must not be possible to remove even a foreigner, who has personally lost this right except 
+where they endanger national security or offend against public interest or morality; such 
+is the implication of Article 8 of the European Convention for the Protection of Human 
+Rights as often interpreted by the ECtHR, especially by the decisions in the cases of 
+Berrehab v. Netherlands of 21 June 1988 and Mengesha Kimfe and Agrau v. Switzerland 
+of 2010. The Berrehab decision found that the "economic well-being of the country" was 
+not apt to justify the expulsion or removal of a foreigner whose daughter also resided in 
+the territory of the state wishing to take this measure. The Kimfe and Agrau decisions 
+disallow the same ground with regard to a restricted residence measure in two different 
+cantons imposed on two spouses whose removal does not seem feasible at least for some 
+time.
+3. Thirdly, the impossibility of expelling or removing a migrant worker which follows 
+either from a State Party’s undertakings pursuant to the Charter or from choices specific 
+to that state and enshrined in its legislation, presupposes that the migrant worker is not 
+placed in a situation of non-law as regards residence, i.e. holds the necessary documents 
+to travel both in the country and beyond its borders and to obtain the social benefits 
+which can be claimed by migrant workers whose situation is in order.
+4. Lastly, national legislation should reflect the legal implications of Article 18 paragraph 1 of the 
+Charter read in conjunction with Article 19 paragraph 8 as informed by the case-law of the ECtHR, 
+in keeping with the developments which, for several decades now, have transformed 
+migratory trends. Foreign nationals who have been resident for a sufficient length of time 
+in a state, either legally or with the tacit acceptance of their illegal status by the 
+authorities in view of the host country’s needs, should be covered by the rules that 
+already protect other foreign nationals from deportation. In order to assess the current 
+practices of States Parties to the Charter, either in accordance with their legislation or in 
+parallel with it, the Committee therefore invites the States to notify it of their usual 
+practices in this respect.”
+
+---
+
+[Observation/Statement] 2011_163_08/Ob — 2011_163_08/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8
+Article 19 paragraph 8 of the Charter prohibits the expulsion of migrant workers lawfully residing within 
+the territory of a State Party, except where they endanger national security or offend against 
+public interest or morality.
+The legislation of a number of countries has already gone beyond this requirement by providing 
+that neither may expulsion be imposed, even where the right to reside is forfeited especially in 
+connection with circumstances of unemployment, upon migrant workers who have previously 
+resided lawfully in their territory for a certain time and/or entered into marriage there or had 
+offspring.
+Both in these countries and in those whose legislation embodies no provision of this kind, several 
+types of problem are posed by the situation of migrant workers who, being without employment, 
+are ineligible for renewal of their residence permits and thereby at risk of removal from the 
+territory:
+1. Firstly, if they have conferred the right of residence on a spouse and/or children, loss of 
+their own right of residence cannot affect their family members’ independent rights of 
+residence, which may have a longer term of validity than their own, a contagious effect, 
+so the Committee has consistently held.
+2. Secondly, for as long as a migrant workers’ family members hold a right of residence it 
+must not be possible to remove even a foreigner, who has personally lost this right except 
+where they endanger national security or offend against public interest or morality; such 
+is the implication of Article 8 of the European Convention for the Protection of Human 
+Rights as often interpreted by the ECtHR, especially by the decisions in the cases of 
+Berrehab v. Netherlands of 21 June 1988 and Mengesha Kimfe and Agrau v. Switzerland 
+of 2010. The Berrehab decision found that the "economic well-being of the country" was 
+not apt to justify the expulsion or removal of a foreigner whose daughter also resided in 
+the territory of the state wishing to take this measure. The Kimfe and Agrau decisions 
+disallow the same ground with regard to a restricted residence measure in two different 
+cantons imposed on two spouses whose removal does not seem feasible at least for some 
+time.
+3. Thirdly, the impossibility of expelling or removing a migrant worker which follows 
+either from a State Party’s undertakings pursuant to the Charter or from choices specific 
+to that state and enshrined in its legislation, presupposes that the  migrant worker is not 
+placed in a situation of non-law as regards residence, i.e. holds the necessary documents 
+to travel both in the country and beyond its borders and to obtain the social benefits 
+which can be claimed by migrant workers whose situation is in order.
+4. Lastly, national legislation should reflect the legal implications of Article 18 paragraph 1 of the 
+Charter read in conjunction with Article 19 paragraph 8 as informed by the case-law of the ECtHR, 
+in keeping with the developments which, for several decades now, have transformed 
+migratory trends. Foreign nationals who have been resident for a sufficient length of time 
+in a state, either legally or with the tacit acceptance of their illegal status by the 
+authorities in view of the host country’s needs, should be covered by the rules that 
+already protect other foreign nationals from deportation. In order to assess the current 
+practices of States Parties to the Charter, either in accordance with their legislation or in 
+parallel with it, the Committee therefore invites the States to notify it of their usual 
+practices in this respect.”
+
+---
+
+[ADMISSIBILITY;IMMEDIATE_MEASURE] cc-206-2022-dadmissandimmed — cc-206-2022-dadmissandimmed
+State Party: ESP
+Having regard to the complaint registered on 2 March 2022 as No. 206/2022, lodged  by Defence for Children International (DCI), European Federation of National  Organisations working with the Homeless (FEANTSA), Magistrats Européens pour la  Démocratie et les Libertés (MEDEL), Confederación Sindical de Comisiones Obreras  and International Movement ATD Fourth World against Spain and signed by Abdul  Manaff Kemokai and Margaret Tuite on behalf of DCI, Kjell Larsson on behalf of  FEANTSA, Filipe Marques on behalf of MEDEL, Cristina Faciaben on behalf of CCOO  and Bruno Dabout on behalf of ATD Fourth World, asking the Committee to find that  the situation in Spain is not in conformity with Articles 11, 15, 16, 17, 20, 23, 27, 30  and 31 alone as well as Article E, in conjunction with each provision concerned of the  Revised European Social Charter (“the Charter”);  Having regard to the observations of the Government of Spain (“the Government”) on  admissibility of the complaint and the request for immediate measures, registered on  31 May 2022; Having regard to the Charter, and in particular to Articles 11, 15, 16, 17, 20, 23, 27, 30,  31 and E, which read as follows:  Article 11 – The right to protection of health Part I: “Everyone has the right to benefit from any measures enabling him to enjoy the highest  possible standard of health attainable.”  Part II: “With a view to ensuring the effective exercise of the right to protection of health, the  Parties undertake, either directly or in cooperation with public or private organisations, to take  appropriate measures designed inter alia: 1. to remove as far as possible the causes of ill-health; 2. to provide advisory and educational facilities for the promotion of health and the  encouragement of individual responsibility in matters of health; 3. to prevent as far as possible epidemic, endemic and other diseases, as well as accidents.”  Article 15 – The right of persons with disabilities to independence, social integration and  participation in the life of the community   Part I: “Disabled persons have the right to independence, social integration and participation in  the life of the community.”  Part II: “With a view to ensuring to persons with disabilities, irrespective of age and the nature  and origin of their disabilities, the effective exercise of the right to independence, social  integration and participation in the life of the community, the Parties undertake, in particular: 1. to take the necessary measures to provide persons with disabilities with guidance,  education and vocational training in the framework of general schemes wherever possible or,  where this is not possible, through specialised bodies, public or private; 2. to promote their access to employment through all measures tending to encourage  employers to hire and keep in employment persons with disabilities in the ordinary working  environment and to adjust the working conditions to the needs of the disabled or, where this is  not possible by reason of the disability, by arranging for or creating sheltered employment  according to the level of disability. In certain cases, such measures may require recourse to  specialised placement and support services; - 3 - 3. to promote their full social integration and participation in the life of the community in  particular through measures, including technical aids, aiming to overcome barriers to  communication and mobility and enabling access to transport, housing, cultural activities and  leisure.” Article 16 – The right of the family to social, legal and economic protection Part I: “The family as a fundamental unit of society has the right to appropriate social, legal and  economic protection to ensure its full development.” Part II: “With a view to ensuring the necessary conditions for the full development of the family,  which is a fundamental unit of society, the Parties undertake to promote the economic, legal  and social protection of family life by such means as social and family benefits, fiscal  arrangements, provision of family housing, benefits for the newly married and other appropriate  means.”  Article 17 – The right of children and young persons to social, legal and economic  protection Part I: “Children and young persons have the right to appropriate social, legal and economic  protection.” Part II: “With a view to ensuring the effective exercise of the right of children and young persons  to grow up in an environment which encourages the full development of their personality and of  their physical and mental capacities, the Parties undertake, either directly or in co-operation with  public and private organisations, to take all appropriate and necessary measures designed: 1. a to ensure that children and young persons, taking account of the rights and duties of their  parents, have the care, the assistance, the education and the training they need, in particular  by providing for the establishment or maintenance of institutions and services sufficient and  adequate for this purpose; b. to protect children and young persons against negligence, violence and exploitation; c. to provide protection and special aid from the state for children and young persons  temporarily or definitely deprived of their family’s support;  1. to provide to children and young persons a free primary and secondary education as well  as to encourage regular attendance at schools.” Article 20 – Right to equal opportunities and equal treatment in employment and  occupation without sex discrimination Part I: “All workers have the right to equal opportunities and equal treatment in matters of  employment and occupation without discrimination on the grounds of sex.” Part II: “With a view to ensuring the effective exercise of the right to equal opportunities and  equal treatment in matters of employment and occupation without discrimination on the grounds  of sex, the Parties undertake to recognise that right and to take appropriate measures to ensure  or promote its application in the following fields: a access to employment, protection against dismissal and occupational reintegration; b vocational guidance, training, retraining and rehabilitation; c terms of employment and working conditions, including remuneration; d career development, including promotion. - 4 - Article 23 – The right of elderly persons to social protection   Part I: “Every elderly person has the right to social protection.”   Part II: “With a view to ensuring the effective exercise of the right of elderly persons to social  protection, the Parties undertake to adopt or encourage, either directly or in co-operation with  public or private organisations, appropriate measures designed in particular:   - to enable elderly persons to remain full members of society for as long as possible, by  means of:   a.   adequate resources enabling them to lead a decent life and play an active part in public,  social and cultural life;   b.    provision of information about services and facilities available for elderly persons and their  opportunities to make use of them;   - to enable elderly persons to choose their life-style freely and to lead independent lives in  their familiar surroundings for as long as they wish and are able, by means of:   a.   provision of housing suited to their needs and their state of health or of adequate support  for adapting their housing;   b.    the health care and the services necessitated by their state;   - to guarantee elderly persons living in institutions appropriate support, while respecting their  privacy, and participation in decisions concerning living conditions in the institution.” Article 27 – The right of workers with family responsibilities to equal opportunities and  equal treatment   Part I: “All persons with family responsibilities and who are engaged or wish to engage in  employment have a right to do so without being subject to discrimination and as far as possible  without conflict between their employment and family responsibilities.” Part II: “With a view to ensuring the exercise of the right to equality of opportunity and treatment  for men and women workers with family responsibilities and between such workers and other  workers, the Parties undertake:   1 to take appropriate measures:   a.to enable workers with family responsibilities to enter and remain in employment, as well  as to re-enter employment after an absence due to those responsibilities, including measures  in the field of vocational guidance and training; b.to take account of their needs in terms of conditions of employment and social security; c.to develop or promote services, public or private, in particular child daycare services and other childcare arrangements; 2 to provide a possibility for either parent to obtain, during a period after maternity leave, parental leave to take care of a child, the duration and conditions of which should be determined by national legislation, collective agreements or practice; 3 to ensure that family responsibilities shall not, as such, constitute a valid reason for termination of employment.…” Article 30 – The right to protection against poverty and social exclusion Part I: “Everyone has the right to protection against poverty and social exclusion." - 5 - Part II: “With a view to ensuring the effective exercise of the right to protection against poverty  and social exclusion, the Parties undertake: a. to take measures within the framework of an overall and co-ordinated approach to promote  the effective access of persons who live or risk living in a situation of social exclusion or poverty,  as well as their families, to, in particular, employment, housing, training, education, culture and  social and medical assistance; b. to review these measures with a view to their adaptation if necessary." Article 31 – The right to housing  Part I: “Everyone has the right to housing.” Part II: “With a view to ensuring the effective exercise of the right to housing, the Parties  undertake to take measures designed:  1. to promote access to housing of an adequate standard;  2. to prevent and reduce homelessness with a view to its gradual elimination; 3. to make the price of housing accessible to those without adequate resources.”  Article E – Non-discrimination “The enjoyment of the rights set forth in this Charter shall be secured without discrimination on  any ground such as race, colour, sex, language, religion, political or other opinion, national  extraction or social origin, health, association with a national minority, birth or other status.” Having regard to the 1995 Additional Protocol to the European Social Charter providing  for a system of collective complaints (“the Protocol”); Having regard to the Rules adopted by the Committee on 29 March 2004 at its 201st  session and last revised on 6 July 2022 at its 328 th session (“the Rules”), in particular  to Rules 26 and 36, which read as follows: Rule 26: Order in which to examine a complaint  Complaints shall be registered with the Secretariat in the order in which they are received. The  Committee shall deal with complaints in the order in which they become ready for examination.  It may, however, decide to give priority to the examination of a particular complaint. Rule 36 – Immediate measures   “1. At any stage of proceedings, the Committee may, at the request of a party, or on its own  initiative, indicate to the parties any immediate measure, the adoption of which is necessary to  avoid irreparable injury or harm to the persons concerned.  2. In case of a request for immediate measures made by a complainant organisation, the  request shall specify the reasons therefore, the possible consequences if it is not granted, and  the measures requested. A copy of the request shall forthwith be transmitted to the respondent  State. The President shall fix a date for the respondent State to make written submissions on  the request of immediate measures.  - 6 - 3. The Committee’s decision on immediate measures shall be accompanied by reasons and  be signed by the President, the Rapporteur and the Executive Secretary. It shall be notified to  the parties. In the decision, the Committee shall fix a deadline for the respondent State to provide  comprehensive information on the implementation of the immediate measures.”  Having deliberated on 19 October 2022; Delivers the following decision, adopted on this date: 1. The complainant organisations allege that power outages, which started in  October 2020 and are still ongoing, affect parts of the Cañada Real Galiana  shantytown in Madrid, Spain, and have a serious negative impact on the lives of at  least 4,500 inhabitants, including about 1,800 children, constituting a breach of several  provisions of the Charter, namely Articles 11, 15, 16, 17, 20(a), 23, 27§1(a), 30 and 31  taken alone or in conjunction with Article E.  2. The complainant organisations further ask the Committee to indicate  immediate measures to the Government in accordance with Rule 36 of the  Committee’s Rules. The complainant organisations argue that with a view to avoiding  serious and irreparable injury to the life, physical and moral integrity of the population  concerned, the Government should immediately: - ensure that all concerned persons have access to electricity and heating,  taking into account the needs of the vulnerable groups concerned (including  children, persons with disabilities and elderly persons); and - ensure that any measures adopted are based on a coordinated approach by  the competent authorities at national, regional and municipal levels. 3. Finally, the complainant organisations ask the Committee to decide to give  priority to the examination of the complaint in view of the seriousness of the situation,  pursuant to Rule 26 in fine.   4. In its observations, the Government does not contest the admissibility of the  complaint. However, as regards immediate measures the Government considers that  the request should be rejected for several reasons. It states in particular that the issues  raised by the request are inextricably linked to the assessment of the merits of the  complaint. Moreover, it argues that the conditions prevailing during the winter 2020-21  were extraordinary and unlikely to occur again. It further states that several domestic  court rulings have already addressed the issues raised by the request. Finally, the  Government states that many different measures have been taken to mitigate the  adverse effects of the power outage. Sector 5 does have electricity and, in the case of  an outage, it is restored promptly. As regards sector 6, the Government asserts that  electricity cannot be restored, but several remedial measures have been taken and  there is a plan to reallocate the families living there.  THE LAW As to the admissibility conditions set out in the Protocol and the Committee’s Rules  - 7 - 5. The Committee observes that Spain accepted the collective complaints  procedure by a declaration made at the time of ratification of the Revised Charter on  19 May 2021 and that this procedure entered into force in respect of Spain on 1 July  2021. In accordance with Article 4 of the Protocol, the complaint has been submitted  in writing and concerns Articles 11, 15, 16, 17, 20, 23, 27, 30 and 31 of the Charter,  provisions accepted by Spain when it ratified this treaty on 19 May 2021, as well as  Article E. Spain is bound by these provisions since the entry into force of the treaty in  its respect on 1 July 2021.  6. The Committee notes that, in accordance with Articles 1 (b) and 3 of the Protocol,  Defence for Children International (DCI), European Federation of National  Organisations working with the Homeless (FEANTSA), Magistrats Européens pour la  Démocratie et les Libertés (MEDEL) and International Movement ATD Fourth World  are international non-governmental organisations with participatory status with the  Council of Europe. They are included on the list established by the Governmental  Committee of international non-governmental organisations entitled to lodge  complaints before the Committee.  7. Regarding the particular competence of the above-mentioned organisations  within the meaning of Article 3 of the Protocol,  it further notes that: - Concerning DCI, the Committee has already considered its particular  competence in the framework of the collective complaints procedure (DCI v.  Belgium, Complaint No. 69/2011, decision on admissibility of 7 December 2011,  §7; DCI v. the Netherlands, Complaint No. 47/2008, decision on admissibility of  23 September 2008, §5). In this instance, the Committee considers that the  complaint relates to a matter in which DCI has particular competence.  - Concerning FEANTSA, the Committee has also already found its particular  competence in the framework of the collective complaints procedure (see, inter  alia, FEANTSA v. Belgium, Complaint No. 203/2021, decision on admissibility  of 6 July 2022, §5; FEANTSA v. Czech Republic, Complaint No. 191/2020,  decision on admissibility of 9 December 2020, §7; FEANTSA v. the Netherlands,  Complaint No. 86/2012, decision on admissibility of 1 July 2013, §11; FEANTSA  v. Slovenia, Complaint No. 53/2008, decision on admissibility of 2 December  2008, §6; FEANTSA v. France, Complaint No. 39/2006, decision on  admissibility of 19 March 2007, §6). In this instance, the Committee considers  that the complaint relates to a matter in which FEANTSA has particular  competence. - Concerning ATD Fourth World, the Committee has also already noted the  particular competence of ATD Fourth World in the framework of the collective  complaints procedure (see ATD Fourth World v. France, Complaint No.  33/2006, decision on admissibility of 12 June 2006, §6). In this instance, the  Committee considers that the complaint relates to a matter in which ATD Fourth  World has particular competence.  - Concerning MEDEL, the Committee notes that it is an organisation founded in  1985 which currently brings together 23 organisations of judges and  prosecutors, representing 18,000 judges from 16 European countries.  According to its statutes, one of MEDEL's objectives is to ensure defence of the  rights of minorities and of differences, particularly the rights of immigrants and  the most deprived, in a perspective of social emancipation of the weakest. On  - 8 - this basis, the Committee considers that the complaint relates to a matter in  which MEDEL has particular competence within the meaning of Article 3 of the  Protocol. 8. With regard to Confederación Sindical de Comisiones Obreras (CCOO), the  Committee notes that this is a trade union confederation which has more than one  million members and it is the largest trade union in Spain in terms of membership and  delegates elected in trade union elections. The CCOO is affiliated to the European  Trade Union Confederation (ETUC). Moreover, since it exercises its activities in Spain,  CCOO is a trade union within the jurisdiction of this country as required by Article 1 (c)  of the Protocol. In this context, the Committee therefore considers that CCOO is a  representative trade union for the purposes of the collective complaints procedure. 9. The complaint is signed by Abdul Manaff Kemokai, President of DCI, and  Margaret Tuite, Vice President Europe of DCI, who are entitled to represent DCI under  Article 37 of its Statutes and who received a mandate from the DCI International  Executive Council on 2 March 2022 to represent DCI in this complaint. The complaint  is also signed by Kjell Larsson, President of FEANTSA, who is entitled to represent  FEANTSA before any authority or court under Article 18 of its statutes and whose  FEANTSA Administrative Council decided to join the present complaint by a vote on 9  February 2022. The complaint is also signed by Filipe Marques, President of MEDEL,  who is MEDEL's legal representative pursuant to Article 5.6 of its articles of association  and who, following a vote by MEDEL's board of directors on 5 January 2022, has been  mandated to represent MEDEL in this complaint. The complaint is also signed, on  behalf of CCOO, by Cristina Faciaben who was mandated for this purpose on 18  October 2017 by Unai Sordo Calvo, Secretary General of CCOO, pursuant to Article  32 of its statutes. Finally, the complaint is signed by Bruno Dabout, General Delegate  of the International Movement ATD Fourth World, who, according to the Statutes of the  Movement and by virtue of Article 6a of its Rules, can act as its legal representative.  The Committee therefore considers that the complaint complies with Rule 23 of its  Rules. 10. The Committee notes that for each of the provisions invoked, the grounds of the  complaint are indicated, detailing in what respect the complainant organisations allege  that Spain has not ensured the satisfactory application of the Charter as follows: - Violation of Article 11, and particularly §§1 and 3, because the power outages  have had a clear negative impact on the health of the affected persons, including  an increase in respiratory infections, cold-related dermatologic and circulatory  diseases, difficulties in the use of essential medical devices, cases of carbon  monoxide poisoning, burns, etc.   - Violation of Article 15, and particularly Article 15§3, as the lack of electricity  prevents persons with disabilities from fully exercising their right to  independence, social integration and participation in the life of the community; - Violation of Article 16 of the Charter, as the power outages in Sectors 5 and 6  of the Cañada Real and the State’s failure to guarantee the participation of  family associations when formulating policies related to the neighbourhood  amount to a continuing breach of this provision, read alone and in conjunction  with Article E;  - 9 - - Violation of Articles 17§1(a) and (b) and 17§2 because without access to  electricity, the full development of the personality of children and young persons  is hindered and the resulting living conditions impact their access to education,  fostering absenteeism and making it harder to study, revise or do homework; - Violation of Articles 20(a) and Article 27§1(a) as the power outages have a  disproportionate effect on the lives of women workers, including those with  family responsibilities, inasmuch as they carry out most of the housework and  unpaid work, which in turn makes it harder for them to enter, remain in or re- enter employment. This also amounts to intersectional discrimination of the  women workers concerned; - Violation of Article 23 because the State has failed to implement adequate  measures designed to protect older persons affected by the power outages; - Violation of  Article 30 because the State has failed to take measures within the  framework of an overall and coordinated approach to promote the effective  access of people living in Sectors 5 and 6 of the Cañada Real to electricity and,  thus, to enjoyment of basic human rights, failing to protect them against poverty  and social exclusion; - Violation of Article 31, because the State has not adopted any effective  measures to prevent the interruption of essential services, including supply of  electricity.  11. On this basis, the Committee considers that the complaint satisfies Article 4 of  the Protocol for the purposes of admissibility.  As to the request for immediate measures 12. The Committee underlines the exceptional character of immediate measures.  The adoption of said measures must appear “necessary to avoid irreparable injury or  harm to the persons concerned” (Rule 36§1), insofar as “the aim and purpose of the  Charter, being a human rights protection instrument, is to protect rights not merely  theoretically, but also in fact” (International Commission of Jurists v. Portugal,  Complaint No. 1/1998, decision on the merits of 9 September 1999, §32). 13. Any request for immediate measures must establish a tangible situation in which  the persons concerned by the complaint find themselves at risk of serious irreparable  injury or harm (Conference of European Churches (CEC) v. the Netherlands,  Complaint No. 90/2013, decision on immediate measures of 25 October 2013, §2;  Association for the Protection of all Children (APPROACH) Ltd v. Belgium, Complaint  No. 98/2013, decision on immediate measures of 2 December 2013, §2).   14.  The Government objects to the request for  immediate measures as it considers  that the immediate measures requested are inextricably linked to the assessment of  the merits of the complaint. The Government also points to the fact that domestic courts  have had an opportunity to review the situation, including in respect of whether and to  what extent the power outages are the result of the operation of extensive marijuana  plantations and other illegal activities (see also supra at §4).  15. The Committee notes that the complainant organisations allege that the situation  is tangible and presents a clear risk of serious and irreparable harm, leading to serious  medical problems and worsening pre-existing health conditions, as well as precarious  - 10 - living conditions and inadequate standards of living affecting particularly vulnerable  groups. The complainant organisations state that this is the result of the prolonged  deprivation of electricity.  16. The Committee further notes that the Government acknowledges the  seriousness and complexity of the situation and the need for a solution to the  precarious, unhealthy and inadequate living conditions of the residents of the specific  sectors concerned of Cañada Real Galiana. However, the Government asserts that  the power outage is no longer ongoing in sector 5 except very occasionally, and that it  would be impossible to safely restore the electricity in sector 6 due to the fact that the  high energy demand leads to the immediate activation of the overload protection  mechanisms. The Government states that electricity therefore cannot be restored in  sector 6 and that this is why a decision has been taken to dismantle that sector and to  rehouse the residents of that section over the course of the next five to eight years.  Moreover, other grants and measures to provide for laundry services, distribution of  firewood, catalytic cookers, butane bottles and financing of basic goods for vulnerable  families have been put in place, together with specific measures for individuals or  families in particularly vulnerable situations. According to the Government, during the  severe Storm Filomena of January 2021, accommodation and maintenance facilities  were installed, as well as cookers, blankets and the distribution of food and water to  alleviate the effects of this extraordinary circumstance. 17. The Committee finally notes that there has been a long-standing lack of  electricity in parts of the Cañada Real Galiana shantytown. This has affected the lives  of at least 4,500 inhabitants, including about 1,800 children, as well as members of  other different vulnerable groups, including older persons, persons with disabilities,  persons with medical conditions, persons of foreign origin and Roma.  18. The Committee considers that the prolonged and recurrent lack of electricity  has  had a very serious negative effect on living conditions of the population concerned by  the complaint, especially in respect of the housing, heating and health of the population  concerned. It recalls that “living conditions are a clear aggravator and, most likely, the  root cause of (…) illness” (International Commission of Jurists (ICJ) and European  Council for Refugees and Exiles (ECRE) v. Greece, decision on admissibility and on  immediate measures of 23 May 2019, Complaint No.173/2018, §14). The Committee  considers that the residents of the Cañada Real Galiana shantytown who are wholly  or partially deprived of electricity are at risk of serious and irreparable harm to their  lives due to the lack of access to electricity. This is particularly so given the  approaching winter 2022-2023 and the persistent risk of adverse climate conditions  that may further exacerbate the situation of the population.  19. While the Committee notes the domestic court rulings cited by the Government,  it recalls that the Charter sets out international law obligations which are legally binding  on the States Parties. Furthermore, the Committee has a treaty-based and exclusive  responsibility for making legal assessments of whether the Charter’s provisions have  been satisfactorily applied. It also falls to the Committee to decide on whether  immediate measures are necessary to avoid irreparable injury or harm to the persons  concerned. As such, the existence of domestic decisions related to the issue under  consideration does not prevent the Committee from indicating immediate measures in  the context of the collective complaints procedure. - 11 - 20. Under these conditions, the Committee considers it necessary to indicate  immediate measures. 21. For these reasons, the Committee, on the basis of the report presented by Aoife  NOLAN, and without prejudice to its decision on the merits of the complaint, DECLARES THE COMPLAINT ADMISSIBLE  In accordance with Rule 26 in fine and in view of the seriousness of the allegations,  decides to give priority to this complaint and thus sets time limits for the proceedings  which will not be extended. Pursuant to Article 7§1 of the Protocol, requests the Executive Secretary to notify the  complainant organisation and the Respondent State of the present decision, to  transmit it to the parties to the Protocol and the States having submitted a declaration  pursuant to Article D§2 of the Charter, and to publish it on the Council of Europe's  Internet site. Invites the Government to make written submissions on the merits of the complaint by  15 December 2022. Invites the ERRC to submit a response to the Government's submissions by a deadline  which the Committee shall determine. Invites the Parties to the Protocol and the States having submitted a declaration  pursuant to Article D§2 of the Charter to notify by [15 December 2022] any  observations they may wish to submit.  Pursuant to Article 7§2 of the Protocol, invites the international organisations of  employers or workers mentioned in Article 27§2 of the European Social Charter to  make observations by 15 December 2022. UNANIMOUSLY DECIDES THAT IT IS NECESSARY TO INDICATE IMMEDIATE  MEASURES TO THE GOVERNMENT WHICH SHOULD BE ADOPTED AS  FOLLOWS: - Adopt all possible measures with a view to avoiding serious, irreparable injury to the  integrity of persons living in the Cañada Real Galiana shantytown who do not have  adequate access to electricity and therefore are exposed to risks to life and physical  and moral integrity, in particular: - to ensure that all affected persons have access to electricity and heating, in  particular taking into account the needs of the vulnerable groups concerned  (including children, persons with disabilities, persons with medical conditions,  persons with foreign origin, older persons and Roma); - to offer appropriate alternative accommodation to the affected persons where  it is not possible, to safely ensure access to electricity and heating. - 12 - - Ensure that all the relevant public authorities are made aware of this decision and  inform the Committee by 15 December 2022 of the measures foreseen to implement  it
+
+---
+
+[Observation/Statement] I_Ob_-80/Ob — I_Ob_-80/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 10
+Statement of interpretation on Article 19 paragraph 10 
+When it examined the first Reports submitted by the Governments of the Federal Republic of 
+Germany and of Ireland, the Committee took into account the general remarks and the 
+interpretation applied to Article 19 (10) in the "Conclusions I", to which the present document is 
+a Supplement. As this provision relates solely to the extension to self-employed workers of the 
+protection and assistance provided by the other paragraphs of Article 19, the Committee wished 
+to emphasise that the following comments should not be considered in isolation, but in 
+conjunction with those made about each of the other paragraphs of Article 19. Hence the finding 
+that one or other of these two States satisfies the obligation arising from paragraph 10 is only 
+valid in respect of those of the other paragraphs on which the Committee was able to reach a 
+similar conclusion with regard to the State concerned.
+
+---
+
+[ADMISSIBILITY;IMMEDIATE_MEASURE] cc-163-2018-dadmissandimmed — cc-163-2018-dadmissandimmed
+State Party: FIN
+Having regard to the complaint dated 17 April 2018, registered on 18 April 2018 as  No. 163/2018, lodged by ATTAC ry, Globaali sosialiittyö ry and Maan ystävät ry  against Finland and signed by Omar El-Begawy, Chairperson of the working  committee of the board of ATTAC Finland, Minna Kaartinen, Chairperson of Global  Social Work Finland and Liisa Uimonen, Chairperson of Friends of the Earth Finland  and Jarrah Kollei, Vicechair of Friends of the Earth Finland, requesting that the  Committee:  - find that the proceedings by which Finland has negotiated the Comprehensive  Economic and Trade Agreement (“CETA”) have endangered the respect for  rights enacted by the European Social Charter and the state’s ability to duly  fulfil them thus violating or exposing to violations the rights set out in Articles  1, 2, 3§1, 4§§2, 3 and 5, 5, 6, 7§§1 and 3, 11, 12, 13, 20, 21, 22, 23, 24, 26,  27, 28, 29, 30 and 31 as well as Article E of the Revised European Social  Charter (“the Charter”); - grant immediate measures in accordance with Rule 36 of the Rules of the  Committee (“the Rules”) requiring Finland to a) suspend the process of CETA  approval and b) to assess CETA’s human rights impacts. Having regard to the documents appended to the complaint; Having regard to the observations of the Government of Finland ("the Government")  on the admissibility of the complaint and on the request for immediate measures,  registered on 21 June 2018;  Having regard to the response from ATTAC ry, Globaali sosialiittyö ry and Maan  ystävät ry (“the complainants”) to the Government’s observations, registered on 8  August 2018; Having regard to the Government's further observations on the admissibility of the  complaint and on the request for immediate measures, registered on 16 October  2018; Having regard to the Charter and, in particular, to Articles 1, 2, 3§1, 4§§2, 3 and 5, 5,  6, 7§§1 and 3, 11, 12, 13, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30 and 31 as well as  Article E; Having regard to the 1995 Additional Protocol to the 1961 Charter providing for a  system of collective complaints (“the Protocol”); Having regard to the Rules adopted by the Committee on 29 March 2004 at its 201st  session and last revised on 26 January 2018 at its 297th session; Having deliberated on 4 December 2018 and 22 January 2019; Delivers the following decision, adopted on the latter date: 1. The complainants contend that Finland is in violation of Articles 1, 2, 3§1,  4§§2, 3 and 5, 5, 6, 7§§1 and 3, 11, 12, 13, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30 and  31 as well as Article E of the Charter, for the following reasons: - 3 - -During the negotiations and EU approval and national CETA ratification  processes Finland has not required CETA to be made compatible with the  state's human rights obligations. -Finland has not ensured that, as a condition of the formulation and approval of  the provisions of CETA, they should not be allowed to weaken the efficient use  and protection of the rights enacted in the European Social Charter. -Finland has not conducted human rights impact assessments on CETA's  impacts as required by its obligations on the state's ability to maintain the  conditions for protecting human rights in respect to labour, social, health or  other laws. -Finland has neglected its sovereign competence to participate in formulating  the provisions of the CETA 'investment court' as required by its human rights  obligations. -The Government of Finland has given to the parliament and to the public an  untrue and inadequate picture of CETA's provisions, of the 'investment court's'  jurisdiction and about the ways how these affect and endanger human rights -Finland has not clarified what judicial consequences for the state's laws, its  property and for the use of these follows from the 'investment court's' power to  judge the laws or legal use of public property as "breaches" of investors'  rights. -The Government has not demonstrated how it can ensure that CETA's  'investment court' would determine the 'legitimate' objectives of regulation to  be what the European Social Charter obliges Finland to ensure them to be. -Finland has not verified how it can ensure CETA's awards on compensation of  'indirect expropriation' to comply with the way how the European Convention  on Human Rights and Finland's constitution oblige property to be protected. -Finland has not shown how it could, with respect to CETA compensation  awards threats and impacts in a sovereign way comply with its obligations to  respect and enforce the whole of international legal order, the constitutional  purpose of the state's international cooperation and people's right to self- determination of its own means of subsistence. - 4 - 2. In addition, the complainants request the granting of immediate measures  requiring Finland a) to suspend the process of CETA approval as long as its impacts  have not been reviewed and assessed, in particular as regards its investment court  system and b) to proceed to review and assess CETA’s human rights impacts,  including its cumulative impacts when combined with legislative changes foreseen,  such as new laws on social and health services and new provisions on the EU- Canada strategic partnership.  3. In its observations, the Government contends that the complainants being  national non-governmental organisations are not representative in the meaning of  Article 2 of the Protocol nor do they have competence in the meaning of Article 3 of  said Protocol. 4. Moreover, the Government contends that the complainants have failed to  substantiate how the complaint relates to the invoked provisions of the Charter as  well as to indicate in what respect Finland has not ensured the satisfactory  application of these provisions. It concludes that the complainants have thus failed to  meet the criteria laid down by Article 4 of the Protocol. 5. With respect to the request for immediate measures the Government is of the  view that the complainants have not established a tangible situation in which any  person would face a risk of serious irreparable harm and that it would therefore not  be appropriate to grant immediate measures in this case. THE LAW As to the admissibility of the complaint 6. The Committee notes that, in accordance with Article 4 of the Protocol, which  was ratified by Finland on 17 July 1998 and entered into force for this State on  1 September 1998, the complaint has been submitted in writing and concerns  Articles 1, 2, 3§1, 4§§2, 3 and 5, 5, 6, 7§§1 and 3, 11, 12, 13, 20, 21, 22, 23, 24, 26,  27, 28, 29, 30 and 31 of the Charter, provisions accepted by Finland when it ratified  this treaty on 21 June 2002, as well as Article E, and by which it has been bound  since the entry into force of the treaty in its respect on 1 September 2002. 7. The complaint is signed by Omar El-Begawy, Chairperson of the working  committee of the board of ATTAC ry, Minna Kaartinen, Chairperson of Globaali  Sosiaalityö ry, Liisa Uimonen, Chairperson of Maan ystävät ry and Jarrah Kollei,  Vicechairperson of Maan ystävät ry, all mandated to sign in accordance with the  organisations’ respective rules. Therefore the Committee considers that the  complaint satisfies the requirements laid down in Rule 23. 8. The Committee notes that the complainants are national non-governmental  organisations, all registered in the Register of Associations in Finland. It recalls in this  respect that, in a declaration dated 21 August 1998 and entered into force on 1  September 1998 for an indefinite period, Finland recognised the right of any  representative national non-governmental organisation within its jurisdiction which  - 5 - has particular competence in the matters governed by the Charter to lodge  complaints against it.   9. As regards the requirement that national non-governmental organisations  must be “representative” laid down by Article 2§1 of the Protocol, the Committee  refers, mutatis mutandis, to its interpretation of the same word in the context of  Article 1 c) of the Protocol. It recalls that, for the purposes of the collective complaints  procedure, representativity of trade unions is an autonomous concept, which does  not have the same significance as the notion of representativity at national level.  Therefore, the Committee considers that the representativity of a national non- governmental organisation is also an autonomous concept (Finnish Society of Social  Rights v. Finland, Complaint No. 88/2012, decision on admissibility of 14 May 2014,  §6).   10. However, the Committee considers that the concept of representativity of a  national non-governmental organisation is different from that of the representativity of  trade unions in the sense that quantitative criteria such as membership, organisation  and financial capacity are not necessarily relevant to determine the representativity of  the former within the context of the collective complaints procedure. In order to  assess whether a national non-governmental organisation is representative, the  Committee takes into consideration a wide range of criteria such as its social  purpose, competence, scope of activities, as well as the actual activities performed  (Finnish Society of Social Rights v. Finland, Complaint No. 88/2012, op.cit., §7).    11. In this respect, the Committee notes that ATTAC ry aims to promote critical  discussion on globalisation, social justice, citizen-oriented democracy, transparency  and sustainable development, that Globaali Sosiaalityö ry works to promote global  solidarity and social justice organising inter alia activities for social workers, and that  Maan ystävät ry has as its mission the creation of an ecologically sustainable, just  and equal world and to this end works on issues related inter alia to environmental  protection, human rights and social justice.   12. The Committee considers that at a general level all three organisations have  missions and aims, and engage in activities, that are in certain respects relevant to  values and rights protected by the Charter and its scope of application. Issues such  as social justice and equality, protection and creation of a healthy environment, fair  labour standards in the context of trade liberalization, are at the heart of the Charter’s  system of guarantees and may be relevant to the application of a variety of Charter  provisions more specifically. In this respect, the Committee finds that the  complainants can be considered as representative organisations within the meaning  of Article 2 of the Protocol.   13. With respect to the particular competence of the complainants in the matter of  the complaint pursuant to Article 3 of the Protocol, the Committee notes, referring to  the above, that their spheres of activity, including their campaign activity, have a  - 6 - direct bearing on the protection of social rights and more particularly that they have  knowledge and expertise with respect to how, for example, the global economy,  environmental issues and international trade agreements may affect the  implementation of specific social rights. Consequently, the Committee finds that the  complainants have particular competence within the meaning of Article 3 of the  Protocol, for the purpose of the instant complaint.    14. Turning to the grounds for the complaint, the Committee notes that several are  indicated (see §1 above). However, it considers that these grounds – which primarily  refer to procedures, proceedings and processes followed by the Finnish Government  in the course negotiating an international agreement (namely CETA) and to the  jurisdiction of the ‘investment court’ as envisaged in such agreement – do not specify  how they relate to the various Charter provisions invoked (namely, Articles 1, 2, 3§1,  4§§2, 3 and 5, 5, 6, 7§§1 and 3, 11, 12, 13, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30 and  31 of the Charter, as well as Article E) and in what respect Finland has not ensured  the satisfactory application of these different provisions, as required by Article 4 of  the Protocol.  15. In this respect, the Committee recalls that, according to the Protocol,  complainant organisations are entitled “to submit complaints alleging unsatisfactory  application of the Charter” (Article 1), and the Committee is called upon to assess  “whether or not the Contracting Party concerned has ensured the satisfactory  application of the provision of the Charter referred to in the complaint” (Article 8§1),  and not to assess the compatibility per se with the Charter of any international treaty  ratified by the State Party concerned, or which the State Party intends to conclude.  Nor is the Committee called upon to assess the procedures and processes followed  by States Parties in the course of negotiating international agreements. 16. Of course, the Committee recognises that an international trade agreement  such as CETA may potentially have far-reaching consequences for the  implementation of the social rights guaranteed by the Charter. However the legal  assessment of whether these consequences entail an infringement of obligations  flowing from substantive Charter provisions can only be appropriately made by the  Committee in the context of the national law and practice that may result from the  operation and implementation of an international trade agreement such as CETA. It  is not for the Committee to speculate on the conformity of law and practice which is  “foreseen” or which may be “expected” under the terms of an agreement not yet  entered into force. 17. The Committee therefore holds that the complaint, as submitted, does not  meet the requirements of Article 4 of the Protocol. As to the request for immediate measures 18. As the complaint does not meet the requirements for admissibility, and having  regard to Rule 36§1 of the Rules, which provides that immediate measures may be  indicated as from the adoption of the decision on admissibility or at any subsequent  time during the proceedings, it is not necessary for the Committee to rule on the  request for immediate measures. - 7 - 19. Nevertheless, the Committee wishes to point out that the request for  immediate measures suspending the CETA ratification process is no longer pertinent  since CETA was approved by the Finnish Parliament on 16 May 2018. CETA has  been provisionally in force since 21 September 2017 following its approval by EU  Member States, expressed in the Council, and by the European Parliament. It will  only enter into force fully and definitively, however, when all EU Member States have  ratified the agreement. 20. For these reasons, the Committee, on the basis of the report presented by  Giuseppe PALMISANO, WITH 8 VOTES AGAINST 3 DECLARES THE COMPLAINT INADMISSIBLE  Pursuant to Article 7§1 of the Protocol, requests the Executive Secretary to notify the  complainant organisations and the Respondent State of the present decision and to  publish it on the Council of Europe's Internet site
+
+---
+
+[Observation/Statement] XX-4_035_03 — XX-4_035_03
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+14. Article 19 paragraph 4 – rights of posted workers 
+The Committee recalls that in its decision in Swedish Trade Union Confederation (LO) and 
+Swedish Confederation of Professional Employees (TCO) v Sweden, Complaint No. 85/2012, 
+decision on the merits of 3 July 2013 at para. 134, it stated as follows:
+ “[T]he Committee recalls that posted workers are workers who, for a limited period, carry out 
+their work in the territory of a State other than the State in which they usually work, which is 
+often their national State. The Committee is aware that, in terms of length and stability of 
+presence in the territory of the so called “host State”, as well as of their relationship with such 
+State, the situation of posted workers is different from that of other category of migrants 
+workers, and in particular from the situation of those foreign workers who go to another State to 
+seek work and to be permanently embedded there. Nonetheless, the Committee considers that, 
+for the period of stay and work in the territory of the host State, posted workers are workers 
+coming from another State and lawfully within the territory of the host State. In this sense, they 
+fall within the scope of application of Article 19 of the Charter and they have the right, for the 
+period of their stay and work in the host State to receive treatment not less favourable than that 
+of the national workers of the host State in respect of remuneration, other employment and 
+working conditions, and enjoyment of the benefits of collective bargaining (Article 19 paragraph 4, a and 
+b).”
+The Committee therefore asks for information concerning the legal status of posted workers and 
+what legal and practical measures are taken to ensure their equal treatment in matters of 
+employment, trade union membership and collective bargaining.
+The Committee notes that States are responsible for the regulation in national law of the 
+conditions and rights of workers in cross-border postings. It notes that the situations of posted 
+workers are often distinct from that of other migrant workers; however it is also clear that in 
+some circumstances they share many of the same characteristics. The Committee recalls that 
+states must respect the principles of non-discrimination laid down by the Charter in respect of all 
+persons subject to their jurisdiction. It thus considers that in order to conform with the 
+requirements of the Charter, any restrictions on the right to equal treatment for posted workers, 
+which are imposed due to the nature of their sojourn, must be objectively justified by reference 
+to the specific situations and status of posted workers, having regard to the principles of Article 
+G of the Revised Charter (Article 31 of the 1961 Charter).
+
+---
+
+[Observation/Statement] 2015_163_03 — 2015_163_03
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+14. Article 19 paragraph 4 – rights of posted workers 
+The Committee recalls that in its decision in Swedish Trade Union Confederation (LO) and 
+Swedish Confederation of Professional Employees (TCO) v Sweden, Complaint No. 85/2012, 
+decision on the merits of 3 July 2013 at para. 134, it stated as follows:
+“[T]he Committee recalls that posted workers are workers who, for a limited period, carry out 
+their work in the territory of a State other than the State in which they usually work, which is 
+often their national State. The Committee is aware that, in terms of length and stability of 
+presence in the territory of the so called “host State”, as well as of their relationship with such 
+State, the situation of posted workers is different from that of other category of migrants 
+workers, and in particular from the situation of those foreign workers who go to another State to 
+seek work and to be permanently embedded there. Nonetheless, the Committee considers that, 
+for the period of stay and work in the territory of the host State, posted workers are workers 
+coming from another State and lawfully within the territory of the host State. In this sense, they 
+fall within the scope of application of Article 19 of the Charter and they have the right, for the 
+period of their stay and work in the host State to receive treatment not less favourable than that 
+of the national workers of the host State in respect of remuneration, other employment and 
+working conditions, and enjoyment of the benefits of collective bargaining (Article 19 paragraph 4, a and 
+b).”
+The Committee therefore asks for information concerning the legal status of posted workers and 
+what legal and practical measures are taken to ensure their equal treatment in matters of 
+employment, trade union membership and collective bargaining.
+The Committee notes that States are responsible for the regulation in national law of the 
+conditions and rights of workers in cross-border postings. It notes that the situations of posted 
+workers are often distinct from that of other migrant workers; however it is also clear that in 
+some circumstances they share many of the same characteristics. The Committee recalls that 
+states must respect the principles of non-discrimination laid down by the Charter in respect of all 
+persons subject to their jurisdiction. It thus considers that in order to conform with the 
+requirements of the Charter, any restrictions on the right to equal treatment for posted workers, 
+which are imposed due to the nature of their sojourn, must be objectively justified by reference 
+to the specific situations and status of posted workers, having regard to the principles of Article 
+G of the Revised Charter (Article 31 of the 1961 Charter).
+
+---
+
+[Observation/Statement] I_Ob_-65/Ob — I_Ob_-65/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 8
+Statement of interpretation on Article 19 paragraph 8 
+The Committee is of the opinion that, in order to fulfil its obligations under this paragraph, a 
+state must not only have laws excluding, in principle, any possibility of expelling workers who 
+are legally resident in its territory – unless they endanger national security or offend against 
+public order or morality – but must, in addition, provide suitable guarantees against the 
+possibility of arbitrary decisions in this matter.
+
+---
+
+[MERITS] cc-203-2021-dmerits — cc-203-2021-dmerits
+State Party: BEL
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+13. FEANTSA requests the Committee to find that the situation in Belgium is in
+violation of Articles 11, 16, 17, 19§4.c and 30 read alone and in conjunction with Article
+E of the Charter on the ground that the measures taken to the realise the right to
+housing of vulnerable groups in the Flemish Region are insufficient. More specifically,
+- 4 -
+FEANTSA alleges that there is a shortage of social housing and that other housing
+support measures for vulnerable households are insufficient, that certain eligibility
+conditions for social housing are discriminatory, that vulnerable households are forced
+to live in inadequate rental dwellings, that the practical implementation of the
+prohibition of discrimination as regards access to rental dwellings is deficient, and that
+the measures taken to prevent and reduce homelessness are insufficient.
+B – The respondent Government
+14. The Government invites the Committee to find the complaint unfounded, as it
+has taken sufficient measures to ensure the progressive realisation of the right to
+housing for vulnerable groups. The Government also considers that the eligibility
+requirements for social housing are based on objective and reasonable grounds and
+that it has ensured the practical implementation of the prohibition of discrimination
+through awareness raising measures and by encouraging self-regulation in the real
+estate sector.
+
+---
+
+[Observation/Statement] IV_Ob_-15/Ob — IV_Ob_-15/Ob
+Références des pays liés : 
+Références des articles liés : 19
+Statement of Interpretation on Article 19 
+As there have been considerable developments in recent years in the oil industry, particularly 
+exploration for and production of hydrocarbons in certain areas of the North Sea, the Committee, 
+when examining those parts of the biennial reports submitted for the present supervisory review 
+which concern more particularly Article 19, discussed the position of the migrant workers who 
+are apparently employed in these activities. It expressed the opinion that it would be appropriate 
+for the governments of those states which are bound by the charter and border on the North Sea 
+to include, in the biennial reports which they will present for the 5th cycle of supervision, 
+adequate information on this point and particularly on how such workers are effectively provided 
+with the protection guaranteed by the Charter.
+
+---
+
+[Observation/Statement] I_Ob_-66/Ob — I_Ob_-66/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 9
+Statement of interpretation on Article 19 paragraph 9 
+The text of this paragraph includes a commitment by the Contracting Parties "to permit, within 
+legal limits, the transfer of such parts of the earnings and savings of such workers as they may 
+desire".  The Committee felt it necessary to scrutinise the intended scope of the words "within 
+legal limits", which, if taken literally, would deprive the paragraph of any real meaning.  It 
+considered that this restriction, while authorising some limit on what might be transferred for 
+currency reasons, could not be understood as permitting a state which had accepted Paragraph 9 
+to place any obstacles in the way of transferring a reasonable amount of earnings and savings, 
+having regard to the situation of the migrant and his family.  Information given in the reports 
+received has been interpreted on this basis.
+After examining the reports submitted by the Italian, Swedish, Norwegian and British 
+Governments, the Committee could say that these states are fulfilling the undertaking deriving 
+from Paragraph 9 of Article 19.
+
+---
+
+[Observation/Statement] I_Ob_-79/Ob — I_Ob_-79/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 7
+Statement of interpretation on Article 19 paragraph 7 
+When it examined the first Reports submitted by the Governments of the Federal Republic of 
+Germany and of Ireland, the Committee took into account the general remarks and the 
+interpretation applied to Article 19 (7) in the "Conclusions I", to which the present document is a 
+Supplement. It also took the opportunity to make it clear that, according to the wording of this 
+paragraph, the equality of treatment which it lays down must include everything covered by 
+Article 19, and that it was therefore insufficient for a State to guarantee it only in some fields for 
+example in criminal law and the law concerning contracts of employment.
+
+---
+
+[Charter Section] Part_II_Art_27_Para_1_c — Sub-paragraph c
+to develop or promote services, public or private, in particular child daycare services and other childcare arrangements;
+
+---
+
+[Charter Section] Part_II_Art_19_Para_4_a — Sub-paragraph a
+remuneration and other employment and working conditions;
+
+---
+
+[Observation/Statement] I_Ob_-67/Ob — I_Ob_-67/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 10
+Statement of interpretation on Article 19 paragraph 10 
+As this provision relates solely to extending the protection and assistance embodied in the other 
+paragraphs of Article 19 to self-employed workers, it is important that the following comments 
+should be considered not in isolation, but together with those made on each of the other 
+paragraphs of Article 19.  Hence, any statement that a particular state has fulfilled its obligations 
+deriving from Paragraph 10 is valid only in so far as the Committee has been able to reach a like 
+conclusion in respect of the other paragraphs also.
+
+---
+
+[MERITS] cc-51-2008-dmerits — cc-51-2008-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+7. The ERRC alleges that the housing situation of Travellers in France
+amounts to a violation of Articles 16, 30 and 31, taken alone or in conjunction
+with Article E of the Revised Charter. In particular, it maintains that Travellers
+are denied an effective right to housing, leading to social exclusion and racial
+discrimination, because of the shortage of halting sites, substandard living
+conditions, lack of access to permanent housing and lack of security of tenure. It
+further considers that France has failed to take measures to address the
+deplorable living conditions of Romani migrants from other States Parties, in
+breach of Article 19§4c taken alone or in conjunction with Article E of the Revised
+Charter.
+B- The Government
+8. The Government considers that the French authorities are doing
+everything possible to ensure that the legislation intended to guarantee access to
+adequate housing for Travellers grants them effective rights. The Government
+accordingly concludes that there has been no violation of Articles 16, 19§4c, 30
+and 31 of the Revised Social Charter, read in conjunction with Article E, and asks
+the Committee to dismiss the collective complaint submitted by the ERRC as
+being unfounded.
+
+---
+
+[Observation/Statement] XIX-4_035_05/Ob — XIX-4_035_05/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 4
+Statement of interpretation on Article 19 paragraph 4
+Under Article 19 paragraph 4b the States Parties undertake to secure for migrant workers lawfully within 
+their territories treatment not less favourable than that of their own nationals in respect of 
+membership of trade unions and enjoyment of the benefits of collective bargaining.
+ The Committee has consistently held that by way of the expression "membership of trade 
+unions" Article 19 paragraph 4b guarantees not only the right to join a trade union, but also to participate 
+in trade union activities, including the right to be founding member of a trade union (see, inter 
+alia, Conclusions XIV-1, Turkey).
+
+---
+
+[Observation/Statement] 2011_163_05/Ob — 2011_163_05/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 4
+Statement of interpretation on Article 19 paragraph 4
+Under Article 19 paragraph 4b the States Parties undertake to secure for migrant workers lawfully within 
+their territories treatment not less favourable than that of their own nationals in respect of 
+membership of trade unions and enjoyment of the benefits of collective bargaining.
+ The Committee has consistently held that by way of the expression "membership of trade 
+unions" Article 19 paragraph 4b guarantees not only the right to join a trade union, but also to participate 
+in trade union activities, including the right to be founding member of a trade union (see, inter 
+alia, Conclusions XIV-1, Turkey).
+
+---
+
+[Charter Section] Part_II_Art_19_Para_4_b — Sub-paragraph b
+membership of trade unions and enjoyment of the benefits of collective bargaining;
+
+---
+
+[Observation/Statement] 2015_163_08 — 2015_163_08
+Références des pays liés : 
+Références des articles liés : 27 paragraph 2
+19. Article 27 paragraph 2 – compensation during parental leave 
+Under Article 27 paragraph 2 of the Charter the States Parties are under a positive obligation to encourage 
+the use of parental leave by either parent. States shall ensure that an employed parent is 
+adequately compensated for his/her loss of earnings during the period of parental leave. 
+The modalities of compensation is within the margin of appreciation of the States Parties and 
+may be either paid leave (continued payment of wages by the employer), a social security 
+benefit, any alternative benefit from public funds or a combination of such compensations. 
+Regardless of the modalities of payment, the level shall be adequate.
+
+---
+
+[Charter Section] Part_II_Art_27_Para_1 — Paragraph 1
+to take appropriate measures:
+
+---
+
+[ADMISSIBILITY;MERITS] cc-85-2012-dadmissandmerits — cc-85-2012-dadmissandmerits
+State Party: SWE
+SUBMISSIONS OF THE PARTIES
+A – The complainant trade unions
+8. The complaint alleges that the legislative amendments made in April 2010
+(so called “Lex Laval”), following the Government’s proposal No. 2009/10:48, to
+the Co-determination Act (1976:580) and the Foreign Posting of Employees Act
+(1999:678), in the aftermath of the judgment of the Court of Justice of the
+European Union (“CJEU”) of 18 December 2007, Case C-341/05 - Laval un
+Partneri Ltd. v. Svenska Byggnadsarbetareförbundet, Svenska
+Byggnadsarbetareförbundets avdelning 1, Byggettan and Svenska
+Elektrikerförbundet (“the Laval case”), violate Articles 4, 6 and 19§4 of the Charter.
+9. LO and TCO point out that the above-mentioned legislative amendments:
+- do not promote the use of collective agreements, rather the opposite, thus
+constitute an infringement of Article 6§2 of the Charter;
+- represent a severe restriction on the right to industrial action, which cannot
+be said to be in line with Article G, and therefore constitute an infringement
+of Article 6§4 of the Charter;
+- restrict the content of the collective agreements that Swedish trade unions,
+with the backing of a possibility to take collective action, can ask the
+employers of posted workers to sign, to minimum standards and to certain
+subject matters. In this respect, the complainant trade unions claim that the
+Swedish State effectively denies posted workers equal treatment with
+respect of remuneration, other employment conditions and the enjoyment of
+the benefits of collective bargain on the same terms as nationals and
+conclude that the Swedish State is thus in violation of Article 19§4 a and b
+of the Charter.
+10. The complaint also alleges that the changes made in December 2009 to the
+Foreign Branch Offices Act (1992:160) and the Foreign Branch Offices Ordinance
+(1992:308), which removed for companies within the European Economic Area
+(“EEA”) the obligation to have a legal representative in Sweden when they conduct
+economic activities in Sweden, violate Articles 4, 6 and 19§4 of the Charter on the
+ground that the above-mentioned changes are contrary to the State’s duty to
+promote collective agreements and secure for migrant posted workers treatment
+not less favourable than that of nationals with respect to the enjoyment of the
+benefits of collective bargaining. More specifically, the complainant trade unions
+argue that the above-mentioned changes, adopted in order to implement Directive
+2006/123/EC on services in the internal market, undermine the possibility for
+establishing collective agreements because, as regards EEA, they force Swedish
+trade unions to establish contacts with employers abroad.
+- 4 -
+B – The respondent Government
+11. The Government considers that the changes made, on the one hand, to the
+Co-determination Act (1976:580) and the Foreign Posting of Employees Act
+(1999:678), and, on the other hand, to the Foreign Branch Offices Act (1992:160),
+do not violate Articles 4, 6 and 19§4 of the Charter.
+12. Moreover, the Government draws the attention of the Committee on a
+number of new legislative initiatives regarding posted workers temporarily in
+Sweden.
+
+---
+
+[MERITS] cc-56-2009-dmerits — cc-56-2009-dmerits
+State Party: FRA
+SUBMISSIONS OF THE PARTIES
+A – The complainant trade union
+7. The CFE-CGC, referring in particular to Act No. 2008-789 of 20 August 2008
+on the reform of social democracy and working time (Official Gazette of the French
+Republic of 21 August 2008), claims that:
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to work provided by Article 1§1 of the Revised
+Charter in that it induces an increase in employees’ workload which has a
+detrimental effect on job creation;
+3
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to reasonable working hours provided by Article
+2§1 of the Revised Charter;
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to safe and healthy working conditions provided by
+Article 3 of the Revised Charter by reason of its adverse consequences on
+employees’ health;
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to a fair remuneration provided by Article 4§2 of
+the Revised Charter;
+- the annual working time scheme, in particular the annual working days
+system, infringes the right to equal treatment in matters of employment and
+occupation without discrimination on the grounds of sex provided by Article
+20, the right of workers with family responsibilities to equal treatment
+provided by Article 27 and the right not to be discriminated against in the
+enjoyment of the rights protected by the Revised Charter provided by Article
+E, in that the annual working days system applies only to certain employees
+and violates their rights to reasonable working hours and to a fair
+remuneration.
+B – The Government
+8. The Government concludes that the complaints, which derive from a
+misunderstanding of the articles of the Revised Charter referred to by the
+complainant, are unfounded and asks the Committee to reject the complaint.
+
+THE LAW
+INTRODUCTORY OBSERVATION ON THE RELATIONSHIP BETWEEN
+EUROPEAN UNION LAW AND THE EUROPEAN SOCIAL CHARTER
+29. The Government of Finland submitted observations in which it draws the
+attention of the Committee to Directive 2003/88/EC of the European Parliament and
+of the Council of 4 November 2003 concerning certain aspects of the organisation of
+working time. In respect of another complaint examined in parallel by the Committee
+and which also deals with the annual working time system (CGT v. France,
+complaint No. 55/2009), the French Government considers that the national
+situation is in compliance with the aforementioned Directive and, as a result, that it
+is in conformity with the Charter.
+30. In reply to this argument, the Committee reiterates that the fact that the
+provisions at stake are based on a European Union directive does not remove them
+from the ambit of the Charter (CFE-CGC v. France, complaint No. 16/2003, decision
+on the merits of 12 October 2004, §30; see also, mutatis mutandis, Cantoni v.
+France, judgment of the European Court of Human Rights of 15 November 1996,
+§30).
+31. In this regard, the Committee has already stated that it is neither competent
+to assess the conformity of national situations with a directive of the European
+Union nor to assess compliance of a directive with the European Social Charter.
+However, when member states of the European Union agree on binding measures
+in the form of directives which relate to matters within the remit of the European
+Social Charter, they should – both when preparing the text in question and when
+transposing it into national law – take full account of the commitments they have
+taken upon ratifying the European Social Charter. It is ultimately for the Committee
+to assess compliance of a national situation with the Charter, including when a
+European Union directive has been transposed into domestic law.
+12
+32. The Committee notes that the European Court of Human Rights has already
+found that in certain circumstances there may be a presumption of conformity of
+European Union Law with the European Convention on Human Rights (“the
+Convention”) by reason of a certain number of indicators resulting from the place
+given in European Union law to civil and political rights guaranteed by the
+Convention.
+33. The Committee considers that neither the situation of social rights in the
+European Union legal order nor the process of elaboration of secondary legislation
+would justify a similar presumption – even rebuttable – of conformity of legal texts of
+the European Union with the European Social Charter.
+34. Furthermore, the lack of political will of the European Union and its member
+states to consider at this stage acceding to the European Social Charter at the same
+time as to the European Convention on Human Rights reinforces the Committee’s
+assessment.
+35. The Committee will carefully follow developments resulting from the gradual
+implementation of the reform of the functioning of the European Union following the
+entry into force of the Treaty of Lisbon, including the Charter of fundamental rights.
+It will review its assessment on a possible presumption of conformity as soon as it
+considers that factors which the Court has identified when pronouncing on such a
+presumption in respect of the Convention and which are currently missing insofar
+as the European Social Charter is concerned have materialised.
+36. In the meantime, whenever it has to assess situations where states take into
+account or are bound by legal texts of the European Union, the Committee will
+examine on a case-by-case basis whether respect for the rights guaranteed by the
+Charter is ensured in domestic law.
+37. In the instant case, the Committee must first indicate how it will assess
+conformity with the European Social Charter of the situation in states bound by
+Directive 2003/88/EC of the European Parliament and the Council of 4 November
+2003 concerning certain aspects of the organisation of working time.
+38. The Committee notes from the outset that, whilst the European Social
+Charter has been ratified by all member states of the European Union and the
+Treaty on the European Union explicitly refers to it on several occasions, the
+preamble of this Directive does not make any reference to it.
+39. Notwithstanding this oversight, the Committee considers that the concerns
+underlying the text of this Directive undoubtedly show the authors’ intention to
+comply with the rights enshrined in the Charter. It believes that the practical
+arrangements agreed between member states of the European Union, if properly
+applied, do not prevent a concrete and effective exercise of the rights contained in
+particular in Articles 2§1 and 4§2 of the Revised Charter.
+13
+40. However, the Committee notes that the Directive at stake provides for many
+exceptions and exemptions which may adversely affect respect for the Charter by
+States in practice. It thus considers that depending on how Member States of the
+European Union make use of those exemptions and exceptions or combine them,
+the situation may be compatible or incompatible with the Charter.
+I. ALLEGED VIOLATION OF ARTICLE 1§1 OF THE REVISED CHARTER
+Article 1 – The right to work
+Part I: Everyone shall have the opportunity to earn his living in an occupation freely entered upon.
+Part II: With a view to ensuring the effective exercise of the right to work, the Parties undertake:
+1 to accept as one of their primary aims and responsibilities the achievement and maintenance
+of as high and stable a level of employment as possible, with a view to the attainment of full
+employment;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+41. The complainant trade union states that the fulfilment of the objective of full
+employment must be assessed in the light of the impact on employment of the
+measures taken to reach this goal. It alleges in this respect that increasing the
+workload of employees has a negative effect on employment. It criticises the notion,
+which is allegedly embraced by the government, according to which an increase in
+employees’ work time results in increased wages and in turn a higher purchasing
+power, higher consumption and finally overall economic growth. It illustrates its
+allegation by the fact that within the framework of the annual working days system
+overtime work of those employees concerned are not remunerated. Finally it
+provides certain statistics which show a surge in unemployment during the period
+which followed directly the introduction of the Act of 20 August 2008. It thus
+concludes that an increase in the number of hours worked by employees is an
+obstacle to the hiring of new staff and therefore the attainment of the objective of full
+employment.
+2. The respondent Government
+42. The Government first underlines that the annual working days system has
+been devised in order to adapt regulations on the length and organisation of working
+time for certain employees and that such a system is not in contradiction with job
+creation for these categories of employees. Therefore it asks that the complaint
+brought by the CFE-CGC be rejected as ill-founded.
+14
+B – Assessment of the Committee
+43. The Committee considers that the core of the complaint raised by the
+complainant union under Article 1§1 relates to the annual working days system and
+in particular its impact both on working time of the categories of workers concerned
+and the remuneration of overtime work performed by these workers.
+44. Article 1§1 deals with the employment policy pursued by states in order to
+achieve full employment as reflected by evidence of legal or declaratory
+commitment to full employment as well as by figures demonstrating actual state
+effort, such as the scope of the employment measures implemented (e.g. number of
+participants as a proportion of all unemployed, average duration of unemployment
+spent before being offered participation in a measure), the amount of resources
+devoted to the various measures (e.g. total expenditure as a share of GDP, balance
+between active and passive measures). The Committee takes into consideration the
+output side of employment policy, notably the effects of different active measures
+(training, guidance, subsidised jobs, etc.) in terms of creating lasting employment.
+The Committee also takes account of constraints on state policy resulting from
+international economic trends and the complexity of effectively combating
+unemployment.
+45. The Committee takes note of the statistics provided by the complainant union
+which show a certain deterioration of employment during the period that followed the
+entry into force of the Act of 20 August 2008. However, it does not consider that the
+causal link alleged by the CFE-CGC between the deterioration of employment and
+the annual working days system is pertinent and that the annual working days
+system is a decisive factor to explain this deterioration.
+46. The Committee notes that the arguments put forward by the CFE-CGC deal
+with the question of the length of working time and that of remuneration of overtime
+work, both linked to the annual working days system. Therefore, these arguments
+fall essentially within the ambit both of Article 2 on the right to just conditions of
+work, in particular paragraph 1 on reasonable working time, and Article 4 on the
+right to a fair remuneration, in particular paragraph 2 which guarantees increased
+remuneration for overtime work. The Committee thus refers to its examination of the
+specific issues raised under Articles 2§1 and 4§2.
+47. The Committee holds that the claim concerning the impact of the annual
+working days system in terms of length of working time and remuneration of
+overtime work does not come within the scope of Article 1§1 of the Revised Charter.
+II. ALLEGED VIOLATION OF ARTICLE 2§1 OF THE REVISED CHARTER
+Article 2 – The right to just conditions of work
+Part I: All workers have the right to just conditions of work.
+Part II: With a view to ensuring the effective exercise of the right to just conditions of work, the
+Contracting Parties undertake:
+15
+1 to provide for reasonable daily and weekly working hours, the working week to be progressively
+reduced to the extent that the increase of productivity and other relevant factors permit;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+48. The CFE-CGC considers that the annual working days system established by
+the Act of 19 January 2000, and retained by the Acts of 17 January 2003 and 20
+August 2008, is contrary to Article 2§1 of the Revised Charter.
+49. It first contends that the daily and weekly working time remain unreasonable
+under the current legislation in the same way as they were under the Aubry II and
+Fillon II Acts. It argues that, under the annual working days system, employees
+concerned work and are remunerated without any reference to the number of hours
+worked per day or week. The only limits are to be found in Articles L. 3131-1 and L.
+3132-2 of the Labour Code which state that employees are entitled to a daily period
+of rest of 11 hours and a weekly period of rest of 24 consecutive hours. Employees
+concerned can therefore find themselves working up to 13 hours a day and 78 hours
+a week. The CFE-CGC considers that not only a weekly working time of 78 hours is
+unreasonable, but that the same is true of 13 hours of daily worked hours, in the
+absence of conditions that can justify such length of working time and a mechanism
+that ensures compensatory periods of rest.
+50. The CFE-CGC considers secondly that the Act of 20 August 2008 does not
+offer sufficient guarantees, in leaving the organisation of working time essentially to
+enterprises or works agreements without laying down any statutory limits (Articles L.
+3121-39, L. 3121-44, and L. 3121-45 of the Labour Code).
+51. Concerning the existence of reasonable reference period to calculate the
+average length of working time, the complainant trade union refers to the General
+Introduction to Conclusions XIV-2 which specifies that “periods of up to one year
+may also be acceptable in exceptional circumstances”. It considers that the extent of
+the category of staff to whom the annual working days system applies pursuant to
+the Act at issue is not compatible with the exceptional character mentioned by the
+Committee.
+52. Finally, the complainant trade union considers that the annual working days
+system results in an increase in the working time of employees concerned. This is in
+breach of paragraph 1 of Article 2 which provides that a progressive reduction of the
+working week should be achieved to the extent that the increase of productivity and
+other relevant factors allow it.
+16
+2. The respondent Government
+53. The Government underlines that the statutory daily and weekly rest periods
+mean that a reasonable length of working time is ensured and provide a framework
+which sets a limit to the weekly working time. Furthermore, it stresses that while the
+daily working time can reach 13 hours as a result of reducing weekly periods of rest,
+this represents a hypothetical ceiling and does not automatically lead to a week of
+78 hours worked. In this respect it contends that certain collective agreements have
+laid down limits on daily and weekly working time.
+54. As to the existence a legal framework providing sufficient guarantees, the
+Government mentions the statutory obligation to conclude a collective agreement at
+enterprise or branch level. It underlines the benefit of such agreements which
+involve negotiations between social partners and constitute a means of efficiently
+safeguarding the rights of employees. It considers that a second guarantee lies in
+the fact that employers must from now on organise annual interviews with members
+of staff coming under the annual working days system which should deal with the
+burden of work, the organisation of work, the division between professional and
+private life, and remuneration (Article L. 3121-46). Furthermore, the staff committee
+must be consulted every year on the use of conventions on annual working days
+and their follow-up (Article L. 2323-29). As to enterprise agreements, the
+Government indicates that the Act of 20 August 2008 provides for new rules
+concerning trade unions’ representativeness and the validity of collective
+agreements which have strengthened the legitimacy of collective agreements at
+enterprise level. Finally, it mentions the additional guarantee resulting from the Act
+of 20 August 2008 which lays down a ceiling of 235 worked days per year when no
+limit is fixed by the agreement (Article L. 3121-45).
+55. Finally, concerning the argument on the progressive reduction of the working
+week, the Government recognises that the general principle that managers must
+enjoy an effective reduction of their working time has not been retained in the Act of
+20 August 2008. However, it argues that a great number of branch agreements
+which have been concluded since do provide for modalities of follow-up regarding
+the burden of work, limits on the daily working time or specific days of rest which
+lead to a reduction of the working time.
+B – Assessment of the Committee
+56. The Committee refers to its assessment of the annual working days system
+under the previous legislation, which led it to hold that the situation was in breach of
+Article 2§1 (CFE-CGC v. France, complaint No. 9/2000, decision on the merit of 16
+November 2001, §§28 to 38, and CFE-CGC v. France, complaint No. 16/2003,
+decision on the merits of 12 October 2004, §§ 31 to 41). It will thus examine whether
+the changes resulting from the Act of 20 August 2008 lead it to change its
+assessment of the situation.
+17
+57. The Committee has already considered that flexible measures regarding
+working time are not as such in breach of the Revised Charter (see in particular
+General Introduction, Conclusions XIV-2, p. 33). In order to be found in conformity
+with the Revised Charter, national laws or regulations must fulfil three criteria:
+i. they must prevent unreasonable daily and weekly working time
+ii. they must operate within a legal framework providing adequate
+guarantees
+iii. they must provide for reasonable reference periods for the calculation
+of average working time.
+i. Length of daily and weekly working time
+58. The Committee observes that the system of annual working days does not
+set any limit to the daily working time of staff concerned. Consequently, the right to a
+daily rest period of 11 hours provided for by Article L. 3131-1 of the Labour Code
+applies. No derogation is permitted. Therefore, staff concerned cannot work for
+more than 13 hours on any day worked over the year, whatever the circumstances.
+This daily limit is in conformity with Article 2§1 of the Revised Charter.
+59. There is no specific limit to weekly working time either in the annual working
+days system. Here again it is the minimum rest period provided for in Article L.
+3132-2 of the Labour Code which sets a limit to weekly working time. The weekly
+rest period must be for 35 consecutive hours, i.e. 24 hours of weekly rest provided
+for by Article L. 3132-2 and 11 hours of daily rest in accordance with Article L. 3131-
+1. This means that, whatever the circumstances, staff concerned cannot work for
+more than 78 hours per week. The Committee is nevertheless of the view that this
+length of working time is manifestly excessive and therefore cannot be considered
+reasonable within the meaning of Article 2§1 of the Revised Charter.
+60. In view of the above, the Committee does not consider it necessary to
+examine the argument on the progressive reduction of the working week which
+cannot be separated from the argument already examined.
+ii. a legal framework providing adequate guarantees
+61. In order to be in conformity with the Revised Charter, a flexible working time
+system must operate within a precise legal framework which clearly circumscribes
+the discretion left to employers and employees to vary, by means of a collective
+agreement, working time.
+18
+62. In the instant case, the annual working days system can only be adopted on
+the basis of collective agreements. Such agreements are required by law to lay
+down the annual working time and the main characteristics of the annual working
+time system.
+63. However, the Committee observes that the law does not require that
+collective agreements provide for a maximum daily or weekly limit. It notes that,
+while they may in practice do so, such agreements are no longer required by law to
+specify the procedures to monitor the working time of the staff concerned, especially
+their daily working time and their workload. This is now essentially left to annual
+individual interviews with the employer (Article L. 3121-46) and an annual
+consultation of the staff committee (Article L. 2323-29). Therefore, the Committee
+considers that the guarantees afforded by collective bargaining are not sufficient to
+comply with Article 2§1.
+64. The Committee further observes that collective agreements may be
+concluded at enterprise level. It considers that the possibility to do so regarding
+working time is in conformity with Article 2§1 only if specific guarantees are provided
+for. It observes in this respect that the procedure for contesting collective
+agreements under Articles L. 2232-12, L. 2232-13 and L. 2232-27 of the Labour
+Code do not constitute such a guarantee since its use is too hypothetical.
+Consequently, the Committee holds that the situation is not in conformity with Article
+2§1 of the Revised Charter.
+iii. a reasonable period for the calculation of average working time.
+65. In light of the findings above on the first two criteria, the Committee considers
+that it is not necessary in the present case to pronounce on the third criterion.
+66. In conclusion, the Committee holds that the situation of staff who come under
+the annual working days system constitutes a violation of Article 2§1 of the Revised
+Charter given the excessive length of weekly working time permitted and the
+absence of adequate guarantees.
+III. ALLEGED VIOLATION OF ARTICLE 3 OF THE REVISED CHARTER
+Article 3 – The right to safe and healthy working conditions
+Part I: All workers have the right to safe and healthy working conditions.
+Part II: With a view to ensuring the effective exercise of the right to safe and healthy working
+conditions, the Parties undertake, in consultation with employers’ and workers’ organisations:
+1 to formulate, implement and periodically review a coherent national policy on occupational
+safety, occupational health and the working environment. The primary aim of this policy shall be to
+improve occupational safety and health and to prevent accidents and injury to health arising out of,
+linked with or occurring in the course of work, particularly by minimising the causes of hazards
+inherent in the working environment;
+19
+2 to issue safety and health regulations;
+3 to provide for the enforcement of such regulations by measures of supervision;
+4 to promote the progressive development of occupational health services for all workers with
+essentially preventive and advisory functions.
+A – Arguments of the parties
+1. The complainant trade union
+67. The complainant trade union contends that the imbalance in the organisation
+of working time and periods of rest and leisure which is caused by the annual
+working days system as retained by the Act of 20 August 2008, is in breach of
+Article 3 by reason of its detrimental effects on the health of employees concerned.
+It is not clear from the arguments put forward by the CFE-CGC which paragraph of
+Article 3 is allegedly breached.
+2. The respondent Government
+68. The Government contends that the national policy on the prevention of
+occupational risks remains a priority. It notes that the Act of 20 August 2008
+contains more protective provisions according to which a collective agreement can
+set a limit to the length of annual working time (in full compliance with paid leave,
+rest periods as well as non-worked bank holidays) and, if not it fails to do so, an
+absolute limit of 235 days per year has now been laid down in law.
+B – Assessment of the Committee
+69. The Committee stresses that the provisions of the Revised Charter
+concerning working time are intended to protect workers’ safety and health in an
+effective manner. The Committee observes that the arguments put forward by the
+CFE-CGC do not deal with the non-implementation of measures to improve health
+at work or reduce the number of accidents at work, but exclusively with risks related
+to the organisation of work, and more specifically to working time. It is true that no
+worker must be imposed an excessive length of working time and all of them must
+receive rest periods adequate for recovering from the fatigue of work and of
+preventive value in reducing risks of health impairment which could result from the
+accumulation of periods of work without the necessary rest (mutatis mutandis, CGT
+v. France, complaint No. 22/2003, decision on the merits of 7 December 2004, §34).
+However, these aspects come within the scope of Article 2§1, not Article 3, and
+have already been examined.
+71. The Committee holds that the claim concerning risks related to the
+organisation of work, in particular the working time, does not come within the scope
+of Article 3 of the Revised Charter.
+20
+IV. ALLEGED VIOLATION OF ARTICLE 4§2 OF THE REVISED CHARTER
+Article 4 – The right to a fair remuneration
+Part I: All workers have the right to a fair remuneration sufficient for a decent standard of living for
+themselves and their families.
+Part I: With a view to ensuring the effective exercise of the right to a fair remuneration, the Parties
+undertake:
+(…)
+2. to recognise the right of workers to an increased rate of remuneration for overtime work,
+subject to exceptions in particular cases;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+72. The complainant trade union notes that the disputed provisions set at 218 the
+number of days worked beyond which an increase rate must be applied to
+remuneration without however using any time reference in terms of daily, weekly,
+monthly or annual working hours. Consequently it deems that it is not possible to
+take account of overtime carried out by employees coming under the annual
+working days system. It considers that the situation is thus contrary to Article 4
+paragraph 2.
+2. The respondent Government
+73. The Government underlines that, since the Act of 31 March 2005 on the
+organisation of work in enterprises, any employee coming under the annual working
+days system which, by an individual convention, work over 218 days, by
+relinquishing days of leave, receives a remuneration at a higher rate in
+compensation for overtime. The Act of 20 August 2008 provides that the increased
+rate should not be lower than 10%. Furthermore, the possibility of bringing legal
+proceedings under Article L. 3121-47 guarantees respect of the right to fair
+remuneration.
+B – Assessment of the Committee
+74. The Committee notes that, in essence, the legislation in force does not
+modify the situation of employees who come under the annual working days system
+regarding remuneration of overtime work. It thus refers to its findings in previous
+complaints which raised the same issue where it found that the situation was in
+breach of Article 4§2 (CFE-CGC v. France, complaint No. 9/2000, decision on the
+merits of 16 November 2001, §45; CFE-CGC v. France, complaint No. 16/2003,
+decision on the merits of 12 October 2004, §§57-59). It will thus examine whether
+the changes resulting from the Act of 20 August 2008 lead it to change its
+assessments of the situation.
+75. Article 4§2 does authorise exceptions to the right to an increased rate of
+remuneration for overtime work. The Committee has stated that these exceptions
+21
+may apply to certain categories of public officials or managers, who must be few in
+number (Conclusions IX-2 p. 38).
+76. The Committee considers that, in the instant case, the number of employees
+concerned and the nature of their duties clearly excludes them from the scope of the
+exceptions referred to in Article 4§2. They are therefore entitled for the right
+embodied in this Article.
+77. The Committee considers that the number of hours of work performed by
+employees who come under the annual working days system and who, under this
+flexible working time system, do not benefit from a higher rate for overtime is
+abnormally high. The fact that an increased remuneration is now laid down for the
+days worked which correspond to the days of leave which the employee under the
+annual working days system has relinquished cannot be considered sufficient under
+paragraph 2 of Article 4. In such circumstances, a reference period of one year is
+excessive.
+78. Therefore, the Committee holds that the situation is contrary to Article 4§2 of
+the Revised Charter on the ground of the remuneration of overtime work as
+provided for under the annual working days system.
+V. ALLEGED VIOLATION OF ARTICLE E TAKEN IN CONJUNCTION WITH
+ARTICLES 20 AND 27 OF THE REVISED CHARTER
+Article E – Non-discrimination
+The enjoyment of the rights set forth in this Charter shall be secured without discrimination on any
+ground such as race, colour, sex, language, religion, political or other opinion, national extraction or
+social origin, health, association with a national minority, birth or other status.
+Article 20 – The right to equal opportunities and equal treatment in matters of employment
+and occupation without discrimination on the grounds of sex
+Part I: All workers have the right to equal opportunities and equal treatment in matters of employment
+and occupation without discrimination on the grounds of sex.
+Part II: With a view to ensuring the effective exercise of the right to equal opportunities and equal
+treatment in matters of employment and occupation without discrimination on the grounds of sex, the
+Parties undertake to recognise that right and to take appropriate measures to ensure or promote its
+application in the following fields:
+(…)
+c terms of employment and working conditions, including remuneration;
+(…)
+Article 27 – The right of workers with family responsibilities to equal opportunities and equal
+treatment
+Part I: All persons with family responsibilities and who are engaged or wish to engage in employment
+have a right to do so without being subject to discrimination and as far as possible without conflict
+between their employment and family responsibilities.
+22
+Part II: With a view to ensuring the exercise of the right to equality of opportunity and treatment for
+men and women workers with family responsibilities and between such workers and other workers,
+the Parties undertake:
+1 to take appropriate measures:
+a to enable workers with family responsibilities to enter and remain in employment, as
+well as to re-enter employment after an absence due to those responsibilities,
+including measures in the field of vocational guidance and training;
+b to take account of their needs in terms of conditions of employment and social
+security;
+c to develop or promote services, public or private, in particular child day care services
+and other childcare arrangements;
+(…)
+A – Arguments of the parties
+1. The complainant trade union
+79. The complainant union’s reasoning is entirely based on a general allegation
+of discrimination against employees coming under the annual working days system
+insofar as both the reasonableness of their working time and their right to a fair
+remuneration in particular for overtime work are at stake.
+2. The respondent Government
+80. The Government considers that the annual working days system does not
+interfere whether directly or indirectly with the exercise of the rights that the state
+has pledge to respect pursuant to Articles 20 and 27 as well as Article E.
+B – Assessment of the Committee
+81. The Committee has already stated that Article E cannot be invoked on its
+own, and has to be combined with one of the rights guaranteed by Charter. This
+means that it does not constitute an autonomous right which can in itself provide
+independent grounds for a complaint (Autisme Europe v. France, complaint
+No. 13/2000, Decision on the merits of 4 November 2003, §51). However, in the
+instant case, the reasoning of the CFE-CGC relies solely on Article E without any
+direct link being established between the alleged discrimination and the
+requirements of Articles 20 and 27, which were raised jointly.
+82. The Committee notes incidentally that the impact of the impugned Act cannot
+be duly assessed without an indepth examination of the situation in the light of the
+aims of Article 20 or Articles 27, i.e. the right to equal opportunities and treatment in
+employment and occupation without discrimination between workers based on
+gender or family responsibilities (see, mutatis mutandis, CFE-CGC v. France,
+complaint No. 9/2000, Decision on the merits of 16 November 2001, §54). The
+complainant union does not put forward any argument that would establish the
+existence of discrimination under Articles 20 and 27.
+23
+83. Subsidiarily, the Committee notes that the complainant union’s arguments
+are based on the alleged discrimination faced by workers under the annual working
+days system in terms of reasonable working time and fair remuneration. Given that
+these issues are dealt with under Articles 2 paragraph 1 and 4 paragraph 2 which
+have been raised separately in this complaint, the Committee therefore decides to
+refer to its findings under both provisions and considers that it is not necessary to
+examine here the arguments put forward by the CFE-CGC.
+84. The Committee therefore holds that the claim under Article E taken in
+conjunction with Articles 20 and 27 regarding the impact of the working time and
+overtime work of employees coming under the annual working days systems is not
+founded.
+V. REQUEST FOR COMPENSATION
+A – Arguments of the parties
+1. The complainant trade union
+85. The CFE-CGC asks the Committee to require France to pay € 7 000 which
+correspond to the costs incurred for bringing this complaint and the bill issued by the
+barrister having represented the union.
+2. The respondent Government
+86. The Government considers that the claim for compensation concerning the
+costs engaged in lodging this complaint is disproportionate and leaves the matter to
+the Committee’s discretion.
+B – Assessment of the Committee
+87. The Committee has already stated that, whilst the Protocol does not regulate
+the issue of compensation for expenses incurred in connection with complaints, it
+considers that as a consequence of the quasi-judicial nature of the proceedings
+under the Protocol in case of a finding of a violation of the Charter, the respondent
+State should meet at least some of the costs incurred. Furthermore, the Committee
+of Ministers accepted the principle of such a form of compensation (CFE-CGC v.
+France, complaint No. 16/2003, decision on the merits of 12 October 2004, §§75-
+76).
+88. Consequently, when such a claim is made, the Committee will examine it and
+submit its opinion regarding it to the Committee of Ministers, leaving it to the latter to
+decide how it might invite the Government to meet all or part of these expenses
+(CFE-CGC v. France, ibid., §77). For costs to be taken into consideration by the
+Committee, it must be established that they were actually and necessarily incurred
+and reasonable as to quantum (see, mutatis mutandis, judgment of the European
+Court of Human Rights, Nikolova v. Bulgaria, 25 March 1999, paragraph 79).
+89. The Committee first notes that in the instant case the complainant union has
+produced their barrister’s bill as supporting document of the costs incurred for
+lodging the complaint which amount € 7 000. However the Committee draws
+24
+attention to a similar complaint where, in the absence of any supporting documents,
+it recommended payment a lump sum of € 2 000 as compensation, without the
+Committee of Ministers giving any follow-up to this recommendation (CFE-CGC v.
+France, ibid., §80). In the light of the case-file, the Committee considers that in the
+instant case the amount claimed by the complainant organisation which
+corresponds to the lawyer’s fees is excessive. Therefore, making its assessment on
+an equitable basis, the Committee considers that it would be fair to award the
+complainant union a lump sum of € 2 000. It thus invites the Committee of Ministers
+to recommend that France pay this sum to the complainant trade union.
+CONCLUSION
+90. For these reasons, the Committee concludes:
+- by 12 votes to 1, that the claim concerning the impact of the annual working
+days system in terms of length of working time and remuneration of overtime work
+does not come within the scope of Article 1§1 of the Revised Charter;
+- unanimously, that there is a violation of Article 2§1 of the Revised Charter on
+the ground of the excessive length of weekly working time permitted and the
+absence of adequate guarantees under the annual working days system;
+- by 12 votes to 1, that the claim concerning risks related to the organisation of
+work, in particular the working time, does not come within the scope of Article 3 of
+the Revised Charter;
+- unanimously, that that there has been a violation of Article 4§2 of the Revised
+Charter on the ground of the remuneration of overtime work as provided for under
+the annual working days system;
+- by 8 votes to 5, that the claim under Article E taken in conjunction with
+Articles 20 and 27 regarding the impact of the working time and overtime work of
+employees coming under the annual working days systems is not founded.
+and invites the Committee of Ministers to recommend that France pay the
+complainant the sum of € 2 000 as compensation for expenses incurred.
+
+---
+
+[MERITS] cc-58-2009-dmerits — cc-58-2009-dmerits
+State Party: ITA
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. COHRE alleges that the situation of Roma and Sinti in Italy amounts to a
+violation of Articles 16, 19§1, 19§4.c, 19§8, 30, 31§1, 31§2 and 31§3 of the
+Revised Charter, as well as a violation of Article E taken in conjunction with
+each of these provisions.
+10. In its written submissions the complainant organisation had also alleged
+a violation of Article 19§7. However, during the public hearing, responding to a
+question by the Committee, the counsel of COHRE decided not to maintain the
+specific allegation based on Article 19§7. She in fact clarified that the issue
+concerning legal proceedings was linked to the lack of guarantees in relation to
+forced evictions under Article 31§2.
+11. COHRE, in particular, asks the Committee to find that:
+ the adoption of “Pacts for Security” (as of November 2006) and of so called
+“Nomad” state of emergency Decrees (as of May 2008) and their
+implementing Orders and Guidelines constitute deliberate retrogressive
+steps which fail to address the violations found by the Committee in
+Complaint No. 27/2004 and in subsequent conclusions relating to the right to
+housing of Roma and Sinti in Italy;
+ both de facto and de jure segregation regarding the housing of Roma and
+Sinti, as well as obstacles to gain or retain legal status for Roma and Sinti,
+have worsened their living conditions, whereas the Revised Charter requires
+a coordinated approach to combat poverty and social exclusion;
+ furthermore, the policy and practice of segregating Roma and Sinti families
+in “ghettos” by using discriminatory identification procedures, denies them
+access to adequate housing and protection of family life;
+ reference to “nomads” as a threat to national security has contributed to the
+racist and xenophobic propaganda relating to emigration and immigration of
+Roma and Sinti. As a result, Roma and Sinti migrants have been deprived of
+protection and assistance notably as regards access to housing and in
+cases of forced evictions from their housing or expulsions from the territory.
+B – The Government
+12. The Government asks the Committee to find that the situation of Roma
+and Sinti in Italy does not give rise to a violation of the Revised Charter as the
+Italian authorities have allocated resources and taken concrete measures to
+guarantee effectively Article E combined with Articles 16, 19, 30 and 31.
+4
+
+---
+
+[Observation/Statement] 2011_163_11/Ob — 2011_163_11/Ob
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 8 paragraph 2, 27 paragraph 3
+Statement of interpretation on Article 8 paragraph 2 and 27 paragraph 3: ceiling on compensation for unlawful dismissal
+The Committee holds that compensation for unlawful dismissal must be both proportionate to the 
+loss suffered by the victim and sufficiently dissuasive for employers. Any ceiling on 
+compensation that may preclude damages from being commensurate with the loss suffered and 
+sufficiently dissuasive are proscribed. If there is such a ceiling on compensation for pecuniary 
+damage, the victim must be able to seek compensation for non-pecuniary damage through other 
+legal avenues (e.g. anti-discrimination legislation), and the courts competent for awarding 
+compensation for pecuniary and non-pecuniary damage must decide within a reasonable time.
+
+---
+
+[Observation/Statement] I_Ob_-62/Ob — I_Ob_-62/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 1
+Statement of interpretation on Article 19 paragraph 1 
+As already pointed out, in the view of the Committee, this paragraph is one of those provisions 
+under Article 19 that apply both to the nationals of any given Contracting State who are located 
+in the territory of another or who wish to go there and to any nationals of a state who are moving 
+out of it or wish to do so for the same reasons.  The Committee finds that, as a general rule, the 
+governments that have accepted this paragraph appear to have taken appropriate measures for 
+meeting its requirements but to have done so for the benefit of either one or the other of the two 
+categories of persons, not for both categories at the same time.
+
+---
+
+[Observation/Statement] III_Ob_-18/Ob — III_Ob_-18/Ob
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+Statement of Interpretation on Article 19 paragraph 4 
+As during the previous cycles of supervision, the Committee considered the scope of the 
+provisions of Article 19, paragraph 4, it recalled its earlier ruling (Conclusions II (1971), 
+Sweden, article 19 paragraph 4) that it is not enough for a government to prove that no discrimination 
+exists in law alone but that it is obliged to prove, in addition, that no discrimination is practised 
+in fact or to inform the supervisory organs of the practical measures taken to remedy it.
+
+---
+
+[Observation/Statement] 2011_163_12/Ob — 2011_163_12/Ob
+Références des pays liés : 
+Références des articles liés : 8 paragraph 2, 27 paragraph 3
+Statement of interpretation on Article 8 paragraph 2 and 27 paragraph 3 : ceiling on compensation for unlawful dismissal
+The Committee holds that compensation for unlawful dismissal must be both proportionate to the 
+loss suffered by the victim and sufficiently dissuasive for employers. Any ceiling on 
+compensation that may preclude damages from being commensurate with the loss suffered and 
+sufficiently dissuasive are proscribed. If there is such a ceiling on compensation for pecuniary 
+damage, the victim must be able to seek compensation for non-pecuniary damage through other 
+legal avenues (e.g. anti-discrimination legislation), and the courts competent for awarding 
+compensation for pecuniary and non-pecuniary damage must decide within a reasonable time.
+
+Answer:

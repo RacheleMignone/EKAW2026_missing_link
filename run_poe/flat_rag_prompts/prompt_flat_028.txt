@@ -1,0 +1,1800 @@
+You are a legal expert specializing in the European Social Charter. Answer the question using ONLY the context below.
+When building your answer, be aware of the following hierarchy of sources:
+1. top level: sections of the Revised Charter, their appendix, and their interpretations;
+2. less relevant: immediate measures and decisions on the merits.
+Include every relevant piece of information present in the context, do not add useless information or made-up information, such as urls. If the answer is not supported by the context, say so. When you use information from the context, cite the node IDs and their label.
+Your target user is a layperson. Adapt the language accordingly. Answer in en.
+
+Question:
+"I have been unemployed for over a year after the local steel plant closed. I want to transition into the IT sector, but I cannot afford the expensive retraining courses. Does the state have any obligation under the Charter to help long-term unemployed adults like me get retrained?"
+
+Context:
+[doc_section] Part_II_Art_10_Para_4 — Paragraph 4
+to provide or promote, as necessary, special measures for the retraining and reintegration of the long-term unemployed;
+
+---
+
+[Observation/Statement] XII-1_Ob_-1/Ob — Conclusions XII-1 - Statement of interpretation - Article 1 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 4
+Observation
+The purpose of Article 1 of the Charter being to ensure the effective exercise of the right to 
+work, the Committee specified that in order to satisfy the requirements of Article 1 para. 4, a 
+State must not only have institutions providing vocational guidance, training and rehabilitation, 
+but must also ensure access to the institutions for all those interested, including foreigners, 
+nationals of the States parties to the Charter, and the disabled.
+
+---
+
+[doc_section] Part_II_Art_10_Para_3_b — Sub-paragraph b
+special facilities for the retraining of adult workers needed as a result of technological development or new trends in employment;
+
+---
+
+[Observation/Statement] XIII-3_Ob_-2/Ob — Conclusions XIII-3 - Statement of interpretation - Article 1 Additional Protocol of the European Social Charter of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 20
+Observation
+Article 1 of the Protocol affirms the right to equality of opportunity and equal treatment in the 
+field of employment and occupation, without discrimination based on sex, which entails greater 
+commitments than those set down under the terms of the Charter, in particular Articles 1 para. 2, 
+4 para. 3 and 8.
+Acceptance of Article 1 of the Protocol entails the following obligations for States:
+—  the obligation to promulgate this right in legislation;
+—  the obligation to take legal measures designed to ensure the effectiveness of this right.  In this 
+regard, the Committee referred its case law according to which such measures must provide for 
+the nullity of clauses in collective agreements and individual contracts which are contrary to the 
+principle, for adequate appeal procedures where the right has been violated and for the effective 
+protection of workers against any retaliatory measures (dismissal or other measures) taken as a 
+result of their demand to benefit from the right.
+—  the obligation to define an active policy and to take practical measures to implement it.
+The Committee took account of all of these elements in order to evaluate the situation in law and 
+in practice in the four areas specified at points a, b, c, and d of paragraph 1 of Article 1 of the 
+Protocol.
+The Committee requested that each state indicate explicitly whether or not it excluded from the 
+scope of Article 1 of the Protocol social security matters as well as provisions concerning 
+unemployment benefit, old age benefit and survivor’s benefit.
+The dynamic nature of this provision led the Committee to assess the situation existing at a given 
+moment, taking into account the progress achieved and ongoing efforts.
+o
+o  o
+The Committee noted that the first three reports submitted to it did not answer the questions on 
+the Form and did not allow it to have an overall view of the situation. It recalled that States 
+should reply to all the questions in the Form for each of the areas listed and insisted that the 
+reports go further than merely describing the applicable texts but explain in detail the practical 
+situation and the case law dealing with the protection of the rights guaranteed by this provision. 
+It also recalled that, taking account of the scope of the Protocol concerning the persons 
+protected, as defined by the appendix to the Protocol, reports should indicate whether and how 
+nationals of other Parties, lawfully residing or working regularly in the territory of the Party 
+concerned, benefited from the rights guaranteed on an equal footing with nationals.
+
+---
+
+[Observation/Statement] XII-2_Ob_-1/Ob — Conclusions XII-2 - Statement of interpretation - Article 1 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 4
+Observation
+The Committee recalled its observation of a general character set out in Conclusions XII-1, 
+which stated that "the purpose of Article 1 of the Charter being to ensure the effective exercise of 
+the right to work, the Committee specified that in order to satisfy the requirements of Article 1 
+para. 4, a State must not only have institutions providing vocational guidance, training and 
+rehabilitation, but must also ensure access to the institutions for all those interested, including 
+foreigners, nationals of the States parties to the Charter, and the disabled."
+
+---
+
+[Observation/Statement] I_Ob_-1/Ob — Conclusions I - Statement of interpretation - Article 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1
+Statement of interpretation on Article 1 
+This Article aims to ensure the effective exercise of the right to work; its four paragraphs deal 
+with various aspects of employment policy.  (In the Committees’s opinion, it is of fundamental 
+importance, in the general context of the Charter, for the effective exercise of several essential 
+rights set forth in the Charter is inconceivable unless the right to work is guaranteed first.)  
+Moreover, Article 1 of the Charter does not merely state a principle; it also specifies the means 
+whereby the Contracting States must apply it:
+-  full employment;
+-  free choice of occupation;
+-  free employment services;
+-  vocational guidance, training and rehabilitation.
+Furthermore, the scope of certain of its provisions is very wide, since they contain dynamic 
+elements implying continuous action on the part of the States which have accepted them.
+From a study of the first governmental reports submitted in accordance with Article 21 of the 
+Charter, the Committee noted that the right to work is very widely recognised in the countries 
+concerned.  This conclusion needs qualifying in respect of two points only:
+The first point relates to the attainment of full employment.  The Committee observed that in two 
+of the countries whose first biennial reports were considered a certain degree of regional 
+imbalance appeared to persist and that, in one of the two, unemployment had even risen rather 
+considerably.
+The second point concerns one of the fundamental aspects of the free choice of occupation – the 
+prohibition of all forms of discrimination in the matter of employment.  The Committee found 
+that at least one country had still some way to go in eradicating discrimination against women.
+
+---
+
+[Observation/Statement] III_Ob_-1/Ob — Conclusions III - Statement of interpretation - Article 1 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 1
+Statement of Interpretation on Article 1 paragraph 1 
+On considering the reports submitted as part of the third cycle of supervision, the Committee 
+reaffirmed its earlier view that the provisions of Article 1, paragraph 1 are, firstly, of a dynamic 
+character and, secondly, carry an obligation as to means rather than as to results.  It also made it 
+clear that the decline of unemployment alone is not a sufficient indication of efforts towards the 
+achievement of full employment when, for example, unemployment still affects 5% of the active 
+population.  On the other hand, a large increase in the rate of unemployment would not prevent 
+the Committee from concluding that the Charter was being satisfied, so long as a substantial 
+effort is made to improve the labour market situation.
+
+---
+
+[Observation/Statement] XIX-1_035_03/Ob — Conclusions XIX-1 - Statement of interpretation - Article 12 paragraph 1, and Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 12 paragraph 1, 1 paragraph 2
+Statement of interpretation on loss of unemployment benefits due to refusal of offered job or training (Article 12 paragraph 1 and Article 1 paragraph 2)
+The Committee considers that in general the conditions to which the payment of unemployment 
+benefits is subjected, including any obligations to take up offered employment, should be 
+assessed under Article 12 paragraph 1 of the Charter (or Article 12 paragraph 3 in the case of new developments). 
+However, in certain cases and under certain circumstances the loss of unemployment benefits on 
+grounds of refusal to accept offered employment could amount, indirectly, to a restriction on the 
+freedom to work and as such the situation would be assessed under Article 1 paragraph 2.
+
+---
+
+[Observation/Statement] 2008_Ob_3/Ob — Conclusions 2008 - Statement of interpretation - Article 12 paragraph 1, and Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 12 paragraph 1, 1 paragraph 2
+Statement of interpretation on loss of unemployment benefits due to refusal of offered job 
+or training (Article 12 paragraph 1 and Article 1 paragraph 2)
+The Committee considers that in general the conditions to which the payment of unemployment 
+benefits is subjected, including any obligations to take up offered employment, should be 
+assessed under Article 12 paragraph 1 of the Charter (or Article 12 paragraph 3 in the case of new developments). 
+However, in certain cases and under certain circumstances the loss of unemployment benefits on 
+grounds of refusal to accept offered employment could amount, indirectly, to a restriction on the 
+freedom to work and as such the situation would be assessed under Article 1 paragraph 2.
+
+---
+
+[Observation/Statement] XVI-1_035_01/Ob — Conclusions XVI-1 - Statement of interpretation - Article 1 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 1
+Interpretative Statement on Article 1 paragraph 1
+Basing itself on its deliberations in recent supervision cycles, the Committee has decided to 
+assess the conformity of national situations with the obligation laid down by Article 1 paragraph 1 of the 
+Revised Charter. The assessment rests on a certain number of legal, economic and social 
+indicators which are particularly linked to the results achieved by states in providing active 
+assistance to unemployed persons and the translation of economic growth into employment.
+
+---
+
+[Observation/Statement] 2002_163_02/Ob — Conclusions 2002 - Statement of interpretation - Article 1 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 1
+Interpretative Statement on Article 1 paragraph 1
+Basing itself on its deliberations in recent supervision cycles, the Committee has decided to 
+assess the conformity of national situations with the obligation laid down by Article 1 paragraph 1 of the 
+Revised Charter. The assessment rests on a certain number of legal, economic and social 
+indicators which are particularly linked to the results achieved by states in providing active 
+assistance to unemployed persons and the translation of economic growth into employment.
+
+---
+
+[Observation/Statement] I_Ob_-2/Ob — Conclusions I - Statement of interpretation - Article 1 paragraph 1 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 1 paragraph 1
+Statement of interpretation on Article 1 paragraph 1 
+The Committee interpreted this provision as imposing an obligation as to means rather than an 
+obligation as to results.  It recognised that in order to decide whether a country is really fulfilling 
+this obligation, it is necessary to adopt a dynamic standpoint, to assess the situation existing at a 
+given moment, having regard to the continuous action pursued.
+The Committee found that, generally speaking, the governments whose first reports it had 
+considered had made real efforts over the period under review to approach full employment or to 
+maintain employment at its highest level.  In this connection, the Committee pointed out that if a 
+State at any time abandoned the objective of full employment in favour of an economic system 
+providing for a permanent pool of unemployed, it would be infringing the Social Charter.
+
+---
+
+[Observation/Statement] 2014_163_01/Ob — Conclusions 2014 - Statement of interpretation - Article 29 of the European Social Charter
+Références des pays liés : 
+AND, ARM, AUT, AZE, BEL, BIH, BGR, CYP, EST, RUS, FIN, FRA, GEO, HUN, IRL, ITA, 
+LTU, MLT, MDA, MNE, NLD, PRT, SVK, ROU, SRB, SVN, SWE, TUR, UKR, MKD
+Références des articles liés : 29
+  
+“With a view to ensuring the effective exercise of the right of workers to be informed and 
+consulted in situations of collective redundancies, the Parties undertake to ensure that employers 
+shall inform and consult workers’ representatives, in good time prior to such collective 
+redundancies, on ways and means of avoiding collective redundancies or limiting their 
+occurrence and mitigating their consequences, for example accompanying social measures 
+aimed, in particular, at aid for the redeployment or retraining of the workers concerned. 
+Article 29 of the Charter requires that state parties establish an information and consultation 
+procedure which should precede the process of collective redundancies. Its provisions are 
+directed – on the one hand – towards ensuring that workers are made aware of reasons and scale 
+of planned redundancies, and – on the other hand – towards ensuring that the position of workers 
+is taken into account when their employer is planning collective redundancies, in particular as 
+regards the scope, mode and manner of such redundancies and the extent to which their 
+consequences can be avoided, limited and/or mitigated. 
+In order to give effect to the requirements of Article 29, national law must thus provide for the 
+following guarantees. 
+When employers implement information and consultation procedures preceding collective 
+redundancies, employees should be represented by persons acting on behalf of all workers 
+employed in the workplace. Such representatives may be either bodies operating in the 
+employer’s enterprise (for example, trade unions or workers’ councils) or ad hoc representatives 
+appointed to take part in this processes. National law should ensure that employees may appoint 
+representatives even when they are not otherwise represented in the context of a particular 
+workplace by a trade union or other representative body. Such representatives should represent 
+all employees who may be potentially subject to collective redundancies and should not suffer 
+any negative consequences as a consequence of their activities in this regard. 
+Employers should be required to provide employees’ representatives with all the relevant 
+information necessary to ensure the integrity and effectiveness of the information and 
+consultation process. This information should in particular include the reasons for the proposed 
+redundancies, the criteria for determining which employees are to be made redundant, the 
+proposed order and scheduling of such redundancies, the amount of any cash benefits or other 
+forms of compensation and the scope and content of any planned social measures which are 
+designed to mitigate the consequences of this process. 
+In principle, all relevant information should be provided to employees’ representatives prior to 
+the commencement of the consultation process, but national law should also guarantee the right 
+of employees’ representatives to be provided with all relevant information throughout the entire 
+duration of the consultation process. 
+The information and consultation process should be conducted ’in good time prior to collective 
+redundancies’ as required by the text of Article 29. National law should thus ensure that 
+employers are obliged to provide employees with information about planned collective 
+redundancies sufficiently far in advance of the process, so as to enable employees and their 
+representatives to become familiar with the key aspects of the planned redundancies. 
+Consultation should also be conducted within a time period that is sufficient to ensure that 
+employees’ representatives have an opportunity to present suitable proposals with a view to 
+avoiding, limiting or mitigating the effect of the proposed redundancies. 
+The information and consultation process should be directed towards not only the possible 
+avoidance or minimisation of the scope of collective redundancies, but also at mitigating their 
+consequences. It should therefore cover the possibility of undertaking actions aimed at retraining 
+and redeployment of the workers concerned. As part of this process, employers should be 
+required to cooperate with administrative authorities or public agencies which are responsible for 
+the policy counteracting unemployment, by for example notifying them about planned collective 
+redundancies and/or cooperating with them in relation to retraining employees who are made 
+redundant or providing them with other forms of assistance with a view to obtaining a new job.”
+
+---
+
+[Observation/Statement] I_Ob_-40/Ob — Conclusions I - Statement of interpretation - Article 10 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 10 paragraph 2
+Statement of interpretation on Article 10 paragraph 2 
+On considering the first governmental reports, the Committee wished to point out that it could 
+not regard a Contracting State which had accepted this paragraph as complying with its 
+requirements unless the state included in its report adequate information on:
+(1)  steps taken to promote the "systematic arrangements" referred to in the paragraph;
+(2)  approximate number of young persons trained;
+(3)  how vocational training arrangements are divided among the various kinds of occupational 
+activity;
+(4)  public financial support for private apprenticeship schemes.
+The Committee also felt it must define the meaning of the expression "system of apprenticeship" 
+as used in Paragraph 2 of Article 10.  It felt that the apprenticeship facilities referred to in the 
+Charter should not be purely empirical or aim solely at manual training but should be conceived 
+in broad terms and comprise full, co-ordinated and systematic training.
+The Committee further agreed that the provisions of Paragraph 2 of Article 10 of the Charter 
+should not be understood as preventing a State which had accepted it from making arrangements 
+aimed at gradually replacing apprenticeship by more institutionalised vocational training.
+After examining the first of the governmental reports, the Committee found that, generally, the 
+Contracting States concerned have made efforts to promote the systematic training arrangements 
+referred to in Paragraph 2 of Article 10, but it is regretted that not all of the states concerned have 
+included sufficient information in their reports on the measures taken.
+
+---
+
+[Observation/Statement] IV_Ob_-17/Ob — Conclusions IV - Statement of interpretation - Article 19 paragraph 4 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 4
+Statement of Interpretation on Article 19 paragraph 4 
+When examining the parts of the biennial reports on this provision of the Charter, the Committee 
+thought appropriate to state down that the obligation deriving from this paragraph to grant the 
+migrant worker equality of treatment in respect of employment is increasing in importance and 
+poses particular problems in a period when most Contracting Parties are suffering from 
+economic recession. The countries concerned should take specific action to avoid discrimination 
+to the extent that an increase of the level of unemployment is likely to have a particular impact 
+on this category of workers.
+
+---
+
+[doc_section] Part_II_Art_27_Para_1_a — Sub-paragraph a
+to enable workers with family responsibilities to enter and remain in employment, as well as to reenter employment after an absence due to those responsibilities, including measures in the field of vocational guidance and training;
+
+---
+
+[doc_section] Part_IV_Art_C — Article C
+The implementation of the legal obligations contained in this Charter shall be submitted to the same supervision as the European Social Charter.
+
+---
+
+[Observation/Statement] I_Ob_-38/Ob — Conclusions I - Statement of interpretation - Article 10 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 10
+Statement of interpretation on Article 10 
+In Article 10 of the Charter four paragraphs are devoted to vocational training, a matter which, 
+until the Charter, had not been dealt with internationally except in two recommendations of the 
+ILO and in directives adopted within the framework of the European Communities.  Thus the 
+Charter is the first international treaty establishing the right to vocational training as such.
+All the Contracting Parties whose first reports the Committee has received for examination have 
+accepted this article, under which the states undertake:
+-  to provide or promote the technical and vocational training of all persons and to provide access 
+to higher technical and university education (Paragraph 1);
+-  to provide or promote a system of apprenticeship and other systematic arrangements for 
+training of young persons (Paragraph 2);
+-  to provide or promote the vocational training and re-training of adults (Paragraph 3);
+-  to encourage the full utilisation of the facilities provided by various appropriate measures 
+(Paragraph 4).
+In the opinion of the Committee, particular importance attaches to the provisions of the first 
+paragraph of Article 10 by reason of the emphasis laid upon making access to higher technical 
+and university education more democratic.  With this in view, it is provided in Paragraph 1 that 
+individual fitness is the only criterion to be observed in granting facilities for access to such 
+training (by having enough establishments, a reasonable level of educational fees and by offering 
+scholarships and other grants or benefits).  On this point, however, the Committee was led to 
+regret, from its examination of the first of the reports, that, with the exception of Sweden, none 
+of the other states has supplied adequate information.  There are other points on which the 
+information was found insufficient, so that the Committee did not always feel able to judge 
+whether any given state has or has not satisfied its obligations under the provisions of one 
+paragraph or another of Article 10.
+
+---
+
+[ADMISSIBILITY;MERITS] cc-108-2014-dadmissandmerits — Decision on admissibiity and the merits: Finnish Society of Social Rights v. Finland, Complaint No. 108/2014
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+7. The Finnish Society for Social Rights invites the Committee to find that Finland
+is in breach of Article 12 of the Charter on the grounds that unemployment benefits
+for elderly persons have been gradually reduced and that the level of basic
+allowance, the labour market subsidy, falls below the requirements of the Charter.
+- 3 -
+B – The respondent Government
+8. The Government considers that the complaint fulfils the requirements in
+relation to the representativity of the association as well as the formal requirements
+laid down by Article 4 of the Additional Protocol (“the Protocol”). However it has
+serious doubts whether the Finnish Society of Social Rights has particular
+competence in relation to the issues raised in the complaint as required by Article 2
+(and Article 3) of the Protocol. However it notes that the Committee has already
+considered the complainant organisation in a previous complaint (Finnish Society of
+Social Rights v. Finland, Complaint No. 88/2012, decision on admissibility of 14 May
+2013) to have competence in matters relating to social security and decides not to
+contest the Committee’s previous decision on admissibility. It asks the Committee to
+declare the complaint unfounded in all respects.
+THIRD PARTY OBSERVATIONS
+Observations by the International Organisation of Employers (IOE)
+9. As regards the allegation by the Finnish Society of Social Rights that Finland
+is in violation of Article 12 of the Charter on the grounds that the levels of social
+security are unsatisfactory for elderly unemployed persons, the IOE states that no
+specific data is provided on the number of elderly unemployed persons currently
+reliant on the labour market subsidy.
+10. The IOE observes that the employment rate of elderly persons in Finland is
+higher than the EU average; in 2013 the employment rate of workers between the
+ages of 60 and 64 was 44% in Finland compared to an EU average of 34.5%. The
+employment rate in Finland for workers aged between 55-64 years increased from
+35%in 1995 to 59% in 2013. The unemployment rate for the 55-64 age group was
+7% in Finland in 2013, compared to 7.7% in the EU-15.
+
+---
+
+[Observation/Statement] I_Ob_-47/Ob — Conclusions I - Statement of interpretation - Article 13 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 13
+Statement of interpretation on Article 13 
+The four paragraphs of this article ensure for persons without adequate resources the right to 
+social and medical assistance.
+An attempt was made, when the Charter was drafted, to break away from the old idea of 
+assistance, which was bound up with the dispensing of charity.  The expressions in the Charter 
+reflect a new concept of assistance – the use of the words "person without adequate resources", 
+for instance, instead of "the poor" and "want" instead of "poverty".  The scope of the various 
+provisions in Article 13, however, is even more significant in this respect.  First, under Paragraph 
+1 it is compulsory for those states accepting the article to accord assistance to necessitous 
+persons as of right; the Contracting Parties are no longer merely empowered to grant assistance 
+as they think fit; they are under an obligation, which they may be called on in court to honour.
+Even greater advances seem to have been made when it comes to Paragraph 2 of Article 13, 
+which makes it compulsory for those states accepting it to eradicate from their legislation any 
+remnants of social and political discrimination against persons receiving assistance.  The 
+compilers of the Charter were anxious that necessitous persons should not be prevented from 
+exercising their civil and political rights in full or from taking up certain kinds of employment 
+and office.  Persons receiving assistance were not to be regarded as second-class citizens, merely 
+because they were unable to support themselves.
+This refusal to exclude from society persons receiving assistance is to be related to the purely 
+provisional nature of such assistance, as reflected in the terms of the Charter.
+The Contracting Parties must do all they can, in fact, to remove or alleviate want once it has 
+arisen, as they must try to prevent want from arising (Paragraph 3).  Like several other provisions 
+in the Charter, Article 13 is thus progressive in that it binds the states accepting it to set up an 
+effective system of assistance, but also to ensure that such assistance gradually becomes 
+unnecessary, until it completely disappears – the ultimate aim.
+The Committee had to deal with a delicate problem of interpretation in connection with this 
+paragraph.  The field of application of Paragraph 3 of Article 13 appeared at one stage in the 
+elaboration of the Charter to overlap with that of Article 14.  At first sight, the two provisions 
+might seem to duplicate each other, since the measures referred to in Paragraph 3 of Article 13 
+generally come within the sphere of the social welfare services which are the subject of Article 
+14.  This possibility is not to be ruled out a priori, in fact, since the Contracting Parties only have 
+to accept a certain proportion of the Charter provisions.  The Committee took the view, in the 
+case in point, in the light of the travaux préparatoires, the wording of Paragraph 3 of Article 13 
+and its context, that this provision concerned only advisory services for persons without or liable 
+to be without adequate resources, Article 14 being concerned with social welfare services in 
+general.  The Committee felt that the obligation stated in Paragraph 3 of Article 13 was much 
+more precise and more restricted than that in Article 14.
+The gist of the matter is that, although both texts are concerned with the way in which social 
+services are organised, Article 14 is a general provision while Paragraph 3 of Article 13 is 
+special.  The Committee came to the conclusion that the manner in which the Contracting Parties 
+implemented the two provisions needed to be assessed separately.  On the basis of this 
+assessment, a Contracting Party could be deemed to be complying with the requirements of 
+Article 14, even if its social services did not meet all the requirements of Article 13, Paragraph 
+3.  Again, the fact of complying with Paragraph 3 of Article 13 did not necessarily mean that the 
+requirements of Article 14 were being fulfilled.
+These are the main features of the concept of assistance as set out in the first three paragraphs of 
+Article 13.  The fourth paragraph is not an autonomous provision, in so far as it merely indicates 
+which persons are to receive protection under the previous three paragraphs.  The Contracting 
+Parties are bound, by this paragraph, to guarantee that nationals and aliens receive equal 
+treatment when it comes to social and medical assistance, in accordance with the obligations 
+incumbent upon them under the European Convention on Social and Medical Assistance, signed 
+in Paris on 11 December 1953.
+It should be pointed out that the extent and range of the requirements in Article 13 did not 
+prevent the five states whose reports were before the Committee of Independent Experts on the 
+European Social Charter from accepting all the provisions therein.
+The Committee did, however, find that the level of assistance which persons without resources 
+were guaranteed was still unequal in the different states and that not all the undertakings entered 
+into by virtue of Article 13 were being carried out satisfactorily.  It had not infrequently 
+happened that the Committee was without the information it needed in order to form a view on 
+the way in which assistance services were arranged and operated in the countries having 
+accepted the provision in Paragraph 1 of Article 13.
+It was gratified to note, however, that none of the five states in question practised discriminations 
+between persons receiving assistance and others, so that all were complying with the requirement 
+stated in Paragraph 2 of Article 13.
+There was less cause for gratification, however, when it came to the organisation and operation 
+of the advisory services responsible for measures against "want", referred to in Paragraph 3 of 
+Article 13.  Two of the states which had accepted this provision had failed to provide the 
+Committee with the information it needed in order to be able to assess how much was being 
+done.  Two other states had, on the other hand, provided the Committee with the necessary 
+information.
+When it came to the question of equal treatment, the Committee noted that the five states whose 
+reports were before it had ratified the European Convention on Social and Medical Assistance, 
+but felt that it needed clearer information about the way in which the municipal law of four of the 
+five states concerned had been adjusted to the requirements laid down by the Convention.
+
+---
+
+[MERITS] cc-150-2017-dmerits — Decision on the merits: European European Youth Forum (YFJ) v. Belgium, Complaint No.150/2017
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+10. YFJ invites the Committee to find a violation of Articles 4§1 (the right of workers
+to a remuneration such as will give them and their families a decent standard of living)
+and 7§5 (the right of young workers and apprentices to a fair wage or other appropriate
+allowances) of the Charter, on the ground that in practice, the Belgian Volunteer Rights
+Act of 3 July 2005 results in widespread use of unpaid internships (outside of
+secondary and post-secondary education). Moreover, it is alleged that a number of
+legislative provisions aiming to curtail such unpaid internships are not duly enforced.
+According to the YFJ, the Labour Inspectorate has proven to be inefficient in detecting
+and preventing abusive replacing of paid jobs with unpaid internships. Under Article E
+of the Charter (non-discrimination) in conjunction with Articles 4§1 and 7§5, the YFJ
+alleges that non-payment of interns results in discrimination against those young
+people who are unable to afford to work for extended periods of time without pay, but
+also against the unpaid interns themselves by denying them the right to fair wages
+while guaranteeing this right to other categories of workers.
+B – The respondent Government
+11. The Government rejects YFJ’s allegations and requests the Committee to find
+that the situation in Belgium is in conformity with Articles 4 and 7 of the Charter and
+that the complaint is therefore unfounded.
+
+---
+
+[Observation/Statement] I_Ob_-55/Ob — Conclusions I - Statement of interpretation - Article 15 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 15
+Statement of interpretation on Article 15 
+For a long time, aid to the handicapped was classed together with aid to the aged; since the 
+second world war, aid to handicapped persons has developed on separate lines, under the 
+influence of Anglo-Saxon legislation.  Traditional assistance policies are now out of date and in 
+legislation the emphasis regarding this category of persons has shifted to vocational training and 
+rehabilitation, the reintegration within society.  The overriding purpose is that such persons shall 
+be enabled to work and be independent.  The Charter reflects this trend and, after referring to 
+handicapped persons in Articles 9 and 10, raises the right of physically or mentally disabled 
+persons to training, vocational rehabilitation and social resettlement to the level of a separate 
+social right.  Such a right is inconceivable in the absence of means for bringing it into effect and 
+the Charter therefore incorporates some of the provisions already contained in relevant ILO 
+recommendations.  Under Article 15, the Contracting Parties undertake to guarantee to disabled 
+persons:
+-  training facilities, including, where necessary, specialised institutions (Paragraph 1);
+-  that their placing shall be promoted by means of specialised services, sheltered employment 
+and measures to encourage employers to admit physically or mentally disabled persons to 
+employment (Paragraph 2).
+All the states whose first reports were before the Committee have accepted the whole of this 
+article.  The Committee, having considered the reports, recognised that substantial progress had 
+been made in this field by all the countries concerned.  In some cases, however, the results 
+obtained were still insufficient.  It was thought that a recommendation should be submitted to 
+Norway regarding its undertakings pursuant to Paragraph 1.
+On the other hand, owing to the absence of information on certain points, the Committee was 
+unable to give a definite assessment on the Danish and Norwegian answers to the questions 
+posed under Paragraph 2.  In the same context, the Committee felt that it needed to indicate in 
+greater detail the scope of the obligations deriving from the two paragraphs in this article.
+
+---
+
+[Observation/Statement] XVI-1_035_02/Ob — Conclusions XVI-1 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Interpretative Statement on Article 1 paragraph 2
+As far as Article 1 paragraph 2 (right to earn one’s living in an occupation freely entered upon) is 
+concerned, a provision which has not been amended in the revised Charter, the Committee 
+developed its case law as follows:
+– first, it holds that most of the requirements for compliance with Article 1 paragraph 2 as regards the 
+prohibition of discrimination on the ground of sex apply to any ground of discrimination;
+– secondly, it will henceforth systematically examine the length of civilian service, the loss of 
+unemployment benefits for refusal to take up employment and the consequences of part-time 
+work. These questions are gathered under a new heading “Other aspects of the right to earn one’s 
+living in an occupation freely entered upon".
+
+---
+
+[Observation/Statement] 2002_163_03/Ob — Conclusions 2002 - Statement of interpretation - Article 1 paragraph 2 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 1 paragraph 2
+Interpretative Statement on Article 1 paragraph 2
+As far as Article 1 paragraph 2 (right to earn one’s living in an occupation freely entered upon) is 
+concerned, a provision which has not been amended in the revised Charter, the Committee 
+developed its case law as follows :
+–   first, it holds that most of the requirements for compliance with Article 1 paragraph 2 as regards the 
+prohibition of discrimination on the ground of sex apply to any ground of discrimination ;
+–   secondly, it will henceforth systematically examine the length of civilian service, the loss of 
+unemployment benefits for refusal to take up employment and the consequences of part-time 
+work. These questions are gathered under a new heading “Other aspects of the right to earn one’s 
+living in an occupation freely entered upon”.
+
+---
+
+[MERITS] cc-139-2016-dmerits — Decision on the merits : Central Union for Child Welfare (CUCW) v. Finland, Complaint No. 139/2016
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. The Central Union for Child Welfare invites the Committee to find a violation of
+Articles 16, 17 and 27§1(c) taken alone and Article E in conjunction with each of
+these provisions of the Charter, on the ground that because of the amendments to its
+Act on Early Childhood Education and Care, which came into force on 1 August
+2016, Finland has:
+- infringed the rights of children of unemployed parents or parents on maternity,
+paternity or parental leave, in breach of Articles 16, 17, 27§1(c) and E of the
+Charter;
+- infringed the rights of the parents referred to above, in breach of Articles 16,
+17, 27§1(c) and E of the Charter;
+- created geographical inequalities between children and between parents
+depending on the municipality where they live, discriminating, in particular,
+against children and their parents in the economically least advantaged
+municipalities in breach of Articles 16, 27§1(c) and E of the Charter.
+B – The respondent Government
+12. The Government rejects the complainant organisation’s allegations and
+requests the Committee to find that the situation in Finland is in conformity with
+Articles 16, 17, 27§1(c) and E of the Charter.
+13. In its letter dated 5 September 2019, the Government informed the Committee
+that the Ministry of Education and Culture was currently preparing a Government Bill
+to Parliament for an act amending the Act on Early Childhood Education and Care
+and the Act on the Child Home Care Allowance and the Private Care Allowance.
+According to the Government, the amendment of the Act on Early Childhood
+Education and Care would restore the earlier subjective right of children to full-time
+early childhood education and care. Consequently, with reference to Rule 39 of the
+Rules the Government requested that the complaint be struck out of the list of
+pending complaints or, alternatively, that the consideration of the present complaint
+be suspended until the said legislative amendments had entered into force.
+- - 4 - -
+
+---
+
+[Observation/Statement] VIII_Ob_-6/Ob — Conclusions VIII - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 19 paragraph 6
+Observation
+When examining the application of paragraph 6 of article 19, the committee was let to state more 
+clearly the content of this provision in the light of the problems which its application seems to 
+raise in certain states.
+The aim of paragraph 6 is to oblige states to create the conditions which make family reunion 
+possible. The extent of the effort of each state is made conditional, by this provision, on the 
+objective possibilities which shape its action in this sense.
+Therefore, as paragraph 6 provides for the obligation to “facilitates as far as possible the 
+reunion…”, it should not be interpreted in the sense that it permits the adoption of restrictions 
+likely to deprive this obligation of its content.
+The Appendix to the Charter completes this rule by defining the terms “family of a foreign 
+worker” as meaning “at least his wife and dependent children under the age of 21 years”. In this 
+respect, the committee underlined that given the very terms of this Appendix, it should by no 
+means be interpreted as permitting the establishment, under the form of a general rule, of an age 
+limit lower than 21 years. But since the persons concerned must also be “independent” on the 
+migrant worker, in accordance with the said Appendix, those fulfilling the age condition could be 
+deprived o the right to family reunion in the case where it is established that they are no longer 
+dependent on the migrant worker.
+The concept of “dependent” persons should be understood, under this provision of the Charter, 
+as being that of persons who depend, for their existence, on their family, in particular because of 
+economic reason or, as the case may be, for such reasons as continuation of education without 
+remuneration or of reasons of health.
+Given the above considerations, the committee moreover thought that the principle of family 
+reunion is but an aspect of the recognition in the Charter (Article 16) of the obligation of states 
+to ensure social, legal and economic protection of the family which is regarded as "the 
+fundamental unit of society". Consequently, the application of Article 19, paragraph 6 should in 
+any case take account of the need to fulfil this obligation.
+
+---
+
+[doc_section] Part_IV_Art_D_Para_2 — Paragraph 2
+Any State which is not bound by the Additional Protocol to the European Social Charter providing for a system of collective complaints may when depositing its instrument of ratification, acceptance or approval of this Charter or at any time thereafter, declare by notification addressed to the Secretary General of the Council of Europe, that it accepts the supervision of its obligations under this Charter following the procedure provided for in the said Protocol.
+
+---
+
+[MERITS] cc-160-2018-dmerits — Decision on the merits: Confédération Générale du Travail Force Ouvrière (CGT-FO) v. France, Complaint No. 160/2018 and Confédération générale du travail (CGT) v. France, Complaint No. 171/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[MERITS] cc-171-2018-dmerits — Decision on the merits: Confédération Générale du Travail Force Ouvrière (CGT-FO) v. France, Complaint No. 160/2018 and Confédération générale du travail (CGT) . France, Complaint No. 171/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+26. The complainant organisations, CGT-FO and CGT, ask the Committee to find
+that the reforms made to the French Labour Code (code du travail), introduced by
+Order No. 2017-1387 of 22 September 2017, violate Article 24 of the Charter (the right
+to protection in cases of termination of employment) on the ground that they lay down
+an upper limit on the amount of compensation paid to the worker in the event of
+dismissal without valid reasons. The complainant organisations assert that this means
+that victims of unjustified dismissals are unable to obtain through the domestic courts
+compensation that is adequate in relation to the damage incurred and dissuasive for
+the employers, and that the reform fails to guarantee a right to an effective remedy
+against the unlawful dismissal.
+B – The respondent Government
+27. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaints are unfounded in all
+aspects.
+
+---
+
+[MERITS] cc-207-2022-dmerits — Decision on the merits:Unión General de Trabajadores (UGT) v. Spain, Complaint No. 207/2022
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+12. UGT alleges that the mechanism for compensation in cases of termination of
+employment without a valid reason provided for in national legislation and as
+interpreted in domestic case law, does not allow victims of dismissal without a valid
+reason to obtain a compensation which is adequate to cover the damage suffered and
+does not have a dissuasive effect for employers, in violation of Article 24 of the Charter.
+In particular, the worker is only entitled to compensation automatically by law that sets
+a maximum ceiling and does not take into account the actual damage suffered.
+B – The respondent Government
+13. The Government rejects the allegations of UGT and asks the Committee to find
+that there is no violation of the Charter provision invoked.
+
+---
+
+[Observation/Statement] XIII-1_Ob_-2/Ob — Conclusions XIII-1 - Statement of interpretation - Request for additional information of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 
+Observation
+The Committee requested that all States bound by paragraph 1 and/or 2 of this provision of the 
+Charter indicate, in their next reports, the extent to which home workers are covered by the 
+regulations governing health and safety at work and the measures which exist for the supervision 
+of the enforcement of such regulations.
+
+---
+
+[Observation/Statement] XIII-1_Ob_-1/Ob — Conclusions XIII-1 - Statement of interpretation - Request for additional information of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 
+Observation
+The Committee requested that all States bound by paragraph 1 and/or 2 of this provision of the 
+Charter indicate, in their next reports, the extent to which home workers are covered by the 
+regulations governing health and safety at work and the measures which exist for the supervision 
+of the enforcement of such regulations.
+
+---
+
+[MERITS] cc-175-2019-dmerits — Decision on the merits: Syndicat CFDT de la métallurgie de la Meuse v. France, Complaint No. 175/2019
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. CFDT Meuse Metallurgy requests that the Committee hold that the provisions
+of Order No. 2017-1387 of 22 September 2017 incorporated into paragraphs 1 and 2
+of Article L.1235-3 of the Labour Code are in breach of Article 24 of the Charter, with
+regard both to appropriate compensation in the event of unfair dismissal and to the
+right to reinstatement.
+B – The respondent Government
+12. The Government considers that domestic legislation on compensation for
+workers for dismissal without real and serious cause is in conformity with Article 24 of
+the Charter and asks the Committee to find that the complaint is unfounded in all its
+aspects.
+
+---
+
+[MERITS] cc-165-2018-dmerits — Decision on the merits: Panhellenic Association of Pensioners of the OTE Group Telecommunications (PAP-OTE) v. Greece, Complaint No. 165/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+13. PAP-OTE asks the Committee to rule that the social security reform introduced
+through Laws Nos. 4366/2015, 4387/2016 and 4472/2017 is in breach of Articles
+12§§2 and 3 and 23 of the Revised Social Charter, in particular due to:
+- the failure to provide restitution for earlier pension reductions found to be in
+breach of the Charter;
+- the introduction of further reductions in social security benefits.
+- 4 -
+B – The respondent Government
+14. The Government argues that the impugned regulations served to improve the
+governance of the social security system, to eliminate the inequalities of the past, and
+to ensure long-term financial sustainability. At the same time, the Government rejects
+the allegation that the 2016 reform imposed additional pension cuts. For these
+reasons, the legislative measures in question should be distinguished from previous
+austerity measures found to be in breach of the Charter. The Government accordingly
+requests the Committee to find the complaint unfounded.
+
+---
+
+[Observation/Statement] XX-1_035_08/Ob — Conclusions XX-1 - Statement of interpretation - Article 18 paragraph 3 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 18 paragraph 3
+Statement of interpretation on Article 18 paragraph 3: consequences of job loss
+The Committee observes that both the granting and the cancellation of work and temporary 
+residence permits may well be interlinked, in as much as they refer to the same case in question- 
+whether or not to enable a foreigner to engage in a gainful occupation. However, in case a work 
+permit is revoked before the date of expiry, either because the employment contract is 
+prematurely terminated, or because the worker no longer meets the conditions under which the 
+work permit was granted, it would be contrary to the Charter to automatically deprive such 
+worker of the possibility to continue to reside in the State concerned and to seek another job and 
+a new work permit, unless there are exceptional circumstances which would authorise expulsion 
+of the foreign worker concerned, in the meaning of Article 19 paragraph 8.
+
+---
+
+[Observation/Statement] 2012_163_08/Ob — Conclusions 2012 - Statement of interpretation - Article 18 paragraph 3 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 18 paragraph 3
+Statement of interpretation on Article 18 paragraph 3: consequences of job loss
+The Committee observes that both the granting and the cancellation of work and temporary 
+residence permits may well be interlinked, in as much as they refer to the same case in question- 
+whether or not to enable a foreigner to engage in a gainful occupation. However, in case a work 
+permit is revoked before the date of expiry, either because the employment contract is 
+prematurely terminated, or because the worker no longer meets the conditions under which the 
+work permit was granted, it would be contrary to the Charter to automatically deprive such 
+worker of the possibility to continue to reside in the State concerned and to seek another job and 
+a new work permit, unless there are exceptional circumstances which would authorise expulsion 
+of the foreign worker concerned, in the meaning of Article 19 paragraph 8.
+
+---
+
+[MERITS] cc-211-2022-dmerits — Decision on the merits : Syndicat des Agrégés de l’Enseignement Supérieur (SAGES) v. France, Complaint No. 211/2022
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+12. SAGES alleges that French legislation (Article L 232-3 of the Education Code)
+depriving tenured lecturers (commonly known as PRAGs for professeurs agrégés) and
+temporary assistant lecturers (ATERs for attachés temporaires d'enseignement et de
+recherche) of the right to vote and stand for election to the disciplinary board of the
+National Council for Higher Education and Research (Conseil national de
+l’enseignement supérieur et la recherche (CNESER)) is in violation of Article 22 and of
+Article E in conjunction with Article 22.
+B – The respondent Government
+13. The Government requests the Committee to conclude that Article 22 of the
+Charter is inapplicable in the present case. In the alternative, the Government requests
+the Committee to conclude that there is no violation of Article E in conjunction with
+Article 22 of the Charter with regard to the provisions of the Articles L. 232-2, L. 232-3
+and R. 232-24 of the Education Code.
+
+THE LAW
+ALLEGED VIOLATION OF ARTICLE 22 AND OF ARTICLE E READ IN
+CONJUNCTION WITH ARTICLE 22 OF THE CHARTER
+17. Article 22 of the Charter reads as follows:
+Article 22 – The right to take part in the determination and improvement of the working
+conditions and working environment
+Part I: “Workers have the right to take part in the determination and improvement of the working
+conditions and working environment in the undertaking.”
+Part II: “With a view to ensuring the effective exercise of the right of workers to take part in the
+determination and improvement of the working conditions and working environment in the
+undertaking, the Parties undertake to adopt or encourage measures enabling workers or their
+representatives, in accordance with national legislation and practice, to contribute:
+a. to the determination and the improvement of the working conditions, work organisation and
+working environment;
+b. to the protection of health and safety within the undertaking;
+c. to the organisation of social and socio-cultural services and facilities within the undertaking;
+d. to the supervision of the observance of regulations on these matters.”
+Appendix, Part II
+Articles 21 and 22
+-16-
+(…)
+3 “For the purpose of the application of these articles, the term “undertaking” is understood as
+referring to a set of tangible and intangible components, with or without legal personality, formed
+to produce goods or provide services for financial gain and with power to determine its own
+market policy.”
+(…)
+18. Article E of the Charter reads as follows:
+Article E – Non-discrimination
+“The enjoyment of the rights set forth in this Charter shall be secured without discrimination on
+any ground such as race, colour, sex, language, religion, political or other opinion, national
+extraction or social origin, health, association with a national minority, birth or other status.”
+A – Arguments of the parties
+1. The complainant organisation
+19. SAGES alleges that because some lecturers in higher education institutions
+cannot be represented on the national disciplinary board of the higher education
+system (CNESER), they are deprived of their right to participate in collective and
+individual decisions shaping their working conditions and working environment as well
+as in the process of supervising the observance of regulations on these matters in
+violation of Article 22 of the Charter.
+20. In its submissions, SAGES addresses issues pertaining to the personal and
+material scope of Article 22 and the applicability of this provision to the case at hand.
+Whether public higher education institutions are undertakings in meaning of the
+Appendix to the Charter
+21. According to SAGES, public higher education institutions are public institutions
+of a scientific, cultural and vocational nature. Such institutions have legal personality
+and are made of a set of tangible and intangible components intended for the provision
+of services, in particular educational ones, including vocational training.
+22. SAGES considers that universities can be said to pursue economic goals
+associated with their need for own resources, to supplement their public funding with
+various forms of private funding. Moreover, according to Article L123-2 of the
+Education Code, the public higher educational service contributes to the growth and
+competitiveness of the economy and to the implementation of an employment policy,
+sensitive to economic needs.
+23. In addition, according to SAGES, universities are autonomous and have the
+power to determine their own higher education market policy, both in relation to
+prospective students and in relation to companies or other public or private institutions.
+-17-
+For this reason, neither universities and teachers, whether civil servants or employees
+working under a contract, nor the public higher education service as a whole can be
+considered to be excluded from the scope of Article 22 of the Charter.
+24. SAGES further states that the academic establishments must be considered as
+undertakings within the meaning of Article 22 of the Charter. The notion of economic
+operator must be interpreted in a broad sense, so as to include any person or entity
+that offers one or more services on the market, regardless of the legal form under
+which it has chosen to operate or under which he was allowed or asked to operate.
+Universities, whether public or private, should all fall under the notion of economic
+operator, in all circumstances and therefore, must be considered as undertakings in
+the meaning of Article 22. Even if they do not pursue economic profit, they are in
+competition with other undertakings in the market, in particular when they provide initial
+and continuing education. In this context, according to the complainant organisation,
+the teachers in the public universities are not only civil servants but also workers in the
+meaning of the Charter.
+25. Moreover, SAGES asserts that while the activities of the public university
+establishments are above all financed by public subsidies, their revenues also include
+registration fees, which are higher for some students, in particular internationally
+mobile students, for economic reasons and ultimately result in financial gains.
+26. SAGES states that the Committee should therefore, even in a more restrictive
+conception of the notion of an undertaking than that applicable in European Union law,
+consider that public educational establishments carry out, at least in part, an activity
+consisting of offering services on a given market. For this reason, they fall under the
+notion of undertaking.
+27. SAGES contends that accepting the arguments of the Government relating to
+the non-applicability of Article 22, would mean not giving the notion of undertaking the
+evolving meaning and the evolving scope that should be attributed to it. It would also
+mean not interpreting the Charter and its Appendix in light of the interpretations of other
+relevant and applicable rules of international law.
+Whether involvement of higher education teachers in disciplinary bodies can be
+interpreted as participation in the determination of working conditions
+28. According to SAGES, there are differences between disciplinary arrangements
+for ordinary civil servants and the arrangements governing higher education teachers.
+In case of ordinary civil servants, it is the administrative authorities and the ordinary
+administrative courts that impose disciplinary sanctions. The Conseil d’Etat, as the
+supreme administrative court, acts as a final court of appeal, to verify whether the
+actions complained of do in fact constitute misconduct, but also to ensure that any
+sanction imposed is proportionate to the offence.
+-18-
+29. In case of higher education teaching staff, it is a peer disciplinary board, which
+has the sole authority to impose a disciplinary sanction. The Conseil d’Etat considers
+that it has no competence to deal with cases that are specifically a matter for teachers’
+peer disciplinary boards and academia. It does not review sanctions imposed by such
+bodies to determine whether they are appropriate and proportionate to the offence.
+30. Each university or group of universities has its own peer disciplinary board.
+However, there is also a national body of peers (the National Council of Education and
+Research (CNESER) which rules either on appeal against the decisions of local,
+university-level boards or at first and last instance. Both the local boards and the
+national one also adjudicate in cases against students. According to the complainant
+organisation, participation in the adjudication of cases involving students is also,
+therefore, a way of taking part in the determination of working conditions and the
+working environment and in the supervision of the observance of regulations on these
+matters.
+31. The CNESER is a national disciplinary body which acts as a court of appeal, or
+in some instances as a court of first and last instance. Proceedings are conducted in
+public, and the board also rules on requests from the teacher in question or the
+president or director of the institution to refer cases which would normally be dealt with
+at local level to the disciplinary board of a different institution when there are concerns
+about the objective or subjective impartiality of certain peers on the local disciplinary
+board.
+32. If the Conseil d’État quashes a decision of the CNESER disciplinary board for
+failure to comply with a legal provision, in particular a procedural breach, it will send
+the case back to the CNESER for adjudication, without requiring any change in the
+composition of the panel hearing the case, except in those rare instances where the
+decision of the CNESER disciplinary board is quashed a second time, in which case
+the merits of the case will ultimately be decided by the Conseil d’État. In the case of
+ordinary civil servants, however, if the Conseil d’État quashes a judgment handed
+down by the administrative court of appeal, it will either settle the case on the merits in
+the same judgment, or refer it to another administrative court of appeal, or send it back
+to the same court but with a differently constituted bench.
+33. According to SAGES, therefore, it is ultimately for the CNESER disciplinary
+board, a national body of peers, elected by peers, to decide whether or not to impose
+a disciplinary sanction on higher education teaching staff, and to provide the
+appropriate justification for the decision.
+34. According to SAGES, the CNESER disciplinary board makes a specific and
+essential contribution to the determination of the working conditions and working
+environment of higher education teachers. The participation of all higher education
+teachers in the drafting of laws and regulations, particularly in matters relating to
+working conditions, is ensured inter alia through consultation with their elected
+representatives on various councils, committees and commissions.
+35. SAGES asserts that the task of the CNESER disciplinary board is not only to
+hear cases against specific higher education teachers, and to judge individual conduct,
+-19-
+but also, beyond that, to make all the other teachers aware of what does or does not
+constitute a disciplinary offence (and of the seriousness of the sanctions incurred,
+where applicable).
+36. The decisions handed down by the CNESER disciplinary board are, according
+to the complainant organisation, an autonomous and essential means for elected staff
+representatives to determine the working conditions of higher education teaching staff
+and their working environment and to supervise the observance of regulations on these
+matters. The CNESER disciplinary board thus makes a specific and essential
+contribution to the determination of the working conditions and working environment of
+higher education teachers, both in the context of their own institutions and in that of
+public higher education service as a whole.
+37. SAGES states that in higher education, the “working environment” within the
+meaning of Article 22 of the Charter includes the disciplinary context in which teachers
+operate, even if they are not directly, immediately and personally subject to disciplinary
+proceedings. This disciplinary context therefore falls within the scope of Article 22 of
+the Charter.
+Existence of discriminatory treatment in the enjoyment of the rights guaranteed under
+Article 22 of the Charter
+38. SAGES alleges that even if Article 22 of the Charter may not require any
+particular arrangement for taking part in the determination of the working conditions of
+teachers in higher education, a measure which in itself is in conformity with the
+substantial provision may infringe this provision when read in conjunction with Article
+E for the reason that it is of a discriminatory nature. On this basis, SAGES states that
+it is the discrimination in the enjoyment of the rights recognised in Article 22 of the
+Charter that is at issue in the present complaint.
+39. According to SAGES, Article L 232-3 of the Education Code deprives certain
+higher education teaching staff, namely the PRAGs and the ATERs, of the right to vote
+and stand for election to the CNESER.
+40. The presence in universities and similar institutions of contractual staff to carry
+out teaching and research duties is provided for in Articles L 951-2 and L 954-3 of the
+Education Code, by reference to the provisions of the State Civil Service Act. There
+are approximately 22,000 contractual teachers in higher education sub-divided into a
+number of categories. According to Article D 719-4 of the Education Code, for the
+purpose of electing members of councils, voters from the different categories shall be
+divided in colleges. College A consists of university professors and equivalent staff,
+while college B consists of other teacher-researchers, including those not belonging to
+College A, such as senior lecturers and associate or visiting lecturers. College B also
+includes contractual staff recruited to carry out teaching and research.
+-20-
+41. For the purposes of representation in councils and research units, senior
+lecturers, the PRAGs, the ATERs, and other teachers with civil servant status, tenured
+or non-tenured, are thus treated in identical fashion, within a single electoral college,
+College B, in all matters pertaining to representation in and elections to the consultative
+bodies of universities and similar institutions. Equal treatment, within College B, of
+senior lecturers (maîtres de conferences), the PRAGs, the ATERs and other teachers
+with civil servant status, tenured or non-tenured, also applies to the CNESER in its
+consultative function.
+42. However, within college B, senior lecturers have the right to vote and stand in
+elections to the disciplinary board of the CNESER in its disciplinary function, while
+other teachers, including the PRAGs and the ATERs do not. According to SAGES, the
+latter are thus deprived of one of the essential guarantees of participation in the
+determination of working conditions in a discriminatory manner.
+43. SAGES considers that with regard to higher education, senior lecturers and
+other lecturers from College B (PRAGs, ATERs etc.) must be considered as being in
+comparable or even identical situations. It asserts that both in law and in practice, when
+it comes to teaching in higher education institutions, the work performed by the PRAGs,
+ATERs and other contractual teachers in universities is not substantially different from
+that of teacher-researchers and is comparable to it within the meaning of Article E of
+the Charter and Article 14 of the European Convention on Human Rights.
+44. SAGES alleges that this difference in treatment of senior lecturers does not
+pursue a legitimate aim and therefore, cannot be justified. In particular, SAGES asserts
+that no specific reasons for the differences in treatment at issue can be found in the
+French Constitution or in legislation or regulations. Therefore, such differential
+treatment amounts to discrimination in the meaning of Article E read in conjunction
+with Article 22 of the Charter.
+2. The Government
+45. As regards the applicability of Article 22 of the Charter, the Government
+provides the following information:
+Whether public higher education institution are undertakings in the meaning of the
+Appendix to the Charter
+46. According to the Government, for the purposes of Article 22 the term
+“undertaking” is interpreted as referring to a set of elements material and immaterial,
+having or not legal personality, intended for the production of goods or provision of
+services, for economic purposes [for financial gain], and having the power of decision
+regarding its behaviour. It appears from a combined reading of the English and French
+versions of the Appendix to the Charter that the terms “for an economic purpose” must
+be read as meaning more specifically “for profit” or operating in a competitive market.
+-21-
+47. The Government refers to the Committee’s decision in the European Council of
+Police Trade Unions (CESP) v Portugal, Complaint No. 60/2010, decision on merits of
+17 October 2011, § 36, where the Committee stated that even though Article 22 may
+apply to workers in state-owned enterprises, public employees are as a whole not
+covered by these provisions.
+48. The Government asserts that the complainant organisation makes an erroneous
+assessment when claiming that universities must be considered to be enterprises
+within the meaning of Article 22 of the Charter, as they make financial gain by charging
+higher registration fees to international students. The Government states that the
+difference in treatment regarding the amounts of registration fees is related to the
+difference in situation between French and international students.
+49. The Government also states that the ‘own resources’ of universities, including
+income generated from continuing education and derived from registration fees,
+represent approximately 5.5% of overall resources.
+50. Moreover, the Government states that the tenured lecturers (commonly known
+as professeurs agrégés (PRAGs) and temporary assistant lecturers (ATERs
+for attachés temporaires d’enseignement et de recherche), who are public officials
+within public university establishments cannot be considered as ‘workers’. Therefore,
+they do not fall within the scope of Article 22. Furthermore, they cannot be assimilated
+to workers of a public company.
+51. Moreover, according to the Government, in principle, an administrative public
+service such as that of higher education does not carry out economic activity. The
+constitutional requirement of free education applies to public higher education and only
+modest registration fees can be collected taking into account, where applicable, the
+financial capacities of students. The circumstance that such a public service can
+contribute in application of Article L123-2 of the Education Code, to the “fight against
+discrimination, the reduction of social inequalities, the construction of an inclusive
+society as well as the development of research” or even “the growth and
+competitiveness of the economy” does not have the consequence of conferring on it
+the quality of a company operating in a competitive market for all of its activities and
+also does not make this service a public company contrary to what complainant
+organisation is claiming.
+52. Furthermore, the Government indicates that the complainant organisation does
+not establish or even allege that the PRAGs and the ATERs would be assigned to the
+exercise of lucrative activities for public establishments of higher education. Thus, the
+PRAGs and the ATERs cannot be considered as workers of a company operating in a
+competitive market or pursuing a lucrative goal within the meaning of Article 22 of the
+Charter.
+53. Consequently, the Government considers that Article 22 of the Charter is not
+applicable to the present case ratione personae. The Government considers that the
+Committee cannot conclude that there is violation of Article 22 of the Charter.
+-22-
+Whether participation in disciplinary bodies can be interpreted as participation in the
+determination of working conditions
+54. The Government contends that even assuming Article 22 of the Charter applies,
+individual questions, among which are decisions in disciplinary matters, do not enter
+into the scope of questions relating to the “determination of working conditions”. In
+application of the provisions of Article L. 232-2 of the Education Code, the CNESER,
+which is a specialised administrative body, is only competent to intervene, either on
+appeal and as a last resort for disciplinary decisions taken by university authorities,
+when a disciplinary section has not been constituted, or when no judgment has been
+issued six months after the date on which proceedings were initiated before a
+competent disciplinary court.
+55. According to the Government, CNESER, which renders individual disciplinary
+decisions, is therefore not intended for the purpose of ensuring the collective
+determination of the working conditions of teacher-researchers and other teachers
+(CAA Paris, 21 May 2021, no. 20PA03679).
+Existence of discriminatory treatment in the enjoyment of the rights guaranteed under
+Article 22 of the Charter
+56. In its submissions, the Government asserts that that the PRAGs and ATERs are
+not in comparable situation with senior lecturers. The difference in situation between
+senior lecturers on the one hand and the PRAGs and the ATERs on the other hand,
+stems from several factors. The PRAGs come under Decree No. 72-580 relating to
+special status associate professors of secondary education while senior lecturers fall
+under Decree No. 84-431 setting out the common statutory regulations applicable to
+teacher-researchers. Likewise, the ATERs are recruited by fixed-term contract in
+application of Decree No. 88-654 and are therefore by definition in a situation different
+from that of lecturers who are tenured and recruited by competition.
+57. On the other hand, the PRAGs and the ATERs do not carry out research activity,
+unlike senior lecturers. The PRAGs are second degree associate professors. Under
+Article 4 of Decree No. 72-580, the PRAGs participate in educational actions mainly
+by providing a teaching service in preparatory classes at the grandes écoles, in high
+school classes, in training establishments and, exceptionally, in college classes. It is
+only by exception that the Article 4 provides that they may be assigned to higher
+education institutions. In 2020, they only represented 7.7% of teachers in public higher
+education establishments.
+58. In contrast, senior lecturers contribute to the accomplishment of the missions of
+the public service of higher education envisaged by Article L. 123-3 of the Education
+Code as well as the fulfilment of public research missions. This research mission
+constitutes half of their working time.
+-23-
+59. The service obligations of the PRAGs are laid down by Decree No. 93-461,
+Article 2 of which provides that they are required to accomplish, within the framework
+of the university year, a teaching service of 384 hours of tutorials or practical work.
+With regard to the ATER, Article 10 of Decree No. 88-654 stipulates that they annually
+provide 128 hours of classes or 192 hours of supervised work or 288 hours of practical
+work or any equivalent combination. Thus, like the PRAGs, they also only provide an
+educational service without research activity.
+60. It follows from the above that the PRAGs and ATERs on the one hand and the
+teacher-researchers on the other hand belong to different bodies. They are subject to
+distinct obligations and fall under distinct legal regimes.
+61. Subsequently, according to the Government, by setting the composition of the
+CNESER ruling on disciplinary matters without providing for the representation of the
+PRAGs or ATERs and by refusing them the status of voters in this instance, the
+provisions of Articles L. 232-2, L. 232-3, R. 232-24 of the Education Code have treated
+different situations differently, in compliance with Article E read in conjunction with
+Article 22 of the Charter.
+62. Therefore, the Government requests the Committee to conclude that Article 22
+of the Charter is inapplicable and, subsidiarily, that there is no violation of Article E of
+the Charter read in conjunction with Article 22 with regard to the provisions of the
+Articles L. 232-2, L. 232-3 and R. 232-24 of the Education Code.
+B – Assessment of the Committee
+63. The Committee recalls that under Article 22 of the Charter, workers’ right to take
+part in the determination and improvement of working conditions and working
+environment implies that workers’ representatives may contribute, to a certain extent,
+to the employer’s decision-making process (Conclusions 2005, Estonia). The great
+majority of workers (at least 80 %) must be granted a right to participate in the deter-
+mination and improvement of working conditions and the working environment within
+the undertaking. This provision applies to all undertakings, whether private or public
+(Conclusions 2018, Latvia).
+64. The Committee recalls that pursuant to the Appendix to the Revised Charter,
+the term “undertaking” is to be understood as referring to “a set of tangible and
+intangible components, with or without legal personality, formed to produce goods or
+provide services for financial gain and with power to determine its own market policy”.
+65. Even though Article 22 may apply to workers in state-owned enterprises, not all
+public sector workers are covered by this provision. For example, the Committee has
+held that the right of police staff to participation in the determination and improvement
+of their working conditions and working environment did not fall within the scope of
+application of Article 22 of the Charter (CESP v. Portugal, Complaint No. 40/2007,
+decision on the merits of 23 September 2008 and European Council of Police Trade
+Unions (CESP) v. Portugal, Complaint No. 60/2010, decision on the merits of 17
+October 2011).
+-24-
+66. As regards the instant case, the Committee must determine whether the French
+public universities forming part of the national public education system can be
+considered as “undertakings” in the meaning of the Appendix to the Charter.
+67. The Committee notes that according to Article L123-2 of the Education Code
+public universities aim at disseminating knowledge in all its diversity and contributing
+to the growth and competitiveness of the economy by enhancing the scientific, cultural
+and professional level of individuals and the society as a whole. In addition to this
+general contribution, according to Article L123-4, public universities provide continuing
+education to meet individual or collective needs of workers, both employed and
+unemployed.
+68. In the light of the foregoing, the Committee considers that by providing
+education, as a service that also bears an economic value, the French public
+universities are effectively engaged in an economic activity and operate in a
+competitive environment (alongside private universities). As long as they offer services
+on a given market, they can be considered to have a certain power to determine their
+own market policy.
+69. However, even though the French public universities operate in a competitive
+market for higher education, they were not founded with a view to carrying out their
+activities for financial gain or profit. Even where they engage in activities generating
+their own revenue in addition to the public funding they receive from the state, it is still
+the case that their objective is not financial gain. The Committee considers that the
+public universities in question, as not-for-profit entities, cannot be regarded as
+‘undertakings’ in the meaning of Article 22 in the light of the Appendix to the Charter
+and therefore, do not fall within the scope of this Charter provision.
+70. In view of this finding, the Committee is not in a position to rule on the conformity
+with Article 22 of the material issue at stake, namely the situation with respect to the
+right of senior lecturers and PRAGs and ATERs to vote and stand for election to
+CNESER and its conformity with Article 22 taken alone and with Article E read in
+conjunction with Article 22 of the Charter. Nevertheless, in this particular respect the
+Committee wishes to point out that Article 22 applies solely to the level of the
+undertaking, while the CNESER is a national-level disciplinary board.
+71. On this basis, the Committee holds that there is no violation of Article 22 nor of
+Article E read in conjunction with Article 22 of the Charter.
+-25-
+CONCLUSION
+For these reasons, the Committee concludes:
+- by 14 votes to 1 that there is no violation of Article 22 nor of Article E read in
+conjunction with Article 22 of the Charter.
+Yusuf BALCI Aoife NOLAN Henrik KRISTENSEN
+Rapporteur President Deputy Executive Secretary
+In accordance with Rule 35§1 of the Rules of the Committee, a separate dissenting
+opinion of Carmen SALCEDO BELTRÁN is appended to this decision.
+-26-
+
+---
+
+[doc_section] Part_II_Art_20_Para_b — Paragraph b
+vocational guidance, training, retraining and rehabilitation;
+
+---
+
+[Observation/Statement] I_Ob_-41/Ob — Conclusions I - Statement of interpretation - Article 10 paragraph 3 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 10 paragraph 3
+Statement of interpretation on Article 10 paragraph 3 
+In the opinion of the Committee, this provision lays a particular obligation on any Contracting 
+State that still has a considerable number of unemployed.
+
+---
+
+[Observation/Statement] I_Ob_-30/Ob — Conclusions I - Statement of interpretation - Article 7 paragraph 2 of the European Social Charter
+Références des pays liés : 
+Références des articles liés : 7 paragraph 5
+Observation interprétative de l’article 7 paragraph 5 
+The Committee stressed that if it was to fulfil a useful supervisory role in respect of this 
+provision, the Contracting States must supply it with full information on the minimum rates and 
+wages actually paid to young workers and apprentices for all branches of industry and in all parts 
+of the national territory.
+The Committee found that, in the three reports submitted to it, information was lacking on one or 
+other of the above points.  As a result, the Committee was unable to state whether or not the 
+governments of Italy, Norway and the United Kingdom fulfilled the undertakings deriving from 
+Paragraph 5 of Article 7 of the Charter.
+
+---
+
+[MERITS] cc-119-2015-dmerits — Decision on the merits: European Roma and Travellers Forum (ERTF) v. France, Complaint No. 119/2015
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+11. The ERTF asks the Committee to find that the state’s shortcomings with
+regard to access to education and vocational training for the children and young
+adults of the Roma community in France deprive these persons of the rights
+guaranteed by:
+- Article 10§§3 and 5 of the Charter;
+- Article 17§2 of the Charter;
+- Article E read in conjunction with Article10§§3 and 5 of the Charter;
+- Article E read in conjunction with Article 16 of the Charter ;
+- Article E read in conjunction with Article 17§2 of the Charter;
+- Article E read in conjunction with Article 30 of the Charter;
+- Article E read in conjunction with Article 31 of the Charter.
+B –The respondent Government
+12. The Government asks the Committee to find that there has been no violation
+of Articles 10§5, 17§2, and Article E read in conjunction with Articles 16, 30 and 31 of
+the Charter because of its work to promote access to education and vocational
+training for children and young adults from the Roma community.
+
+---
+
+[Observation/Statement] 2012_163_10/Ob — Conclusions 2012 - Statement of interpretation - Article 24 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 24
+Statement of interpretation on Article 24: on age and termination of employment
+The Committee recalls that according to the Appendix to the Charter, for the purposes of Article 
+24 the term ‘termination of employment’ means termination of employment at the initiative of 
+the employer. Therefore, situations where a mandatory retirement age is set by statute, as a 
+consequence of which the employment relationship automatically ceases by operation of law, do 
+not fall within the scope of this provision. 
+The Committee further recalls that Article 24 establishes in an exhaustive manner the valid 
+grounds on which an employer can terminate an employment relationship. Two types of grounds 
+are considered valid, namely on the one hand those connected with the capacity or conduct of the 
+employee and on the other hand those based on the operational requirements of the enterprise 
+(economic reasons). 
+The Committee holds that under Article 24 dismissal of the employee at the initiative of the 
+employer on the ground that the former has reached the normal pensionable age (age when an 
+individual becomes entitled to a pension) will be contrary to the Charter, unless the termination 
+is properly justified with reference to one of the valid grounds expressly established by this 
+provision of the Charter.
+
+---
+
+[Observation/Statement] 2010_163_02/Ob — Conclusions 2010 - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1
+The Committee holds that a ’decent standard of living’ which is at heart of this provision of the 
+Charter, goes beyond merely material basic necessities such as food, clothing and housing, and 
+includes resources necessary to participate in cultural, educational and social activities. It follows 
+that guaranteeing a decent standard of living means ensuring a minimum wage (and 
+supplemented by any additional benefits where applicable) the level of which should be 
+sufficient to meet these needs.
+
+---
+
+[Observation/Statement] XIX-3_035_02/Ob — Conclusions XIX-3 - Statement of interpretation - Article 4 paragraph 1 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 4 paragraph 1
+Statement of interpretation on Article 4 paragraph 1
+The Committee holds that a ’decent standard of living’ which is at heart of this provision of the 
+Charter, goes beyond merely material basic necessities such as food, clothing and housing, and 
+includes resources necessary to participate in cultural, educational and social activities. It follows 
+that guaranteeing a decent standard of living means ensuring a minimum wage (and 
+supplemented by any additional benefits where applicable) the level of which should be 
+sufficient to meet these needs.
+
+---
+
+[MERITS] cc-143-2017-dmerits — Decision on the merits: Unione Generale Lavoratori - Federazione Nazionale Corpo forestale dello Stato (UGL–CFS) and Sindacato autonomo polizia ambientale forestale (SAPAF) v. Italy, Complaint No. 143/2017
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisations
+11. UGL–CFS and SAPAF allege that the incorporation of the (formerly civilian)
+State Forestry Corps into the Carabinieri (military police) Force violates the rights of
+the personnel concerned, in particular as regards:
+- their right to earn their living in an occupation freely entered upon, in violation of
+Article 1§2 of the Charter, as the contested measure substantially affects the
+conditions of work of the personnel concerned, whether they accept to acquire
+military status or opt for a reassignment to a civilian post;
+- their right to organize, in violation of Article 5 of the Charter, taken separately or
+together with Article G of the Charter, because the trade union rights of the
+individuals transferred to the Carabinieri Force and the Guardia di Finanza are
+restricted as a result of their acquiring military status;
+- their right to bargain collectively, in violation of Article 6§2 of the Charter, on
+account of the excessive restrictions imposed to the individuals transferred to the
+Carabinieri Force and Guardia di Finanza, as a result of their acquiring military
+status.
+B – The respondent Government
+12. The Government invites the Committee to find the complaint unfounded in all
+respects.
+
+---
+
+[Observation/Statement] 2011_163_06/Ob — Conclusions 2011 - Statement of interpretation - Article 19 paragraph 6 of the European Social Charter
+Références des pays liés : AModifierOuSupprimer
+Références des articles liés : 19 paragraph 6
+Statement of interpretation on Article 19 paragraph 6
+The Committee notes that with regard to the implementation of Article 19 paragraph 6, several States have 
+invoked the application of the Directive of the European Union (EU) 2003/86/EC on the right to 
+family reunification. In this regard, the Committee recalls that it rules on the Charter and not on 
+EU law. In any case, it notes that the above directive, expressis verbis, is without prejudice to 
+more favourable provisions of the Charter.
+Referring to its decision of 23 June 2010 on the merits of Complaint No. 55/2009, Confédération 
+générale du Travail (CGT) v. France (§§ 31-42), the Committee concludes that the above-
+mentioned directive contains provisions allowing the member states concerned to adopt and 
+apply rules that infringe Article 19 paragraph 6 of the Charter. 
+These provisions concern in particular:
+a) the length of residence requirement for migrant workers wishing to be joined by members of 
+their family. 
+In this connection, the Committee has always considered (cf. Conclusions I, Germany), taking 
+account of the provisions of the European Convention on the Legal Status of Migrant Workers 
+(ETS No. 93), that a length of more than one year is excessive and, consequently, in breach of 
+the Charter.
+b) the exclusion of social assistance from the calculation of the income of a migrant worker who 
+has applied for family reunion (in connection with the criteria relating to available means). 
+The Committee notes that the Court of Justice of the EU (CJEU) has already limited the 
+possibility provided by the above-mentioned Directive to restrict family reunification on the 
+ground of available income (see CJEU judgment of 4 March 2010, case Chakroun, C-578/ 08, 
+paragraph 48). 
+The Committee recalls in this respect that migrant workers who have sufficient income to 
+provide for the members of their families should not be automatically denied the right to family 
+reunion because of the origin of such income, in so far as they are legally entitled to the benefits 
+they may receive. 
+In view of the above and of the relevant case-law of the European Court of Human Rights 
+(ECtHR) – see judgment of 19 February 1996, Gül v. Switzerland, No. 23218/94 – the 
+Committee considers that the above-mentioned exclusion is such as to prevent family reunion 
+rather than facilitating it. It accordingly constitutes a restriction likely to deprive the obligation 
+laid down in Article 19 paragraph 6 of its substance and is consequently not in conformity with the 
+Charter.
+c) the requirement that members of the migrant worker’s family sit language and/or integration 
+tests to be allowed to enter the country, or pass these tests once they are in the country to be 
+granted leave to remain. 
+In this connection, the Committee considers that, in so far as this requirement, because of its 
+particularly stringent nature, discourages applications for family reunion, it constitutes a 
+condition likely to prevent family reunion rather than facilitating it. It accordingly constitutes a 
+restriction likely to deprive the obligation laid down in Article 19 paragraph 6 of its substance and is 
+consequently not in conformity with the Charter.
+
+---
+
+[MERITS] cc-113-2014-dmerits — Decision on the merits: Unione Italiana del Lavoro U.I.L. Scuola-Sicilia v. Italy, Complaint No. 113/2014
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+10. U.I.L. Scuola-Sicilia requests the Committee to conclude that the situation in
+Italy is in violation of Article 12 of the Charter, as well as Article E in conjunction with
+this provision, for the following reasons:
+- the statutory arrangements relating to “social shock absorbers” by derogation
+establishes that only legal entities that qualify as a company as defined by the
+Government are eligible for assistance paid in respect of unemployed workers
+by the Wage Guarantee Fund (Cassa integrazione guadagni), in order to avoid
+that these workers become totally or partially unemployed;
+- the narrow interpretation given to this provision prevents training bodies
+established in the form of non-profit-making associations from
+claiming assistance, in a way that is discriminatory in comparison to providers
+established in the form of a company.
+B – The respondent Government
+11. The Government invites the Committee to find that there is no violation of
+Article 12 of the Charter, or Article E in conjunction with this provision of the Charter.
+It maintains that the complaint does not give an accurate overview of the legal
+situation of the entities concerned, i.e. the vocational training centres in the Region of
+Sicily. It holds that there are statutory regulations defining which Sicilian bodies in the
+training sector may be classified as companies and are covered by the social shock
+absorbers by derogation.
+- 4 -
+
+THE LAW
+PRELIMINARY CONSIDERATIONS
+Object of the complaint
+26. The Committee notes that the complaint concerns the applicability of the
+“social shock absorbers by derogation” and their impact on workers employed in the
+training sector of Sicily.
+27. The Committee observes that social shock absorbers were used in Italy in the
+context of the Cassa integrazione guadagni (CIG). The term, literally translated as
+wage guarantee fund, was established during the Second World War, on the basis of
+the principle of collective autonomy, to support workers financially in a context in
+which factory work was only intermittently available. The system has been reformed
+several times and progressively enlarged. Several laws provide for social shock
+absorbers, particularly Law No. 427 of 6 August 1975, Law No. 23 of 23 July 1991
+and Law No. 92 of 28 June 2012. Since 2000, the regulations on social shock
+absorbers have gradually evolved towards a system of exceptional benefits. This
+was, for example, the thrust of the rules introduced by Law No. 85/2013, which
+attempted to tackle the economic and employment crisis by granting the Government
+the power to adopt, as an emergency measure, social shock absorbers by derogation
+to companies and workers excluded from the scope of ordinary social shock
+absorbers. In particular, the power assigned to the Ministry of Labour to derogate
+from the rules on the scope of ordinary social shock absorbers was taken up and
+delineated by a series of Decree-Laws and successive reforms, which were adopted
+- 10 -
+in 2014 (Law No. 183/2014) and 2015 (Decree-Law No. 22 of 4 March 2015 on the
+restructuring of social shock absorbers).
+28. The term “social shock absorber” is used to describe some of the social
+benefits designed to offset the decline in the purchasing power and the living
+standards of victims of the financial crisis and cuts in unemployment benefits and
+other support measures (guaranteed minimum income schemes, family allowances,
+etc.). They are intended to act as a safety net.
+29. In the complaint, reference is made to Interministerial Decree No. 83473/2014,
+which states, in particular, that the funds allocated may – within the limits of the
+maximum sums available – be used for all salaried employees including, for example,
+apprentices and agency workers.
+Issues on the merits raised by the complaint
+30. The Committee will assess the two grounds raised by the complainant
+organisation.
+31. The first allegation referred to by U.I.L. Scuola-Sicilia on social shock
+absorbers by derogation concerns the restrictive interpretation introduced by the
+Government, which allows access to these benefits exclusively to workers from
+certain legally qualified companies as defined by Article 2082 of the Italian Civil
+Code. According to U.I.L. Scuola-Sicilia, this is in violation of Article 12 of the Charter,
+without involving a specific paragraph. However, taking into account the allegations
+made, the Committee observes that the information and arguments submitted on
+social security fall within the scope, particularly, of paragraphs 1 and 3 of Article 12 of
+the Charter. The Committee will assess firstly whether the restrictions in the access
+to social shock absorbers by workers are in conformity with Article 12§1, particularly,
+the restrictions introduced after 2014 by the Italian authorities on access to social
+shock absorbers by derogation. Secondly, it will assess whether the development in
+recent years as regards the level of social security benefits through social shock
+absorbers by derogation is in conformity with the obligation laid down by Article 12§3
+to endeavour to raise progressively the system of social security to a higher level.
+32. The second allegation made by the complainant concerns the exclusion of a
+specific category of workers from the social shock absorbers by derogation, notably
+of those workers employed by vocational training centres in Sicily. They are excluded
+because these vocational training centres are defined as not-for-profit organisations.
+This exclusion is alleged to amount to a violation of Article E, read in conjunction with
+Article 12 of the Charter.
+33. The Committee will assess whether the social shock absorbers by derogation
+are part of a system of benefits for workers and not for companies. It will thus
+examine first whether Article 12 of the Charter is applicable to the instant complaint.
+- 11 -
+34. The Committee will examine in its assessment the allegations submitted by
+U.I.L. Scuola-Sicilia, after considering the applicability of Article 12 of the Charter in
+the following order:
+- applicability of Article 12 of the Charter to the present complaint;
+- alleged violation of Article 12§§1 and 3 of the Charter;
+- alleged violation of Article E read in conjunction with Article 12 of the Charter.
+I. ALLEGED VIOLATION OF ARTICLE 12§§1 AND 3 OF THE CHARTER
+35. Article 12§§1 and 3 of the Charter reads as follows:
+Article 12 – The right to social security
+Part I: “All workers and their dependents have the right to social security.”
+Part II: “With a view to ensuring the effective exercise of the right to social security, the
+Contracting Parties undertake:
+1. to establish or maintain a system of social security;
+(…)
+3. to endeavour to raise progressively the system of social security to a higher level
+(…)”
+A – Arguments of the parties
+1. The complainant organisation
+36. U.I.L. Scuola-Sicilia maintains that 2,650 persons working in the training sector
+in Sicily were not covered by social shock absorbers by derogation and that this
+amounted to a violation of Article 12 of the Charter.
+37. According to U.I.L. Scuola-Sicilia, domestic legislation provides for measures
+to protect employees in companies in difficulty. These measures, the social shock
+absorbers can be ordinary (social shock absorbers designed to face temporary crisis
+situations, covered by CIGO) and extraordinary (social shock absorbers designed for
+structural crisis, as well as restructuring and renewal processes, covered by CIGS).
+Legislation further provides that those companies not previously covered by either
+CIGO or CIGS, can be granted social shock absorbers by derogation from the usual
+rules for a limited period of time and in the same manner to the companies covered
+by the social shock absorbers provided by Law No. 92 of 28 June 2012. This Law
+defines the difference between CIGO and CIGS, as well as which companies and
+workers could benefit from social shock absorbers by derogation. The criteria laid
+down to grant these social shock absorbers by derogation, seeking to strike a
+financial and budgetary balance by the State, have been further detailed in Article 2
+of Interministerial Decree No. 83473 of 1 August 2014, which limits the access to
+social shock absorbers exclusively to for-profit companies within the meaning of
+Article 2082 of the Civil Code.
+- 12 -
+38. In support of its submissions, U.I.L. Scuola-Sicilia maintains that this restrictive
+interpretation is contrary to domestic judicial case-law, as well as the European
+Committee of Social Rights’ interpretation of the term “undertaking”. It cites the
+Appendix to the Charter, paragraph 3 of Articles 21 and 22, which provides that the
+term “undertaking” is understood “as referring to a set of tangible and intangible
+components, with or without legal personality, formed to produce goods or provide
+services for financial gain and with power to determine its own market policy”. Decree
+No. 83473/2014 limits access to social shock absorbers exclusively to companies
+within the meaning of Article 2082 of the Civil Code. In addition, Article 2082 is
+interpreted by the Ministry for Labour and Social Policies in letter No. 19 of 11
+September 2014 as excluding non-profit entities.
+39. According to U.I.L. Scuola-Sicilia, the unfair exclusion of workers in the
+vocational training sector in Sicily from the social shock absorbers by derogation is a
+violation of Article 12 of the Charter, and it is a discrimination against these workers
+because of the restrictions in their access to social security. Quoting the Committee
+itself, U.I.L. Scuola-Sicilia points out that economic crises should not have as a
+consequence the reduction of the protection of the rights recognised by the Charter
+and that states are bound to take the necessary steps to ensure that the rights of the
+Charter are effectively guaranteed (see General Federation of Employees of the
+National Electric Power Corporation (GENOP-DEI) and Confederation of Greek Civil
+Servants Trade Unions (ADEDY) v. Greece, Complaint No. 66/2011, decision on the
+merits of 23 May 2012, §14).
+40. Moreover, Decree No. 90973 of 8 July 2015 provided for new funds for the
+social shock absorbers by derogation. In Sicily, the amount granted was
+24,634,638 €, part of which may be used for training centres. However, the amount
+which may be used for the centres was limited to 5%, which according to U.I.L.
+Scuola-Sicilia means that the overall sum (1,200,000 €) is negligible compared to the
+number of workers concerned (2,650 persons).
+41. For the above mentioned reasons, U.I.L. Scuola-Sicilia maintains that the
+restrictions introduced through several Decrees on the social shock absorbers by
+derogation have excessively limited access to these benefits, excluding workers from
+non-profit companies.
+2. The respondent Government
+42. The Government maintains that the limit on access to social shock absorbers
+in relation to Sicilian training centres is not in violation of Article 12 of the Charter.
+Social shock absorbers are measures designed to provide economic support to
+companies in difficulty, and this requires providing a legal definition of what a
+company is.
+- 13 -
+43. The Government also points out that the Italian trade unions have negotiated
+the situations of workers within the context of collective bargaining. Agreements and
+negotiations have allowed some bodies in the vocational training sector in Sicily to be
+considered as companies and, therefore, extending to their workers the benefits of
+the social shock absorbers by derogation.
+44. The legal regulation for the social shock absorbers by derogation, available to
+companies within the meaning of Article 2082 of the Civil Code, are determined not
+only by the Laws and Decree cited in the complaint, but also by regulations adopted
+in each region following receipt of the funds from the Ministry for Labour and Social
+Policies, in application of Interministerial Decree No. 83473 of 1 August 2014. Sicily
+may use some of these funds by derogation for the training sector, as specified in
+letter No. 54137 of 7 November 2014, which the Region of Sicily sent to employment
+centres indicating that social shock absorbers by derogation could be awarded until
+31 July 2014 to staff of the centres which were not classified as companies.
+45. After that date, Sicily adopted new provisions on the use of the funds. The
+regions are therefore responsible for determining on a case-by-case basis whether
+the requirements for entitlement to the social shock absorbers by derogation are met.
+B – Assessment of the Committee
+Applicability of Article 12 of the Charter
+46. The Committee notes that according to MISSOC ( Mutual Information System
+on Social Protection) and CLEISS (Centre for Liaising with European and
+International Social Security Bodies), social shock absorbers are used in Italy and
+are categorised under the heading “partial/temporary unemployment”. Although the
+general purpose of these benefits is to support companies in difficulty and ensure
+that they can continue to pay their employees’ wages, there are two different types of
+benefit: ordinary partial unemployment benefit, which is paid to companies in the
+general industry sector and to industrial and craft undertakings in the building sector
+to help them cope with temporary problems; and extraordinary partial unemployment
+benefit, which is paid to companies that are restructuring or facing a specific crisis,
+mainly in the industry and commerce sector. Applications for these benefits must be
+made by employers and they are awarded by the National Social Welfare Institute
+(Istituto Nazionale della previdenza sociale, INPS).
+47. According to the INPS, these social shock absorbers by derogation, which are
+the subject of this complaint, were used not only to extend protection to undertakings
+which were not covered by CIGO or CIGS but also to extend the protection period for
+undertakings which had already had access to these benefits. There is, in the INPS’s
+view, a difference between CIGO and CIGS on the one hand and shock absorbers by
+derogation on the other. Whereas the former correspond to a system funded by
+- 14 -
+employers’ and employees’ contributions, the latter are financed by the state and the
+regions directly, without any contributions. After the reform introduced by Law No. 92
+of 2012, it was planned to do away progressively with shock absorbers by derogation
+from 2017 onwards. Before suppressing them and setting up a new unemployment
+benefits system, social shock absorbers would be gradually reduced. This
+information was submitted by Italy state as part of the reporting procedure, under
+Article 12 of the Charter (16th Report on the implementation of the Charter submitted
+by Italy for the period 2012-2015, RAP/RCha/ITA/16(2017).
+48. The Committee notes that shock absorbers by derogation are jointly funded by
+the central Government and the regions. For undertakings whose activities are
+confined to a single region, it is this region which directly manages payment, subject
+to sufficient funds being supplied to it beforehand by the central Government. In view
+of budgetary restrictions and the sharp rise in applications for shock absorbers by
+derogation between 2009 and 2012, several Decree-Laws, including the Decree of
+2014 cited by U.I.L. Scuola-Sicilia, redefined the criteria for entitlement to such
+benefits, narrowing the possible motives for applications, reducing the time-limits and
+limiting the types of undertakings and workers who could apply. Before 2014,
+companies, small businesses and social co-operatives could apply. Trade unions and
+some sports associations could also apply, despite the fact that their structures did
+not match that of a profit-oriented undertaking.
+49. The Committee has consistently held that a social security system should
+normally include benefits designed to compensate for the loss or reduction of
+employment (Statement of Interpretation on Article 12, Conclusions XIII-4 (1996)).
+50. The Committee has investigated the question as to whether the system of
+shock absorbers by derogation is indeed a system designed to award benefits to
+employees rather than undertakings and whether these are measures intended to
+secure full employment. It considers that, although they may only be requested by
+certain types of undertaking, these benefits are designed to protect employees from
+risks linked to unemployment. As previously mentioned, they are categorised as
+unemployment benefits on the INPS and MISSOC websites, and Italy has made
+reference to shock absorbers to the Committee itself as part of the reporting
+procedure under Article 12 of the Charter.
+51. The Committee considers therefore that social shock absorbers by derogation
+form part of the social security system and are therefore covered by Article 12 of the
+Charter.
+Alleged violation of Article 12§1 of the Charter
+52. The Committee has always considered that a social security system within the
+meaning of Article 12§1 should cover the traditional social risks by providing benefits
+of a sufficient level in the following branches: health care, sickness, unemployment,
+old age, employment injury, family, maternity, invalidity and survivors (see for
+example, Conclusions 2013, Georgia, Article 12§1).
+- 15 -
+53. In addition, the Committee points out that, under its case-law, unemployment
+benefits granted by a social security system must cover a significant proportion of the
+active population (Conclusions 2013, Bulgaria). Furthermore, the Charter is violated
+in a situation in which a large number of persons forming a specific category are
+deliberately excluded from the scope of a provision of social security.
+54. The measures implemented by the Government regarding the social shock
+absorbers by derogation seem to favour those sectors encountering the greatest
+difficulties, taking into account the limited budgetary funds available. The Committee
+has also held previously that restrictions or limitations to rights in the area of social
+security are compatible with the Charter in so far as they appear necessary to ensure
+the maintenance of a given system of social security (Statement of Interpretation on
+Article 12§3; Conclusions XIII-4 (1994)) and do not prevent members of society from
+continuing to enjoy effective protection against social and economic risks. The
+Committee has also found that in view of the close relationship between the economy
+and social rights, the pursuit of economic goals is not incompatible with Article 12
+(see Federation of Employed Pensioners of Greece (IKA-ETAM) v. Greece,
+Complaint No. 76/2012, decision on the merits of 7 December 2012, § 71).
+55. The social shock absorbers constitute a sui generis system which puts in
+place different mechanisms to ensure access to unemployment benefits if workers
+are suspended or lose their jobs temporarily or permanently. Workers not initially
+covered by the social shock absorbers can have access to these benefits by
+derogation. The Committee notes that the different legal reforms introduced may aim
+to rationalise from an economic point of view the use of limited resources, as there is
+increasing demand from companies at risk to benefit from these measures.
+56. More generally, the Committee has already been called to express its opinion
+on the repercussions of the economic crisis on the social rights, and has noted that
+the “increasing level of unemployment is presenting a challenge to social security
+and social assistance systems as the number of beneficiaries increases, while tax
+and social security contribution revenues decline”. It noted that by acceding to the
+1961 Charter, the States Parties “have accepted to pursue by all appropriate means
+the attainment of conditions in which, inter alia, the right to health, the right to social
+security, the right to social and medical assistance and the right to benefit from social
+welfare services may be effectively realised.” Accordingly, “the economic crisis
+should not have as a consequence the reduction of the protection of the rights
+recognised by the Charter” (General introduction to Conclusions XIX-2 (2009)). The
+Committee has also considered that the States Parties may consider that the
+consolidation of public finances, in order to avoid mounting deficits and debt interest,
+constitutes a means of safeguarding the social security system (Conclusions XIV-1
+(1998), Austria). It has likewise stated that new financing methods conducive to
+- 16 -
+greater solidarity may be introduced within this context without this contravening the
+Charter (Conclusions XIV-1 (1998), France).
+57. The Committee recalls that any change in the area of social security has to
+ensure the maintenance of a given system of social security (Statement of
+Interpretation on Article 12, Conclusions XVI-1 (2003)). However, the Committee
+considers that the restrictions introduced on access to social shock absorbers by
+derogation are not per se contrary to the Charter. The unemployment benefit system
+in Italy establishes several categories of benefits and is intended to cover all workers
+in the private sector. The social shock absorbers are supposed to be applicable in
+very specific situations concerning partial and temporary unemployment and have
+been extended by derogation to other situations and companies. The different
+reforms have resulted in the introduction of more restrictive criteria for access to
+social shock absorbers, as the final objective is to replace progressively this system
+by a new unemployment system. The Committee concludes that the situation in law
+and in practices as regards social shock absorbers by derogation, in spite of recent
+reforms, is not contrary to Article 12§1 of the Charter.
+58. For the reasons stated above, the Committee holds that there is no violation of
+Article 12§1 of the Charter.
+Alleged violation of Article 12§3 of the Charter
+59. Under Article 12§3, States Parties have a duty to “endeavour to raise
+progressively the system of social security to a higher level”. The Committee points
+out that a restrictive development in the social security system is not automatically in
+violation of Article 12§3 (Statement of Interpretation on Article 12, Conclusions XVI-1
+(2003)). However, as the Committee has already stated, any modifications should not
+undermine the effective social protection of all members of society against social and
+economic risks and should not transform the social security system into a basic social
+assistance system.
+60. Interministerial Decree No. 83473/2014 interprets the legislation applicable to
+social shock absorbers by derogation. It excludes any non-profit company from
+benefiting from these aids thus restricting its scope to employers from certain types of
+companies.
+61. The Committee recalls that, with a view to assessing the compatibility with the
+Charter of any restriction on the rights relating to social security, notably if the
+restrictions are a result of economic and financial factors, account must be taken of
+the following criteria (General Introduction to Conclusions XIV-1, p. 11):
+“a. the nature of the changes (field of application, conditions for granting allowances,
+amounts of allowance, lengths, etc.);
+b. the reasons given for the changes and the framework of social and economic policy in
+which they arise; the extent of the changes introduced (categories and numbers of people
+concerned, levels of allowances before and after alteration);
+- 17 -
+c. the necessity of the reform, and its adequacy in the situation which gave rise to these
+changes (the aims pursued);
+d. the existence of measures of social assistance for those who find themselves in a
+situation of need as a result of the changes made; and
+e. the results obtained by such changes”.
+62. The Committee considers that, in the present complaint, with a view to
+assessing whether the above-mentioned criteria are fulfilled, it has to apply the
+principle of proportionality to the restrictive measures.
+63. It recalls that the principle of proportionality, in substance, requires: firstly, that
+the measure pursues a legitimate goal; secondly, that the measure is necessary to
+the goal pursued; and thirdly, that the measure is proportionate strictu sensu, which
+requires a consideration of whether there is a balance between the legitimate goal of
+the measure and the restriction of individual rights or whether the measure
+constitutes an excessive restriction of the individual rights concerned.
+64. The Committee further recalls that the principle of proportionality has its legal
+basis in the Charter itself, under Article G, which states that the rights and principles
+of the Charter shall not be subject to any restrictions or limitations, except such as
+are “necessary” for the protection of the goals pursued by the States Parties. It finally
+points out that in the collective complaints procedure it has applied the principle of
+proportionality. In particular, in its decision on the merits in Greek General
+Confederation of Labour (GSEE) v. Greece, it stated that when the State applies
+restrictive measures in national law, “legal acts must ensure proportionality between
+the goals pursued and their negative consequences for the enjoyment of social
+rights. Consequently, even under extreme circumstances the restrictive measures put
+in place must be appropriate for reaching the goal pursued, they may not go beyond
+what is necessary to reach such goal, they may only be applied for the purpose for
+which they were intended, and they must maintain a level of protection which is
+adequate” (GSEE v. Greece, Complaint No. 111/2014, decision on the merits of 23
+March 2017, §87).
+65. Concerning the existence of a legitimate aim, the Committee considers that
+the rules introduced by the Government pursue a reasonable goal from an economic
+point of view: they take into account the limited resources available and favour those
+sectors in a difficult economic situation. The aim of maintaining the social security
+system in a context of budgetary restrictions is a legitimate aim, in view of the current
+economic context in the country.
+- 18 -
+66. Concerning the means employed, which are the changes introduced by the
+Interministerial Decree on social shock absorbers by derogation, the restrictions have
+excluded workers in Sicilian training centres from access to social shock absorbers
+by derogation. According to U.I.L Scuola-Sicilia, this exclusion is disproportionate
+and excessive, because 2,650 persons from the training sector in Sicily could not
+access these benefits after the Interministerial Decree No. 83473/2014. However, no
+information has been submitted to the Committee concerning the total number of
+workers who have been able to access these benefits or on the percentage that the
+2,650 persons represent of the total number of workers in Sicily, enabling the
+Committee to assess whether the restrictions are disproportionate or excessive. No
+information has been submitted either explaining the economic context of the training
+centres in Sicily or their eventual economic difficulties, nor regarding the possible
+impact of these restrictions on the workers from these centres.
+67. Moreover, as highlighted by U.I.L Scuola-Sicilia, the Government adopted
+Interministerial Decree No. 90973/2015, seeking a temporary solution to give access
+to the social shock absorbers by derogation to at least a part of those employed in
+training centres in Sicily. It increased the financial resources available to the regions,
+and allowed them to extend the protection of the social shock absorbers to a part of
+training centres. It is a limited measure, as indicated by U.I.L Scuola-Sicilia, but it has
+avoided the complete exclusion of training centre workers. The total amount granted
+to Sicily was 24,634,638 € in 2014, and the amount which could be used for the
+centres was limited to 5%. U.I.L Scuola-Sicilia has not provided further information on
+the total number of workers from the Sicilian vocational training sector, or on the
+workers who were able to benefit from this support after the entry into force of
+Interministerial Decree of 2015. The Committee is not therefore able to assess, due
+to the lack of data, whether the adopted measures are necessary to the goal
+pursued, or whether a fair balance has been struck between the pursued goal
+(preserving the unemployment benefit system) and the restrictions introduced on the
+access of workers to social shock absorbers by derogation.
+68. For the above mentioned reasons, the Committee holds that there is no
+violation of Article 12§3 of the Charter.
+- 19 -
+II. ALLEGED VIOLATION OF ARTICLE E IN CONJUNCTION WITH ARTICLE
+12§3 OF THE CHARTER
+69. Articles 12§3 and E read as follow:
+Article 12 – The right to social security
+Part I: “All workers and their dependents have the right to social security.”
+Part II: “With a view to ensuring the effective exercise of the right to social security, the
+Contracting Parties undertake:
+(…)
+3. to endeavour to raise progressively the system of social security to a higher level
+(…)”
+Article E – Non-discrimination
+“The enjoyment of the rights set forth in this Charter shall be secured without discrimination on
+any ground such as race, colour, sex, language, religion, political or other opinion, national
+extraction or social origin, health, association with a national minority, birth or other status.”
+A – Arguments of the parties
+1. The complainant organisation
+70. U.I.L Scuola-Sicilia alleges that there is discrimination because of the
+exclusion of a certain category of workers from access to social shock absorbers by
+derogation. Indeed, those working for training centres organised as non-profit
+associations in Sicily Region have been excluded from accessing social shock
+absorbers by derogation.
+71. U.I.L Scuola-Sicilia further alleges that there are no objective criteria which
+justify the exclusion of those workers from the benefits, and that the restrictions
+introduced by Interministerial Decree No. 83473/2014 amount to a violation of Article
+E, in conjunction with Article 12 of the Charter.
+2. The respondent Government
+72. The Government states that the measures taken are proportionate restrictions
+based on objective and reasonable aims and rejects any violation of Article E in
+conjunction with Article 12 of the Charter.
+B – Assessment of the Committee
+73. The Committee has already analysed the restrictions introduced by the
+Government to access to social shock absorbers by derogation and the exclusion of
+certain types of workers under Article 12§3 of the Charter.
+74. Therefore, the Committee does not consider it necessary to make a separate
+assessment of Article E of the Charter, in conjunction with Article 12§3.
+- 20 -
+CONCLUSION
+For these reasons the Committee concludes:
+- unanimously that there is no violation of Article 12§1 of the Charter;
+- by 9 votes to 5, that there is no violation of Article 12§3 of the Charter.
+Petros STANGOS Giuseppe PALMISANO Henrik KRISTENSEN
+Rapporteur President Deputy Executive Secretary
+In accordance with Rule 35§1 of the Rules of the Committee, a separate dissenting
+opinion of Petros STANGOS is appended to this decision.
+- 21 -
+
+---
+
+[MERITS] cc-172-2018-dmerits — Decision on the merits:Finnish Society of Social Rights v. Finland, Complaint No. 172/2018
+SUBMISSIONS OF THE PARTIES
+A – The complainant organisation
+9. The Finnish Society of Social Rights alleges that the minimum level of several
+social security and social assistance benefits and the labour market subsidy is in
+breach of Article 12§§1 and 3 and Article 13§1 of the Charter.
+B – The respondent Government
+10. The Government asks the Committee to find that there is no violation of the
+Charter provisions invoked.
+
+---
+
+[doc_section] Part_II_Art_15_Para_2 — Paragraph 2
+to promote their access to employment through all measures tending to encourage employers to hire and keep in employment persons with disabilities in the ordinary working environment and to adjust the working conditions to the needs of the disabled or, where this is not possible by reason of the disability, by arranging for or creating sheltered employment according to the level of disability. In certain cases, such measures may require recourse to specialised placement and support services;
+
+---
+
+[doc_section] A_96_17_5 — Appendix to: Articles 21 and 22
+It is understood that where in a state the rights set out in these articles are exercised in the various establishments of the undertaking, the Party concerned is to be considered as fulfilling the obligations deriving from these provisions.
+
+Answer:
